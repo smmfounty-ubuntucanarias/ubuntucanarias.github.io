@@ -222,3 +222,18 @@ html[dir=rtl] .semanal-hero__eyebrow:before{margin-left:8px;margin-right:0}
 .semanal-aviso--avisar p{color:#374151}
 .semanal-aviso__boton{display:inline-flex;align-items:center;padding:12px 22px;border-radius:999px;background:#8a6412;color:#fff;font-weight:700;font-size:14px;white-space:nowrap}
 .semanal-aviso__boton:hover{background:#6f500d}
+
+/* Canal de WhatsApp con ofertas de todas las islas */
+.semanal-whatsapp:has(+ .semanal-canal){margin-bottom:16px}
+.semanal-canal{background:#fff;border:1.5px dashed #25D36688;border-radius:var(--radio-l);padding:20px 28px;margin:0 0 64px;display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+.semanal-canal__texto{flex:1;min-width:240px}
+.semanal-canal__texto h3{color:var(--azul);font-size:15.5px;font-weight:800;margin-bottom:4px}
+.semanal-canal__texto p{color:var(--texto-suave);font-size:14px}
+.semanal-canal__boton{display:inline-flex;align-items:center;gap:8px;background:#fff;color:#128C4A;border:2px solid #25D366;font-weight:700;font-size:14.5px;padding:11px 22px;border-radius:999px;white-space:nowrap;transition:background .2s ease,color .2s ease}
+.semanal-canal__boton:hover{background:#25D366;color:#fff}
+@media (max-width:640px){
+  .semanal-whatsapp:has(+ .semanal-canal){margin-bottom:14px}
+  .semanal-canal{flex-direction:column;align-items:stretch;text-align:center;padding:20px 18px;margin-bottom:48px;gap:14px}
+  .semanal-canal__texto{min-width:0}
+  .semanal-canal__boton{justify-content:center;white-space:normal}
+}
