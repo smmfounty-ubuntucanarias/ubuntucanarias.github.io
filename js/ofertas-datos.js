@@ -205,6 +205,11281 @@ const OFERTAS_SEMANA = [
     "enlace": "https://gloriapalaceth.nivimu.net/ofertas"
   },
   {
+    "area": "comercio",
+    "categoria": {
+      "es": "Comercio y Ventas",
+      "en": "Retail & Sales",
+      "fr": "Commerce et vente",
+      "ar": "التجارة والمبيعات",
+      "pt": "Comércio e Vendas"
+    },
+    "puesto": {
+      "es": "Vendedor/a de electrodomésticos y tecnología (Black Friday y Navidad)",
+      "en": "Appliance and technology sales assistant (Black Friday and Christmas)",
+      "fr": "Vendeur·se électroménager et technologie (Black Friday et Noël)",
+      "ar": "بائع/ة أجهزة منزلية وتكنولوجيا (الجمعة السوداء وعيد الميلاد)",
+      "pt": "Vendedor/a de eletrodomésticos e tecnologia (Black Friday e Natal)"
+    },
+    "empresa": "Worten",
+    "ubicacion": "Gáldar",
+    "jornada": {
+      "es": "Jornada parcial. Campaña de Navidad. Contrato temporal.",
+      "en": "Part time. Christmas season. Temporary contract.",
+      "fr": "Temps partiel. Campagne de Noël. Contrat temporaire.",
+      "ar": "دوام جزئي. موسم عيد الميلاد. عقد مؤقت.",
+      "pt": "Tempo parcial. Campanha de Natal. Contrato a termo."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Se valora experiencia.",
+      "en": "Experience is a plus.",
+      "fr": "L’expérience est un plus.",
+      "ar": "تُقدَّر الخبرة.",
+      "pt": "Valoriza-se experiência."
+    },
+    "enlace": "https://www.infojobs.net/galdar/vendedores-electrodomesticos-tecnologia-black-friday-navidad-2026-gran-canaria-tiempo-parcial-gc/of-i80901c9a364032b763353c64750ffb"
+  },
+  {
+    "area": "comercio",
+    "categoria": {
+      "es": "Comercio y Ventas",
+      "en": "Retail & Sales",
+      "fr": "Commerce et vente",
+      "ar": "التجارة والمبيعات",
+      "pt": "Comércio e Vendas"
+    },
+    "puesto": {
+      "es": "Vendedor/a de refuerzo",
+      "en": "Relief salesperson",
+      "fr": "Vendeur·se en renfort",
+      "ar": "بائع/ة دعم",
+      "pt": "Vendedor/a de reforço"
+    },
+    "empresa": "RKS",
+    "ubicacion": "C.C. Puerto de Mogán (Mogán)",
+    "jornada": {
+      "es": "Contrato temporal.",
+      "en": "Temporary contract.",
+      "fr": "Contrat temporaire.",
+      "ar": "عقد مؤقت.",
+      "pt": "Contrato a termo."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Se valora experiencia.",
+      "en": "Experience is a plus.",
+      "fr": "L’expérience est un plus.",
+      "ar": "تُقدَّر الخبرة.",
+      "pt": "Valoriza-se experiência."
+    },
+    "enlace": "https://www.infojobs.net/san-bartolome-de-tirajana/vendedor-refuerzo-rks-cc-puerto-mogan/of-idd1afc4ba545429a52ece45c26ebe2"
+  },
+  {
+    "area": "comercio",
+    "categoria": {
+      "es": "Comercio y Ventas",
+      "en": "Retail & Sales",
+      "fr": "Commerce et vente",
+      "ar": "التجارة والمبيعات",
+      "pt": "Comércio e Vendas"
+    },
+    "puesto": {
+      "es": "Vendedor/a campaña de Navidad (24 h, tardes y fines de semana)",
+      "en": "Christmas sales assistant (24 h, afternoons and weekends)",
+      "fr": "Vendeur·se pour Noël (24 h, après-midi et week-ends)",
+      "ar": "بائع/ة لموسم عيد الميلاد (24 ساعة، مساءً وعطلات نهاية الأسبوع)",
+      "pt": "Vendedor/a de Natal (24 h, tardes e fins de semana)"
+    },
+    "empresa": "Springfield",
+    "ubicacion": "C.C. Mirador de Jinámar (Telde)",
+    "jornada": {
+      "es": "24 horas semanales. Campaña de Navidad. Turno de tarde. Fines de semana. Contrato temporal.",
+      "en": "24 hours a week. Christmas season. Afternoon/evening shift. Weekends. Temporary contract.",
+      "fr": "24 heures par semaine. Campagne de Noël. Horaire de l’après-midi. Week-ends. Contrat temporaire.",
+      "ar": "24 ساعة أسبوعيًا. موسم عيد الميلاد. نوبة مسائية. عطلات نهاية الأسبوع. عقد مؤقت.",
+      "pt": "24 horas semanais. Campanha de Natal. Turno da tarde. Fins de semana. Contrato a termo."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Se valora experiencia.",
+      "en": "Experience is a plus.",
+      "fr": "L’expérience est un plus.",
+      "ar": "تُقدَّر الخبرة.",
+      "pt": "Valoriza-se experiência."
+    },
+    "enlace": "https://www.infojobs.net/telde/vendedor-campana-navidad-25-11-17-01-24h-disp.-tardes-fines-semana-springfield-c.c.-mirador-jinamar-jinamar-gran-canaria-las-palmas/of-i24a48b15dc43c9894df21fe1f3d246"
+  },
+  {
+    "area": "comercio",
+    "categoria": {
+      "es": "Comercio y Ventas",
+      "en": "Retail & Sales",
+      "fr": "Commerce et vente",
+      "ar": "التجارة والمبيعات",
+      "pt": "Comércio e Vendas"
+    },
+    "puesto": {
+      "es": "Dependiente/a campaña Black Friday y Navidad (10 plazas)",
+      "en": "Shop assistant, Black Friday and Christmas season (10 vacancies)",
+      "fr": "Vendeur·se, campagne Black Friday et Noël (10 postes)",
+      "ar": "بائع/ة لموسم الجمعة السوداء وعيد الميلاد (10 شواغر)",
+      "pt": "Empregado/a de loja, campanha Black Friday e Natal (10 vagas)"
+    },
+    "empresa": "Fund Grube",
+    "ubicacion": "Sur de Gran Canaria (San Bartolomé de Tirajana)",
+    "jornada": {
+      "es": "Campaña de Navidad. Contrato temporal. 10 plazas.",
+      "en": "Christmas season. Temporary contract. 10 vacancies.",
+      "fr": "Campagne de Noël. Contrat temporaire. 10 postes.",
+      "ar": "موسم عيد الميلاد. عقد مؤقت. 10 شواغر.",
+      "pt": "Campanha de Natal. Contrato a termo. 10 vagas."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "No se requiere experiencia.",
+      "en": "No experience needed.",
+      "fr": "Sans expérience requise.",
+      "ar": "لا تُشترط خبرة.",
+      "pt": "Não é necessária experiência."
+    },
+    "enlace": "https://www.infojobs.net/san-bartolome-de-tirajana/dependiente-gran-canaria-sur-campana-black-friday-navidad/of-ib6a0f2788a470b9b99cbd1ef9801f7"
+  },
+  {
+    "area": "comercio",
+    "categoria": {
+      "es": "Comercio y Ventas",
+      "en": "Retail & Sales",
+      "fr": "Commerce et vente",
+      "ar": "التجارة والمبيعات",
+      "pt": "Comércio e Vendas"
+    },
+    "puesto": {
+      "es": "Ayudante de dependiente/a (tienda del aeropuerto)",
+      "en": "Shop assistant helper (airport shop)",
+      "fr": "Aide-vendeur·se (boutique de l’aéroport)",
+      "ar": "مساعد/ة بائع/ة (متجر المطار)",
+      "pt": "Ajudante de empregado/a de loja (loja do aeroporto)"
+    },
+    "empresa": "Superskunk Franquicias",
+    "ubicacion": "Aeropuerto de Gran Canaria (Telde)",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Vehículo propio.",
+      "en": "Own vehicle.",
+      "fr": "Véhicule personnel.",
+      "ar": "سيارة خاصة.",
+      "pt": "Veículo próprio."
+    },
+    "enlace": "https://www.infojobs.net/telde/ayudante-dependiente-tienda-aeropuerto-las-palmas/of-i68c2786e2248d18a60db736d32f91e"
+  },
+  {
+    "area": "comercio",
+    "categoria": {
+      "es": "Comercio y Ventas",
+      "en": "Retail & Sales",
+      "fr": "Commerce et vente",
+      "ar": "التجارة والمبيعات",
+      "pt": "Comércio e Vendas"
+    },
+    "puesto": {
+      "es": "Ayudante de dependiente/a",
+      "en": "Shop assistant helper",
+      "fr": "Aide-vendeur·se",
+      "ar": "مساعد/ة بائع/ة",
+      "pt": "Ajudante de empregado/a de loja"
+    },
+    "empresa": "Palmitos Park",
+    "ubicacion": "San Bartolomé de Tirajana",
+    "jornada": {
+      "es": "A través de ETT.",
+      "en": "Through a temp agency.",
+      "fr": "Via une agence d’intérim.",
+      "ar": "عبر وكالة توظيف مؤقت.",
+      "pt": "Através de empresa de trabalho temporário."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Se valora experiencia.",
+      "en": "Experience is a plus.",
+      "fr": "L’expérience est un plus.",
+      "ar": "تُقدَّر الخبرة.",
+      "pt": "Valoriza-se experiência."
+    },
+    "enlace": "https://jobs.eurofirms.com/es/es/palmitos-park/ayudante-dependiente-a-083-088581"
+  },
+  {
+    "area": "comercio",
+    "categoria": {
+      "es": "Comercio y Ventas",
+      "en": "Retail & Sales",
+      "fr": "Commerce et vente",
+      "ar": "التجارة والمبيعات",
+      "pt": "Comércio e Vendas"
+    },
+    "puesto": {
+      "es": "Dependiente/a de moda",
+      "en": "Fashion shop assistant",
+      "fr": "Vendeur·se en prêt-à-porter",
+      "ar": "بائع/ة ملابس",
+      "pt": "Empregado/a de loja de moda"
+    },
+    "empresa": "Tienda de moda",
+    "ubicacion": "Teror",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Se valora experiencia. ⚠️ Oferta no verificada por Ubuntu Canarias: anuncio de un particular o sin nombre de empresa. Ubuntu Canarias no se hace responsable. Antes de aceptar, confirma por escrito quién contrata, el contrato, el salario y el horario. No entregues documentos originales ni pagues nada.",
+      "en": "Experience is a plus. ⚠️ Offer not verified by Ubuntu Canarias: private advert or no company name given. Ubuntu Canarias is not responsible. Before accepting, confirm in writing who is hiring, the contract, pay and hours. Do not hand over original documents or pay anything.",
+      "fr": "L’expérience est un plus. ⚠️ Offre non vérifiée par Ubuntu Canarias : annonce d’un particulier ou sans nom d’entreprise. Ubuntu Canarias décline toute responsabilité. Avant d’accepter, confirme par écrit qui embauche, le contrat, le salaire et les horaires. Ne remets pas de documents originaux et ne paie rien.",
+      "ar": "تُقدَّر الخبرة. ⚠️ عرض لم تتحقق منه Ubuntu Canarias: إعلان من فرد أو بدون اسم شركة. Ubuntu Canarias غير مسؤولة. قبل القبول، تأكد كتابيًا من الجهة المشغّلة والعقد والأجر والتوقيت. لا تسلّم وثائق أصلية ولا تدفع أي مبلغ.",
+      "pt": "Valoriza-se experiência. ⚠️ Oferta não verificada pela Ubuntu Canarias: anúncio de um particular ou sem nome de empresa. A Ubuntu Canarias não se responsabiliza. Antes de aceitar, confirme por escrito quem contrata, o contrato, o salário e o horário. Não entregue documentos originais nem pague nada."
+    },
+    "enlace": "https://es.indeed.com/viewjob?jk=87f84def008d7f9d"
+  },
+  {
+    "area": "comercio",
+    "categoria": {
+      "es": "Comercio y Ventas",
+      "en": "Retail & Sales",
+      "fr": "Commerce et vente",
+      "ar": "التجارة والمبيعات",
+      "pt": "Comércio e Vendas"
+    },
+    "puesto": {
+      "es": "Cajero/a de frutería",
+      "en": "Fruit shop cashier",
+      "fr": "Caissier·ère de primeur",
+      "ar": "أمين/ة صندوق في محل خضر وفواكه",
+      "pt": "Operador/a de caixa de frutaria"
+    },
+    "empresa": "Frutería",
+    "ubicacion": "Las Palmas de Gran Canaria, Telde y sur de Gran Canaria",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Se valora experiencia. ⚠️ Oferta no verificada por Ubuntu Canarias: anuncio de un particular o sin nombre de empresa. Ubuntu Canarias no se hace responsable. Antes de aceptar, confirma por escrito quién contrata, el contrato, el salario y el horario. No entregues documentos originales ni pagues nada.",
+      "en": "Experience is a plus. ⚠️ Offer not verified by Ubuntu Canarias: private advert or no company name given. Ubuntu Canarias is not responsible. Before accepting, confirm in writing who is hiring, the contract, pay and hours. Do not hand over original documents or pay anything.",
+      "fr": "L’expérience est un plus. ⚠️ Offre non vérifiée par Ubuntu Canarias : annonce d’un particulier ou sans nom d’entreprise. Ubuntu Canarias décline toute responsabilité. Avant d’accepter, confirme par écrit qui embauche, le contrat, le salaire et les horaires. Ne remets pas de documents originaux et ne paie rien.",
+      "ar": "تُقدَّر الخبرة. ⚠️ عرض لم تتحقق منه Ubuntu Canarias: إعلان من فرد أو بدون اسم شركة. Ubuntu Canarias غير مسؤولة. قبل القبول، تأكد كتابيًا من الجهة المشغّلة والعقد والأجر والتوقيت. لا تسلّم وثائق أصلية ولا تدفع أي مبلغ.",
+      "pt": "Valoriza-se experiência. ⚠️ Oferta não verificada pela Ubuntu Canarias: anúncio de um particular ou sem nome de empresa. A Ubuntu Canarias não se responsabiliza. Antes de aceitar, confirme por escrito quem contrata, o contrato, o salário e o horário. Não entregue documentos originais nem pague nada."
+    },
+    "enlace": "https://es.indeed.com/viewjob?jk=f5ce173900f6ba1e"
+  },
+  {
+    "area": "hosteleria",
+    "categoria": {
+      "es": "Hostelería y Restauración",
+      "en": "Hospitality & Catering",
+      "fr": "Hôtellerie et restauration",
+      "ar": "الضيافة والمطاعم",
+      "pt": "Hotelaria e Restauração"
+    },
+    "puesto": {
+      "es": "Camarero/a de pisos",
+      "en": "Room attendant",
+      "fr": "Femme/valet de chambre",
+      "ar": "عامل/ة تنظيف الغرف",
+      "pt": "Empregado/a de andares"
+    },
+    "empresa": "Hilton Grand Vacations",
+    "ubicacion": "Mogán",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Se valora experiencia.",
+      "en": "Experience is a plus.",
+      "fr": "L’expérience est un plus.",
+      "ar": "تُقدَّر الخبرة.",
+      "pt": "Valoriza-se experiência."
+    },
+    "enlace": "https://www.infojobs.net/mogan/camarero-pisos-mogan/of-ie5986df367485bb8fc9c52e85d313b"
+  },
+  {
+    "area": "hosteleria",
+    "categoria": {
+      "es": "Hostelería y Restauración",
+      "en": "Hospitality & Catering",
+      "fr": "Hôtellerie et restauration",
+      "ar": "الضيافة والمطاعم",
+      "pt": "Hotelaria e Restauração"
+    },
+    "puesto": {
+      "es": "Camarero/a de pisos",
+      "en": "Room attendant",
+      "fr": "Femme/valet de chambre",
+      "ar": "عامل/ة تنظيف الغرف",
+      "pt": "Empregado/a de andares"
+    },
+    "empresa": "Cordial",
+    "ubicacion": "Mogán",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Se valora experiencia.",
+      "en": "Experience is a plus.",
+      "fr": "L’expérience est un plus.",
+      "ar": "تُقدَّر الخبرة.",
+      "pt": "Valoriza-se experiência."
+    },
+    "enlace": "https://www.infojobs.net/mogan/camarero-pisos/of-i7c7968c78646d8b216cf8078fa114f"
+  },
+  {
+    "area": "hosteleria",
+    "categoria": {
+      "es": "Hostelería y Restauración",
+      "en": "Hospitality & Catering",
+      "fr": "Hôtellerie et restauration",
+      "ar": "الضيافة والمطاعم",
+      "pt": "Hotelaria e Restauração"
+    },
+    "puesto": {
+      "es": "Camarero/a de pisos y ayudante de cocina",
+      "en": "Room attendant and kitchen assistant",
+      "fr": "Femme/valet de chambre et commis de cuisine",
+      "ar": "عامل/ة تنظيف الغرف ومساعد/ة طباخ",
+      "pt": "Empregado/a de andares e ajudante de cozinha"
+    },
+    "empresa": "Bull Hotels",
+    "ubicacion": "Sur de Gran Canaria",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Se valora experiencia.",
+      "en": "Experience is a plus.",
+      "fr": "L’expérience est un plus.",
+      "ar": "تُقدَّر الخبرة.",
+      "pt": "Valoriza-se experiência."
+    },
+    "enlace": "https://www.bullhotels.com/trabaja-con-nosotros/"
+  },
+  {
+    "area": "hosteleria",
+    "categoria": {
+      "es": "Hostelería y Restauración",
+      "en": "Hospitality & Catering",
+      "fr": "Hôtellerie et restauration",
+      "ar": "الضيافة والمطاعم",
+      "pt": "Hotelaria e Restauração"
+    },
+    "puesto": {
+      "es": "Camareros/as para cafetería",
+      "en": "Café waiters/waitresses",
+      "fr": "Serveurs·ses de cafétéria",
+      "ar": "نُدُل في مقهى",
+      "pt": "Empregados/as de mesa para cafetaria"
+    },
+    "empresa": "HECANSA",
+    "ubicacion": "Maspalomas (San Bartolomé de Tirajana)",
+    "jornada": {
+      "es": "2 plazas.",
+      "en": "2 vacancies.",
+      "fr": "2 postes.",
+      "ar": "2 شواغر.",
+      "pt": "2 vagas."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Se valora experiencia.",
+      "en": "Experience is a plus.",
+      "fr": "L’expérience est un plus.",
+      "ar": "تُقدَّر الخبرة.",
+      "pt": "Valoriza-se experiência."
+    },
+    "enlace": "https://www.gestionandote.com/agencia/hecansa/oferta/camareros-as-para-cafeteria-zona-maspalomas/267142"
+  },
+  {
+    "area": "hosteleria",
+    "categoria": {
+      "es": "Hostelería y Restauración",
+      "en": "Hospitality & Catering",
+      "fr": "Hôtellerie et restauration",
+      "ar": "الضيافة والمطاعم",
+      "pt": "Hotelaria e Restauração"
+    },
+    "puesto": {
+      "es": "Camarero/a de sala (20 h)",
+      "en": "Dining room waiter/waitress (20 h)",
+      "fr": "Serveur·se en salle (20 h)",
+      "ar": "نادل/ة صالة (20 ساعة)",
+      "pt": "Empregado/a de sala (20 h)"
+    },
+    "empresa": "Restaurante",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "20 horas semanales.",
+      "en": "20 hours a week.",
+      "fr": "20 heures par semaine.",
+      "ar": "20 ساعة أسبوعيًا.",
+      "pt": "20 horas semanais."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Experiencia previa en el puesto. ⚠️ Oferta no verificada por Ubuntu Canarias: anuncio de un particular o sin nombre de empresa. Ubuntu Canarias no se hace responsable. Antes de aceptar, confirma por escrito quién contrata, el contrato, el salario y el horario. No entregues documentos originales ni pagues nada.",
+      "en": "Previous experience in the job. ⚠️ Offer not verified by Ubuntu Canarias: private advert or no company name given. Ubuntu Canarias is not responsible. Before accepting, confirm in writing who is hiring, the contract, pay and hours. Do not hand over original documents or pay anything.",
+      "fr": "Expérience préalable dans le poste. ⚠️ Offre non vérifiée par Ubuntu Canarias : annonce d’un particulier ou sans nom d’entreprise. Ubuntu Canarias décline toute responsabilité. Avant d’accepter, confirme par écrit qui embauche, le contrat, le salaire et les horaires. Ne remets pas de documents originaux et ne paie rien.",
+      "ar": "خبرة سابقة في الوظيفة. ⚠️ عرض لم تتحقق منه Ubuntu Canarias: إعلان من فرد أو بدون اسم شركة. Ubuntu Canarias غير مسؤولة. قبل القبول، تأكد كتابيًا من الجهة المشغّلة والعقد والأجر والتوقيت. لا تسلّم وثائق أصلية ولا تدفع أي مبلغ.",
+      "pt": "Experiência prévia na função. ⚠️ Oferta não verificada pela Ubuntu Canarias: anúncio de um particular ou sem nome de empresa. A Ubuntu Canarias não se responsabiliza. Antes de aceitar, confirme por escrito quem contrata, o contrato, o salário e o horário. Não entregue documentos originais nem pague nada."
+    },
+    "enlace": "https://es.indeed.com/viewjob?jk=e61b2776468c652a"
+  },
+  {
+    "area": "hosteleria",
+    "categoria": {
+      "es": "Hostelería y Restauración",
+      "en": "Hospitality & Catering",
+      "fr": "Hôtellerie et restauration",
+      "ar": "الضيافة والمطاعم",
+      "pt": "Hotelaria e Restauração"
+    },
+    "puesto": {
+      "es": "Personal de sala (martes a domingo, de 18:00 a 22:30)",
+      "en": "Dining room staff (Tuesday to Sunday, 18:00 to 22:30)",
+      "fr": "Personnel de salle (du mardi au dimanche, de 18h00 à 22h30)",
+      "ar": "موظفو/ات الصالة (من الثلاثاء إلى الأحد، من 18:00 إلى 22:30)",
+      "pt": "Pessoal de sala (terça a domingo, das 18:00 às 22:30)"
+    },
+    "empresa": "Emozione Mediterranea",
+    "ubicacion": "Arguineguín (Mogán)",
+    "jornada": {
+      "es": "Turno de tarde.",
+      "en": "Afternoon/evening shift.",
+      "fr": "Horaire de l’après-midi.",
+      "ar": "نوبة مسائية.",
+      "pt": "Turno da tarde."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Inglés. WhatsApp: 666 632 600.",
+      "en": "English. WhatsApp: 666 632 600.",
+      "fr": "Anglais. WhatsApp : 666 632 600.",
+      "ar": "الإنجليزية. واتساب: 666 632 600.",
+      "pt": "Inglês. WhatsApp: 666 632 600."
+    },
+    "enlace": "https://wa.me/34666632600"
+  },
+  {
+    "area": "hosteleria",
+    "categoria": {
+      "es": "Hostelería y Restauración",
+      "en": "Hospitality & Catering",
+      "fr": "Hôtellerie et restauration",
+      "ar": "الضيافة والمطاعم",
+      "pt": "Hotelaria e Restauração"
+    },
+    "puesto": {
+      "es": "Cocinero/a (40 o 20 horas, sin turno partido)",
+      "en": "Cook (40 or 20 hours, no split shift)",
+      "fr": "Cuisinier·ère (40 ou 20 heures, sans horaire coupé)",
+      "ar": "طباخ/ة (40 أو 20 ساعة، بدون دوام مقسّم)",
+      "pt": "Cozinheiro/a (40 ou 20 horas, sem turno repartido)"
+    },
+    "empresa": "Emozione Mediterranea",
+    "ubicacion": "Arguineguín (Mogán)",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Experiencia previa en el puesto. WhatsApp: 666 632 600.",
+      "en": "Previous experience in the job. WhatsApp: 666 632 600.",
+      "fr": "Expérience préalable dans le poste. WhatsApp : 666 632 600.",
+      "ar": "خبرة سابقة في الوظيفة. واتساب: 666 632 600.",
+      "pt": "Experiência prévia na função. WhatsApp: 666 632 600."
+    },
+    "enlace": "https://wa.me/34666632600"
+  },
+  {
+    "area": "hosteleria",
+    "categoria": {
+      "es": "Hostelería y Restauración",
+      "en": "Hospitality & Catering",
+      "fr": "Hôtellerie et restauration",
+      "ar": "الضيافة والمطاعم",
+      "pt": "Hotelaria e Restauração"
+    },
+    "puesto": {
+      "es": "Cocinero/a planchista y ayudante de cocina (30 h, nueva apertura)",
+      "en": "Griddle cook and kitchen assistant (30 h, new opening)",
+      "fr": "Cuisinier·ère à la plancha et commis de cuisine (30 h, nouvelle ouverture)",
+      "ar": "طباخ/ة على الصفيحة ومساعد/ة طباخ (30 ساعة، افتتاح جديد)",
+      "pt": "Cozinheiro/a de chapa e ajudante de cozinha (30 h, nova abertura)"
+    },
+    "empresa": "Boho Café",
+    "ubicacion": "C.C. El Mirador (Telde)",
+    "jornada": {
+      "es": "30 horas semanales.",
+      "en": "30 hours a week.",
+      "fr": "30 heures par semaine.",
+      "ar": "30 ساعة أسبوعيًا.",
+      "pt": "30 horas semanais."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Se valora experiencia.",
+      "en": "Experience is a plus.",
+      "fr": "L’expérience est un plus.",
+      "ar": "تُقدَّر الخبرة.",
+      "pt": "Valoriza-se experiência."
+    },
+    "enlace": "https://jobtoday.com/es/trabajo/cocinero-a-planchista-ANED95"
+  },
+  {
+    "area": "hosteleria",
+    "categoria": {
+      "es": "Hostelería y Restauración",
+      "en": "Hospitality & Catering",
+      "fr": "Hôtellerie et restauration",
+      "ar": "الضيافة والمطاعم",
+      "pt": "Hotelaria e Restauração"
+    },
+    "puesto": {
+      "es": "Pinche de cocina",
+      "en": "Kitchen porter / prep assistant",
+      "fr": "Aide de cuisine",
+      "ar": "مساعد/ة مطبخ",
+      "pt": "Ajudante de cozinha (copa)"
+    },
+    "empresa": "Servicio Canario de Empleo",
+    "ubicacion": "Santa Lucía de Tirajana",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Para inscribirte tienes que estar registrado/a como demandante de empleo en el SCE (tel. 928 117 733).",
+      "en": "To apply, you must be registered as a job seeker with the SCE (Canary Islands Employment Service, tel. 928 117 733).",
+      "fr": "Pour postuler, tu dois être inscrit·e comme demandeur·se d’emploi au SCE (Service canarien de l’emploi, tél. 928 117 733).",
+      "ar": "للتقديم يجب أن تكون مسجلاً كباحث عن عمل في SCE (خدمة التشغيل الكنارية، الهاتف 928 117 733).",
+      "pt": "Para se inscrever tem de estar registado/a como candidato/a a emprego no SCE (Serviço Canário de Emprego, tel. 928 117 733)."
+    },
+    "enlace": "https://www.gobiernodecanarias.org/empleo/sce/principal/areas_tematicas/empleo/demanda_y_ofertas_de_empleo/buscador_ofertas_empleo.html?cod_buscar=008006&is_open=true"
+  },
+  {
+    "area": "hosteleria",
+    "categoria": {
+      "es": "Hostelería y Restauración",
+      "en": "Hospitality & Catering",
+      "fr": "Hôtellerie et restauration",
+      "ar": "الضيافة والمطاعم",
+      "pt": "Hotelaria e Restauração"
+    },
+    "puesto": {
+      "es": "Personal con experiencia en cafetería",
+      "en": "Experienced café staff",
+      "fr": "Personnel expérimenté de cafétéria",
+      "ar": "موظفون/ات ذوو خبرة في المقاهي",
+      "pt": "Pessoal com experiência em cafetaria"
+    },
+    "empresa": "Pastelería Truffles",
+    "ubicacion": "C/ Galicia, 34 (Las Palmas de Gran Canaria)",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Experiencia previa en el puesto. Contacto: 928 55 77 11.",
+      "en": "Previous experience in the job. Contact: 928 55 77 11.",
+      "fr": "Expérience préalable dans le poste. Contact : 928 55 77 11.",
+      "ar": "خبرة سابقة في الوظيفة. للتواصل: 928 55 77 11.",
+      "pt": "Experiência prévia na função. Contacto: 928 55 77 11."
+    },
+    "enlace": "tel:+34928557711"
+  },
+  {
+    "area": "hosteleria",
+    "categoria": {
+      "es": "Hostelería y Restauración",
+      "en": "Hospitality & Catering",
+      "fr": "Hôtellerie et restauration",
+      "ar": "الضيافة والمطاعم",
+      "pt": "Hotelaria e Restauração"
+    },
+    "puesto": {
+      "es": "Cocinero/a planchista",
+      "en": "Griddle cook",
+      "fr": "Cuisinier·ère à la plancha",
+      "ar": "طباخ/ة على الصفيحة (بلانشا)",
+      "pt": "Cozinheiro/a de chapa"
+    },
+    "empresa": "La Cabra Loca de Tejeda",
+    "ubicacion": "Tejeda",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Experiencia previa en el puesto. CV a lacabralocadetejeda@gmail.com.",
+      "en": "Previous experience in the job. Send your CV to lacabralocadetejeda@gmail.com.",
+      "fr": "Expérience préalable dans le poste. CV à lacabralocadetejeda@gmail.com.",
+      "ar": "خبرة سابقة في الوظيفة. أرسل سيرتك الذاتية إلى lacabralocadetejeda@gmail.com.",
+      "pt": "Experiência prévia na função. CV para lacabralocadetejeda@gmail.com."
+    },
+    "enlace": "mailto:lacabralocadetejeda@gmail.com"
+  },
+  {
+    "area": "hosteleria",
+    "categoria": {
+      "es": "Hostelería y Restauración",
+      "en": "Hospitality & Catering",
+      "fr": "Hôtellerie et restauration",
+      "ar": "الضيافة والمطاعم",
+      "pt": "Hotelaria e Restauração"
+    },
+    "puesto": {
+      "es": "Ayudante de panadero/a y repartidor/a",
+      "en": "Baker’s assistant and delivery driver",
+      "fr": "Aide-boulanger·ère et livreur·se",
+      "ar": "مساعد/ة خباز وموزع/ة",
+      "pt": "Ajudante de padeiro/a e distribuidor/a"
+    },
+    "empresa": "Panadería Zipf",
+    "ubicacion": "Gran Canaria",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Carné de conducir B. CV a curriculum@panaderia-zipf.com.",
+      "en": "Driving licence (B). Send your CV to curriculum@panaderia-zipf.com.",
+      "fr": "Permis de conduire B. CV à curriculum@panaderia-zipf.com.",
+      "ar": "رخصة قيادة B. أرسل سيرتك الذاتية إلى curriculum@panaderia-zipf.com.",
+      "pt": "Carta de condução B. CV para curriculum@panaderia-zipf.com."
+    },
+    "enlace": "mailto:curriculum@panaderia-zipf.com"
+  },
+  {
+    "area": "hosteleria",
+    "categoria": {
+      "es": "Hostelería y Restauración",
+      "en": "Hospitality & Catering",
+      "fr": "Hôtellerie et restauration",
+      "ar": "الضيافة والمطاعم",
+      "pt": "Hotelaria e Restauração"
+    },
+    "puesto": {
+      "es": "Camareros/as (2 plazas, media jornada)",
+      "en": "Waiters/waitresses (2 vacancies, part time)",
+      "fr": "Serveurs·ses (2 postes, temps partiel)",
+      "ar": "نُدُل (شاغران، دوام جزئي)",
+      "pt": "Empregados/as de mesa (2 vagas, tempo parcial)"
+    },
+    "empresa": "Empresa de hostelería",
+    "ubicacion": "Vecindario (Santa Lucía de Tirajana)",
+    "jornada": {
+      "es": "Jornada parcial. 2 plazas.",
+      "en": "Part time. 2 vacancies.",
+      "fr": "Temps partiel. 2 postes.",
+      "ar": "دوام جزئي. 2 شواغر.",
+      "pt": "Tempo parcial. 2 vagas."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Experiencia previa en el puesto. WhatsApp: 617 835 609. ⚠️ Oferta no verificada por Ubuntu Canarias: anuncio de un particular o sin nombre de empresa. Ubuntu Canarias no se hace responsable. Antes de aceptar, confirma por escrito quién contrata, el contrato, el salario y el horario. No entregues documentos originales ni pagues nada.",
+      "en": "Previous experience in the job. WhatsApp: 617 835 609. ⚠️ Offer not verified by Ubuntu Canarias: private advert or no company name given. Ubuntu Canarias is not responsible. Before accepting, confirm in writing who is hiring, the contract, pay and hours. Do not hand over original documents or pay anything.",
+      "fr": "Expérience préalable dans le poste. WhatsApp : 617 835 609. ⚠️ Offre non vérifiée par Ubuntu Canarias : annonce d’un particulier ou sans nom d’entreprise. Ubuntu Canarias décline toute responsabilité. Avant d’accepter, confirme par écrit qui embauche, le contrat, le salaire et les horaires. Ne remets pas de documents originaux et ne paie rien.",
+      "ar": "خبرة سابقة في الوظيفة. واتساب: 617 835 609. ⚠️ عرض لم تتحقق منه Ubuntu Canarias: إعلان من فرد أو بدون اسم شركة. Ubuntu Canarias غير مسؤولة. قبل القبول، تأكد كتابيًا من الجهة المشغّلة والعقد والأجر والتوقيت. لا تسلّم وثائق أصلية ولا تدفع أي مبلغ.",
+      "pt": "Experiência prévia na função. WhatsApp: 617 835 609. ⚠️ Oferta não verificada pela Ubuntu Canarias: anúncio de um particular ou sem nome de empresa. A Ubuntu Canarias não se responsabiliza. Antes de aceitar, confirme por escrito quem contrata, o contrato, o salário e o horário. Não entregue documentos originais nem pague nada."
+    },
+    "enlace": "https://wa.me/34617835609"
+  },
+  {
+    "area": "almacen",
+    "categoria": {
+      "es": "Logística y Almacén",
+      "en": "Logistics & Warehouse",
+      "fr": "Logistique et entrepôt",
+      "ar": "اللوجستيات والمستودعات",
+      "pt": "Logística e Armazém"
+    },
+    "puesto": {
+      "es": "Mozo/a de almacén",
+      "en": "Warehouse operative",
+      "fr": "Manutentionnaire",
+      "ar": "عامل/ة مستودع",
+      "pt": "Operador/a de armazém"
+    },
+    "empresa": "Adecco",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "A través de ETT.",
+      "en": "Through a temp agency.",
+      "fr": "Via une agence d’intérim.",
+      "ar": "عبر وكالة توظيف مؤقت.",
+      "pt": "Através de empresa de trabalho temporário."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "No se requiere experiencia.",
+      "en": "No experience needed.",
+      "fr": "Sans expérience requise.",
+      "ar": "لا تُشترط خبرة.",
+      "pt": "Não é necessária experiência."
+    },
+    "enlace": "https://www.adecco.com/es-es/ofertas-trabajo/mozoa-de-almacen-las-palmas-de-gran-canaria-las-palmas/f38037240659bbb2143b8112f8d76750"
+  },
+  {
+    "area": "almacen",
+    "categoria": {
+      "es": "Logística y Almacén",
+      "en": "Logistics & Warehouse",
+      "fr": "Logistique et entrepôt",
+      "ar": "اللوجستيات والمستودعات",
+      "pt": "Logística e Armazém"
+    },
+    "puesto": {
+      "es": "Mozo/a de descarga y clasificado textil (Lefties)",
+      "en": "Unloading and clothing sorting operative (Lefties)",
+      "fr": "Manutentionnaire déchargement et tri textile (Lefties)",
+      "ar": "عامل/ة تفريغ وفرز الملابس (Lefties)",
+      "pt": "Operador/a de descarga e triagem têxtil (Lefties)"
+    },
+    "empresa": "Adecco",
+    "ubicacion": "Mogán Mall, Puerto Rico (Mogán)",
+    "jornada": {
+      "es": "A través de ETT.",
+      "en": "Through a temp agency.",
+      "fr": "Via une agence d’intérim.",
+      "ar": "عبر وكالة توظيف مؤقت.",
+      "pt": "Através de empresa de trabalho temporário."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "No se requiere experiencia.",
+      "en": "No experience needed.",
+      "fr": "Sans expérience requise.",
+      "ar": "لا تُشترط خبرة.",
+      "pt": "Não é necessária experiência."
+    },
+    "enlace": "https://www.adecco.com/es-es/ofertas-trabajo/mozoa-descarga-y-clasificado-textil-lefties-mogan-mall-puerto-rico-las-palmas/afecf7c014ba832251fa8f451ee5fbbd"
+  },
+  {
+    "area": "almacen",
+    "categoria": {
+      "es": "Logística y Almacén",
+      "en": "Logistics & Warehouse",
+      "fr": "Logistique et entrepôt",
+      "ar": "اللوجستيات والمستودعات",
+      "pt": "Logística e Armazém"
+    },
+    "puesto": {
+      "es": "Mozo/a de almacén",
+      "en": "Warehouse operative",
+      "fr": "Manutentionnaire",
+      "ar": "عامل/ة مستودع",
+      "pt": "Operador/a de armazém"
+    },
+    "empresa": "Grupo Galarza",
+    "ubicacion": "Agüimes",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Se valora experiencia.",
+      "en": "Experience is a plus.",
+      "fr": "L’expérience est un plus.",
+      "ar": "تُقدَّر الخبرة.",
+      "pt": "Valoriza-se experiência."
+    },
+    "enlace": "https://www.infojobs.net/aguimes/mozo-almacen/of-iff42a412aa43e58cf991f0e4b6b801"
+  },
+  {
+    "area": "almacen",
+    "categoria": {
+      "es": "Logística y Almacén",
+      "en": "Logistics & Warehouse",
+      "fr": "Logistique et entrepôt",
+      "ar": "اللوجستيات والمستودعات",
+      "pt": "Logística e Armazém"
+    },
+    "puesto": {
+      "es": "Mozo/a de envasado",
+      "en": "Packing operative",
+      "fr": "Opérateur·rice de conditionnement",
+      "ar": "عامل/ة تعبئة وتغليف",
+      "pt": "Operador/a de embalagem"
+    },
+    "empresa": "Menceyes Food Company",
+    "ubicacion": "Gran Canaria",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Carné de manipulador de alimentos. CV a contacto@menceyesfood.com.",
+      "en": "Food handler certificate. Send your CV to contacto@menceyesfood.com.",
+      "fr": "Certificat de manipulation des aliments. CV à contacto@menceyesfood.com.",
+      "ar": "شهادة تداول الأغذية. أرسل سيرتك الذاتية إلى contacto@menceyesfood.com.",
+      "pt": "Certificado de manipulador de alimentos. CV para contacto@menceyesfood.com."
+    },
+    "enlace": "mailto:contacto@menceyesfood.com"
+  },
+  {
+    "area": "almacen",
+    "categoria": {
+      "es": "Logística y Almacén",
+      "en": "Logistics & Warehouse",
+      "fr": "Logistique et entrepôt",
+      "ar": "اللوجستيات والمستودعات",
+      "pt": "Logística e Armazém"
+    },
+    "puesto": {
+      "es": "Auxiliar de máquina",
+      "en": "Machine assistant",
+      "fr": "Aide-opérateur·rice machine",
+      "ar": "مساعد/ة على الآلة",
+      "pt": "Auxiliar de máquina"
+    },
+    "empresa": "Nortempo",
+    "ubicacion": "Telde",
+    "jornada": {
+      "es": "A través de ETT.",
+      "en": "Through a temp agency.",
+      "fr": "Via une agence d’intérim.",
+      "ar": "عبر وكالة توظيف مؤقت.",
+      "pt": "Através de empresa de trabalho temporário."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Se valora experiencia.",
+      "en": "Experience is a plus.",
+      "fr": "L’expérience est un plus.",
+      "ar": "تُقدَّر الخبرة.",
+      "pt": "Valoriza-se experiência."
+    },
+    "enlace": "https://www.infojobs.net/telde/auxiliar-maquina-telde/of-idc5498a6ff4021903b643aa2624a98"
+  },
+  {
+    "area": "almacen",
+    "categoria": {
+      "es": "Transporte y Conducción",
+      "en": "Transport & Driving",
+      "fr": "Transport et conduite",
+      "ar": "النقل والسياقة",
+      "pt": "Transporte e Condução"
+    },
+    "puesto": {
+      "es": "Repartidor/a en bicicleta (Black Friday)",
+      "en": "Bike delivery rider (Black Friday)",
+      "fr": "Livreur·se à vélo (Black Friday)",
+      "ar": "موزع/ة بالدراجة (الجمعة السوداء)",
+      "pt": "Estafeta de bicicleta (Black Friday)"
+    },
+    "empresa": "Just Eat",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "Contrato indefinido.",
+      "en": "Permanent contract.",
+      "fr": "CDI (contrat à durée indéterminée).",
+      "ar": "عقد دائم.",
+      "pt": "Contrato sem termo."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "No se requiere experiencia.",
+      "en": "No experience needed.",
+      "fr": "Sans expérience requise.",
+      "ar": "لا تُشترط خبرة.",
+      "pt": "Não é necessária experiência."
+    },
+    "enlace": "https://www.infojobs.net/las-palmas-de-gran-canaria/repartidor-para-bici-bike-black-friday-las-palmas/of-icf4d3f6496410ea42052c376645543"
+  },
+  {
+    "area": "almacen",
+    "categoria": {
+      "es": "Transporte y Conducción",
+      "en": "Transport & Driving",
+      "fr": "Transport et conduite",
+      "ar": "النقل والسياقة",
+      "pt": "Transporte e Condução"
+    },
+    "puesto": {
+      "es": "Repartidor/a campaña de Navidad",
+      "en": "Delivery driver (Christmas season)",
+      "fr": "Livreur·se (campagne de Noël)",
+      "ar": "موزع/ة (موسم عيد الميلاد)",
+      "pt": "Distribuidor/a (campanha de Natal)"
+    },
+    "empresa": "SEUR",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "Campaña de Navidad. Contrato temporal.",
+      "en": "Christmas season. Temporary contract.",
+      "fr": "Campagne de Noël. Contrat temporaire.",
+      "ar": "موسم عيد الميلاد. عقد مؤقت.",
+      "pt": "Campanha de Natal. Contrato a termo."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Carné de conducir B.",
+      "en": "Driving licence (B).",
+      "fr": "Permis de conduire B.",
+      "ar": "رخصة قيادة B.",
+      "pt": "Carta de condução B."
+    },
+    "enlace": "https://www.infojobs.net/las-palmas-de-gran-canaria/repartidor-campana-navidad-gran-canaria/of-i21906fab9c4e3ab5c9b497ffc6a3d9"
+  },
+  {
+    "area": "almacen",
+    "categoria": {
+      "es": "Transporte y Conducción",
+      "en": "Transport & Driving",
+      "fr": "Transport et conduite",
+      "ar": "النقل والسياقة",
+      "pt": "Transporte e Condução"
+    },
+    "puesto": {
+      "es": "Repartidor/a",
+      "en": "Delivery driver",
+      "fr": "Livreur/euse",
+      "ar": "عامل/ة توصيل",
+      "pt": "Distribuidor/a"
+    },
+    "empresa": "Empresa de reparto",
+    "ubicacion": "Mogán",
+    "jornada": {
+      "es": "Contrato indefinido.",
+      "en": "Permanent contract.",
+      "fr": "CDI (contrat à durée indéterminée).",
+      "ar": "عقد دائم.",
+      "pt": "Contrato sem termo."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Carné de conducir B.",
+      "en": "Driving licence (B).",
+      "fr": "Permis de conduire B.",
+      "ar": "رخصة قيادة B.",
+      "pt": "Carta de condução B."
+    },
+    "enlace": "https://es.indeed.com/viewjob?jk=081f97bc0814e9f4"
+  },
+  {
+    "area": "almacen",
+    "categoria": {
+      "es": "Transporte y Conducción",
+      "en": "Transport & Driving",
+      "fr": "Transport et conduite",
+      "ar": "النقل والسياقة",
+      "pt": "Transporte e Condução"
+    },
+    "puesto": {
+      "es": "Conductor/a de grúa de auxilio",
+      "en": "Breakdown tow truck driver",
+      "fr": "Chauffeur·e de dépanneuse",
+      "ar": "سائق/ة شاحنة قطر وإسعاف السيارات",
+      "pt": "Motorista de reboque"
+    },
+    "empresa": "EYSA",
+    "ubicacion": "El Sebadal (Las Palmas de Gran Canaria)",
+    "jornada": {
+      "es": "Contrato indefinido.",
+      "en": "Permanent contract.",
+      "fr": "CDI (contrat à durée indéterminée).",
+      "ar": "عقد دائم.",
+      "pt": "Contrato sem termo."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Carné C. CAP y tarjeta de tacógrafo.",
+      "en": "Truck licence (C). CAP certificate and tachograph card.",
+      "fr": "Permis C. CAP et carte conducteur (tachygraphe).",
+      "ar": "رخصة C. شهادة CAP وبطاقة جهاز التاكوغراف.",
+      "pt": "Carta C. CAM e cartão de tacógrafo."
+    },
+    "enlace": "https://www.voxjobs.es/ofertas/gruista-vehiculo-arrastre-las-palmas-de-9d930943"
+  },
+  {
+    "area": "almacen",
+    "categoria": {
+      "es": "Transporte y Conducción",
+      "en": "Transport & Driving",
+      "fr": "Transport et conduite",
+      "ar": "النقل والسياقة",
+      "pt": "Transporte e Condução"
+    },
+    "puesto": {
+      "es": "Conductor/a-operador/a de grúa en camión",
+      "en": "Crane truck driver-operator",
+      "fr": "Chauffeur·e-opérateur·rice de camion-grue",
+      "ar": "سائق/ة ومشغل/ة شاحنة رافعة",
+      "pt": "Motorista-operador/a de camião grua"
+    },
+    "empresa": "Servicio Canario de Empleo",
+    "ubicacion": "Telde",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Carné C. Carné C+E. CAP y tarjeta de tacógrafo. Para inscribirte tienes que estar registrado/a como demandante de empleo en el SCE (tel. 928 117 733).",
+      "en": "Truck licence (C). C+E licence. CAP certificate and tachograph card. To apply, you must be registered as a job seeker with the SCE (Canary Islands Employment Service, tel. 928 117 733).",
+      "fr": "Permis C. Permis C+E. CAP et carte conducteur (tachygraphe). Pour postuler, tu dois être inscrit·e comme demandeur·se d’emploi au SCE (Service canarien de l’emploi, tél. 928 117 733).",
+      "ar": "رخصة C. رخصة C+E. شهادة CAP وبطاقة جهاز التاكوغراف. للتقديم يجب أن تكون مسجلاً كباحث عن عمل في SCE (خدمة التشغيل الكنارية، الهاتف 928 117 733).",
+      "pt": "Carta C. Carta C+E. CAM e cartão de tacógrafo. Para se inscrever tem de estar registado/a como candidato/a a emprego no SCE (Serviço Canário de Emprego, tel. 928 117 733)."
+    },
+    "enlace": "https://www.gobiernodecanarias.org/empleo/sce/principal/areas_tematicas/empleo/demanda_y_ofertas_de_empleo/buscador_ofertas_empleo.html?cod_buscar=007872&is_open=true"
+  },
+  {
+    "area": "almacen",
+    "categoria": {
+      "es": "Transporte y Conducción",
+      "en": "Transport & Driving",
+      "fr": "Transport et conduite",
+      "ar": "النقل والسياقة",
+      "pt": "Transporte e Condução"
+    },
+    "puesto": {
+      "es": "Conductor/a repartidor/a",
+      "en": "Delivery driver",
+      "fr": "Chauffeur-livreur/euse",
+      "ar": "سائق/ة توصيل",
+      "pt": "Motorista-distribuidor/a"
+    },
+    "empresa": "Alcruz Canarias",
+    "ubicacion": "Arinaga (Agüimes)",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Carné C. CAP y tarjeta de tacógrafo.",
+      "en": "Truck licence (C). CAP certificate and tachograph card.",
+      "fr": "Permis C. CAP et carte conducteur (tachygraphe).",
+      "ar": "رخصة C. شهادة CAP وبطاقة جهاز التاكوغراف.",
+      "pt": "Carta C. CAM e cartão de tacógrafo."
+    },
+    "enlace": "https://es.indeed.com/viewjob?jk=c35ff9805c5b7a04"
+  },
+  {
+    "area": "almacen",
+    "categoria": {
+      "es": "Transporte y Conducción",
+      "en": "Transport & Driving",
+      "fr": "Transport et conduite",
+      "ar": "النقل والسياقة",
+      "pt": "Transporte e Condução"
+    },
+    "puesto": {
+      "es": "Conductor/a profesional (carnet C)",
+      "en": "Professional driver (C licence)",
+      "fr": "Chauffeur·e professionnel·le (permis C)",
+      "ar": "سائق/ة محترف/ة (رخصة C)",
+      "pt": "Motorista profissional (carta C)"
+    },
+    "empresa": "Eulen Flexiplan",
+    "ubicacion": "Arinaga (Agüimes)",
+    "jornada": {
+      "es": "A través de ETT.",
+      "en": "Through a temp agency.",
+      "fr": "Via une agence d’intérim.",
+      "ar": "عبر وكالة توظيف مؤقت.",
+      "pt": "Através de empresa de trabalho temporário."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Carné C. CAP y tarjeta de tacógrafo.",
+      "en": "Truck licence (C). CAP certificate and tachograph card.",
+      "fr": "Permis C. CAP et carte conducteur (tachygraphe).",
+      "ar": "رخصة C. شهادة CAP وبطاقة جهاز التاكوغراف.",
+      "pt": "Carta C. CAM e cartão de tacógrafo."
+    },
+    "enlace": "https://static.oficinaempleo.com/oferta-empleo/conductora-con-carnet-c-cap-tacografo-en-vigor-pa-190251465"
+  },
+  {
+    "area": "almacen",
+    "categoria": {
+      "es": "Transporte y Conducción",
+      "en": "Transport & Driving",
+      "fr": "Transport et conduite",
+      "ar": "النقل والسياقة",
+      "pt": "Transporte e Condução"
+    },
+    "puesto": {
+      "es": "Chófer (carga y descarga de maquinaria)",
+      "en": "Driver (loading and unloading machinery)",
+      "fr": "Chauffeur·e (chargement et déchargement de machines)",
+      "ar": "سائق/ة (شحن وتفريغ الآلات)",
+      "pt": "Motorista (carga e descarga de máquinas)"
+    },
+    "empresa": "Grupo Batista",
+    "ubicacion": "Gran Canaria",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Carné C. CAP y tarjeta de tacógrafo. Contacto: 639 661 175. CV a grupo@alquileresbatista.com.",
+      "en": "Truck licence (C). CAP certificate and tachograph card. Contact: 639 661 175. Send your CV to grupo@alquileresbatista.com.",
+      "fr": "Permis C. CAP et carte conducteur (tachygraphe). Contact : 639 661 175. CV à grupo@alquileresbatista.com.",
+      "ar": "رخصة C. شهادة CAP وبطاقة جهاز التاكوغراف. للتواصل: 639 661 175. أرسل سيرتك الذاتية إلى grupo@alquileresbatista.com.",
+      "pt": "Carta C. CAM e cartão de tacógrafo. Contacto: 639 661 175. CV para grupo@alquileresbatista.com."
+    },
+    "enlace": "mailto:grupo@alquileresbatista.com"
+  },
+  {
+    "area": "construccion",
+    "categoria": {
+      "es": "Construcción y Mantenimiento",
+      "en": "Construction & Maintenance",
+      "fr": "Construction et maintenance",
+      "ar": "البناء والصيانة",
+      "pt": "Construção e Manutenção"
+    },
+    "puesto": {
+      "es": "Oficiales de 1.ª y 2.ª de frío y calor",
+      "en": "Refrigeration and HVAC technicians (1st and 2nd grade)",
+      "fr": "Techniciens·nes froid et climatisation (1re et 2e catégorie)",
+      "ar": "تقنيو/ات التبريد والتكييف (الدرجة الأولى والثانية)",
+      "pt": "Oficiais de 1.ª e 2.ª de frio e climatização"
+    },
+    "empresa": "Lomual Proyectos e Instalaciones",
+    "ubicacion": "Gran Canaria",
+    "jornada": {
+      "es": "Contrato indefinido.",
+      "en": "Permanent contract.",
+      "fr": "CDI (contrat à durée indéterminée).",
+      "ar": "عقد دائم.",
+      "pt": "Contrato sem termo."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Experiencia previa en el puesto. Carné de conducir B. Contacto: 655 036 523. CV a proyectoeinstalacioneslomual@outlook.es.",
+      "en": "Previous experience in the job. Driving licence (B). Contact: 655 036 523. Send your CV to proyectoeinstalacioneslomual@outlook.es.",
+      "fr": "Expérience préalable dans le poste. Permis de conduire B. Contact : 655 036 523. CV à proyectoeinstalacioneslomual@outlook.es.",
+      "ar": "خبرة سابقة في الوظيفة. رخصة قيادة B. للتواصل: 655 036 523. أرسل سيرتك الذاتية إلى proyectoeinstalacioneslomual@outlook.es.",
+      "pt": "Experiência prévia na função. Carta de condução B. Contacto: 655 036 523. CV para proyectoeinstalacioneslomual@outlook.es."
+    },
+    "enlace": "mailto:proyectoeinstalacioneslomual@outlook.es"
+  },
+  {
+    "area": "construccion",
+    "categoria": {
+      "es": "Construcción y Mantenimiento",
+      "en": "Construction & Maintenance",
+      "fr": "Construction et maintenance",
+      "ar": "البناء والصيانة",
+      "pt": "Construção e Manutenção"
+    },
+    "puesto": {
+      "es": "Fontanero/a (instalaciones y saneamiento)",
+      "en": "Plumber (installations and drainage)",
+      "fr": "Plombier·ère (installations et assainissement)",
+      "ar": "سباك/ة (تركيبات وصرف صحي)",
+      "pt": "Canalizador/a (instalações e saneamento)"
+    },
+    "empresa": "Particular",
+    "ubicacion": "Gran Canaria",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Experiencia previa en el puesto. ⚠️ Oferta no verificada por Ubuntu Canarias: anuncio de un particular o sin nombre de empresa. Ubuntu Canarias no se hace responsable. Antes de aceptar, confirma por escrito quién contrata, el contrato, el salario y el horario. No entregues documentos originales ni pagues nada.",
+      "en": "Previous experience in the job. ⚠️ Offer not verified by Ubuntu Canarias: private advert or no company name given. Ubuntu Canarias is not responsible. Before accepting, confirm in writing who is hiring, the contract, pay and hours. Do not hand over original documents or pay anything.",
+      "fr": "Expérience préalable dans le poste. ⚠️ Offre non vérifiée par Ubuntu Canarias : annonce d’un particulier ou sans nom d’entreprise. Ubuntu Canarias décline toute responsabilité. Avant d’accepter, confirme par écrit qui embauche, le contrat, le salaire et les horaires. Ne remets pas de documents originaux et ne paie rien.",
+      "ar": "خبرة سابقة في الوظيفة. ⚠️ عرض لم تتحقق منه Ubuntu Canarias: إعلان من فرد أو بدون اسم شركة. Ubuntu Canarias غير مسؤولة. قبل القبول، تأكد كتابيًا من الجهة المشغّلة والعقد والأجر والتوقيت. لا تسلّم وثائق أصلية ولا تدفع أي مبلغ.",
+      "pt": "Experiência prévia na função. ⚠️ Oferta não verificada pela Ubuntu Canarias: anúncio de um particular ou sem nome de empresa. A Ubuntu Canarias não se responsabiliza. Antes de aceitar, confirme por escrito quem contrata, o contrato, o salário e o horário. Não entregue documentos originais nem pague nada."
+    },
+    "enlace": "https://www.facebook.com/share/p/16SP4XVftUJ/"
+  },
+  {
+    "area": "construccion",
+    "categoria": {
+      "es": "Construcción y Mantenimiento",
+      "en": "Construction & Maintenance",
+      "fr": "Construction et maintenance",
+      "ar": "البناء والصيانة",
+      "pt": "Construção e Manutenção"
+    },
+    "puesto": {
+      "es": "Varias vacantes (construcción, energía, agricultura, aguas, inmobiliaria y hostelería)",
+      "en": "Several vacancies (construction, energy, agriculture, water, real estate and hospitality)",
+      "fr": "Plusieurs postes (bâtiment, énergie, agriculture, eau, immobilier et hôtellerie)",
+      "ar": "عدة شواغر (البناء، الطاقة، الفلاحة، المياه، العقار والضيافة)",
+      "pt": "Várias vagas (construção, energia, agricultura, águas, imobiliário e hotelaria)"
+    },
+    "empresa": "Grupo FSM",
+    "ubicacion": "Gran Canaria",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Inscripción en el enlace de la oferta.",
+      "en": "Apply through the job link.",
+      "fr": "Candidature via le lien de l’offre.",
+      "ar": "التقديم عبر رابط العرض.",
+      "pt": "Candidatura através da ligação da oferta."
+    },
+    "enlace": "https://grupofsm.com"
+  },
+  {
+    "area": "construccion",
+    "categoria": {
+      "es": "Construcción y Mantenimiento",
+      "en": "Construction & Maintenance",
+      "fr": "Construction et maintenance",
+      "ar": "البناء والصيانة",
+      "pt": "Construção e Manutenção"
+    },
+    "puesto": {
+      "es": "Peón/a de la construcción",
+      "en": "Construction labourer",
+      "fr": "Manœuvre du bâtiment",
+      "ar": "عامل/ة بناء",
+      "pt": "Servente de construção civil"
+    },
+    "empresa": "FEMEPA",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "Contrato indefinido.",
+      "en": "Permanent contract.",
+      "fr": "CDI (contrat à durée indéterminée).",
+      "ar": "عقد دائم.",
+      "pt": "Contrato sem termo."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Formación en PRL.",
+      "en": "Occupational health and safety training (PRL).",
+      "fr": "Formation en prévention des risques (PRL).",
+      "ar": "تكوين في الوقاية من المخاطر المهنية.",
+      "pt": "Formação em segurança no trabalho."
+    },
+    "enlace": "https://empleo.femepa.org/oferta/peon-a-de-la-construccion"
+  },
+  {
+    "area": "construccion",
+    "categoria": {
+      "es": "Construcción y Mantenimiento",
+      "en": "Construction & Maintenance",
+      "fr": "Construction et maintenance",
+      "ar": "البناء والصيانة",
+      "pt": "Construção e Manutenção"
+    },
+    "puesto": {
+      "es": "Jardinero/a",
+      "en": "Gardener",
+      "fr": "Jardinier·ère",
+      "ar": "بستاني/ة",
+      "pt": "Jardineiro/a"
+    },
+    "empresa": "Abanti Empleo",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Se valora experiencia.",
+      "en": "Experience is a plus.",
+      "fr": "L’expérience est un plus.",
+      "ar": "تُقدَّر الخبرة.",
+      "pt": "Valoriza-se experiência."
+    },
+    "enlace": "https://www.infojobs.net/las-palmas-de-gran-canaria/jardinero/of-i2faebbf3564ac39f9719e2c7dbb113"
+  },
+  {
+    "area": "limpieza",
+    "categoria": {
+      "es": "Limpieza y Mantenimiento",
+      "en": "Cleaning & Maintenance",
+      "fr": "Nettoyage et entretien",
+      "ar": "التنظيف والصيانة",
+      "pt": "Limpeza e Manutenção"
+    },
+    "puesto": {
+      "es": "Limpiador/a de lunes a viernes, de 14:00 a 22:00",
+      "en": "Cleaner Monday to Friday, 14:00 to 22:00",
+      "fr": "Agent·e d’entretien du lundi au vendredi, de 14h00 à 22h00",
+      "ar": "عامل/ة نظافة من الاثنين إلى الجمعة، من 14:00 إلى 22:00",
+      "pt": "Empregado/a de limpeza de segunda a sexta, das 14:00 às 22:00"
+    },
+    "empresa": "Lirecan (Clece)",
+    "ubicacion": "Puerto de Las Palmas (Las Palmas de Gran Canaria)",
+    "jornada": {
+      "es": "Contrato indefinido. De lunes a viernes.",
+      "en": "Permanent contract. Monday to Friday.",
+      "fr": "CDI (contrat à durée indéterminée). Du lundi au vendredi.",
+      "ar": "عقد دائم. من الاثنين إلى الجمعة.",
+      "pt": "Contrato sem termo. De segunda a sexta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Oferta para personas con certificado de discapacidad.",
+      "en": "Job for people with an official disability certificate.",
+      "fr": "Offre réservée aux personnes avec certificat de handicap.",
+      "ar": "عرض للأشخاص الحاصلين على شهادة إعاقة.",
+      "pt": "Oferta para pessoas com certificado de deficiência."
+    },
+    "enlace": "https://canaldeempleo.es/CLECE/job/Palmas-De-Gran-Canaria,-Las-Limpiadora-con-certificado-de-discapacidad-para-limpieza-de-dependencias-en-Puerto-de-Las-Palmas-Las-35600/1377815157/"
+  },
+  {
+    "area": "limpieza",
+    "categoria": {
+      "es": "Limpieza y Mantenimiento",
+      "en": "Cleaning & Maintenance",
+      "fr": "Nettoyage et entretien",
+      "ar": "التنظيف والصيانة",
+      "pt": "Limpeza e Manutenção"
+    },
+    "puesto": {
+      "es": "Limpiador/a de fines de semana y festivos, de 7:00 a 15:00",
+      "en": "Weekend and bank holiday cleaner, 7:00 to 15:00",
+      "fr": "Agent·e d’entretien week-ends et jours fériés, de 7h00 à 15h00",
+      "ar": "عامل/ة نظافة في عطلات نهاية الأسبوع والأعياد، من 7:00 إلى 15:00",
+      "pt": "Empregado/a de limpeza fins de semana e feriados, das 7:00 às 15:00"
+    },
+    "empresa": "Lirecan (Clece)",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "Contrato indefinido. Jornada parcial. Fines de semana.",
+      "en": "Permanent contract. Part time. Weekends.",
+      "fr": "CDI (contrat à durée indéterminée). Temps partiel. Week-ends.",
+      "ar": "عقد دائم. دوام جزئي. عطلات نهاية الأسبوع.",
+      "pt": "Contrato sem termo. Tempo parcial. Fins de semana."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Oferta para personas con certificado de discapacidad.",
+      "en": "Job for people with an official disability certificate.",
+      "fr": "Offre réservée aux personnes avec certificat de handicap.",
+      "ar": "عرض للأشخاص الحاصلين على شهادة إعاقة.",
+      "pt": "Oferta para pessoas com certificado de deficiência."
+    },
+    "enlace": "https://static.oficinaempleo.com/oferta-empleo/limpiadora-fin-de-semana--las-palmas-196641856"
+  },
+  {
+    "area": "sociosanitario",
+    "categoria": {
+      "es": "Sociosanitario",
+      "en": "Health & Social Care",
+      "fr": "Socio-sanitaire",
+      "ar": "الرعاية الصحية والاجتماعية",
+      "pt": "Sociossanitário"
+    },
+    "puesto": {
+      "es": "Gerocultor/a o auxiliar de enfermería (centro residencial)",
+      "en": "Geriatric care assistant or nursing assistant (care home)",
+      "fr": "Auxiliaire en gérontologie ou aide-soignant·e (résidence)",
+      "ar": "مرافق/ة كبار السن أو مساعد/ة تمريض (دار رعاية)",
+      "pt": "Auxiliar de geriatria ou de enfermagem (lar)"
+    },
+    "empresa": "Ballesol",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "Incorporación inmediata.",
+      "en": "Immediate start.",
+      "fr": "Démarrage immédiat.",
+      "ar": "الالتحاق فورًا.",
+      "pt": "Início imediato."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Formación sociosanitaria (auxiliar de enfermería, atención a la dependencia o certificado de profesionalidad).",
+      "en": "Health and social care training (nursing assistant, dependency care or professional certificate).",
+      "fr": "Formation socio-sanitaire (aide-soignant·e, aide aux personnes dépendantes ou certificat professionnel).",
+      "ar": "تكوين صحي اجتماعي (مساعد/ة تمريض أو رعاية المعالين أو شهادة مهنية).",
+      "pt": "Formação sociossanitária (auxiliar de enfermagem, apoio à dependência ou certificado profissional)."
+    },
+    "enlace": "https://www.infojobs.net/las-palmas-de-gran-canaria/gerocultor-auxiliar-enfermeria-centro-residencial-las-palmas/of-id72a2c8756424c8e1b05e83865fdec"
+  },
+  {
+    "area": "sociosanitario",
+    "categoria": {
+      "es": "Sociosanitario",
+      "en": "Health & Social Care",
+      "fr": "Socio-sanitaire",
+      "ar": "الرعاية الصحية والاجتماعية",
+      "pt": "Sociossanitário"
+    },
+    "puesto": {
+      "es": "Auxiliar de ayuda a domicilio",
+      "en": "Home care assistant",
+      "fr": "Aide à domicile",
+      "ar": "مساعد/ة رعاية منزلية",
+      "pt": "Auxiliar de apoio domiciliário"
+    },
+    "empresa": "Cuidarte Servicios",
+    "ubicacion": "Arucas, Santa María de Guía, Firgas y Teror",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Formación sociosanitaria (auxiliar de enfermería, atención a la dependencia o certificado de profesionalidad). CV a coordinacion@cuidarteservicios.com.",
+      "en": "Health and social care training (nursing assistant, dependency care or professional certificate). Send your CV to coordinacion@cuidarteservicios.com.",
+      "fr": "Formation socio-sanitaire (aide-soignant·e, aide aux personnes dépendantes ou certificat professionnel). CV à coordinacion@cuidarteservicios.com.",
+      "ar": "تكوين صحي اجتماعي (مساعد/ة تمريض أو رعاية المعالين أو شهادة مهنية). أرسل سيرتك الذاتية إلى coordinacion@cuidarteservicios.com.",
+      "pt": "Formação sociossanitária (auxiliar de enfermagem, apoio à dependência ou certificado profissional). CV para coordinacion@cuidarteservicios.com."
+    },
+    "enlace": "mailto:coordinacion@cuidarteservicios.com?subject=Auxiliar%20de%20ayuda%20a%20domicilio"
+  },
+  {
+    "area": "sociosanitario",
+    "categoria": {
+      "es": "Sociosanitario",
+      "en": "Health & Social Care",
+      "fr": "Socio-sanitaire",
+      "ar": "الرعاية الصحية والاجتماعية",
+      "pt": "Sociossanitário"
+    },
+    "puesto": {
+      "es": "Cuidado y acompañamiento de persona mayor (3 días sí y 3 no)",
+      "en": "Care and companionship for an older person (3 days on, 3 days off)",
+      "fr": "Soins et accompagnement d’une personne âgée (3 jours sur 6)",
+      "ar": "رعاية ومرافقة شخص مسن (3 أيام عمل و3 أيام راحة)",
+      "pt": "Cuidado e acompanhamento de pessoa idosa (3 dias sim, 3 dias não)"
+    },
+    "empresa": "Particular",
+    "ubicacion": "Sur de Gran Canaria",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Contacto: 643 77 67 65. ⚠️ Oferta no verificada por Ubuntu Canarias: anuncio de un particular o sin nombre de empresa. Ubuntu Canarias no se hace responsable. Antes de aceptar, confirma por escrito quién contrata, el contrato, el salario y el horario. No entregues documentos originales ni pagues nada.",
+      "en": "Contact: 643 77 67 65. ⚠️ Offer not verified by Ubuntu Canarias: private advert or no company name given. Ubuntu Canarias is not responsible. Before accepting, confirm in writing who is hiring, the contract, pay and hours. Do not hand over original documents or pay anything.",
+      "fr": "Contact : 643 77 67 65. ⚠️ Offre non vérifiée par Ubuntu Canarias : annonce d’un particulier ou sans nom d’entreprise. Ubuntu Canarias décline toute responsabilité. Avant d’accepter, confirme par écrit qui embauche, le contrat, le salaire et les horaires. Ne remets pas de documents originaux et ne paie rien.",
+      "ar": "للتواصل: 643 77 67 65. ⚠️ عرض لم تتحقق منه Ubuntu Canarias: إعلان من فرد أو بدون اسم شركة. Ubuntu Canarias غير مسؤولة. قبل القبول، تأكد كتابيًا من الجهة المشغّلة والعقد والأجر والتوقيت. لا تسلّم وثائق أصلية ولا تدفع أي مبلغ.",
+      "pt": "Contacto: 643 77 67 65. ⚠️ Oferta não verificada pela Ubuntu Canarias: anúncio de um particular ou sem nome de empresa. A Ubuntu Canarias não se responsabiliza. Antes de aceitar, confirme por escrito quem contrata, o contrato, o salário e o horário. Não entregue documentos originais nem pague nada."
+    },
+    "enlace": "tel:+34643776765"
+  },
+  {
+    "area": "sociosanitario",
+    "categoria": {
+      "es": "Sociosanitario",
+      "en": "Health & Social Care",
+      "fr": "Socio-sanitaire",
+      "ar": "الرعاية الصحية والاجتماعية",
+      "pt": "Sociossanitário"
+    },
+    "puesto": {
+      "es": "Cuidador/a interno/a de hombre mayor (lunes a viernes, con vivienda independiente)",
+      "en": "Live-in carer for an older man (Monday to Friday, separate accommodation)",
+      "fr": "Aide à domicile logé·e pour un homme âgé (du lundi au vendredi, logement indépendant)",
+      "ar": "مرافق/ة مقيم/ة لرجل مسن (من الاثنين إلى الجمعة، مع سكن مستقل)",
+      "pt": "Cuidador/a interno/a de homem idoso (segunda a sexta, com habitação independente)"
+    },
+    "empresa": "Particular",
+    "ubicacion": "Suroeste de Gran Canaria",
+    "jornada": {
+      "es": "De lunes a viernes.",
+      "en": "Monday to Friday.",
+      "fr": "Du lundi au vendredi.",
+      "ar": "من الاثنين إلى الجمعة.",
+      "pt": "De segunda a sexta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "WhatsApp: 678 59 60 28. ⚠️ Oferta no verificada por Ubuntu Canarias: anuncio de un particular o sin nombre de empresa. Ubuntu Canarias no se hace responsable. Antes de aceptar, confirma por escrito quién contrata, el contrato, el salario y el horario. No entregues documentos originales ni pagues nada.",
+      "en": "WhatsApp: 678 59 60 28. ⚠️ Offer not verified by Ubuntu Canarias: private advert or no company name given. Ubuntu Canarias is not responsible. Before accepting, confirm in writing who is hiring, the contract, pay and hours. Do not hand over original documents or pay anything.",
+      "fr": "WhatsApp : 678 59 60 28. ⚠️ Offre non vérifiée par Ubuntu Canarias : annonce d’un particulier ou sans nom d’entreprise. Ubuntu Canarias décline toute responsabilité. Avant d’accepter, confirme par écrit qui embauche, le contrat, le salaire et les horaires. Ne remets pas de documents originaux et ne paie rien.",
+      "ar": "واتساب: 678 59 60 28. ⚠️ عرض لم تتحقق منه Ubuntu Canarias: إعلان من فرد أو بدون اسم شركة. Ubuntu Canarias غير مسؤولة. قبل القبول، تأكد كتابيًا من الجهة المشغّلة والعقد والأجر والتوقيت. لا تسلّم وثائق أصلية ولا تدفع أي مبلغ.",
+      "pt": "WhatsApp: 678 59 60 28. ⚠️ Oferta não verificada pela Ubuntu Canarias: anúncio de um particular ou sem nome de empresa. A Ubuntu Canarias não se responsabiliza. Antes de aceitar, confirme por escrito quem contrata, o contrato, o salário e o horário. Não entregue documentos originais nem pague nada."
+    },
+    "enlace": "https://wa.me/34678596028"
+  },
+  {
+    "area": "hosteleria",
+    "categoria": {
+      "es": "Hostelería y Restauración",
+      "en": "Hospitality & Catering",
+      "fr": "Hôtellerie et restauration",
+      "ar": "الضيافة والمطاعم",
+      "pt": "Hotelaria e Restauração"
+    },
+    "puesto": {
+      "es": "Caddie master (campo de golf, 2 plazas)",
+      "en": "Caddie master (golf course, 2 vacancies)",
+      "fr": "Caddie master (golf, 2 postes)",
+      "ar": "مسؤول/ة الكادي (ملعب غولف، شاغران)",
+      "pt": "Caddie master (campo de golfe, 2 vagas)"
+    },
+    "empresa": "Grupo Satocan",
+    "ubicacion": "Campo de Golf Salobre (San Bartolomé de Tirajana)",
+    "jornada": {
+      "es": "Jornada completa. Fijo discontinuo. Turnos rotativos. 2 plazas. Salario: 1.471 € brutos/mes.",
+      "en": "Full time. Seasonal permanent contract (fijo discontinuo). Rotating shifts. 2 vacancies. Pay: 1.471 € brutos/mes.",
+      "fr": "Temps plein. Contrat permanent discontinu. Horaires tournants. 2 postes. Salaire : 1.471 € brutos/mes.",
+      "ar": "دوام كامل. عقد دائم متقطع. نوبات متناوبة. 2 شواغر. الأجر: 1.471 € brutos/mes.",
+      "pt": "Tempo inteiro. Contrato permanente intermitente. Turnos rotativos. 2 vagas. Salário: 1.471 € brutos/mes."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Inglés. Carné de conducir B. Vehículo propio.",
+      "en": "English. Driving licence (B). Own vehicle.",
+      "fr": "Anglais. Permis de conduire B. Véhicule personnel.",
+      "ar": "الإنجليزية. رخصة قيادة B. سيارة خاصة.",
+      "pt": "Inglês. Carta de condução B. Veículo próprio."
+    },
+    "enlace": "https://www.infojobs.net/san-bartolome-de-tirajana/caddie-master-campo-golf-salobre/of-ic4057e56cc4b1db767c7724e8357a6"
+  },
+  {
+    "area": "comercio",
+    "categoria": {
+      "es": "Comercio y Ventas",
+      "en": "Retail & Sales",
+      "fr": "Commerce et vente",
+      "ar": "التجارة والمبيعات",
+      "pt": "Comércio e Vendas"
+    },
+    "puesto": {
+      "es": "Ayudante de peluquería campaña de Navidad",
+      "en": "Hairdressing assistant (Christmas season)",
+      "fr": "Aide-coiffeur·se (campagne de Noël)",
+      "ar": "مساعد/ة حلاق/ة (موسم عيد الميلاد)",
+      "pt": "Ajudante de cabeleireiro/a (campanha de Natal)"
+    },
+    "empresa": "Centro de Belleza Rina",
+    "ubicacion": "Vecindario (Santa Lucía de Tirajana)",
+    "jornada": {
+      "es": "Campaña de Navidad. Contrato temporal.",
+      "en": "Christmas season. Temporary contract.",
+      "fr": "Campagne de Noël. Contrat temporaire.",
+      "ar": "موسم عيد الميلاد. عقد مؤقت.",
+      "pt": "Campanha de Natal. Contrato a termo."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Contacto: 928 790 389. CV a peluRRHH@hotmail.com.",
+      "en": "Contact: 928 790 389. Send your CV to peluRRHH@hotmail.com.",
+      "fr": "Contact : 928 790 389. CV à peluRRHH@hotmail.com.",
+      "ar": "للتواصل: 928 790 389. أرسل سيرتك الذاتية إلى peluRRHH@hotmail.com.",
+      "pt": "Contacto: 928 790 389. CV para peluRRHH@hotmail.com."
+    },
+    "enlace": "mailto:peluRRHH@hotmail.com"
+  },
+  {
+    "area": "comercio",
+    "categoria": {
+      "es": "Comercio y Ventas",
+      "en": "Retail & Sales",
+      "fr": "Commerce et vente",
+      "ar": "التجارة والمبيعات",
+      "pt": "Comércio e Vendas"
+    },
+    "puesto": {
+      "es": "Personal de tienda (varias vacantes)",
+      "en": "Shop staff (several vacancies)",
+      "fr": "Personnel de magasin (plusieurs postes)",
+      "ar": "موظفو/ات المتجر (عدة شواغر)",
+      "pt": "Pessoal de loja (várias vagas)"
+    },
+    "empresa": "Decathlon",
+    "ubicacion": "Gran Canaria",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Inscripción en el enlace de la oferta.",
+      "en": "Apply through the job link.",
+      "fr": "Candidature via le lien de l’offre.",
+      "ar": "التقديم عبر رابط العرض.",
+      "pt": "Candidatura através da ligação da oferta."
+    },
+    "enlace": "https://trabajaconnosotros.decathlon.es"
+  },
+  {
+    "area": "otros",
+    "categoria": {
+      "es": "Deporte y Ocio",
+      "en": "Sport & Leisure",
+      "fr": "Sport et loisirs",
+      "ar": "الرياضة والترفيه",
+      "pt": "Desporto e Lazer"
+    },
+    "puesto": {
+      "es": "Empleado/a de sala de juego (sustitución)",
+      "en": "Gaming hall attendant (cover contract)",
+      "fr": "Employé·e de salle de jeux (remplacement)",
+      "ar": "موظف/ة في قاعة ألعاب (عقد تعويض)",
+      "pt": "Empregado/a de sala de jogo (substituição)"
+    },
+    "empresa": "Servicio Canario de Empleo",
+    "ubicacion": "Gáldar",
+    "jornada": {
+      "es": "Sustitución.",
+      "en": "Cover contract.",
+      "fr": "Remplacement.",
+      "ar": "عقد تعويض.",
+      "pt": "Substituição."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Plazo hasta el 3/12/2026. Para inscribirte tienes que estar registrado/a como demandante de empleo en el SCE (tel. 928 117 733).",
+      "en": "Deadline: 3/12/2026. To apply, you must be registered as a job seeker with the SCE (Canary Islands Employment Service, tel. 928 117 733).",
+      "fr": "Date limite : 3/12/2026. Pour postuler, tu dois être inscrit·e comme demandeur·se d’emploi au SCE (Service canarien de l’emploi, tél. 928 117 733).",
+      "ar": "آخر أجل: 3/12/2026. للتقديم يجب أن تكون مسجلاً كباحث عن عمل في SCE (خدمة التشغيل الكنارية، الهاتف 928 117 733).",
+      "pt": "Prazo até 3/12/2026. Para se inscrever tem de estar registado/a como candidato/a a emprego no SCE (Serviço Canário de Emprego, tel. 928 117 733)."
+    },
+    "enlace": "https://www.gobiernodecanarias.org/empleo/sce/principal/areas_tematicas/empleo/demanda_y_ofertas_de_empleo/buscador_ofertas_empleo.html?cod_buscar=008094&is_open=true"
+  },
+  {
+    "area": "administracion",
+    "categoria": {
+      "es": "Administración/Oficinas",
+      "en": "Administration/Office",
+      "fr": "Administration/Bureau",
+      "ar": "الإدارة/المكاتب",
+      "pt": "Administração/Escritórios"
+    },
+    "puesto": {
+      "es": "Técnico/a de selección y talento",
+      "en": "Recruitment and talent officer",
+      "fr": "Chargé·e de recrutement et talents",
+      "ar": "تقني/ة الانتقاء والمواهب",
+      "pt": "Técnico/a de recrutamento e talento"
+    },
+    "empresa": "Binter",
+    "ubicacion": "Telde",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Titulación universitaria. Inglés.",
+      "en": "University degree. English.",
+      "fr": "Diplôme universitaire. Anglais.",
+      "ar": "شهادة جامعية. الإنجليزية.",
+      "pt": "Licenciatura. Inglês."
+    },
+    "enlace": "https://trabajaconnosotros.bintercanarias.com/jobs/tecnico-a-de-seleccion-y-talento"
+  },
+  {
+    "area": "construccion",
+    "categoria": {
+      "es": "Construcción y Mantenimiento",
+      "en": "Construction & Maintenance",
+      "fr": "Construction et maintenance",
+      "ar": "البناء والصيانة",
+      "pt": "Construção e Manutenção"
+    },
+    "puesto": {
+      "es": "Albañiles",
+      "en": "Bricklayers",
+      "fr": "Maçons",
+      "ar": "بنّاؤون",
+      "pt": "Pedreiros"
+    },
+    "empresa": "Servicio Canario de Empleo",
+    "ubicacion": "San Bartolomé de Tirajana",
+    "jornada": {
+      "es": "Jornada completa. Contrato indefinido. 40 horas semanales. Salario: 1.556,26 € brutos/mes.",
+      "en": "Full time. Permanent contract. 40 hours a week. Pay: 1.556,26 € brutos/mes.",
+      "fr": "Temps plein. CDI (contrat à durée indéterminée). 40 heures par semaine. Salaire : 1.556,26 € brutos/mes.",
+      "ar": "دوام كامل. عقد دائم. 40 ساعة أسبوعيًا. الأجر: 1.556,26 € brutos/mes.",
+      "pt": "Tempo inteiro. Contrato sem termo. 40 horas semanais. Salário: 1.556,26 € brutos/mes."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Para inscribirte tienes que estar registrado/a como demandante de empleo en el SCE (tel. 928 117 733).",
+      "en": "To apply, you must be registered as a job seeker with the SCE (Canary Islands Employment Service, tel. 928 117 733).",
+      "fr": "Pour postuler, tu dois être inscrit·e comme demandeur·se d’emploi au SCE (Service canarien de l’emploi, tél. 928 117 733).",
+      "ar": "للتقديم يجب أن تكون مسجلاً كباحث عن عمل في SCE (خدمة التشغيل الكنارية، الهاتف 928 117 733).",
+      "pt": "Para se inscrever tem de estar registado/a como candidato/a a emprego no SCE (Serviço Canário de Emprego, tel. 928 117 733)."
+    },
+    "enlace": "https://www.gobiernodecanarias.org/empleo/sce/principal/areas_tematicas/empleo/demanda_y_ofertas_de_empleo/buscador_ofertas_empleo.html?cod_buscar=005949&is_open=true"
+  },
+  {
+    "area": "hosteleria",
+    "categoria": {
+      "es": "Hostelería y Restauración",
+      "en": "Hospitality & Catering",
+      "fr": "Hôtellerie et restauration",
+      "ar": "الضيافة والمطاعم",
+      "pt": "Hotelaria e Restauração"
+    },
+    "puesto": {
+      "es": "Cocinero/a",
+      "en": "Cook",
+      "fr": "Cuisinier·ère",
+      "ar": "طباخ/ة",
+      "pt": "Cozinheiro/a"
+    },
+    "empresa": "La Ruta",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "35 horas semanales. Contrato indefinido. Salario: 1.330 € brutos/mes.",
+      "en": "35 hours a week. Permanent contract. Pay: 1.330 € brutos/mes.",
+      "fr": "35 heures par semaine. CDI (contrat à durée indéterminée). Salaire : 1.330 € brutos/mes.",
+      "ar": "35 ساعة أسبوعيًا. عقد دائم. الأجر: 1.330 € brutos/mes.",
+      "pt": "35 horas semanais. Contrato sem termo. Salário: 1.330 € brutos/mes."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Experiencia previa en el puesto.",
+      "en": "Previous experience in the job.",
+      "fr": "Expérience préalable dans le poste.",
+      "ar": "خبرة سابقة في الوظيفة.",
+      "pt": "Experiência prévia na função."
+    },
+    "enlace": "https://es.indeed.com/viewjob?jk=bfd1516901d1873b"
+  },
+  {
+    "area": "construccion",
+    "categoria": {
+      "es": "Construcción y Mantenimiento",
+      "en": "Construction & Maintenance",
+      "fr": "Construction et maintenance",
+      "ar": "البناء والصيانة",
+      "pt": "Construção e Manutenção"
+    },
+    "puesto": {
+      "es": "Personal de mantenimiento e instalación de alarmas (3 plazas)",
+      "en": "Alarm maintenance and installation staff (3 vacancies)",
+      "fr": "Personnel de maintenance et d’installation d’alarmes (3 postes)",
+      "ar": "عمال/عاملات صيانة وتركيب أجهزة الإنذار (3 شواغر)",
+      "pt": "Pessoal de manutenção e instalação de alarmes (3 vagas)"
+    },
+    "empresa": "inet",
+    "ubicacion": "Telde",
+    "jornada": {
+      "es": "Contrato indefinido. 3 plazas. Salario: 2.125 € brutos/mes.",
+      "en": "Permanent contract. 3 vacancies. Pay: 2.125 € brutos/mes.",
+      "fr": "CDI (contrat à durée indéterminée). 3 postes. Salaire : 2.125 € brutos/mes.",
+      "ar": "عقد دائم. 3 شواغر. الأجر: 2.125 € brutos/mes.",
+      "pt": "Contrato sem termo. 3 vagas. Salário: 2.125 € brutos/mes."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Se valora experiencia. Carné de conducir B.",
+      "en": "Experience is a plus. Driving licence (B).",
+      "fr": "L’expérience est un plus. Permis de conduire B.",
+      "ar": "تُقدَّر الخبرة. رخصة قيادة B.",
+      "pt": "Valoriza-se experiência. Carta de condução B."
+    },
+    "enlace": "https://www.infojobs.net/telde/personal-mantenimiento-instalaciones-alarmas/of-i14dc85ac4c49dea515ff1e99c08f23"
+  },
+  {
+    "area": "almacen",
+    "categoria": {
+      "es": "Transporte y Conducción",
+      "en": "Transport & Driving",
+      "fr": "Transport et conduite",
+      "ar": "النقل والسياقة",
+      "pt": "Transporte e Condução"
+    },
+    "puesto": {
+      "es": "Conductor/a de camiones pesados (trompista)",
+      "en": "Heavy truck driver (articulated lorry)",
+      "fr": "Chauffeur·e poids lourds (semi-remorque)",
+      "ar": "سائق/ة شاحنات ثقيلة (شاحنة مقطورة)",
+      "pt": "Motorista de camiões pesados (articulado)"
+    },
+    "empresa": "Marrero Santana e Hijos",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "Contrato indefinido. Salario: 2.000 € brutos/mes.",
+      "en": "Permanent contract. Pay: 2.000 € brutos/mes.",
+      "fr": "CDI (contrat à durée indéterminée). Salaire : 2.000 € brutos/mes.",
+      "ar": "عقد دائم. الأجر: 2.000 € brutos/mes.",
+      "pt": "Contrato sem termo. Salário: 2.000 € brutos/mes."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Carné C+E. CAP y tarjeta de tacógrafo.",
+      "en": "C+E licence. CAP certificate and tachograph card.",
+      "fr": "Permis C+E. CAP et carte conducteur (tachygraphe).",
+      "ar": "رخصة C+E. شهادة CAP وبطاقة جهاز التاكوغراف.",
+      "pt": "Carta C+E. CAM e cartão de tacógrafo."
+    },
+    "enlace": "https://www.infojobs.net/las-palmas-de-gran-canaria/conductor-camiones-pesados-trompista-carnet-c/of-ie86c1d473f49ffb805e71de1f9ef21"
+  },
+  {
+    "area": "sociosanitario",
+    "categoria": {
+      "es": "Sociosanitario",
+      "en": "Health & Social Care",
+      "fr": "Socio-sanitaire",
+      "ar": "الرعاية الصحية والاجتماعية",
+      "pt": "Sociossanitário"
+    },
+    "puesto": {
+      "es": "Auxiliar de clínica dental o higienista bucodental",
+      "en": "Dental assistant or dental hygienist",
+      "fr": "Assistant·e dentaire ou hygiéniste dentaire",
+      "ar": "مساعد/ة في عيادة الأسنان أو أخصائي/ة صحة الفم",
+      "pt": "Assistente de clínica dentária ou higienista oral"
+    },
+    "empresa": "Nubis Dental",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "Contrato indefinido.",
+      "en": "Permanent contract.",
+      "fr": "CDI (contrat à durée indéterminée).",
+      "ar": "عقد دائم.",
+      "pt": "Contrato sem termo."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "FP de grado superior.",
+      "en": "Higher vocational qualification.",
+      "fr": "Diplôme professionnel supérieur (BTS).",
+      "ar": "تكوين مهني عالٍ.",
+      "pt": "Curso profissional de nível superior."
+    },
+    "enlace": "https://es.indeed.com/viewjob?jk=8a114faa678a95a0"
+  },
+  {
+    "area": "administracion",
+    "categoria": {
+      "es": "Administración/Oficinas",
+      "en": "Administration/Office",
+      "fr": "Administration/Bureau",
+      "ar": "الإدارة/المكاتب",
+      "pt": "Administração/Escritórios"
+    },
+    "puesto": {
+      "es": "Agentes de aduanas",
+      "en": "Customs agents",
+      "fr": "Agents en douane",
+      "ar": "وكلاء جمركيون",
+      "pt": "Agentes aduaneiros"
+    },
+    "empresa": "Servicio Canario de Empleo",
+    "ubicacion": "Puerto de Las Palmas (Las Palmas de Gran Canaria)",
+    "jornada": {
+      "es": "Contrato indefinido. Salario: 1.875 € brutos/mes.",
+      "en": "Permanent contract. Pay: 1.875 € brutos/mes.",
+      "fr": "CDI (contrat à durée indéterminée). Salaire : 1.875 € brutos/mes.",
+      "ar": "عقد دائم. الأجر: 1.875 € brutos/mes.",
+      "pt": "Contrato sem termo. Salário: 1.875 € brutos/mes."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Para inscribirte tienes que estar registrado/a como demandante de empleo en el SCE (tel. 928 117 733).",
+      "en": "To apply, you must be registered as a job seeker with the SCE (Canary Islands Employment Service, tel. 928 117 733).",
+      "fr": "Pour postuler, tu dois être inscrit·e comme demandeur·se d’emploi au SCE (Service canarien de l’emploi, tél. 928 117 733).",
+      "ar": "للتقديم يجب أن تكون مسجلاً كباحث عن عمل في SCE (خدمة التشغيل الكنارية، الهاتف 928 117 733).",
+      "pt": "Para se inscrever tem de estar registado/a como candidato/a a emprego no SCE (Serviço Canário de Emprego, tel. 928 117 733)."
+    },
+    "enlace": "https://www.gobiernodecanarias.org/empleo/sce/principal/areas_tematicas/empleo/demanda_y_ofertas_de_empleo/buscador_ofertas_empleo.html?cod_buscar=007528&is_open=true"
+  },
+  {
+    "area": "hosteleria",
+    "categoria": {
+      "es": "Hostelería y Restauración",
+      "en": "Hospitality & Catering",
+      "fr": "Hôtellerie et restauration",
+      "ar": "الضيافة والمطاعم",
+      "pt": "Hotelaria e Restauração"
+    },
+    "puesto": {
+      "es": "Jefe/a de partida (3 plazas, relevo)",
+      "en": "Chef de partie (3 vacancies, cover contract)",
+      "fr": "Chef de partie (3 postes, remplacement)",
+      "ar": "رئيس/ة قسم في المطبخ (3 شواغر، عقد تعويض)",
+      "pt": "Chefe de partida (3 vagas, substituição)"
+    },
+    "empresa": "Princess Hotels & Resorts",
+    "ubicacion": "Mogán",
+    "jornada": {
+      "es": "3 plazas. Salario: 2.050 € brutos/mes.",
+      "en": "3 vacancies. Pay: 2.050 € brutos/mes.",
+      "fr": "3 postes. Salaire : 2.050 € brutos/mes.",
+      "ar": "3 شواغر. الأجر: 2.050 € brutos/mes.",
+      "pt": "3 vagas. Salário: 2.050 € brutos/mes."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Experiencia previa en el puesto.",
+      "en": "Previous experience in the job.",
+      "fr": "Expérience préalable dans le poste.",
+      "ar": "خبرة سابقة في الوظيفة.",
+      "pt": "Experiência prévia na função."
+    },
+    "enlace": "https://www.infojobs.net/mogan/jefe-partida/of-ida3d2a1566480bb2799da67e45a113"
+  },
+  {
+    "area": "comercio",
+    "categoria": {
+      "es": "Comercio y Ventas",
+      "en": "Retail & Sales",
+      "fr": "Commerce et vente",
+      "ar": "التجارة والمبيعات",
+      "pt": "Comércio e Vendas"
+    },
+    "puesto": {
+      "es": "Representante comercial",
+      "en": "Sales representative",
+      "fr": "Représentant·e commercial·e",
+      "ar": "مندوب/ة مبيعات",
+      "pt": "Representante comercial"
+    },
+    "empresa": "bofrost",
+    "ubicacion": "Telde",
+    "jornada": {
+      "es": "Contrato temporal. Salario: 1.950 € brutos/mes.",
+      "en": "Temporary contract. Pay: 1.950 € brutos/mes.",
+      "fr": "Contrat temporaire. Salaire : 1.950 € brutos/mes.",
+      "ar": "عقد مؤقت. الأجر: 1.950 € brutos/mes.",
+      "pt": "Contrato a termo. Salário: 1.950 € brutos/mes."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Carné de conducir B.",
+      "en": "Driving licence (B).",
+      "fr": "Permis de conduire B.",
+      "ar": "رخصة قيادة B.",
+      "pt": "Carta de condução B."
+    },
+    "enlace": "https://www.infojobs.net/telde/representante-comercial-gran-canaria/of-i6eb30358f94d0ba87d7e18208276e6"
+  },
+  {
+    "area": "comercio",
+    "categoria": {
+      "es": "Comercio y Ventas",
+      "en": "Retail & Sales",
+      "fr": "Commerce et vente",
+      "ar": "التجارة والمبيعات",
+      "pt": "Comércio e Vendas"
+    },
+    "puesto": {
+      "es": "Responsable de futura agencia de seguros",
+      "en": "Future insurance agency manager",
+      "fr": "Responsable d’une future agence d’assurances",
+      "ar": "مسؤول/ة وكالة تأمين مستقبلية",
+      "pt": "Responsável de futura agência de seguros"
+    },
+    "empresa": "MGS Seguros",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "Salario: 2.125 € brutos/mes.",
+      "en": "Pay: 2.125 € brutos/mes.",
+      "fr": "Salaire : 2.125 € brutos/mes.",
+      "ar": "الأجر: 2.125 € brutos/mes.",
+      "pt": "Salário: 2.125 € brutos/mes."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Se valora experiencia.",
+      "en": "Experience is a plus.",
+      "fr": "L’expérience est un plus.",
+      "ar": "تُقدَّر الخبرة.",
+      "pt": "Valoriza-se experiência."
+    },
+    "enlace": "https://www.infojobs.net/las-palmas-de-gran-canaria/responsable-futura-agencia-mgs-seguros-las-palmas-gran-canaria/of-i67c8af8b574680bbf9618ffbc65935"
+  },
+  {
+    "area": "administracion",
+    "categoria": {
+      "es": "Administración/Oficinas",
+      "en": "Administration/Office",
+      "fr": "Administration/Bureau",
+      "ar": "الإدارة/المكاتب",
+      "pt": "Administração/Escritórios"
+    },
+    "puesto": {
+      "es": "Técnico/a de administración comercial (híbrido, de 7:00 a 15:00)",
+      "en": "Sales administration officer (hybrid, 7:00 to 15:00)",
+      "fr": "Technicien·ne d’administration commerciale (hybride, de 7h00 à 15h00)",
+      "ar": "تقني/ة إدارة تجارية (عمل هجين، من 7:00 إلى 15:00)",
+      "pt": "Técnico/a de administração comercial (híbrido, das 7:00 às 15:00)"
+    },
+    "empresa": "Grupo Galarza",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "Contrato indefinido. Turno de mañana. Salario: 1.791,66 € brutos/mes.",
+      "en": "Permanent contract. Morning shift. Pay: 1.791,66 € brutos/mes.",
+      "fr": "CDI (contrat à durée indéterminée). Horaire du matin. Salaire : 1.791,66 € brutos/mes.",
+      "ar": "عقد دائم. نوبة صباحية. الأجر: 1.791,66 € brutos/mes.",
+      "pt": "Contrato sem termo. Turno da manhã. Salário: 1.791,66 € brutos/mes."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Se valora experiencia.",
+      "en": "Experience is a plus.",
+      "fr": "L’expérience est un plus.",
+      "ar": "تُقدَّر الخبرة.",
+      "pt": "Valoriza-se experiência."
+    },
+    "enlace": "https://www.infojobs.net/las-palmas-de-gran-canaria/tecnico-administracion-comercial/of-i7d0771d7e14bcb89b64eaf0410259c"
+  },
+  {
+    "area": "comercio",
+    "categoria": {
+      "es": "Comercio y Ventas",
+      "en": "Retail & Sales",
+      "fr": "Commerce et vente",
+      "ar": "التجارة والمبيعات",
+      "pt": "Comércio e Vendas"
+    },
+    "puesto": {
+      "es": "Jefe/a de ventas (automoción)",
+      "en": "Sales manager (car dealership)",
+      "fr": "Responsable des ventes (automobile)",
+      "ar": "رئيس/ة المبيعات (قطاع السيارات)",
+      "pt": "Chefe de vendas (setor automóvel)"
+    },
+    "empresa": "Grupo ARI",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "Contrato indefinido. Salario: 2.625 € brutos/mes.",
+      "en": "Permanent contract. Pay: 2.625 € brutos/mes.",
+      "fr": "CDI (contrat à durée indéterminée). Salaire : 2.625 € brutos/mes.",
+      "ar": "عقد دائم. الأجر: 2.625 € brutos/mes.",
+      "pt": "Contrato sem termo. Salário: 2.625 € brutos/mes."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Experiencia previa en el puesto.",
+      "en": "Previous experience in the job.",
+      "fr": "Expérience préalable dans le poste.",
+      "ar": "خبرة سابقة في الوظيفة.",
+      "pt": "Experiência prévia na função."
+    },
+    "enlace": "https://www.infojobs.net/las-palmas-de-gran-canaria/jefe-ventas-sector-automocion/of-i6c4935d56b4cb4b26307c75585d7d9"
+  },
+  {
+    "area": "hosteleria",
+    "categoria": {
+      "es": "Hostelería y Restauración",
+      "en": "Hospitality & Catering",
+      "fr": "Hôtellerie et restauration",
+      "ar": "الضيافة والمطاعم",
+      "pt": "Hotelaria e Restauração"
+    },
+    "puesto": {
+      "es": "Jefe/a de sector (hotel)",
+      "en": "Section manager (hotel restaurant)",
+      "fr": "Chef de rang (hôtel)",
+      "ar": "رئيس/ة قسم (مطعم فندق)",
+      "pt": "Chefe de sector (hotel)"
+    },
+    "empresa": "Seaside Hotels",
+    "ubicacion": "Maspalomas (San Bartolomé de Tirajana)",
+    "jornada": {
+      "es": "Turnos rotativos. Turno partido.",
+      "en": "Rotating shifts. Split shift.",
+      "fr": "Horaires tournants. Horaire coupé.",
+      "ar": "نوبات متناوبة. دوام مقسّم.",
+      "pt": "Turnos rotativos. Turno repartido."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Experiencia mínima de 3 años. Inglés.",
+      "en": "At least 3 years of experience. English.",
+      "fr": "Au moins 3 ans d’expérience. Anglais.",
+      "ar": "خبرة لا تقل عن 3 سنوات. الإنجليزية.",
+      "pt": "Experiência mínima de 3 anos. Inglês."
+    },
+    "enlace": "https://www.infojobs.net/maspalomas/jefe-sector/of-i2be2e1992d44a5bf8ee10d3654ab62"
+  },
+  {
+    "area": "comercio",
+    "categoria": {
+      "es": "Comercio y Ventas",
+      "en": "Retail & Sales",
+      "fr": "Commerce et vente",
+      "ar": "التجارة والمبيعات",
+      "pt": "Comércio e Vendas"
+    },
+    "puesto": {
+      "es": "Dependiente/a (30 h)",
+      "en": "Shop assistant (30 h)",
+      "fr": "Vendeur·se (30 h)",
+      "ar": "بائع/ة (30 ساعة)",
+      "pt": "Empregado/a de loja (30 h)"
+    },
+    "empresa": "Tienda de moda",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "30 horas semanales. Contrato temporal.",
+      "en": "30 hours a week. Temporary contract.",
+      "fr": "30 heures par semaine. Contrat temporaire.",
+      "ar": "30 ساعة أسبوعيًا. عقد مؤقت.",
+      "pt": "30 horas semanais. Contrato a termo."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Experiencia previa en el puesto. ⚠️ Oferta no verificada por Ubuntu Canarias: anuncio de un particular o sin nombre de empresa. Ubuntu Canarias no se hace responsable. Antes de aceptar, confirma por escrito quién contrata, el contrato, el salario y el horario. No entregues documentos originales ni pagues nada.",
+      "en": "Previous experience in the job. ⚠️ Offer not verified by Ubuntu Canarias: private advert or no company name given. Ubuntu Canarias is not responsible. Before accepting, confirm in writing who is hiring, the contract, pay and hours. Do not hand over original documents or pay anything.",
+      "fr": "Expérience préalable dans le poste. ⚠️ Offre non vérifiée par Ubuntu Canarias : annonce d’un particulier ou sans nom d’entreprise. Ubuntu Canarias décline toute responsabilité. Avant d’accepter, confirme par écrit qui embauche, le contrat, le salaire et les horaires. Ne remets pas de documents originaux et ne paie rien.",
+      "ar": "خبرة سابقة في الوظيفة. ⚠️ عرض لم تتحقق منه Ubuntu Canarias: إعلان من فرد أو بدون اسم شركة. Ubuntu Canarias غير مسؤولة. قبل القبول، تأكد كتابيًا من الجهة المشغّلة والعقد والأجر والتوقيت. لا تسلّم وثائق أصلية ولا تدفع أي مبلغ.",
+      "pt": "Experiência prévia na função. ⚠️ Oferta não verificada pela Ubuntu Canarias: anúncio de um particular ou sem nome de empresa. A Ubuntu Canarias não se responsabiliza. Antes de aceitar, confirme por escrito quem contrata, o contrato, o salário e o horário. Não entregue documentos originais nem pague nada."
+    },
+    "enlace": "https://www.infojobs.net/las-palmas-de-gran-canaria/dependiente-30h-temporal-las-palmas/of-iedac1585c74d31837ca2327fb20d70"
+  },
+  {
+    "area": "tercer-sector",
+    "categoria": {
+      "es": "Tercer Sector",
+      "en": "Third Sector",
+      "fr": "Secteur associatif",
+      "ar": "القطاع الثالث",
+      "pt": "Terceiro Setor"
+    },
+    "puesto": {
+      "es": "Dirección de centro de menores",
+      "en": "Children’s residential centre director",
+      "fr": "Direction d’un centre pour mineurs",
+      "ar": "إدارة مركز للقاصرين",
+      "pt": "Direção de centro de menores"
+    },
+    "empresa": "Fundación SAMU",
+    "ubicacion": "San Bartolomé de Tirajana",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Titulación universitaria. Experiencia previa en el puesto.",
+      "en": "University degree. Previous experience in the job.",
+      "fr": "Diplôme universitaire. Expérience préalable dans le poste.",
+      "ar": "شهادة جامعية. خبرة سابقة في الوظيفة.",
+      "pt": "Licenciatura. Experiência prévia na função."
+    },
+    "enlace": "https://www.infojobs.net/san-bartolome-de-tirajana/direccion-centro-menores-gran-canaria/of-i1642861e1f4f72ab6a08116c7e17df"
+  },
+  {
+    "area": "comercio",
+    "categoria": {
+      "es": "Comercio y Ventas",
+      "en": "Retail & Sales",
+      "fr": "Commerce et vente",
+      "ar": "التجارة والمبيعات",
+      "pt": "Comércio e Vendas"
+    },
+    "puesto": {
+      "es": "Jefe/a de posventa",
+      "en": "After-sales manager",
+      "fr": "Responsable après-vente",
+      "ar": "مسؤول/ة خدمة ما بعد البيع",
+      "pt": "Chefe de pós-venda"
+    },
+    "empresa": "Gestican Automóviles",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Experiencia previa en el puesto.",
+      "en": "Previous experience in the job.",
+      "fr": "Expérience préalable dans le poste.",
+      "ar": "خبرة سابقة في الوظيفة.",
+      "pt": "Experiência prévia na função."
+    },
+    "enlace": "https://www.infojobs.net/las-palmas-de-gran-canaria/jefe-posventa/of-i67a1294088429091b284bd2596d033"
+  },
+  {
+    "area": "hosteleria",
+    "categoria": {
+      "es": "Hostelería y Restauración",
+      "en": "Hospitality & Catering",
+      "fr": "Hôtellerie et restauration",
+      "ar": "الضيافة والمطاعم",
+      "pt": "Hotelaria e Restauração"
+    },
+    "puesto": {
+      "es": "2.º jefe/a de cocina",
+      "en": "Second head chef",
+      "fr": "Second·e de cuisine",
+      "ar": "مساعد/ة رئيس/ة الطهاة",
+      "pt": "Segundo/a chefe de cozinha"
+    },
+    "empresa": "Cordial Canarias",
+    "ubicacion": "San Bartolomé de Tirajana",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Experiencia previa en el puesto.",
+      "en": "Previous experience in the job.",
+      "fr": "Expérience préalable dans le poste.",
+      "ar": "خبرة سابقة في الوظيفة.",
+      "pt": "Experiência prévia na função."
+    },
+    "enlace": "https://www.infojobs.net/san-bartolome-de-tirajana/2-2-jefe-cocina/of-ic12fc5adab464b8ed9864756a7b0f2"
+  },
+  {
+    "area": "comercio",
+    "categoria": {
+      "es": "Comercio y Ventas",
+      "en": "Retail & Sales",
+      "fr": "Commerce et vente",
+      "ar": "التجارة والمبيعات",
+      "pt": "Comércio e Vendas"
+    },
+    "puesto": {
+      "es": "Esteticista",
+      "en": "Beautician",
+      "fr": "Esthéticien·ne",
+      "ar": "أخصائي/ة تجميل",
+      "pt": "Esteticista"
+    },
+    "empresa": "Prasada Shakti",
+    "ubicacion": "Mogán",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Experiencia previa en el puesto. Inglés.",
+      "en": "Previous experience in the job. English.",
+      "fr": "Expérience préalable dans le poste. Anglais.",
+      "ar": "خبرة سابقة في الوظيفة. الإنجليزية.",
+      "pt": "Experiência prévia na função. Inglês."
+    },
+    "enlace": "https://www.infojobs.net/mogan/esteticista/of-i51e1955a0e49e48fb5682c0760aaa9"
+  },
+  {
+    "area": "construccion",
+    "categoria": {
+      "es": "Construcción y Mantenimiento",
+      "en": "Construction & Maintenance",
+      "fr": "Construction et maintenance",
+      "ar": "البناء والصيانة",
+      "pt": "Construção e Manutenção"
+    },
+    "puesto": {
+      "es": "Electromecánico/a industrial",
+      "en": "Industrial electromechanical technician",
+      "fr": "Électromécanicien·ne industriel·le",
+      "ar": "تقني/ة كهروميكانيك صناعي",
+      "pt": "Eletromecânico/a industrial"
+    },
+    "empresa": "Serveo",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "FP de grado medio. Experiencia previa en el puesto.",
+      "en": "Intermediate vocational qualification. Previous experience in the job.",
+      "fr": "Diplôme professionnel de niveau intermédiaire. Expérience préalable dans le poste.",
+      "ar": "تكوين مهني متوسط. خبرة سابقة في الوظيفة.",
+      "pt": "Curso profissional de nível médio. Experiência prévia na função."
+    },
+    "enlace": "https://www.infojobs.net/las-palmas-de-gran-canaria/electromecanico-industrial/of-i9a7b52d93a43a789b605c65fcb392b"
+  },
+  {
+    "area": "construccion",
+    "categoria": {
+      "es": "Construcción y Mantenimiento",
+      "en": "Construction & Maintenance",
+      "fr": "Construction et maintenance",
+      "ar": "البناء والصيانة",
+      "pt": "Construção e Manutenção"
+    },
+    "puesto": {
+      "es": "Carpintero/a de mantenimiento (hotel)",
+      "en": "Maintenance carpenter (hotel)",
+      "fr": "Menuisier·ère de maintenance (hôtel)",
+      "ar": "نجار/ة صيانة (فندق)",
+      "pt": "Carpinteiro/a de manutenção (hotel)"
+    },
+    "empresa": "Empresa hotelera",
+    "ubicacion": "San Bartolomé de Tirajana",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Experiencia mínima de 2 años. ⚠️ Oferta no verificada por Ubuntu Canarias: anuncio de un particular o sin nombre de empresa. Ubuntu Canarias no se hace responsable. Antes de aceptar, confirma por escrito quién contrata, el contrato, el salario y el horario. No entregues documentos originales ni pagues nada.",
+      "en": "At least 2 years of experience. ⚠️ Offer not verified by Ubuntu Canarias: private advert or no company name given. Ubuntu Canarias is not responsible. Before accepting, confirm in writing who is hiring, the contract, pay and hours. Do not hand over original documents or pay anything.",
+      "fr": "Au moins 2 ans d’expérience. ⚠️ Offre non vérifiée par Ubuntu Canarias : annonce d’un particulier ou sans nom d’entreprise. Ubuntu Canarias décline toute responsabilité. Avant d’accepter, confirme par écrit qui embauche, le contrat, le salaire et les horaires. Ne remets pas de documents originaux et ne paie rien.",
+      "ar": "خبرة لا تقل عن 2 سنوات. ⚠️ عرض لم تتحقق منه Ubuntu Canarias: إعلان من فرد أو بدون اسم شركة. Ubuntu Canarias غير مسؤولة. قبل القبول، تأكد كتابيًا من الجهة المشغّلة والعقد والأجر والتوقيت. لا تسلّم وثائق أصلية ولا تدفع أي مبلغ.",
+      "pt": "Experiência mínima de 2 anos. ⚠️ Oferta não verificada pela Ubuntu Canarias: anúncio de um particular ou sem nome de empresa. A Ubuntu Canarias não se responsabiliza. Antes de aceitar, confirme por escrito quem contrata, o contrato, o salário e o horário. Não entregue documentos originais nem pague nada."
+    },
+    "enlace": "https://www.infojobs.net/san-bartolome-de-tirajana/carpintero/of-i5497abf66948d994755f79665e7ba1"
+  },
+  {
+    "area": "comercio",
+    "categoria": {
+      "es": "Comercio y Ventas",
+      "en": "Retail & Sales",
+      "fr": "Commerce et vente",
+      "ar": "التجارة والمبيعات",
+      "pt": "Comércio e Vendas"
+    },
+    "puesto": {
+      "es": "Comercial de seguros (El Corte Inglés)",
+      "en": "Insurance sales agent (El Corte Inglés)",
+      "fr": "Commercial·e en assurances (El Corte Inglés)",
+      "ar": "وكيل/ة مبيعات تأمين (El Corte Inglés)",
+      "pt": "Comercial de seguros (El Corte Inglés)"
+    },
+    "empresa": "ManpowerGroup",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "Contrato indefinido. A través de ETT.",
+      "en": "Permanent contract. Through a temp agency.",
+      "fr": "CDI (contrat à durée indéterminée). Via une agence d’intérim.",
+      "ar": "عقد دائم. عبر وكالة توظيف مؤقت.",
+      "pt": "Contrato sem termo. Através de empresa de trabalho temporário."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Se valora experiencia.",
+      "en": "Experience is a plus.",
+      "fr": "L’expérience est un plus.",
+      "ar": "تُقدَّر الخبرة.",
+      "pt": "Valoriza-se experiência."
+    },
+    "enlace": "https://www.infojobs.net/las-palmas-de-gran-canaria/comercial-seguros-corte-ingles-contrato-indefinido/of-ib5178a1b1b4ed897aa35a939b677e1"
+  },
+  {
+    "area": "tercer-sector",
+    "categoria": {
+      "es": "Tercer Sector",
+      "en": "Third Sector",
+      "fr": "Secteur associatif",
+      "ar": "القطاع الثالث",
+      "pt": "Terceiro Setor"
+    },
+    "puesto": {
+      "es": "Técnico/a de empleo (itinerarios en familia para la inserción laboral)",
+      "en": "Employment officer (family pathways to employment)",
+      "fr": "Conseiller·ère emploi (parcours familiaux d’insertion professionnelle)",
+      "ar": "تقني/ة تشغيل (مسارات أسرية للإدماج المهني)",
+      "pt": "Técnico/a de emprego (itinerários em família para a inserção laboral)"
+    },
+    "empresa": "Cruz Roja",
+    "ubicacion": "Telde",
+    "jornada": {
+      "es": "Jornada completa. Sustitución. Incorporación inmediata. Salario: 26.284,42 € brutos/año.",
+      "en": "Full time. Cover contract. Immediate start. Pay: 26.284,42 € brutos/año.",
+      "fr": "Temps plein. Remplacement. Démarrage immédiat. Salaire : 26.284,42 € brutos/año.",
+      "ar": "دوام كامل. عقد تعويض. الالتحاق فورًا. الأجر: 26.284,42 € brutos/año.",
+      "pt": "Tempo inteiro. Substituição. Início imediato. Salário: 26.284,42 € brutos/año."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Titulación universitaria. Experiencia mínima de 1 año. Carné de conducir B.",
+      "en": "University degree. At least 1 year of experience. Driving licence (B).",
+      "fr": "Diplôme universitaire. Au moins 1 an d’expérience. Permis de conduire B.",
+      "ar": "شهادة جامعية. خبرة لا تقل عن 1 سنة. رخصة قيادة B.",
+      "pt": "Licenciatura. Experiência mínima de 1 ano. Carta de condução B."
+    },
+    "enlace": "https://www.infojobs.net/telde/tecnico-empleo-telde-itinerarios-familia-para-insercion-laboral-empleo/of-i03680efa09415d82df361342fb88b7"
+  },
+  {
+    "area": "construccion",
+    "categoria": {
+      "es": "Construcción y Mantenimiento",
+      "en": "Construction & Maintenance",
+      "fr": "Construction et maintenance",
+      "ar": "البناء والصيانة",
+      "pt": "Construção e Manutenção"
+    },
+    "puesto": {
+      "es": "Oficial de servicios técnicos (Hotel Salobre)",
+      "en": "Technical services tradesperson (Hotel Salobre)",
+      "fr": "Ouvrier·ère qualifié·e des services techniques (Hotel Salobre)",
+      "ar": "عامل/ة مؤهل/ة في المصالح التقنية (فندق Salobre)",
+      "pt": "Oficial de serviços técnicos (Hotel Salobre)"
+    },
+    "empresa": "Grupo Satocan",
+    "ubicacion": "San Bartolomé de Tirajana",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Experiencia previa en el puesto.",
+      "en": "Previous experience in the job.",
+      "fr": "Expérience préalable dans le poste.",
+      "ar": "خبرة سابقة في الوظيفة.",
+      "pt": "Experiência prévia na função."
+    },
+    "enlace": "https://www.infojobs.net/san-bartolome-de-tirajana/oficial-sstt-hotel-salobre-5*/of-i23c461e56e4e6d8a8dcd23075afd78"
+  },
+  {
+    "area": "administracion",
+    "categoria": {
+      "es": "Administración/Oficinas",
+      "en": "Administration/Office",
+      "fr": "Administration/Bureau",
+      "ar": "الإدارة/المكاتب",
+      "pt": "Administração/Escritórios"
+    },
+    "puesto": {
+      "es": "Técnico/a de soporte informático",
+      "en": "IT support technician",
+      "fr": "Technicien·ne support informatique",
+      "ar": "تقني/ة دعم معلوماتي",
+      "pt": "Técnico/a de suporte informático"
+    },
+    "empresa": "Zaidan IT Solutions",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "FP de grado superior. Se valora experiencia.",
+      "en": "Higher vocational qualification. Experience is a plus.",
+      "fr": "Diplôme professionnel supérieur (BTS). L’expérience est un plus.",
+      "ar": "تكوين مهني عالٍ. تُقدَّر الخبرة.",
+      "pt": "Curso profissional de nível superior. Valoriza-se experiência."
+    },
+    "enlace": "https://www.infojobs.net/las-palmas-de-gran-canaria/tecnico-soporte-informatico/of-if65a160e10475a905066dbe9368328"
+  },
+  {
+    "area": "administracion",
+    "categoria": {
+      "es": "Administración/Oficinas",
+      "en": "Administration/Office",
+      "fr": "Administration/Bureau",
+      "ar": "الإدارة/المكاتب",
+      "pt": "Administração/Escritórios"
+    },
+    "puesto": {
+      "es": "Administrativo/a de gestión de formación",
+      "en": "Training management administrator",
+      "fr": "Employé·e administratif·ve gestion de la formation",
+      "ar": "موظف/ة إداري/ة لتدبير التكوين",
+      "pt": "Administrativo/a de gestão da formação"
+    },
+    "empresa": "Centro de formación",
+    "ubicacion": "Agüimes",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Se valora experiencia. ⚠️ Oferta no verificada por Ubuntu Canarias: anuncio de un particular o sin nombre de empresa. Ubuntu Canarias no se hace responsable. Antes de aceptar, confirma por escrito quién contrata, el contrato, el salario y el horario. No entregues documentos originales ni pagues nada.",
+      "en": "Experience is a plus. ⚠️ Offer not verified by Ubuntu Canarias: private advert or no company name given. Ubuntu Canarias is not responsible. Before accepting, confirm in writing who is hiring, the contract, pay and hours. Do not hand over original documents or pay anything.",
+      "fr": "L’expérience est un plus. ⚠️ Offre non vérifiée par Ubuntu Canarias : annonce d’un particulier ou sans nom d’entreprise. Ubuntu Canarias décline toute responsabilité. Avant d’accepter, confirme par écrit qui embauche, le contrat, le salaire et les horaires. Ne remets pas de documents originaux et ne paie rien.",
+      "ar": "تُقدَّر الخبرة. ⚠️ عرض لم تتحقق منه Ubuntu Canarias: إعلان من فرد أو بدون اسم شركة. Ubuntu Canarias غير مسؤولة. قبل القبول، تأكد كتابيًا من الجهة المشغّلة والعقد والأجر والتوقيت. لا تسلّم وثائق أصلية ولا تدفع أي مبلغ.",
+      "pt": "Valoriza-se experiência. ⚠️ Oferta não verificada pela Ubuntu Canarias: anúncio de um particular ou sem nome de empresa. A Ubuntu Canarias não se responsabiliza. Antes de aceitar, confirme por escrito quem contrata, o contrato, o salário e o horário. Não entregue documentos originais nem pague nada."
+    },
+    "enlace": "https://www.infojobs.net/aguimes/administrativo-gestion-formacion/of-i4c6ffcbae447d897c49a03b02b6978"
+  },
+  {
+    "area": "hosteleria",
+    "categoria": {
+      "es": "Hostelería y Restauración",
+      "en": "Hospitality & Catering",
+      "fr": "Hôtellerie et restauration",
+      "ar": "الضيافة والمطاعم",
+      "pt": "Hotelaria e Restauração"
+    },
+    "puesto": {
+      "es": "Encargado/a de turno",
+      "en": "Shift supervisor",
+      "fr": "Responsable d’équipe",
+      "ar": "مسؤول/ة الوردية",
+      "pt": "Encarregado/a de turno"
+    },
+    "empresa": "Burger King",
+    "ubicacion": "Telde",
+    "jornada": {
+      "es": "Turnos rotativos.",
+      "en": "Rotating shifts.",
+      "fr": "Horaires tournants.",
+      "ar": "نوبات متناوبة.",
+      "pt": "Turnos rotativos."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Experiencia previa en el puesto.",
+      "en": "Previous experience in the job.",
+      "fr": "Expérience préalable dans le poste.",
+      "ar": "خبرة سابقة في الوظيفة.",
+      "pt": "Experiência prévia na função."
+    },
+    "enlace": "https://www.infojobs.net/telde/encargado-turno-burger-king-telde/of-i44c93f0503469db77880530292909d"
+  },
+  {
+    "area": "hosteleria",
+    "categoria": {
+      "es": "Hostelería y Restauración",
+      "en": "Hospitality & Catering",
+      "fr": "Hôtellerie et restauration",
+      "ar": "الضيافة والمطاعم",
+      "pt": "Hotelaria e Restauração"
+    },
+    "puesto": {
+      "es": "Cocinero/a (Hotel Club Maspalomas Suites & Spa)",
+      "en": "Cook (Hotel Club Maspalomas Suites & Spa)",
+      "fr": "Cuisinier/ère (Hotel Club Maspalomas Suites & Spa)",
+      "ar": "طباخ/ة (Hotel Club Maspalomas Suites & Spa)",
+      "pt": "Cozinheiro/a (Hotel Club Maspalomas Suites & Spa)"
+    },
+    "empresa": "Ichiban",
+    "ubicacion": "San Bartolomé de Tirajana",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Experiencia previa en el puesto.",
+      "en": "Previous experience in the job.",
+      "fr": "Expérience préalable dans le poste.",
+      "ar": "خبرة سابقة في الوظيفة.",
+      "pt": "Experiência prévia na função."
+    },
+    "enlace": "https://www.infojobs.net/san-bartolome-de-tirajana/cocinero-hotel-club-maspalomas-suites-spa/of-i4a6e2627e541a0afc4044ab0b0f756"
+  },
+  {
+    "area": "construccion",
+    "categoria": {
+      "es": "Construcción y Mantenimiento",
+      "en": "Construction & Maintenance",
+      "fr": "Construction et maintenance",
+      "ar": "البناء والصيانة",
+      "pt": "Construção e Manutenção"
+    },
+    "puesto": {
+      "es": "Instalador/a de maquinaria",
+      "en": "Machinery installer",
+      "fr": "Installateur·rice de machines",
+      "ar": "مركب/ة آلات",
+      "pt": "Instalador/a de máquinas"
+    },
+    "empresa": "Valida Solutions",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Se valora experiencia. Carné de conducir B.",
+      "en": "Experience is a plus. Driving licence (B).",
+      "fr": "L’expérience est un plus. Permis de conduire B.",
+      "ar": "تُقدَّر الخبرة. رخصة قيادة B.",
+      "pt": "Valoriza-se experiência. Carta de condução B."
+    },
+    "enlace": "https://www.infojobs.net/las-palmas-de-gran-canaria/instalador-maquinaria/of-i25b89f9ec24520bc1c45eb46e41b80"
+  },
+  {
+    "area": "sociosanitario",
+    "categoria": {
+      "es": "Sociosanitario",
+      "en": "Health & Social Care",
+      "fr": "Socio-sanitaire",
+      "ar": "الرعاية الصحية والاجتماعية",
+      "pt": "Sociossanitário"
+    },
+    "puesto": {
+      "es": "Higienista bucodental",
+      "en": "Dental hygienist",
+      "fr": "Hygiéniste dentaire",
+      "ar": "أخصائي/ة صحة الفم والأسنان",
+      "pt": "Higienista oral"
+    },
+    "empresa": "Tirma López",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "FP de grado superior.",
+      "en": "Higher vocational qualification.",
+      "fr": "Diplôme professionnel supérieur (BTS).",
+      "ar": "تكوين مهني عالٍ.",
+      "pt": "Curso profissional de nível superior."
+    },
+    "enlace": "https://www.infojobs.net/las-palmas-de-gran-canaria/higienista-bucodental/of-i5f31c456194c19b4113e71ff94da78"
+  },
+  {
+    "area": "sociosanitario",
+    "categoria": {
+      "es": "Sociosanitario",
+      "en": "Health & Social Care",
+      "fr": "Socio-sanitaire",
+      "ar": "الرعاية الصحية والاجتماعية",
+      "pt": "Sociossanitário"
+    },
+    "puesto": {
+      "es": "Higienista bucodental (40 h)",
+      "en": "Dental hygienist (40 h)",
+      "fr": "Hygiéniste dentaire (40 h)",
+      "ar": "أخصائي/ة صحة الفم والأسنان (40 ساعة)",
+      "pt": "Higienista oral (40 h)"
+    },
+    "empresa": "Vitaldent",
+    "ubicacion": "La Ballena (Las Palmas de Gran Canaria)",
+    "jornada": {
+      "es": "40 horas semanales.",
+      "en": "40 hours a week.",
+      "fr": "40 heures par semaine.",
+      "ar": "40 ساعة أسبوعيًا.",
+      "pt": "40 horas semanais."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "FP de grado superior.",
+      "en": "Higher vocational qualification.",
+      "fr": "Diplôme professionnel supérieur (BTS).",
+      "ar": "تكوين مهني عالٍ.",
+      "pt": "Curso profissional de nível superior."
+    },
+    "enlace": "https://www.infojobs.net/las-palmas-de-gran-canaria/higienista-bucodental-ballena-40-horas/of-i6044fbc33640f299a025d790b0adef"
+  },
+  {
+    "area": "sociosanitario",
+    "categoria": {
+      "es": "Sociosanitario",
+      "en": "Health & Social Care",
+      "fr": "Socio-sanitaire",
+      "ar": "الرعاية الصحية والاجتماعية",
+      "pt": "Sociossanitário"
+    },
+    "puesto": {
+      "es": "Farmacéutico/a especialista en farmacia hospitalaria",
+      "en": "Hospital pharmacist (specialist)",
+      "fr": "Pharmacien·ne spécialiste en pharmacie hospitalière",
+      "ar": "صيدلي/ة متخصص/ة في الصيدلة الاستشفائية",
+      "pt": "Farmacêutico/a especialista em farmácia hospitalar"
+    },
+    "empresa": "HPS Hospitales",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Titulación universitaria. Si el título es extranjero, tiene que estar homologado.",
+      "en": "University degree. If your degree is foreign, it must be officially recognised in Spain.",
+      "fr": "Diplôme universitaire. Si le diplôme est étranger, il doit être homologué en Espagne.",
+      "ar": "شهادة جامعية. إذا كانت الشهادة أجنبية، يجب أن تكون معادلة في إسبانيا.",
+      "pt": "Licenciatura. Se o diploma for estrangeiro, tem de estar homologado em Espanha."
+    },
+    "enlace": "https://www.infojobs.net/las-palmas-de-gran-canaria/farmaceutico-especialista-farmacia-hospitalaria/of-ia4c39ad5904f1f976f655d9a5057d5"
+  },
+  {
+    "area": "otros",
+    "categoria": {
+      "es": "Seguridad",
+      "en": "Security",
+      "fr": "Sécurité",
+      "ar": "الأمن والحراسة",
+      "pt": "Segurança"
+    },
+    "puesto": {
+      "es": "Vigilante de seguridad de refuerzo (campaña de Navidad)",
+      "en": "Back-up security guard (Christmas season)",
+      "fr": "Agent·e de sécurité de renfort (campagne de Noël)",
+      "ar": "حارس/ة أمن إضافي/ة (موسم عيد الميلاد)",
+      "pt": "Vigilante de reforço (campanha de Natal)"
+    },
+    "empresa": "Segur",
+    "ubicacion": "Vecindario (Santa Lucía de Tirajana)",
+    "jornada": {
+      "es": "Campaña de Navidad. Contrato temporal.",
+      "en": "Christmas season. Temporary contract.",
+      "fr": "Campagne de Noël. Contrat temporaire.",
+      "ar": "موسم عيد الميلاد. عقد مؤقت.",
+      "pt": "Campanha de Natal. Contrato a termo."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "TIP de vigilante de seguridad en vigor.",
+      "en": "Valid security guard licence (TIP).",
+      "fr": "Carte professionnelle d’agent·e de sécurité (TIP) en cours de validité.",
+      "ar": "بطاقة حارس/ة أمن (TIP) سارية.",
+      "pt": "Cartão profissional de vigilante (TIP) válido."
+    },
+    "enlace": "https://www.infojobs.net/santa-lucia-de-tirajana/vigilante-refuerzo-vecindario/of-i596c0785d448f18ef0a751de792eb5"
+  },
+  {
+    "area": "administracion",
+    "categoria": {
+      "es": "Administración/Oficinas",
+      "en": "Administration/Office",
+      "fr": "Administration/Bureau",
+      "ar": "الإدارة/المكاتب",
+      "pt": "Administração/Escritórios"
+    },
+    "puesto": {
+      "es": "Contable (sector hotelero)",
+      "en": "Accountant (hotel sector)",
+      "fr": "Comptable (secteur hôtelier)",
+      "ar": "محاسب/ة (قطاع الفنادق)",
+      "pt": "Contabilista (setor hoteleiro)"
+    },
+    "empresa": "Tajinaste",
+    "ubicacion": "Ingenio",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Titulación universitaria. Experiencia previa en el puesto.",
+      "en": "University degree. Previous experience in the job.",
+      "fr": "Diplôme universitaire. Expérience préalable dans le poste.",
+      "ar": "شهادة جامعية. خبرة سابقة في الوظيفة.",
+      "pt": "Licenciatura. Experiência prévia na função."
+    },
+    "enlace": "https://www.infojobs.net/ingenio/contable-sector-hotelero/of-i1192f661b74523a27b035c3766abfe"
+  },
+  {
+    "area": "construccion",
+    "categoria": {
+      "es": "Construcción y Mantenimiento",
+      "en": "Construction & Maintenance",
+      "fr": "Construction et maintenance",
+      "ar": "البناء والصيانة",
+      "pt": "Construção e Manutenção"
+    },
+    "puesto": {
+      "es": "Oficial de mantenimiento (albañilería)",
+      "en": "Maintenance tradesperson (bricklaying)",
+      "fr": "Ouvrier·ère qualifié·e de maintenance (maçonnerie)",
+      "ar": "عامل/ة صيانة مؤهل/ة (بناء)",
+      "pt": "Oficial de manutenção (alvenaria)"
+    },
+    "empresa": "Supermercados Mogán",
+    "ubicacion": "Mogán",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Experiencia previa en el puesto.",
+      "en": "Previous experience in the job.",
+      "fr": "Expérience préalable dans le poste.",
+      "ar": "خبرة سابقة في الوظيفة.",
+      "pt": "Experiência prévia na função."
+    },
+    "enlace": "https://www.infojobs.net/mogan/oficial-mantenimiento-especialidad-albanileria/of-i45764451884c1686c7723a9492efd3"
+  },
+  {
+    "area": "administracion",
+    "categoria": {
+      "es": "Administración/Oficinas",
+      "en": "Administration/Office",
+      "fr": "Administration/Bureau",
+      "ar": "الإدارة/المكاتب",
+      "pt": "Administração/Escritórios"
+    },
+    "puesto": {
+      "es": "Comercial administrativo/a (energía)",
+      "en": "Sales and admin officer (energy)",
+      "fr": "Commercial·e administratif·ve (énergie)",
+      "ar": "موظف/ة تجاري/ة وإداري/ة (الطاقة)",
+      "pt": "Comercial administrativo/a (energia)"
+    },
+    "empresa": "Randstad",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "A través de ETT.",
+      "en": "Through a temp agency.",
+      "fr": "Via une agence d’intérim.",
+      "ar": "عبر وكالة توظيف مؤقت.",
+      "pt": "Através de empresa de trabalho temporário."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Se valora experiencia.",
+      "en": "Experience is a plus.",
+      "fr": "L’expérience est un plus.",
+      "ar": "تُقدَّر الخبرة.",
+      "pt": "Valoriza-se experiência."
+    },
+    "enlace": "https://www.infojobs.net/las-palmas-de-gran-canaria/comercial-administrativo-energia/of-i14c064e31b423ea44d9d3e000b9d6a"
+  },
+  {
+    "area": "administracion",
+    "categoria": {
+      "es": "Administración/Oficinas",
+      "en": "Administration/Office",
+      "fr": "Administration/Bureau",
+      "ar": "الإدارة/المكاتب",
+      "pt": "Administração/Escritórios"
+    },
+    "puesto": {
+      "es": "Teleoperador/a con inglés",
+      "en": "Call centre agent with English",
+      "fr": "Téléopérateur·rice avec anglais",
+      "ar": "موظف/ة مركز اتصال يتقن الإنجليزية",
+      "pt": "Operador/a de call center com inglês"
+    },
+    "empresa": "Contactel",
+    "ubicacion": "Telde",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Inglés.",
+      "en": "English.",
+      "fr": "Anglais.",
+      "ar": "الإنجليزية.",
+      "pt": "Inglês."
+    },
+    "enlace": "https://www.infojobs.net/telde/teleoperador-con-ingles/of-i3d7698059e4b03b807e674047e74da"
+  },
+  {
+    "area": "comercio",
+    "categoria": {
+      "es": "Comercio y Ventas",
+      "en": "Retail & Sales",
+      "fr": "Commerce et vente",
+      "ar": "التجارة والمبيعات",
+      "pt": "Comércio e Vendas"
+    },
+    "puesto": {
+      "es": "Técnico/a comercial",
+      "en": "Sales technician",
+      "fr": "Technicien·ne commercial·e",
+      "ar": "تقني/ة تجاري/ة",
+      "pt": "Técnico/a comercial"
+    },
+    "empresa": "Verisure",
+    "ubicacion": "Gáldar",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Carné de conducir B.",
+      "en": "Driving licence (B).",
+      "fr": "Permis de conduire B.",
+      "ar": "رخصة قيادة B.",
+      "pt": "Carta de condução B."
+    },
+    "enlace": "https://www.infojobs.net/galdar/tecnico-comercial-gran-canaria-norte/of-i5971a1604b4047b3574588be2d75f9"
+  },
+  {
+    "area": "comercio",
+    "categoria": {
+      "es": "Comercio y Ventas",
+      "en": "Retail & Sales",
+      "fr": "Commerce et vente",
+      "ar": "التجارة والمبيعات",
+      "pt": "Comércio e Vendas"
+    },
+    "puesto": {
+      "es": "Jefe/a de ejecución comercial",
+      "en": "Commercial execution manager",
+      "fr": "Responsable de l’exécution commerciale",
+      "ar": "مسؤول/ة التنفيذ التجاري",
+      "pt": "Responsável de execução comercial"
+    },
+    "empresa": "Central de Compras de Supermercados Canarios",
+    "ubicacion": "Telde",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Experiencia previa en el puesto.",
+      "en": "Previous experience in the job.",
+      "fr": "Expérience préalable dans le poste.",
+      "ar": "خبرة سابقة في الوظيفة.",
+      "pt": "Experiência prévia na função."
+    },
+    "enlace": "https://www.infojobs.net/telde/jefe-ejecucion-comercial/of-ie430fd34554bcc9ae48e245a644083"
+  },
+  {
+    "area": "hosteleria",
+    "categoria": {
+      "es": "Hostelería y Restauración",
+      "en": "Hospitality & Catering",
+      "fr": "Hôtellerie et restauration",
+      "ar": "الضيافة والمطاعم",
+      "pt": "Hotelaria e Restauração"
+    },
+    "puesto": {
+      "es": "Economato (responsable de almacén del hotel)",
+      "en": "Hotel storeroom manager",
+      "fr": "Économe (responsable du magasin de l’hôtel)",
+      "ar": "مسؤول/ة مخزن الفندق",
+      "pt": "Ecónomo/a (responsável pelo armazém do hotel)"
+    },
+    "empresa": "allsun Hotels",
+    "ubicacion": "Maspalomas (San Bartolomé de Tirajana)",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Se valora experiencia.",
+      "en": "Experience is a plus.",
+      "fr": "L’expérience est un plus.",
+      "ar": "تُقدَّر الخبرة.",
+      "pt": "Valoriza-se experiência."
+    },
+    "enlace": "https://www.infojobs.net/las-palmas-de-gran-canaria/economatero-gran-canaria/of-i07d14270f24c828441870f60240b68"
+  },
+  {
+    "area": "sociosanitario",
+    "categoria": {
+      "es": "Sociosanitario",
+      "en": "Health & Social Care",
+      "fr": "Socio-sanitaire",
+      "ar": "الرعاية الصحية والاجتماعية",
+      "pt": "Sociossanitário"
+    },
+    "puesto": {
+      "es": "Enfermero/a asistencial",
+      "en": "Clinical nurse",
+      "fr": "Infirmier·ère en soins",
+      "ar": "ممرض/ة علاجي/ة",
+      "pt": "Enfermeiro/a assistencial"
+    },
+    "empresa": "Grupo CMD Salud",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Titulación universitaria. Si el título es extranjero, tiene que estar homologado.",
+      "en": "University degree. If your degree is foreign, it must be officially recognised in Spain.",
+      "fr": "Diplôme universitaire. Si le diplôme est étranger, il doit être homologué en Espagne.",
+      "ar": "شهادة جامعية. إذا كانت الشهادة أجنبية، يجب أن تكون معادلة في إسبانيا.",
+      "pt": "Licenciatura. Se o diploma for estrangeiro, tem de estar homologado em Espanha."
+    },
+    "enlace": "https://www.infojobs.net/las-palmas-de-gran-canaria/enfermero-asistencial/of-i2f46b218ed49b4a5f2f6c1d13b33b5"
+  },
+  {
+    "area": "construccion",
+    "categoria": {
+      "es": "Construcción y Mantenimiento",
+      "en": "Construction & Maintenance",
+      "fr": "Construction et maintenance",
+      "ar": "البناء والصيانة",
+      "pt": "Construção e Manutenção"
+    },
+    "puesto": {
+      "es": "Oficial de 1.ª de taller mecánico",
+      "en": "Qualified mechanic (workshop)",
+      "fr": "Mécanicien·ne qualifié·e (atelier)",
+      "ar": "ميكانيكي/ة مؤهل/ة (ورشة)",
+      "pt": "Mecânico/a de 1.ª (oficina)"
+    },
+    "empresa": "Adecco (Taller Gran Parada)",
+    "ubicacion": "Santa Brígida",
+    "jornada": {
+      "es": "Jornada completa. Contrato indefinido. De lunes a viernes. Turno de mañana. Salario: 23.000-26.000 € brutos/año.",
+      "en": "Full time. Permanent contract. Monday to Friday. Morning shift. Pay: 23.000-26.000 € brutos/año.",
+      "fr": "Temps plein. CDI (contrat à durée indéterminée). Du lundi au vendredi. Horaire du matin. Salaire : 23.000-26.000 € brutos/año.",
+      "ar": "دوام كامل. عقد دائم. من الاثنين إلى الجمعة. نوبة صباحية. الأجر: 23.000-26.000 € brutos/año.",
+      "pt": "Tempo inteiro. Contrato sem termo. De segunda a sexta. Turno da manhã. Salário: 23.000-26.000 € brutos/año."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "FP de grado medio. Experiencia mínima de 2 años. Carné de conducir B.",
+      "en": "Intermediate vocational qualification. At least 2 years of experience. Driving licence (B).",
+      "fr": "Diplôme professionnel de niveau intermédiaire. Au moins 2 ans d’expérience. Permis de conduire B.",
+      "ar": "تكوين مهني متوسط. خبرة لا تقل عن 2 سنوات. رخصة قيادة B.",
+      "pt": "Curso profissional de nível médio. Experiência mínima de 2 anos. Carta de condução B."
+    },
+    "enlace": "https://www.adecco.com/es-es/ofertas-trabajo/taller-gran-parada-s-l-oficial-de-primera-de-taller-mecanico-santa-brigida-las-palmas/026a0ab9fbcb46ed3e0768026ff42bdf"
+  },
+  {
+    "area": "administracion",
+    "categoria": {
+      "es": "Administración/Oficinas",
+      "en": "Administration/Office",
+      "fr": "Administration/Bureau",
+      "ar": "الإدارة/المكاتب",
+      "pt": "Administração/Escritórios"
+    },
+    "puesto": {
+      "es": "Técnico/a en grafismo y comunicación multimedia",
+      "en": "Motion graphics and multimedia technician",
+      "fr": "Technicien·ne en habillage graphique et communication multimédia",
+      "ar": "تقني/ة غرافيك وتواصل متعدد الوسائط",
+      "pt": "Técnico/a de grafismo e comunicação multimédia"
+    },
+    "empresa": "Adecco",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "FP de grado superior. Experiencia previa en el puesto.",
+      "en": "Higher vocational qualification. Previous experience in the job.",
+      "fr": "Diplôme professionnel supérieur (BTS). Expérience préalable dans le poste.",
+      "ar": "تكوين مهني عالٍ. خبرة سابقة في الوظيفة.",
+      "pt": "Curso profissional de nível superior. Experiência prévia na função."
+    },
+    "enlace": "https://www.adecco.com/es-es/ofertas-trabajo/sao07126-tecnicoa-en-grafismo-y-comunicacion-multimedia-las-palmas-de-gran-canaria-las-palmas/2f23eb7c1a6bf57ae3b3f2efd3d2c4b5"
+  },
+  {
+    "area": "administracion",
+    "categoria": {
+      "es": "Administración/Oficinas",
+      "en": "Administration/Office",
+      "fr": "Administration/Bureau",
+      "ar": "الإدارة/المكاتب",
+      "pt": "Administração/Escritórios"
+    },
+    "puesto": {
+      "es": "Diseñador/a gráfico/a (contrato formativo, Televisión Pública de Canarias)",
+      "en": "Graphic designer (training contract, Canary Islands public television)",
+      "fr": "Graphiste (contrat de formation, Télévision publique des Canaries)",
+      "ar": "مصمم/ة غرافيك (عقد تدريبي، التلفزيون العمومي لجزر الكناري)",
+      "pt": "Designer gráfico/a (contrato de formação, Televisão Pública das Canárias)"
+    },
+    "empresa": "Adecco",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "Jornada completa. Contrato temporal.",
+      "en": "Full time. Temporary contract.",
+      "fr": "Temps plein. Contrat temporaire.",
+      "ar": "دوام كامل. عقد مؤقت.",
+      "pt": "Tempo inteiro. Contrato a termo."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Titulación universitaria. Portfolio obligatorio. Plazo hasta el 3/12/2026.",
+      "en": "University degree. Portfolio required. Deadline: 3/12/2026.",
+      "fr": "Diplôme universitaire. Portfolio obligatoire. Date limite : 3/12/2026.",
+      "ar": "شهادة جامعية. ملف أعمال (بورتفوليو) إلزامي. آخر أجل: 3/12/2026.",
+      "pt": "Licenciatura. Portefólio obrigatório. Prazo até 3/12/2026."
+    },
+    "enlace": "https://www.adecco.com/es-es/ofertas-trabajo/jobid/5ec12ecb5c62807997aae7ffce17eb58"
+  },
+  {
+    "area": "otros",
+    "categoria": {
+      "es": "Comunicación y Audiovisual",
+      "en": "Media & Audiovisual",
+      "fr": "Communication et audiovisuel",
+      "ar": "الاتصال والسمعي البصري",
+      "pt": "Comunicação e Audiovisual"
+    },
+    "puesto": {
+      "es": "Realizador/a (televisión)",
+      "en": "TV director",
+      "fr": "Réalisateur·rice (télévision)",
+      "ar": "مخرج/ة (تلفزيون)",
+      "pt": "Realizador/a (televisão)"
+    },
+    "empresa": "Adecco",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "FP de grado superior. Experiencia previa en el puesto.",
+      "en": "Higher vocational qualification. Previous experience in the job.",
+      "fr": "Diplôme professionnel supérieur (BTS). Expérience préalable dans le poste.",
+      "ar": "تكوين مهني عالٍ. خبرة سابقة في الوظيفة.",
+      "pt": "Curso profissional de nível superior. Experiência prévia na função."
+    },
+    "enlace": "https://www.adecco.com/es-es/ofertas-trabajo/sao07026-realizadora-las-palmas-de-gran-canaria-las-palmas/c07db866ba92b1ecad3f8655e6519aa3"
+  },
+  {
+    "area": "comercio",
+    "categoria": {
+      "es": "Comercio y Ventas",
+      "en": "Retail & Sales",
+      "fr": "Commerce et vente",
+      "ar": "التجارة والمبيعات",
+      "pt": "Comércio e Vendas"
+    },
+    "puesto": {
+      "es": "Comercial de tienda (frío industrial)",
+      "en": "Shop sales agent (industrial refrigeration)",
+      "fr": "Commercial·e en magasin (froid industriel)",
+      "ar": "بائع/ة في متجر (التبريد الصناعي)",
+      "pt": "Comercial de loja (frio industrial)"
+    },
+    "empresa": "FEMEPA",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "FP de grado medio.",
+      "en": "Intermediate vocational qualification.",
+      "fr": "Diplôme professionnel de niveau intermédiaire.",
+      "ar": "تكوين مهني متوسط.",
+      "pt": "Curso profissional de nível médio."
+    },
+    "enlace": "https://empleo.femepa.org/oferta/comercial-de-tienda-1"
+  },
+  {
+    "area": "construccion",
+    "categoria": {
+      "es": "Construcción y Mantenimiento",
+      "en": "Construction & Maintenance",
+      "fr": "Construction et maintenance",
+      "ar": "البناء والصيانة",
+      "pt": "Construção e Manutenção"
+    },
+    "puesto": {
+      "es": "Instalador/a de ascensores",
+      "en": "Lift installer",
+      "fr": "Installateur·rice d’ascenseurs",
+      "ar": "مركب/ة مصاعد",
+      "pt": "Instalador/a de elevadores"
+    },
+    "empresa": "FEMEPA",
+    "ubicacion": "Agüimes",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "FP de grado medio. Se valora experiencia.",
+      "en": "Intermediate vocational qualification. Experience is a plus.",
+      "fr": "Diplôme professionnel de niveau intermédiaire. L’expérience est un plus.",
+      "ar": "تكوين مهني متوسط. تُقدَّر الخبرة.",
+      "pt": "Curso profissional de nível médio. Valoriza-se experiência."
+    },
+    "enlace": "https://empleo.femepa.org/oferta/instalador-a-de-ascensores"
+  },
+  {
+    "area": "construccion",
+    "categoria": {
+      "es": "Construcción y Mantenimiento",
+      "en": "Construction & Maintenance",
+      "fr": "Construction et maintenance",
+      "ar": "البناء والصيانة",
+      "pt": "Construção e Manutenção"
+    },
+    "puesto": {
+      "es": "Mecánico/a o electromecánico/a",
+      "en": "Mechanic or electromechanical technician",
+      "fr": "Mécanicien·ne ou électromécanicien·ne",
+      "ar": "ميكانيكي/ة أو تقني/ة كهروميكانيك",
+      "pt": "Mecânico/a ou eletromecânico/a"
+    },
+    "empresa": "FEMEPA",
+    "ubicacion": "Cruce de Arinaga (Agüimes)",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "FP de grado medio. Se valora experiencia.",
+      "en": "Intermediate vocational qualification. Experience is a plus.",
+      "fr": "Diplôme professionnel de niveau intermédiaire. L’expérience est un plus.",
+      "ar": "تكوين مهني متوسط. تُقدَّر الخبرة.",
+      "pt": "Curso profissional de nível médio. Valoriza-se experiência."
+    },
+    "enlace": "https://empleo.femepa.org/oferta/mecanico-a-o-electromecanico-a"
+  },
+  {
+    "area": "administracion",
+    "categoria": {
+      "es": "Administración/Oficinas",
+      "en": "Administration/Office",
+      "fr": "Administration/Bureau",
+      "ar": "الإدارة/المكاتب",
+      "pt": "Administração/Escritórios"
+    },
+    "puesto": {
+      "es": "Atención al alumnado y gestión documental (2 plazas)",
+      "en": "Student services and document management (2 vacancies)",
+      "fr": "Accueil des élèves et gestion documentaire (2 postes)",
+      "ar": "استقبال الطلبة وتدبير الوثائق (2 شواغر)",
+      "pt": "Atendimento aos alunos e gestão documental (2 vagas)"
+    },
+    "empresa": "Magister",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "Jornada completa. Turnos rotativos. Contrato temporal. Incorporación inmediata. 2 plazas. Salario: 1.650 € brutos/mes.",
+      "en": "Full time. Rotating shifts. Temporary contract. Immediate start. 2 vacancies. Pay: 1.650 € brutos/mes.",
+      "fr": "Temps plein. Horaires tournants. Contrat temporaire. Démarrage immédiat. 2 postes. Salaire : 1.650 € brutos/mes.",
+      "ar": "دوام كامل. نوبات متناوبة. عقد مؤقت. الالتحاق فورًا. 2 شواغر. الأجر: 1.650 € brutos/mes.",
+      "pt": "Tempo inteiro. Turnos rotativos. Contrato a termo. Início imediato. 2 vagas. Salário: 1.650 € brutos/mes."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Se valora experiencia.",
+      "en": "Experience is a plus.",
+      "fr": "L’expérience est un plus.",
+      "ar": "تُقدَّر الخبرة.",
+      "pt": "Valoriza-se experiência."
+    },
+    "enlace": "https://www.infojobs.net/las-palmas-de-gran-canaria/atencion-al-alumno-gestion-documental-1.650-l-v-con-horario-rotativo-10-30-19-30h-8-30-17-30-.-inicio-inmediato/of-iae72c9ae484a58b4cd30bc1a34ab16"
+  },
+  {
+    "area": "administracion",
+    "categoria": {
+      "es": "Administración/Oficinas",
+      "en": "Administration/Office",
+      "fr": "Administration/Bureau",
+      "ar": "الإدارة/المكاتب",
+      "pt": "Administração/Escritórios"
+    },
+    "puesto": {
+      "es": "Diseñador/a gráfico/a rotulista",
+      "en": "Graphic designer and sign maker",
+      "fr": "Graphiste et enseigniste",
+      "ar": "مصمم/ة غرافيك وصانع/ة لافتات",
+      "pt": "Designer gráfico/a e de sinalética"
+    },
+    "empresa": "AF Imagen",
+    "ubicacion": "San Bartolomé de Tirajana",
+    "jornada": {
+      "es": "Jornada completa. Fijo discontinuo. Salario: 1.625 € brutos/mes.",
+      "en": "Full time. Seasonal permanent contract (fijo discontinuo). Pay: 1.625 € brutos/mes.",
+      "fr": "Temps plein. Contrat permanent discontinu. Salaire : 1.625 € brutos/mes.",
+      "ar": "دوام كامل. عقد دائم متقطع. الأجر: 1.625 € brutos/mes.",
+      "pt": "Tempo inteiro. Contrato permanente intermitente. Salário: 1.625 € brutos/mes."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Experiencia previa en el puesto.",
+      "en": "Previous experience in the job.",
+      "fr": "Expérience préalable dans le poste.",
+      "ar": "خبرة سابقة في الوظيفة.",
+      "pt": "Experiência prévia na função."
+    },
+    "enlace": "https://www.infojobs.net/san-bartolome-de-tirajana/disenador-grafico-rotulista/of-ib2007c13534726a6ce24e20f00776e"
+  },
+  {
+    "area": "comercio",
+    "categoria": {
+      "es": "Comercio y Ventas",
+      "en": "Retail & Sales",
+      "fr": "Commerce et vente",
+      "ar": "التجارة والمبيعات",
+      "pt": "Comércio e Vendas"
+    },
+    "puesto": {
+      "es": "Dependiente/a (joyería)",
+      "en": "Shop assistant (jewellery)",
+      "fr": "Vendeur·se (bijouterie)",
+      "ar": "بائع/ة (مجوهرات)",
+      "pt": "Empregado/a de loja (joalharia)"
+    },
+    "empresa": "Punjabi e Hijos (Joyería Noblesse)",
+    "ubicacion": "San Bartolomé de Tirajana",
+    "jornada": {
+      "es": "Jornada completa. Contrato indefinido. Salario: 1.666,66 € brutos/mes.",
+      "en": "Full time. Permanent contract. Pay: 1.666,66 € brutos/mes.",
+      "fr": "Temps plein. CDI (contrat à durée indéterminée). Salaire : 1.666,66 € brutos/mes.",
+      "ar": "دوام كامل. عقد دائم. الأجر: 1.666,66 € brutos/mes.",
+      "pt": "Tempo inteiro. Contrato sem termo. Salário: 1.666,66 € brutos/mes."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Se valora experiencia. Se valoran idiomas.",
+      "en": "Experience is a plus. Languages are a plus.",
+      "fr": "L’expérience est un plus. Les langues sont un plus.",
+      "ar": "تُقدَّر الخبرة. تُقدَّر اللغات.",
+      "pt": "Valoriza-se experiência. Valorizam-se línguas."
+    },
+    "enlace": "https://www.infojobs.net/san-bartolome-de-tirajana/dependiente/of-iebd2d93e69478580a78c0aaf251ab2"
+  },
+  {
+    "area": "construccion",
+    "categoria": {
+      "es": "Construcción y Mantenimiento",
+      "en": "Construction & Maintenance",
+      "fr": "Construction et maintenance",
+      "ar": "البناء والصيانة",
+      "pt": "Construção e Manutenção"
+    },
+    "puesto": {
+      "es": "Técnico/a de estudios y control de obras",
+      "en": "Estimating and site control technician",
+      "fr": "Technicien·ne d’études et de suivi de chantiers",
+      "ar": "تقني/ة دراسات ومراقبة الأشغال",
+      "pt": "Técnico/a de estudos e controlo de obras"
+    },
+    "empresa": "Instal·lacions Miró",
+    "ubicacion": "Santa Lucía de Tirajana",
+    "jornada": {
+      "es": "Jornada completa. Contrato indefinido. Salario: 2.250 € brutos/mes.",
+      "en": "Full time. Permanent contract. Pay: 2.250 € brutos/mes.",
+      "fr": "Temps plein. CDI (contrat à durée indéterminée). Salaire : 2.250 € brutos/mes.",
+      "ar": "دوام كامل. عقد دائم. الأجر: 2.250 € brutos/mes.",
+      "pt": "Tempo inteiro. Contrato sem termo. Salário: 2.250 € brutos/mes."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Titulación universitaria. Experiencia previa en el puesto.",
+      "en": "University degree. Previous experience in the job.",
+      "fr": "Diplôme universitaire. Expérience préalable dans le poste.",
+      "ar": "شهادة جامعية. خبرة سابقة في الوظيفة.",
+      "pt": "Licenciatura. Experiência prévia na função."
+    },
+    "enlace": "https://www.fulp.es/empleos/tecnicoa-de-estudios-y-control-de-obras-118750"
+  },
+  {
+    "area": "hosteleria",
+    "categoria": {
+      "es": "Hostelería y Restauración",
+      "en": "Hospitality & Catering",
+      "fr": "Hôtellerie et restauration",
+      "ar": "الضيافة والمطاعم",
+      "pt": "Hotelaria e Restauração"
+    },
+    "puesto": {
+      "es": "Jefe/a de cocina japonesa",
+      "en": "Japanese cuisine head chef",
+      "fr": "Chef de cuisine japonaise",
+      "ar": "رئيس/ة طهاة المطبخ الياباني",
+      "pt": "Chefe de cozinha japonesa"
+    },
+    "empresa": "Grancajima",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "Jornada completa. Contrato indefinido. Salario: 2.000 € brutos/mes.",
+      "en": "Full time. Permanent contract. Pay: 2.000 € brutos/mes.",
+      "fr": "Temps plein. CDI (contrat à durée indéterminée). Salaire : 2.000 € brutos/mes.",
+      "ar": "دوام كامل. عقد دائم. الأجر: 2.000 € brutos/mes.",
+      "pt": "Tempo inteiro. Contrato sem termo. Salário: 2.000 € brutos/mes."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Experiencia previa en el puesto.",
+      "en": "Previous experience in the job.",
+      "fr": "Expérience préalable dans le poste.",
+      "ar": "خبرة سابقة في الوظيفة.",
+      "pt": "Experiência prévia na função."
+    },
+    "enlace": "https://www.infojobs.net/las-palmas-de-gran-canaria/jefe-cocina-japonesa/of-ic1a406224c44f2b612e12ac159c237"
+  },
+  {
+    "area": "hosteleria",
+    "categoria": {
+      "es": "Hostelería y Restauración",
+      "en": "Hospitality & Catering",
+      "fr": "Hôtellerie et restauration",
+      "ar": "الضيافة والمطاعم",
+      "pt": "Hotelaria e Restauração"
+    },
+    "puesto": {
+      "es": "Camarero/a de pisos (Hotel Marina Suites)",
+      "en": "Room attendant (Hotel Marina Suites)",
+      "fr": "Femme/valet de chambre (Hotel Marina Suites)",
+      "ar": "عامل/ة تنظيف الغرف (فندق Marina Suites)",
+      "pt": "Empregado/a de andares (Hotel Marina Suites)"
+    },
+    "empresa": "Grupo Satocan",
+    "ubicacion": "Mogán",
+    "jornada": {
+      "es": "40 horas semanales. Turno de mañana. Contrato temporal. Salario: 1.983,38 € brutos/mes.",
+      "en": "40 hours a week. Morning shift. Temporary contract. Pay: 1.983,38 € brutos/mes.",
+      "fr": "40 heures par semaine. Horaire du matin. Contrat temporaire. Salaire : 1.983,38 € brutos/mes.",
+      "ar": "40 ساعة أسبوعيًا. نوبة صباحية. عقد مؤقت. الأجر: 1.983,38 € brutos/mes.",
+      "pt": "40 horas semanais. Turno da manhã. Contrato a termo. Salário: 1.983,38 € brutos/mes."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Se valora experiencia.",
+      "en": "Experience is a plus.",
+      "fr": "L’expérience est un plus.",
+      "ar": "تُقدَّر الخبرة.",
+      "pt": "Valoriza-se experiência."
+    },
+    "enlace": "https://empleo.gruposatocan.es/job/Camareroa-de-Pisos-Hotel-Marina-Suites-4/697-es_ES"
+  },
+  {
+    "area": "construccion",
+    "categoria": {
+      "es": "Construcción y Mantenimiento",
+      "en": "Construction & Maintenance",
+      "fr": "Construction et maintenance",
+      "ar": "البناء والصيانة",
+      "pt": "Construção e Manutenção"
+    },
+    "puesto": {
+      "es": "Oficial de 1.ª de fontanería (2 plazas)",
+      "en": "Qualified plumber (2 vacancies)",
+      "fr": "Plombier·ère qualifié·e (2 postes)",
+      "ar": "سباك/ة مؤهل/ة (شاغران)",
+      "pt": "Oficial de 1.ª de canalização (2 vagas)"
+    },
+    "empresa": "Instal·lacions Miró",
+    "ubicacion": "Santa Lucía de Tirajana",
+    "jornada": {
+      "es": "Jornada completa. Contrato indefinido. 2 plazas. Salario: 1.791,66 € brutos/mes.",
+      "en": "Full time. Permanent contract. 2 vacancies. Pay: 1.791,66 € brutos/mes.",
+      "fr": "Temps plein. CDI (contrat à durée indéterminée). 2 postes. Salaire : 1.791,66 € brutos/mes.",
+      "ar": "دوام كامل. عقد دائم. 2 شواغر. الأجر: 1.791,66 € brutos/mes.",
+      "pt": "Tempo inteiro. Contrato sem termo. 2 vagas. Salário: 1.791,66 € brutos/mes."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Experiencia previa en el puesto.",
+      "en": "Previous experience in the job.",
+      "fr": "Expérience préalable dans le poste.",
+      "ar": "خبرة سابقة في الوظيفة.",
+      "pt": "Experiência prévia na função."
+    },
+    "enlace": "https://www.infojobs.net/santa-lucia-de-tirajana/oficial-1-fontaneria/of-ifeb13ccdb940e99cb27681186eccdf"
+  },
+  {
+    "area": "almacen",
+    "categoria": {
+      "es": "Transporte y Conducción",
+      "en": "Transport & Driving",
+      "fr": "Transport et conduite",
+      "ar": "النقل والسياقة",
+      "pt": "Transporte e Condução"
+    },
+    "puesto": {
+      "es": "Instalador/a-repartidor/a",
+      "en": "Installer and delivery driver",
+      "fr": "Installateur·rice-livreur·se",
+      "ar": "مركب/ة وموزع/ة",
+      "pt": "Instalador/a-distribuidor/a"
+    },
+    "empresa": "Aquaservice",
+    "ubicacion": "Telde",
+    "jornada": {
+      "es": "Jornada completa. Turnos rotativos. Salario: 1.565,41 € brutos/mes.",
+      "en": "Full time. Rotating shifts. Pay: 1.565,41 € brutos/mes.",
+      "fr": "Temps plein. Horaires tournants. Salaire : 1.565,41 € brutos/mes.",
+      "ar": "دوام كامل. نوبات متناوبة. الأجر: 1.565,41 € brutos/mes.",
+      "pt": "Tempo inteiro. Turnos rotativos. Salário: 1.565,41 € brutos/mes."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Carné de conducir B.",
+      "en": "Driving licence (B).",
+      "fr": "Permis de conduire B.",
+      "ar": "رخصة قيادة B.",
+      "pt": "Carta de condução B."
+    },
+    "enlace": "https://es.linkedin.com/jobs/view/instalador-a-reparto-en-las-palmas-at-aquaservice-viva-aqua-service-spain-s-a-4492625577"
+  },
+  {
+    "area": "administracion",
+    "categoria": {
+      "es": "Administración/Oficinas",
+      "en": "Administration/Office",
+      "fr": "Administration/Bureau",
+      "ar": "الإدارة/المكاتب",
+      "pt": "Administração/Escritórios"
+    },
+    "puesto": {
+      "es": "Auxiliar de recursos humanos (25 h, de 9:30 a 14:30)",
+      "en": "Human resources assistant (25 h, 9:30 to 14:30)",
+      "fr": "Assistant·e ressources humaines (25 h, de 9h30 à 14h30)",
+      "ar": "مساعد/ة في الموارد البشرية (25 ساعة، من 9:30 إلى 14:30)",
+      "pt": "Auxiliar de recursos humanos (25 h, das 9:30 às 14:30)"
+    },
+    "empresa": "Cuatropuertas Servicios Generales",
+    "ubicacion": "Telde",
+    "jornada": {
+      "es": "25 horas semanales. Contrato indefinido. Turno de mañana.",
+      "en": "25 hours a week. Permanent contract. Morning shift.",
+      "fr": "25 heures par semaine. CDI (contrat à durée indéterminée). Horaire du matin.",
+      "ar": "25 ساعة أسبوعيًا. عقد دائم. نوبة صباحية.",
+      "pt": "25 horas semanais. Contrato sem termo. Turno da manhã."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "FP de grado superior. Se valora experiencia.",
+      "en": "Higher vocational qualification. Experience is a plus.",
+      "fr": "Diplôme professionnel supérieur (BTS). L’expérience est un plus.",
+      "ar": "تكوين مهني عالٍ. تُقدَّر الخبرة.",
+      "pt": "Curso profissional de nível superior. Valoriza-se experiência."
+    },
+    "enlace": "https://www.fulp.es/empleos/auxiliar-de-rrhh-118730"
+  },
+  {
+    "area": "administracion",
+    "categoria": {
+      "es": "Administración/Oficinas",
+      "en": "Administration/Office",
+      "fr": "Administration/Bureau",
+      "ar": "الإدارة/المكاتب",
+      "pt": "Administração/Escritórios"
+    },
+    "puesto": {
+      "es": "Técnico/a de prevención de riesgos laborales",
+      "en": "Occupational health and safety officer",
+      "fr": "Technicien·ne en prévention des risques professionnels",
+      "ar": "تقني/ة الوقاية من المخاطر المهنية",
+      "pt": "Técnico/a de prevenção de riscos laborais"
+    },
+    "empresa": "ConfiARTE",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "Contrato indefinido. Salario: 2.500 € brutos/mes.",
+      "en": "Permanent contract. Pay: 2.500 € brutos/mes.",
+      "fr": "CDI (contrat à durée indéterminée). Salaire : 2.500 € brutos/mes.",
+      "ar": "عقد دائم. الأجر: 2.500 € brutos/mes.",
+      "pt": "Contrato sem termo. Salário: 2.500 € brutos/mes."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Titulación universitaria. Experiencia previa en el puesto.",
+      "en": "University degree. Previous experience in the job.",
+      "fr": "Diplôme universitaire. Expérience préalable dans le poste.",
+      "ar": "شهادة جامعية. خبرة سابقة في الوظيفة.",
+      "pt": "Licenciatura. Experiência prévia na função."
+    },
+    "enlace": "https://join.com/companies/confiarte/16955307-tecnico-a-de-prevencion-de-riesgos-laborales"
+  },
+  {
+    "area": "otros",
+    "categoria": {
+      "es": "Deporte y Ocio",
+      "en": "Sport & Leisure",
+      "fr": "Sport et loisirs",
+      "ar": "الرياضة والترفيه",
+      "pt": "Desporto e Lazer"
+    },
+    "puesto": {
+      "es": "Coordinador/a de eventos",
+      "en": "Events coordinator",
+      "fr": "Coordinateur·rice d’événements",
+      "ar": "منسق/ة فعاليات",
+      "pt": "Coordenador/a de eventos"
+    },
+    "empresa": "Oper Canarios",
+    "ubicacion": "Telde",
+    "jornada": {
+      "es": "Jornada completa. Contrato indefinido. Salario: 2.291,66 € brutos/mes.",
+      "en": "Full time. Permanent contract. Pay: 2.291,66 € brutos/mes.",
+      "fr": "Temps plein. CDI (contrat à durée indéterminée). Salaire : 2.291,66 € brutos/mes.",
+      "ar": "دوام كامل. عقد دائم. الأجر: 2.291,66 € brutos/mes.",
+      "pt": "Tempo inteiro. Contrato sem termo. Salário: 2.291,66 € brutos/mes."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Experiencia previa en el puesto.",
+      "en": "Previous experience in the job.",
+      "fr": "Expérience préalable dans le poste.",
+      "ar": "خبرة سابقة في الوظيفة.",
+      "pt": "Experiência prévia na função."
+    },
+    "enlace": "https://www.infojobs.net/telde/coordinador-eventos/of-ia1fb581e8b4e8fa616fcc6efbea35a"
+  },
+  {
+    "area": "almacen",
+    "categoria": {
+      "es": "Transporte y Conducción",
+      "en": "Transport & Driving",
+      "fr": "Transport et conduite",
+      "ar": "النقل والسياقة",
+      "pt": "Transporte e Condução"
+    },
+    "puesto": {
+      "es": "Agente auxiliar de equipajes en el aeropuerto (8 plazas)",
+      "en": "Airport baggage handling agent (8 vacancies)",
+      "fr": "Agent·e auxiliaire bagages à l’aéroport (8 postes)",
+      "ar": "عون/ة مساعد/ة للأمتعة في المطار (8 شواغر)",
+      "pt": "Agente auxiliar de bagagens no aeroporto (8 vagas)"
+    },
+    "empresa": "South Europe Ground Services",
+    "ubicacion": "Aeropuerto de Gran Canaria (Telde)",
+    "jornada": {
+      "es": "Jornada parcial. Turnos rotativos. Fijo discontinuo. 8 plazas. Salario: 1.458,33 € brutos/mes.",
+      "en": "Part time. Rotating shifts. Seasonal permanent contract (fijo discontinuo). 8 vacancies. Pay: 1.458,33 € brutos/mes.",
+      "fr": "Temps partiel. Horaires tournants. Contrat permanent discontinu. 8 postes. Salaire : 1.458,33 € brutos/mes.",
+      "ar": "دوام جزئي. نوبات متناوبة. عقد دائم متقطع. 8 شواغر. الأجر: 1.458,33 € brutos/mes.",
+      "pt": "Tempo parcial. Turnos rotativos. Contrato permanente intermitente. 8 vagas. Salário: 1.458,33 € brutos/mes."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Inglés. Carné de conducir B.",
+      "en": "English. Driving licence (B).",
+      "fr": "Anglais. Permis de conduire B.",
+      "ar": "الإنجليزية. رخصة قيادة B.",
+      "pt": "Inglês. Carta de condução B."
+    },
+    "enlace": "https://www.infojobs.net/telde/agente-auxiliar-equipajes-aeropuerto-gran-canaria/of-ie33e842097441284cb9a585dd15b65"
+  },
+  {
+    "area": "administracion",
+    "categoria": {
+      "es": "Administración/Oficinas",
+      "en": "Administration/Office",
+      "fr": "Administration/Bureau",
+      "ar": "الإدارة/المكاتب",
+      "pt": "Administração/Escritórios"
+    },
+    "puesto": {
+      "es": "Administrativo/a de atención al cliente (sustitución)",
+      "en": "Customer service administrator (cover contract)",
+      "fr": "Employé·e administratif·ve service client (remplacement)",
+      "ar": "موظف/ة إداري/ة لخدمة العملاء (عقد تعويض)",
+      "pt": "Administrativo/a de apoio ao cliente (substituição)"
+    },
+    "empresa": "Carreras Grupo Logístico",
+    "ubicacion": "Telde",
+    "jornada": {
+      "es": "Jornada completa. Turnos rotativos. Sustitución. Salario: 1.583,34 € brutos/mes.",
+      "en": "Full time. Rotating shifts. Cover contract. Pay: 1.583,34 € brutos/mes.",
+      "fr": "Temps plein. Horaires tournants. Remplacement. Salaire : 1.583,34 € brutos/mes.",
+      "ar": "دوام كامل. نوبات متناوبة. عقد تعويض. الأجر: 1.583,34 € brutos/mes.",
+      "pt": "Tempo inteiro. Turnos rotativos. Substituição. Salário: 1.583,34 € brutos/mes."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Se valora experiencia.",
+      "en": "Experience is a plus.",
+      "fr": "L’expérience est un plus.",
+      "ar": "تُقدَّر الخبرة.",
+      "pt": "Valoriza-se experiência."
+    },
+    "enlace": "https://www.infojobs.net/telde/administrativo-customer-service-sustitucion-larga-duracion/of-ieacaabdad1472a91d065ef58f6bb50"
+  },
+  {
+    "area": "otros",
+    "categoria": {
+      "es": "Estética y Peluquería",
+      "en": "Beauty & Hairdressing",
+      "fr": "Esthétique et coiffure",
+      "ar": "التجميل والحلاقة",
+      "pt": "Estética e Cabeleireiro"
+    },
+    "puesto": {
+      "es": "Terapeuta de spa (Hotel Salobre)",
+      "en": "Spa therapist (Hotel Salobre)",
+      "fr": "Thérapeute de spa (Hotel Salobre)",
+      "ar": "معالج/ة سبا (فندق Salobre)",
+      "pt": "Terapeuta de spa (Hotel Salobre)"
+    },
+    "empresa": "Grupo Satocan",
+    "ubicacion": "San Bartolomé de Tirajana",
+    "jornada": {
+      "es": "30 horas semanales. Contrato temporal. Salario: 1.534,06 € brutos/mes.",
+      "en": "30 hours a week. Temporary contract. Pay: 1.534,06 € brutos/mes.",
+      "fr": "30 heures par semaine. Contrat temporaire. Salaire : 1.534,06 € brutos/mes.",
+      "ar": "30 ساعة أسبوعيًا. عقد مؤقت. الأجر: 1.534,06 € brutos/mes.",
+      "pt": "30 horas semanais. Contrato a termo. Salário: 1.534,06 € brutos/mes."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Experiencia previa en el puesto.",
+      "en": "Previous experience in the job.",
+      "fr": "Expérience préalable dans le poste.",
+      "ar": "خبرة سابقة في الوظيفة.",
+      "pt": "Experiência prévia na função."
+    },
+    "enlace": "https://empleo.gruposatocan.es/job/Terapeuta-Spa-Hotel-Salobre/649-es_ES"
+  },
+  {
+    "area": "comercio",
+    "categoria": {
+      "es": "Comercio y Ventas",
+      "en": "Retail & Sales",
+      "fr": "Commerce et vente",
+      "ar": "التجارة والمبيعات",
+      "pt": "Comércio e Vendas"
+    },
+    "puesto": {
+      "es": "Dependiente/a de panadería",
+      "en": "Bakery shop assistant",
+      "fr": "Vendeur/euse en boulangerie",
+      "ar": "بائع/ة في مخبزة",
+      "pt": "Empregado/a de padaria"
+    },
+    "empresa": "GH Generale 07",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "Jornada completa. Contrato temporal. Salario: 1.416,66 € brutos/mes.",
+      "en": "Full time. Temporary contract. Pay: 1.416,66 € brutos/mes.",
+      "fr": "Temps plein. Contrat temporaire. Salaire : 1.416,66 € brutos/mes.",
+      "ar": "دوام كامل. عقد مؤقت. الأجر: 1.416,66 € brutos/mes.",
+      "pt": "Tempo inteiro. Contrato a termo. Salário: 1.416,66 € brutos/mes."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Se valora experiencia.",
+      "en": "Experience is a plus.",
+      "fr": "L’expérience est un plus.",
+      "ar": "تُقدَّر الخبرة.",
+      "pt": "Valoriza-se experiência."
+    },
+    "enlace": "https://www.infojobs.net/las-palmas-de-gran-canaria/dependiente-panaderia/of-i720bba4e1b4fae96997b3f38276c42"
+  },
+  {
+    "area": "comercio",
+    "categoria": {
+      "es": "Comercio y Ventas",
+      "en": "Retail & Sales",
+      "fr": "Commerce et vente",
+      "ar": "التجارة والمبيعات",
+      "pt": "Comércio e Vendas"
+    },
+    "puesto": {
+      "es": "Vendedor/a (20 h)",
+      "en": "Sales assistant (20 h)",
+      "fr": "Vendeur·se (20 h)",
+      "ar": "بائع/ة (20 ساعة)",
+      "pt": "Vendedor/a (20 h)"
+    },
+    "empresa": "Quiksilver Canarias",
+    "ubicacion": "Vecindario (Santa Lucía de Tirajana)",
+    "jornada": {
+      "es": "20 horas semanales. Contrato indefinido. Salario: 825 € brutos/mes.",
+      "en": "20 hours a week. Permanent contract. Pay: 825 € brutos/mes.",
+      "fr": "20 heures par semaine. CDI (contrat à durée indéterminée). Salaire : 825 € brutos/mes.",
+      "ar": "20 ساعة أسبوعيًا. عقد دائم. الأجر: 825 € brutos/mes.",
+      "pt": "20 horas semanais. Contrato sem termo. Salário: 825 € brutos/mes."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Se valora experiencia.",
+      "en": "Experience is a plus.",
+      "fr": "L’expérience est un plus.",
+      "ar": "تُقدَّر الخبرة.",
+      "pt": "Valoriza-se experiência."
+    },
+    "enlace": "https://www.infojobs.net/santa-lucia-de-tirajana/quiksilver-vecindario-vendedor-20-horas/of-i2579156bd14f54a5bda4920139d1d0"
+  },
+  {
+    "area": "administracion",
+    "categoria": {
+      "es": "Administración/Oficinas",
+      "en": "Administration/Office",
+      "fr": "Administration/Bureau",
+      "ar": "الإدارة/المكاتب",
+      "pt": "Administração/Escritórios"
+    },
+    "puesto": {
+      "es": "Auxiliar contable",
+      "en": "Accounts assistant",
+      "fr": "Assistant·e comptable",
+      "ar": "مساعد/ة محاسب/ة",
+      "pt": "Assistente de contabilidade"
+    },
+    "empresa": "Noche y Día Connect",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "40 horas semanales. Contrato indefinido. Salario: 1.424,51 € brutos/mes.",
+      "en": "40 hours a week. Permanent contract. Pay: 1.424,51 € brutos/mes.",
+      "fr": "40 heures par semaine. CDI (contrat à durée indéterminée). Salaire : 1.424,51 € brutos/mes.",
+      "ar": "40 ساعة أسبوعيًا. عقد دائم. الأجر: 1.424,51 € brutos/mes.",
+      "pt": "40 horas semanais. Contrato sem termo. Salário: 1.424,51 € brutos/mes."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "FP de grado medio.",
+      "en": "Intermediate vocational qualification.",
+      "fr": "Diplôme professionnel de niveau intermédiaire.",
+      "ar": "تكوين مهني متوسط.",
+      "pt": "Curso profissional de nível médio."
+    },
+    "enlace": "https://www.infojobs.net/las-palmas-de-gran-canaria/auxiliar-contable/of-i22f728502b45e68cc52925eb616f39"
+  },
+  {
+    "area": "hosteleria",
+    "categoria": {
+      "es": "Hostelería y Restauración",
+      "en": "Hospitality & Catering",
+      "fr": "Hôtellerie et restauration",
+      "ar": "الضيافة والمطاعم",
+      "pt": "Hotelaria e Restauração"
+    },
+    "puesto": {
+      "es": "Cocinero/a",
+      "en": "Cook",
+      "fr": "Cuisinier·ère",
+      "ar": "طباخ/ة",
+      "pt": "Cozinheiro/a"
+    },
+    "empresa": "Dunas Hotels & Resorts",
+    "ubicacion": "San Bartolomé de Tirajana",
+    "jornada": {
+      "es": "Jornada completa. Contrato indefinido. Salario: 2.000 € brutos/mes.",
+      "en": "Full time. Permanent contract. Pay: 2.000 € brutos/mes.",
+      "fr": "Temps plein. CDI (contrat à durée indéterminée). Salaire : 2.000 € brutos/mes.",
+      "ar": "دوام كامل. عقد دائم. الأجر: 2.000 € brutos/mes.",
+      "pt": "Tempo inteiro. Contrato sem termo. Salário: 2.000 € brutos/mes."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Experiencia previa en el puesto.",
+      "en": "Previous experience in the job.",
+      "fr": "Expérience préalable dans le poste.",
+      "ar": "خبرة سابقة في الوظيفة.",
+      "pt": "Experiência prévia na função."
+    },
+    "enlace": "https://www.infojobs.net/san-bartolome-de-tirajana/cocinero/of-i1e9772a10844e6b795f9f3c2423d63"
+  },
+  {
+    "area": "construccion",
+    "categoria": {
+      "es": "Construcción y Mantenimiento",
+      "en": "Construction & Maintenance",
+      "fr": "Construction et maintenance",
+      "ar": "البناء والصيانة",
+      "pt": "Construção e Manutenção"
+    },
+    "puesto": {
+      "es": "Electromecánico/a",
+      "en": "Electromechanical technician",
+      "fr": "Électromécanicien·ne",
+      "ar": "تقني/ة كهروميكانيك",
+      "pt": "Eletromecânico/a"
+    },
+    "empresa": "Fluidmecánica Sur",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "Jornada completa. Contrato temporal. Salario: 2.125 € brutos/mes.",
+      "en": "Full time. Temporary contract. Pay: 2.125 € brutos/mes.",
+      "fr": "Temps plein. Contrat temporaire. Salaire : 2.125 € brutos/mes.",
+      "ar": "دوام كامل. عقد مؤقت. الأجر: 2.125 € brutos/mes.",
+      "pt": "Tempo inteiro. Contrato a termo. Salário: 2.125 € brutos/mes."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "FP de grado medio. Experiencia previa en el puesto.",
+      "en": "Intermediate vocational qualification. Previous experience in the job.",
+      "fr": "Diplôme professionnel de niveau intermédiaire. Expérience préalable dans le poste.",
+      "ar": "تكوين مهني متوسط. خبرة سابقة في الوظيفة.",
+      "pt": "Curso profissional de nível médio. Experiência prévia na função."
+    },
+    "enlace": "https://www.infojobs.net/las-palmas-de-gran-canaria/electromecanico/of-i3dd11e5c5a4fc3875fa53c6566edb7"
+  },
+  {
+    "area": "construccion",
+    "categoria": {
+      "es": "Construcción y Mantenimiento",
+      "en": "Construction & Maintenance",
+      "fr": "Construction et maintenance",
+      "ar": "البناء والصيانة",
+      "pt": "Construção e Manutenção"
+    },
+    "puesto": {
+      "es": "Personal de mantenimiento",
+      "en": "Maintenance staff",
+      "fr": "Personnel de maintenance",
+      "ar": "عمال صيانة",
+      "pt": "Pessoal de manutenção"
+    },
+    "empresa": "Serveo",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "40 horas semanales. Turno de mañana. Contrato indefinido. Salario: 1.791,66 € brutos/mes.",
+      "en": "40 hours a week. Morning shift. Permanent contract. Pay: 1.791,66 € brutos/mes.",
+      "fr": "40 heures par semaine. Horaire du matin. CDI (contrat à durée indéterminée). Salaire : 1.791,66 € brutos/mes.",
+      "ar": "40 ساعة أسبوعيًا. نوبة صباحية. عقد دائم. الأجر: 1.791,66 € brutos/mes.",
+      "pt": "40 horas semanais. Turno da manhã. Contrato sem termo. Salário: 1.791,66 € brutos/mes."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Se valora experiencia.",
+      "en": "Experience is a plus.",
+      "fr": "L’expérience est un plus.",
+      "ar": "تُقدَّر الخبرة.",
+      "pt": "Valoriza-se experiência."
+    },
+    "enlace": "https://www.infojobs.net/las-palmas-de-gran-canaria/personal-mantenimiento/of-ibd0dbe60134bca9e51b54ba13c3081"
+  },
+  {
+    "area": "construccion",
+    "categoria": {
+      "es": "Construcción y Mantenimiento",
+      "en": "Construction & Maintenance",
+      "fr": "Construction et maintenance",
+      "ar": "البناء والصيانة",
+      "pt": "Construção e Manutenção"
+    },
+    "puesto": {
+      "es": "Técnico/a de mantenimiento e instalación",
+      "en": "Maintenance and installation technician",
+      "fr": "Technicien·ne de maintenance et d’installation",
+      "ar": "تقني/ة صيانة وتركيب",
+      "pt": "Técnico/a de manutenção e instalação"
+    },
+    "empresa": "Valida Solutions",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "Jornada completa. Contrato indefinido. Salario: 2.583,33 € brutos/mes.",
+      "en": "Full time. Permanent contract. Pay: 2.583,33 € brutos/mes.",
+      "fr": "Temps plein. CDI (contrat à durée indéterminée). Salaire : 2.583,33 € brutos/mes.",
+      "ar": "دوام كامل. عقد دائم. الأجر: 2.583,33 € brutos/mes.",
+      "pt": "Tempo inteiro. Contrato sem termo. Salário: 2.583,33 € brutos/mes."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "FP de grado medio. Experiencia previa en el puesto. Carné de conducir B.",
+      "en": "Intermediate vocational qualification. Previous experience in the job. Driving licence (B).",
+      "fr": "Diplôme professionnel de niveau intermédiaire. Expérience préalable dans le poste. Permis de conduire B.",
+      "ar": "تكوين مهني متوسط. خبرة سابقة في الوظيفة. رخصة قيادة B.",
+      "pt": "Curso profissional de nível médio. Experiência prévia na função. Carta de condução B."
+    },
+    "enlace": "https://www.infojobs.net/las-palmas-de-gran-canaria/tecnico-mantenimiento-instalacion/of-i6b4e6b121b4a31952c80eab8c248d1"
+  },
+  {
+    "area": "sociosanitario",
+    "categoria": {
+      "es": "Sociosanitario",
+      "en": "Health & Social Care",
+      "fr": "Socio-sanitaire",
+      "ar": "الرعاية الصحية والاجتماعية",
+      "pt": "Sociossanitário"
+    },
+    "puesto": {
+      "es": "Asesor/a odontológico/a",
+      "en": "Dental sales adviser",
+      "fr": "Conseiller·ère en soins dentaires",
+      "ar": "مستشار/ة في طب الأسنان",
+      "pt": "Consultor/a odontológico/a"
+    },
+    "empresa": "IOC Clínica Dental",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "Jornada completa. Contrato indefinido. Salario: 1.666,66 € brutos/mes.",
+      "en": "Full time. Permanent contract. Pay: 1.666,66 € brutos/mes.",
+      "fr": "Temps plein. CDI (contrat à durée indéterminée). Salaire : 1.666,66 € brutos/mes.",
+      "ar": "دوام كامل. عقد دائم. الأجر: 1.666,66 € brutos/mes.",
+      "pt": "Tempo inteiro. Contrato sem termo. Salário: 1.666,66 € brutos/mes."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Se valora experiencia.",
+      "en": "Experience is a plus.",
+      "fr": "L’expérience est un plus.",
+      "ar": "تُقدَّر الخبرة.",
+      "pt": "Valoriza-se experiência."
+    },
+    "enlace": "https://www.infojobs.net/las-palmas-de-gran-canaria/asesor-odontologico/of-i9c4e785b504e75b7a54060fdb53d7b"
+  },
+  {
+    "area": "sociosanitario",
+    "categoria": {
+      "es": "Sociosanitario",
+      "en": "Health & Social Care",
+      "fr": "Socio-sanitaire",
+      "ar": "الرعاية الصحية والاجتماعية",
+      "pt": "Sociossanitário"
+    },
+    "puesto": {
+      "es": "Enfermero/a (centro El Palmeral, sustitución)",
+      "en": "Nurse (El Palmeral centre, cover contract)",
+      "fr": "Infirmier·ère (centre El Palmeral, remplacement)",
+      "ar": "ممرض/ة (مركز El Palmeral، عقد تعويض)",
+      "pt": "Enfermeiro/a (centro El Palmeral, substituição)"
+    },
+    "empresa": "Sanitas",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "Jornada completa. Turnos rotativos. Sustitución. Salario: 2.791,66 € brutos/mes.",
+      "en": "Full time. Rotating shifts. Cover contract. Pay: 2.791,66 € brutos/mes.",
+      "fr": "Temps plein. Horaires tournants. Remplacement. Salaire : 2.791,66 € brutos/mes.",
+      "ar": "دوام كامل. نوبات متناوبة. عقد تعويض. الأجر: 2.791,66 € brutos/mes.",
+      "pt": "Tempo inteiro. Turnos rotativos. Substituição. Salário: 2.791,66 € brutos/mes."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Titulación universitaria. Si el título es extranjero, tiene que estar homologado.",
+      "en": "University degree. If your degree is foreign, it must be officially recognised in Spain.",
+      "fr": "Diplôme universitaire. Si le diplôme est étranger, il doit être homologué en Espagne.",
+      "ar": "شهادة جامعية. إذا كانت الشهادة أجنبية، يجب أن تكون معادلة في إسبانيا.",
+      "pt": "Licenciatura. Se o diploma for estrangeiro, tem de estar homologado em Espanha."
+    },
+    "enlace": "https://empleo.sanitas.es/jobs/8788848-enfermero-a-manana-y-tarde-las-palmas-de-gran-canaria"
+  },
+  {
+    "area": "construccion",
+    "categoria": {
+      "es": "Construcción y Mantenimiento",
+      "en": "Construction & Maintenance",
+      "fr": "Construction et maintenance",
+      "ar": "البناء والصيانة",
+      "pt": "Construção e Manutenção"
+    },
+    "puesto": {
+      "es": "Técnico/a de toma de datos en inmuebles",
+      "en": "Property data collection technician",
+      "fr": "Technicien·ne de relevés de données immobilières",
+      "ar": "تقني/ة جمع بيانات العقارات",
+      "pt": "Técnico/a de recolha de dados de imóveis"
+    },
+    "empresa": "Intervalor Data",
+    "ubicacion": "San Bartolomé de Tirajana",
+    "jornada": {
+      "es": "Contrato temporal. Salario: 1.666,66 € brutos/mes.",
+      "en": "Temporary contract. Pay: 1.666,66 € brutos/mes.",
+      "fr": "Contrat temporaire. Salaire : 1.666,66 € brutos/mes.",
+      "ar": "عقد مؤقت. الأجر: 1.666,66 € brutos/mes.",
+      "pt": "Contrato a termo. Salário: 1.666,66 € brutos/mes."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Carné de conducir B.",
+      "en": "Driving licence (B).",
+      "fr": "Permis de conduire B.",
+      "ar": "رخصة قيادة B.",
+      "pt": "Carta de condução B."
+    },
+    "enlace": "https://www.infojobs.net/san-bartolome-de-tirajana/tecnico-toma-datos-inmueble/of-iead636a3fc4663a783409f3eafc826"
+  },
+  {
+    "area": "hosteleria",
+    "categoria": {
+      "es": "Hostelería y Restauración",
+      "en": "Hospitality & Catering",
+      "fr": "Hôtellerie et restauration",
+      "ar": "الضيافة والمطاعم",
+      "pt": "Hotelaria e Restauração"
+    },
+    "puesto": {
+      "es": "Recepcionista de hotel",
+      "en": "Hotel receptionist",
+      "fr": "Réceptionniste d’hôtel",
+      "ar": "موظف/ة استقبال في فندق",
+      "pt": "Rececionista de hotel"
+    },
+    "empresa": "Iguecar (IG Premium Apartments)",
+    "ubicacion": "Mogán",
+    "jornada": {
+      "es": "Jornada completa. Contrato indefinido. Salario: 2.150 € brutos/mes.",
+      "en": "Full time. Permanent contract. Pay: 2.150 € brutos/mes.",
+      "fr": "Temps plein. CDI (contrat à durée indéterminée). Salaire : 2.150 € brutos/mes.",
+      "ar": "دوام كامل. عقد دائم. الأجر: 2.150 € brutos/mes.",
+      "pt": "Tempo inteiro. Contrato sem termo. Salário: 2.150 € brutos/mes."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Inglés. Se valoran idiomas.",
+      "en": "English. Languages are a plus.",
+      "fr": "Anglais. Les langues sont un plus.",
+      "ar": "الإنجليزية. تُقدَّر اللغات.",
+      "pt": "Inglês. Valorizam-se línguas."
+    },
+    "enlace": "https://www.infojobs.net/mogan/recepcionista-hotel/of-id8b583d8984b739e2ab7863ce7a649"
+  },
+  {
+    "area": "administracion",
+    "categoria": {
+      "es": "Administración/Oficinas",
+      "en": "Administration/Office",
+      "fr": "Administration/Bureau",
+      "ar": "الإدارة/المكاتب",
+      "pt": "Administração/Escritórios"
+    },
+    "puesto": {
+      "es": "Ops specialist (operaciones)",
+      "en": "Operations specialist",
+      "fr": "Spécialiste des opérations",
+      "ar": "أخصائي/ة عمليات",
+      "pt": "Especialista de operações"
+    },
+    "empresa": "FliiTS",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "Jornada completa. Salario: 2.083,33 € brutos/mes.",
+      "en": "Full time. Pay: 2.083,33 € brutos/mes.",
+      "fr": "Temps plein. Salaire : 2.083,33 € brutos/mes.",
+      "ar": "دوام كامل. الأجر: 2.083,33 € brutos/mes.",
+      "pt": "Tempo inteiro. Salário: 2.083,33 € brutos/mes."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Inglés.",
+      "en": "English.",
+      "fr": "Anglais.",
+      "ar": "الإنجليزية.",
+      "pt": "Inglês."
+    },
+    "enlace": "https://es.linkedin.com/jobs/view/ops-specialist-las-palmas-de-gran-canaria-at-fliits-4494643871"
+  },
+  {
+    "area": "hosteleria",
+    "categoria": {
+      "es": "Hostelería y Restauración",
+      "en": "Hospitality & Catering",
+      "fr": "Hôtellerie et restauration",
+      "ar": "الضيافة والمطاعم",
+      "pt": "Hotelaria e Restauração"
+    },
+    "puesto": {
+      "es": "Recepcionista nocturno/a",
+      "en": "Night receptionist",
+      "fr": "Réceptionniste de nuit",
+      "ar": "موظف/ة استقبال ليلي/ة",
+      "pt": "Rececionista noturno/a"
+    },
+    "empresa": "Radisson Hotel Group",
+    "ubicacion": "Lomo Quiebre (Mogán)",
+    "jornada": {
+      "es": "Jornada completa. Turno de noche. Salario: 2.366,66 € brutos/mes.",
+      "en": "Full time. Night shift. Pay: 2.366,66 € brutos/mes.",
+      "fr": "Temps plein. Horaire de nuit. Salaire : 2.366,66 € brutos/mes.",
+      "ar": "دوام كامل. نوبة ليلية. الأجر: 2.366,66 € brutos/mes.",
+      "pt": "Tempo inteiro. Turno da noite. Salário: 2.366,66 € brutos/mes."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Inglés. Se valoran idiomas.",
+      "en": "English. Languages are a plus.",
+      "fr": "Anglais. Les langues sont un plus.",
+      "ar": "الإنجليزية. تُقدَّر اللغات.",
+      "pt": "Inglês. Valorizam-se línguas."
+    },
+    "enlace": "https://radissoncareers.com/es/job/recepcionista-nocturno-in-lomo-quiebre-spain-jid-35542"
+  },
+  {
+    "area": "administracion",
+    "categoria": {
+      "es": "Administración/Oficinas",
+      "en": "Administration/Office",
+      "fr": "Administration/Bureau",
+      "ar": "الإدارة/المكاتب",
+      "pt": "Administração/Escritórios"
+    },
+    "puesto": {
+      "es": "Coordinador/a de servicio (náutica)",
+      "en": "Service coordinator (marinas)",
+      "fr": "Coordinateur·rice de service (ports de plaisance)",
+      "ar": "منسق/ة خدمات (مراسي اليخوت)",
+      "pt": "Coordenador/a de serviço (marinas)"
+    },
+    "empresa": "CEMESA Amarres Barcelona",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "Jornada completa. Contrato indefinido. Salario: 2.083,33 € brutos/mes.",
+      "en": "Full time. Permanent contract. Pay: 2.083,33 € brutos/mes.",
+      "fr": "Temps plein. CDI (contrat à durée indéterminée). Salaire : 2.083,33 € brutos/mes.",
+      "ar": "دوام كامل. عقد دائم. الأجر: 2.083,33 € brutos/mes.",
+      "pt": "Tempo inteiro. Contrato sem termo. Salário: 2.083,33 € brutos/mes."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Se valora experiencia.",
+      "en": "Experience is a plus.",
+      "fr": "L’expérience est un plus.",
+      "ar": "تُقدَّر الخبرة.",
+      "pt": "Valoriza-se experiência."
+    },
+    "enlace": "https://www.infojobs.net/las-palmas-de-gran-canaria/coordinador-servicio-las-palmas-gran-canaria/of-iff3e9282b34b23859e0105c9d4f477"
+  },
+  {
+    "area": "otros",
+    "categoria": {
+      "es": "Industria y Producción",
+      "en": "Industry & Production",
+      "fr": "Industrie et production",
+      "ar": "الصناعة والإنتاج",
+      "pt": "Indústria e Produção"
+    },
+    "puesto": {
+      "es": "Técnico/a de laboratorio",
+      "en": "Laboratory technician",
+      "fr": "Technicien·ne de laboratoire",
+      "ar": "تقني/ة مختبر",
+      "pt": "Técnico/a de laboratório"
+    },
+    "empresa": "Aquaservice",
+    "ubicacion": "Ingenio",
+    "jornada": {
+      "es": "Jornada completa. Turnos rotativos. Contrato temporal. Salario: 1.958,33 € brutos/mes.",
+      "en": "Full time. Rotating shifts. Temporary contract. Pay: 1.958,33 € brutos/mes.",
+      "fr": "Temps plein. Horaires tournants. Contrat temporaire. Salaire : 1.958,33 € brutos/mes.",
+      "ar": "دوام كامل. نوبات متناوبة. عقد مؤقت. الأجر: 1.958,33 € brutos/mes.",
+      "pt": "Tempo inteiro. Turnos rotativos. Contrato a termo. Salário: 1.958,33 € brutos/mes."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Titulación universitaria.",
+      "en": "University degree.",
+      "fr": "Diplôme universitaire.",
+      "ar": "شهادة جامعية.",
+      "pt": "Licenciatura."
+    },
+    "enlace": "https://es.indeed.com/viewjob?jk=03124f09ac58a5b2"
+  },
+  {
+    "area": "almacen",
+    "categoria": {
+      "es": "Transporte y Conducción",
+      "en": "Transport & Driving",
+      "fr": "Transport et conduite",
+      "ar": "النقل والسياقة",
+      "pt": "Transporte e Condução"
+    },
+    "puesto": {
+      "es": "Conductor/a de camioneta (hasta 3,5 t)",
+      "en": "Van driver (up to 3.5 t)",
+      "fr": "Chauffeur·e de camionnette (jusqu’à 3,5 t)",
+      "ar": "سائق/ة شاحنة صغيرة (حتى 3,5 طن)",
+      "pt": "Motorista de carrinha (até 3,5 t)"
+    },
+    "empresa": "Servicio Canario de Empleo",
+    "ubicacion": "Telde",
+    "jornada": {
+      "es": "40 horas semanales. Turno de mañana. Contrato indefinido. Salario: 1.475 € brutos/mes.",
+      "en": "40 hours a week. Morning shift. Permanent contract. Pay: 1.475 € brutos/mes.",
+      "fr": "40 heures par semaine. Horaire du matin. CDI (contrat à durée indéterminée). Salaire : 1.475 € brutos/mes.",
+      "ar": "40 ساعة أسبوعيًا. نوبة صباحية. عقد دائم. الأجر: 1.475 € brutos/mes.",
+      "pt": "40 horas semanais. Turno da manhã. Contrato sem termo. Salário: 1.475 € brutos/mes."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Carné de conducir B. Para inscribirte tienes que estar registrado/a como demandante de empleo en el SCE (tel. 928 117 733).",
+      "en": "Driving licence (B). To apply, you must be registered as a job seeker with the SCE (Canary Islands Employment Service, tel. 928 117 733).",
+      "fr": "Permis de conduire B. Pour postuler, tu dois être inscrit·e comme demandeur·se d’emploi au SCE (Service canarien de l’emploi, tél. 928 117 733).",
+      "ar": "رخصة قيادة B. للتقديم يجب أن تكون مسجلاً كباحث عن عمل في SCE (خدمة التشغيل الكنارية، الهاتف 928 117 733).",
+      "pt": "Carta de condução B. Para se inscrever tem de estar registado/a como candidato/a a emprego no SCE (Serviço Canário de Emprego, tel. 928 117 733)."
+    },
+    "enlace": "https://www.gobiernodecanarias.org/empleo/sce/principal/areas_tematicas/empleo/demanda_y_ofertas_de_empleo/buscador_ofertas_empleo.html?cod_buscar=008234&is_open=true"
+  },
+  {
+    "area": "construccion",
+    "categoria": {
+      "es": "Construcción y Mantenimiento",
+      "en": "Construction & Maintenance",
+      "fr": "Construction et maintenance",
+      "ar": "البناء والصيانة",
+      "pt": "Construção e Manutenção"
+    },
+    "puesto": {
+      "es": "Planner (planificación de obras con Primavera P6)",
+      "en": "Planner (construction scheduling with Primavera P6)",
+      "fr": "Planificateur·rice (planification de chantiers avec Primavera P6)",
+      "ar": "مخطط/ة (تخطيط الأشغال ببرنامج Primavera P6)",
+      "pt": "Planeador/a (planeamento de obras com Primavera P6)"
+    },
+    "empresa": "Grupo Cobra",
+    "ubicacion": "Mogán",
+    "jornada": {
+      "es": "Contrato indefinido. Salario: 3.166,66 € brutos/mes.",
+      "en": "Permanent contract. Pay: 3.166,66 € brutos/mes.",
+      "fr": "CDI (contrat à durée indéterminée). Salaire : 3.166,66 € brutos/mes.",
+      "ar": "عقد دائم. الأجر: 3.166,66 € brutos/mes.",
+      "pt": "Contrato sem termo. Salário: 3.166,66 € brutos/mes."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Titulación universitaria. Experiencia previa en el puesto.",
+      "en": "University degree. Previous experience in the job.",
+      "fr": "Diplôme universitaire. Expérience préalable dans le poste.",
+      "ar": "شهادة جامعية. خبرة سابقة في الوظيفة.",
+      "pt": "Licenciatura. Experiência prévia na função."
+    },
+    "enlace": "https://www.infojobs.net/mogan/planner-con-primavera-p6/of-i1d6ca88ab643989dcb86dd35e7538d"
+  },
+  {
+    "area": "construccion",
+    "categoria": {
+      "es": "Construcción y Mantenimiento",
+      "en": "Construction & Maintenance",
+      "fr": "Construction et maintenance",
+      "ar": "البناء والصيانة",
+      "pt": "Construção e Manutenção"
+    },
+    "puesto": {
+      "es": "Albañiles (4 plazas)",
+      "en": "Bricklayers (4 vacancies)",
+      "fr": "Maçons (4 postes)",
+      "ar": "بنّاؤون (4 شواغر)",
+      "pt": "Pedreiros (4 vagas)"
+    },
+    "empresa": "Servicio Canario de Empleo",
+    "ubicacion": "San Bartolomé de Tirajana",
+    "jornada": {
+      "es": "40 horas semanales. Turno de mañana. Contrato indefinido. 4 plazas. Salario: 1.700 € brutos/mes.",
+      "en": "40 hours a week. Morning shift. Permanent contract. 4 vacancies. Pay: 1.700 € brutos/mes.",
+      "fr": "40 heures par semaine. Horaire du matin. CDI (contrat à durée indéterminée). 4 postes. Salaire : 1.700 € brutos/mes.",
+      "ar": "40 ساعة أسبوعيًا. نوبة صباحية. عقد دائم. 4 شواغر. الأجر: 1.700 € brutos/mes.",
+      "pt": "40 horas semanais. Turno da manhã. Contrato sem termo. 4 vagas. Salário: 1.700 € brutos/mes."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Para inscribirte tienes que estar registrado/a como demandante de empleo en el SCE (tel. 928 117 733).",
+      "en": "To apply, you must be registered as a job seeker with the SCE (Canary Islands Employment Service, tel. 928 117 733).",
+      "fr": "Pour postuler, tu dois être inscrit·e comme demandeur·se d’emploi au SCE (Service canarien de l’emploi, tél. 928 117 733).",
+      "ar": "للتقديم يجب أن تكون مسجلاً كباحث عن عمل في SCE (خدمة التشغيل الكنارية، الهاتف 928 117 733).",
+      "pt": "Para se inscrever tem de estar registado/a como candidato/a a emprego no SCE (Serviço Canário de Emprego, tel. 928 117 733)."
+    },
+    "enlace": "https://www.gobiernodecanarias.org/empleo/sce/principal/areas_tematicas/empleo/demanda_y_ofertas_de_empleo/buscador_ofertas_empleo.html?cod_buscar=008237&is_open=true"
+  },
+  {
+    "area": "comercio",
+    "categoria": {
+      "es": "Comercio y Ventas",
+      "en": "Retail & Sales",
+      "fr": "Commerce et vente",
+      "ar": "التجارة والمبيعات",
+      "pt": "Comércio e Vendas"
+    },
+    "puesto": {
+      "es": "Sales advisor (Paradisus Gran Canaria)",
+      "en": "Sales advisor (Paradisus Gran Canaria)",
+      "fr": "Conseiller·ère commercial·e (Paradisus Gran Canaria)",
+      "ar": "مستشار/ة مبيعات (Paradisus Gran Canaria)",
+      "pt": "Consultor/a de vendas (Paradisus Gran Canaria)"
+    },
+    "empresa": "Club by Meliá",
+    "ubicacion": "San Bartolomé de Tirajana",
+    "jornada": {
+      "es": "Contrato indefinido. Salario: 2.750 € brutos/mes.",
+      "en": "Permanent contract. Pay: 2.750 € brutos/mes.",
+      "fr": "CDI (contrat à durée indéterminée). Salaire : 2.750 € brutos/mes.",
+      "ar": "عقد دائم. الأجر: 2.750 € brutos/mes.",
+      "pt": "Contrato sem termo. Salário: 2.750 € brutos/mes."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Inglés. Se valoran idiomas.",
+      "en": "English. Languages are a plus.",
+      "fr": "Anglais. Les langues sont un plus.",
+      "ar": "الإنجليزية. تُقدَّر اللغات.",
+      "pt": "Inglês. Valorizam-se línguas."
+    },
+    "enlace": "https://www.infojobs.net/las-palmas-de-gran-canaria/sales-advisor-paradisus-gran-canaria/of-ie9f2c4512e4f41a03c83148b845e96"
+  },
+  {
+    "area": "comercio",
+    "categoria": {
+      "es": "Comercio y Ventas",
+      "en": "Retail & Sales",
+      "fr": "Commerce et vente",
+      "ar": "التجارة والمبيعات",
+      "pt": "Comércio e Vendas"
+    },
+    "puesto": {
+      "es": "Vendedor/a de la ONCE (20 plazas)",
+      "en": "ONCE lottery seller (20 vacancies)",
+      "fr": "Vendeur·se de la ONCE (20 postes)",
+      "ar": "بائع/ة يانصيب ONCE (20 شاغرًا)",
+      "pt": "Vendedor/a da ONCE (20 vagas)"
+    },
+    "empresa": "ONCE",
+    "ubicacion": "Mogán",
+    "jornada": {
+      "es": "20 plazas. Salario: 2.416,66 € brutos/mes.",
+      "en": "20 vacancies. Pay: 2.416,66 € brutos/mes.",
+      "fr": "20 postes. Salaire : 2.416,66 € brutos/mes.",
+      "ar": "20 شواغر. الأجر: 2.416,66 € brutos/mes.",
+      "pt": "20 vagas. Salário: 2.416,66 € brutos/mes."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Oferta para personas con certificado de discapacidad.",
+      "en": "Job for people with an official disability certificate.",
+      "fr": "Offre réservée aux personnes avec certificat de handicap.",
+      "ar": "عرض للأشخاص الحاصلين على شهادة إعاقة.",
+      "pt": "Oferta para pessoas com certificado de deficiência."
+    },
+    "enlace": "https://www.infojobs.net/mogan/vendedor-once-comercial-discapacidad/of-if543df0f4749d988a7aa2df9d456a8"
+  },
+  {
+    "area": "comercio",
+    "categoria": {
+      "es": "Comercio y Ventas",
+      "en": "Retail & Sales",
+      "fr": "Commerce et vente",
+      "ar": "التجارة والمبيعات",
+      "pt": "Comércio e Vendas"
+    },
+    "puesto": {
+      "es": "Sales assistant (25 h, CC Las Arenas)",
+      "en": "Sales assistant (25 h, CC Las Arenas)",
+      "fr": "Vendeur·se (25 h, CC Las Arenas)",
+      "ar": "مساعد/ة مبيعات (25 ساعة، المركز التجاري Las Arenas)",
+      "pt": "Assistente de vendas (25 h, CC Las Arenas)"
+    },
+    "empresa": "La Casa de las Carcasas",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "25 horas semanales. Contrato indefinido.",
+      "en": "25 hours a week. Permanent contract.",
+      "fr": "25 heures par semaine. CDI (contrat à durée indéterminée).",
+      "ar": "25 ساعة أسبوعيًا. عقد دائم.",
+      "pt": "25 horas semanais. Contrato sem termo."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "No se requiere experiencia.",
+      "en": "No experience needed.",
+      "fr": "Sans expérience requise.",
+      "ar": "لا تُشترط خبرة.",
+      "pt": "Não é necessária experiência."
+    },
+    "enlace": "https://es.indeed.com/viewjob?jk=fea3bd141f3b1e18"
+  },
+  {
+    "area": "comercio",
+    "categoria": {
+      "es": "Comercio y Ventas",
+      "en": "Retail & Sales",
+      "fr": "Commerce et vente",
+      "ar": "التجارة والمبيعات",
+      "pt": "Comércio e Vendas"
+    },
+    "puesto": {
+      "es": "Dependiente/a (30 h)",
+      "en": "Shop assistant (30 h)",
+      "fr": "Vendeur·se (30 h)",
+      "ar": "بائع/ة (30 ساعة)",
+      "pt": "Empregado/a de loja (30 h)"
+    },
+    "empresa": "Coosy",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "30 horas semanales. Salario: 1.050 € brutos/mes.",
+      "en": "30 hours a week. Pay: 1.050 € brutos/mes.",
+      "fr": "30 heures par semaine. Salaire : 1.050 € brutos/mes.",
+      "ar": "30 ساعة أسبوعيًا. الأجر: 1.050 € brutos/mes.",
+      "pt": "30 horas semanais. Salário: 1.050 € brutos/mes."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Se valora experiencia.",
+      "en": "Experience is a plus.",
+      "fr": "L’expérience est un plus.",
+      "ar": "تُقدَّر الخبرة.",
+      "pt": "Valoriza-se experiência."
+    },
+    "enlace": "https://www.infojobs.net/las-palmas-de-gran-canaria/dependiente-30h-tienda-coosy-las-palmas/of-ibd00679b494f80ad674cd4479c9369"
+  },
+  {
+    "area": "administracion",
+    "categoria": {
+      "es": "Administración/Oficinas",
+      "en": "Administration/Office",
+      "fr": "Administration/Bureau",
+      "ar": "الإدارة/المكاتب",
+      "pt": "Administração/Escritórios"
+    },
+    "puesto": {
+      "es": "Oficial administrativo/a (30 h de mañana)",
+      "en": "Senior administrator (30 h, mornings)",
+      "fr": "Employé·e administratif·ve qualifié·e (30 h, le matin)",
+      "ar": "موظف/ة إداري/ة مؤهل/ة (30 ساعة صباحًا)",
+      "pt": "Oficial administrativo/a (30 h de manhã)"
+    },
+    "empresa": "Rodríguez y Guerrero y Asociados",
+    "ubicacion": "Telde",
+    "jornada": {
+      "es": "30 horas semanales. Turno de mañana. Salario: 1.200 € brutos/mes.",
+      "en": "30 hours a week. Morning shift. Pay: 1.200 € brutos/mes.",
+      "fr": "30 heures par semaine. Horaire du matin. Salaire : 1.200 € brutos/mes.",
+      "ar": "30 ساعة أسبوعيًا. نوبة صباحية. الأجر: 1.200 € brutos/mes.",
+      "pt": "30 horas semanais. Turno da manhã. Salário: 1.200 € brutos/mes."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Experiencia previa en el puesto.",
+      "en": "Previous experience in the job.",
+      "fr": "Expérience préalable dans le poste.",
+      "ar": "خبرة سابقة في الوظيفة.",
+      "pt": "Experiência prévia na função."
+    },
+    "enlace": "https://www.infojobs.net/telde/oficial-administrativo/of-i0f224caedc4c08aaec5bbd30367f0c"
+  },
+  {
+    "area": "comercio",
+    "categoria": {
+      "es": "Comercio y Ventas",
+      "en": "Retail & Sales",
+      "fr": "Commerce et vente",
+      "ar": "التجارة والمبيعات",
+      "pt": "Comércio e Vendas"
+    },
+    "puesto": {
+      "es": "Ayudante de dependiente/a (CC Atlántico)",
+      "en": "Shop assistant helper (CC Atlántico)",
+      "fr": "Aide-vendeur·se (CC Atlántico)",
+      "ar": "مساعد/ة بائع/ة (المركز التجاري Atlántico)",
+      "pt": "Ajudante de empregado/a de loja (CC Atlántico)"
+    },
+    "empresa": "CEX",
+    "ubicacion": "Vecindario (Santa Lucía de Tirajana)",
+    "jornada": {
+      "es": "Jornada completa. Turnos rotativos. Contrato indefinido. Salario: 1.424,50 € brutos/mes.",
+      "en": "Full time. Rotating shifts. Permanent contract. Pay: 1.424,50 € brutos/mes.",
+      "fr": "Temps plein. Horaires tournants. CDI (contrat à durée indéterminée). Salaire : 1.424,50 € brutos/mes.",
+      "ar": "دوام كامل. نوبات متناوبة. عقد دائم. الأجر: 1.424,50 € brutos/mes.",
+      "pt": "Tempo inteiro. Turnos rotativos. Contrato sem termo. Salário: 1.424,50 € brutos/mes."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "No se requiere experiencia.",
+      "en": "No experience needed.",
+      "fr": "Sans expérience requise.",
+      "ar": "لا تُشترط خبرة.",
+      "pt": "Não é necessária experiência."
+    },
+    "enlace": "https://cex.factorial.es/job_posting/buscamos-ayudante-de-dependiente-a-para-la-tienda-en-vecindario-atlantico-336241"
+  },
+  {
+    "area": "almacen",
+    "categoria": {
+      "es": "Logística y Almacén",
+      "en": "Logistics & Warehouse",
+      "fr": "Logistique et entrepôt",
+      "ar": "اللوجستيات والمستودعات",
+      "pt": "Logística e Armazém"
+    },
+    "puesto": {
+      "es": "Operario/a de almacén (sector industrial)",
+      "en": "Warehouse operative (industrial sector)",
+      "fr": "Opérateur·rice d’entrepôt (secteur industriel)",
+      "ar": "عامل/ة مستودع (القطاع الصناعي)",
+      "pt": "Operador/a de armazém (setor industrial)"
+    },
+    "empresa": "Comercial de Laminados",
+    "ubicacion": "Telde",
+    "jornada": {
+      "es": "40 horas semanales. Contrato indefinido. Salario: 1.750 € brutos/mes.",
+      "en": "40 hours a week. Permanent contract. Pay: 1.750 € brutos/mes.",
+      "fr": "40 heures par semaine. CDI (contrat à durée indéterminée). Salaire : 1.750 € brutos/mes.",
+      "ar": "40 ساعة أسبوعيًا. عقد دائم. الأجر: 1.750 € brutos/mes.",
+      "pt": "40 horas semanais. Contrato sem termo. Salário: 1.750 € brutos/mes."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Carné de carretillero. Se valora experiencia.",
+      "en": "Forklift licence. Experience is a plus.",
+      "fr": "Permis cariste. L’expérience est un plus.",
+      "ar": "رخصة سائق رافعة شوكية. تُقدَّر الخبرة.",
+      "pt": "Carta de operador de empilhador. Valoriza-se experiência."
+    },
+    "enlace": "https://www.infojobs.net/telde/operario-almacen-sector-industrial-40-h/of-i9e1b507cb54371bb43d4694ce164fb"
+  },
+  {
+    "area": "hosteleria",
+    "categoria": {
+      "es": "Hostelería y Restauración",
+      "en": "Hospitality & Catering",
+      "fr": "Hôtellerie et restauration",
+      "ar": "الضيافة والمطاعم",
+      "pt": "Hotelaria e Restauração"
+    },
+    "puesto": {
+      "es": "Fregadero/a (2 plazas)",
+      "en": "Dishwasher (2 vacancies)",
+      "fr": "Plongeur·se (2 postes)",
+      "ar": "غاسل/ة أواني (شاغران)",
+      "pt": "Copeiro/a (2 vagas)"
+    },
+    "empresa": "Dunas Hotels & Resorts",
+    "ubicacion": "San Bartolomé de Tirajana",
+    "jornada": {
+      "es": "Contrato indefinido. 2 plazas. Salario: 1.916,66 € brutos/mes.",
+      "en": "Permanent contract. 2 vacancies. Pay: 1.916,66 € brutos/mes.",
+      "fr": "CDI (contrat à durée indéterminée). 2 postes. Salaire : 1.916,66 € brutos/mes.",
+      "ar": "عقد دائم. 2 شواغر. الأجر: 1.916,66 € brutos/mes.",
+      "pt": "Contrato sem termo. 2 vagas. Salário: 1.916,66 € brutos/mes."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "No se requiere experiencia.",
+      "en": "No experience needed.",
+      "fr": "Sans expérience requise.",
+      "ar": "لا تُشترط خبرة.",
+      "pt": "Não é necessária experiência."
+    },
+    "enlace": "https://www.infojobs.net/san-bartolome-de-tirajana/fregadero/of-i8a456add81409c9e4de4d0b63b8246"
+  },
+  {
+    "area": "hosteleria",
+    "categoria": {
+      "es": "Hostelería y Restauración",
+      "en": "Hospitality & Catering",
+      "fr": "Hôtellerie et restauration",
+      "ar": "الضيافة والمطاعم",
+      "pt": "Hotelaria e Restauração"
+    },
+    "puesto": {
+      "es": "Jefe/a de partida",
+      "en": "Chef de partie",
+      "fr": "Chef de partie",
+      "ar": "رئيس/ة قسم في المطبخ",
+      "pt": "Chefe de partida"
+    },
+    "empresa": "allsun Hotels",
+    "ubicacion": "San Bartolomé de Tirajana",
+    "jornada": {
+      "es": "Contrato indefinido. Salario: 2.125 € brutos/mes.",
+      "en": "Permanent contract. Pay: 2.125 € brutos/mes.",
+      "fr": "CDI (contrat à durée indéterminée). Salaire : 2.125 € brutos/mes.",
+      "ar": "عقد دائم. الأجر: 2.125 € brutos/mes.",
+      "pt": "Contrato sem termo. Salário: 2.125 € brutos/mes."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Experiencia previa en el puesto.",
+      "en": "Previous experience in the job.",
+      "fr": "Expérience préalable dans le poste.",
+      "ar": "خبرة سابقة في الوظيفة.",
+      "pt": "Experiência prévia na função."
+    },
+    "enlace": "https://allsunhotels.epreselec.com/Ofertas/Ofertas.aspx?Id_Oferta=3383783"
+  },
+  {
+    "area": "hosteleria",
+    "categoria": {
+      "es": "Hostelería y Restauración",
+      "en": "Hospitality & Catering",
+      "fr": "Hôtellerie et restauration",
+      "ar": "الضيافة والمطاعم",
+      "pt": "Hotelaria e Restauração"
+    },
+    "puesto": {
+      "es": "Camareros/as de pisos (2 plazas)",
+      "en": "Room attendants (2 vacancies)",
+      "fr": "Femmes/valets de chambre (2 postes)",
+      "ar": "عمال/عاملات تنظيف الغرف (شاغران)",
+      "pt": "Empregados/as de andares (2 vagas)"
+    },
+    "empresa": "Princess Hotels & Resorts",
+    "ubicacion": "Mogán",
+    "jornada": {
+      "es": "Contrato temporal. 2 plazas. Salario: 2.000 € brutos/mes.",
+      "en": "Temporary contract. 2 vacancies. Pay: 2.000 € brutos/mes.",
+      "fr": "Contrat temporaire. 2 postes. Salaire : 2.000 € brutos/mes.",
+      "ar": "عقد مؤقت. 2 شواغر. الأجر: 2.000 € brutos/mes.",
+      "pt": "Contrato a termo. 2 vagas. Salário: 2.000 € brutos/mes."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Se valora experiencia.",
+      "en": "Experience is a plus.",
+      "fr": "L’expérience est un plus.",
+      "ar": "تُقدَّر الخبرة.",
+      "pt": "Valoriza-se experiência."
+    },
+    "enlace": "https://jobs.princess-hotels.com/jobs/camareras-os-de-pisos-d0024bce-4935-4910-b938-9303ffdb8cfc"
+  },
+  {
+    "area": "hosteleria",
+    "categoria": {
+      "es": "Hostelería y Restauración",
+      "en": "Hospitality & Catering",
+      "fr": "Hôtellerie et restauration",
+      "ar": "الضيافة والمطاعم",
+      "pt": "Hotelaria e Restauração"
+    },
+    "puesto": {
+      "es": "Camarero/a de restaurante y bar (zona Taurito, relevo)",
+      "en": "Restaurant and bar waiter/waitress (Taurito, cover contract)",
+      "fr": "Serveur·se de restaurant et bar (Taurito, remplacement)",
+      "ar": "نادل/ة مطعم وبار (منطقة Taurito، عقد تعويض)",
+      "pt": "Empregado/a de restaurante e bar (Taurito, substituição)"
+    },
+    "empresa": "Princess Hotels & Resorts",
+    "ubicacion": "Mogán",
+    "jornada": {
+      "es": "Contrato temporal. Salario: 1.950 € brutos/mes.",
+      "en": "Temporary contract. Pay: 1.950 € brutos/mes.",
+      "fr": "Contrat temporaire. Salaire : 1.950 € brutos/mes.",
+      "ar": "عقد مؤقت. الأجر: 1.950 € brutos/mes.",
+      "pt": "Contrato a termo. Salário: 1.950 € brutos/mes."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Experiencia previa en el puesto.",
+      "en": "Previous experience in the job.",
+      "fr": "Expérience préalable dans le poste.",
+      "ar": "خبرة سابقة في الوظيفة.",
+      "pt": "Experiência prévia na função."
+    },
+    "enlace": "https://jobs.princess-hotels.com/jobs/camarero-a-de-restaurante-y-bar-zona-taurito"
+  },
+  {
+    "area": "hosteleria",
+    "categoria": {
+      "es": "Hostelería y Restauración",
+      "en": "Hospitality & Catering",
+      "fr": "Hôtellerie et restauration",
+      "ar": "الضيافة والمطاعم",
+      "pt": "Hotelaria e Restauração"
+    },
+    "puesto": {
+      "es": "Ayudante de cocina o cocinero/a",
+      "en": "Kitchen assistant or cook",
+      "fr": "Aide de cuisine ou cuisinier·ère",
+      "ar": "مساعد/ة طباخ أو طباخ/ة",
+      "pt": "Ajudante de cozinha ou cozinheiro/a"
+    },
+    "empresa": "allsun Hotels",
+    "ubicacion": "San Bartolomé de Tirajana",
+    "jornada": {
+      "es": "Contrato indefinido. Salario: 1.958,33 € brutos/mes.",
+      "en": "Permanent contract. Pay: 1.958,33 € brutos/mes.",
+      "fr": "CDI (contrat à durée indéterminée). Salaire : 1.958,33 € brutos/mes.",
+      "ar": "عقد دائم. الأجر: 1.958,33 € brutos/mes.",
+      "pt": "Contrato sem termo. Salário: 1.958,33 € brutos/mes."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Se valora experiencia.",
+      "en": "Experience is a plus.",
+      "fr": "L’expérience est un plus.",
+      "ar": "تُقدَّر الخبرة.",
+      "pt": "Valoriza-se experiência."
+    },
+    "enlace": "https://allsunhotels.epreselec.com/Ofertas/Ofertas.aspx?Id_Oferta=3383763"
+  },
+  {
+    "area": "administracion",
+    "categoria": {
+      "es": "Administración/Oficinas",
+      "en": "Administration/Office",
+      "fr": "Administration/Bureau",
+      "ar": "الإدارة/المكاتب",
+      "pt": "Administração/Escritórios"
+    },
+    "puesto": {
+      "es": "Economista (sustitución)",
+      "en": "Economist (cover contract)",
+      "fr": "Économiste (remplacement)",
+      "ar": "خبير/ة اقتصادي/ة (عقد تعويض)",
+      "pt": "Economista (substituição)"
+    },
+    "empresa": "Servicio Canario de Empleo",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "Turnos rotativos. Sustitución. Salario: 1.939,40 € brutos/mes.",
+      "en": "Rotating shifts. Cover contract. Pay: 1.939,40 € brutos/mes.",
+      "fr": "Horaires tournants. Remplacement. Salaire : 1.939,40 € brutos/mes.",
+      "ar": "نوبات متناوبة. عقد تعويض. الأجر: 1.939,40 € brutos/mes.",
+      "pt": "Turnos rotativos. Substituição. Salário: 1.939,40 € brutos/mes."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Titulación universitaria. Para inscribirte tienes que estar registrado/a como demandante de empleo en el SCE (tel. 928 117 733).",
+      "en": "University degree. To apply, you must be registered as a job seeker with the SCE (Canary Islands Employment Service, tel. 928 117 733).",
+      "fr": "Diplôme universitaire. Pour postuler, tu dois être inscrit·e comme demandeur·se d’emploi au SCE (Service canarien de l’emploi, tél. 928 117 733).",
+      "ar": "شهادة جامعية. للتقديم يجب أن تكون مسجلاً كباحث عن عمل في SCE (خدمة التشغيل الكنارية، الهاتف 928 117 733).",
+      "pt": "Licenciatura. Para se inscrever tem de estar registado/a como candidato/a a emprego no SCE (Serviço Canário de Emprego, tel. 928 117 733)."
+    },
+    "enlace": "https://www.gobiernodecanarias.org/empleo/sce/principal/areas_tematicas/empleo/demanda_y_ofertas_de_empleo/buscador_ofertas_empleo.html?cod_buscar=008258&is_open=true"
+  },
+  {
+    "area": "construccion",
+    "categoria": {
+      "es": "Construcción y Mantenimiento",
+      "en": "Construction & Maintenance",
+      "fr": "Construction et maintenance",
+      "ar": "البناء والصيانة",
+      "pt": "Construção e Manutenção"
+    },
+    "puesto": {
+      "es": "Técnico/a de fotocopiadoras",
+      "en": "Photocopier technician",
+      "fr": "Technicien·ne de photocopieurs",
+      "ar": "تقني/ة آلات النسخ",
+      "pt": "Técnico/a de fotocopiadoras"
+    },
+    "empresa": "Dysteca",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "Contrato indefinido. Salario: 1.750 € brutos/mes.",
+      "en": "Permanent contract. Pay: 1.750 € brutos/mes.",
+      "fr": "CDI (contrat à durée indéterminée). Salaire : 1.750 € brutos/mes.",
+      "ar": "عقد دائم. الأجر: 1.750 € brutos/mes.",
+      "pt": "Contrato sem termo. Salário: 1.750 € brutos/mes."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "FP de grado medio. Carné de conducir B.",
+      "en": "Intermediate vocational qualification. Driving licence (B).",
+      "fr": "Diplôme professionnel de niveau intermédiaire. Permis de conduire B.",
+      "ar": "تكوين مهني متوسط. رخصة قيادة B.",
+      "pt": "Curso profissional de nível médio. Carta de condução B."
+    },
+    "enlace": "https://www.fulp.es/empleos/tecnicoa-de-fotocopiadoras-118890"
+  },
+  {
+    "area": "comercio",
+    "categoria": {
+      "es": "Comercio y Ventas",
+      "en": "Retail & Sales",
+      "fr": "Commerce et vente",
+      "ar": "التجارة والمبيعات",
+      "pt": "Comércio e Vendas"
+    },
+    "puesto": {
+      "es": "Dependiente/a (24 h)",
+      "en": "Shop assistant (24 h)",
+      "fr": "Vendeur·se (24 h)",
+      "ar": "بائع/ة (24 ساعة)",
+      "pt": "Empregado/a de loja (24 h)"
+    },
+    "empresa": "ALE-HOP",
+    "ubicacion": "Playa de Mogán (Mogán)",
+    "jornada": {
+      "es": "24 horas semanales. Turnos rotativos. Contrato indefinido. Salario: 1.100 € brutos/mes.",
+      "en": "24 hours a week. Rotating shifts. Permanent contract. Pay: 1.100 € brutos/mes.",
+      "fr": "24 heures par semaine. Horaires tournants. CDI (contrat à durée indéterminée). Salaire : 1.100 € brutos/mes.",
+      "ar": "24 ساعة أسبوعيًا. نوبات متناوبة. عقد دائم. الأجر: 1.100 € brutos/mes.",
+      "pt": "24 horas semanais. Turnos rotativos. Contrato sem termo. Salário: 1.100 € brutos/mes."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "No se requiere experiencia.",
+      "en": "No experience needed.",
+      "fr": "Sans expérience requise.",
+      "ar": "لا تُشترط خبرة.",
+      "pt": "Não é necessária experiência."
+    },
+    "enlace": "https://careers.ale-hop.org/jobs/8745278-dependiente-a-24-hs-playa-de-mogan-contrato-indefinido"
+  },
+  {
+    "area": "comercio",
+    "categoria": {
+      "es": "Comercio y Ventas",
+      "en": "Retail & Sales",
+      "fr": "Commerce et vente",
+      "ar": "التجارة والمبيعات",
+      "pt": "Comércio e Vendas"
+    },
+    "puesto": {
+      "es": "Delegado/a comercial de farmacias",
+      "en": "Pharmacy sales representative",
+      "fr": "Délégué·e commercial·e en pharmacies",
+      "ar": "مندوب/ة مبيعات لدى الصيدليات",
+      "pt": "Delegado/a comercial de farmácias"
+    },
+    "empresa": "Inizio Engage",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "Contrato indefinido. Salario: 2.166,66 € brutos/mes.",
+      "en": "Permanent contract. Pay: 2.166,66 € brutos/mes.",
+      "fr": "CDI (contrat à durée indéterminée). Salaire : 2.166,66 € brutos/mes.",
+      "ar": "عقد دائم. الأجر: 2.166,66 € brutos/mes.",
+      "pt": "Contrato sem termo. Salário: 2.166,66 € brutos/mes."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Experiencia previa en el puesto. Carné de conducir B.",
+      "en": "Previous experience in the job. Driving licence (B).",
+      "fr": "Expérience préalable dans le poste. Permis de conduire B.",
+      "ar": "خبرة سابقة في الوظيفة. رخصة قيادة B.",
+      "pt": "Experiência prévia na função. Carta de condução B."
+    },
+    "enlace": "https://www.infojobs.net/las-palmas-de-gran-canaria/delegado-comercial-farmacias-canarias/of-i90f4111e4c490aa016e869a52f24b1"
+  },
+  {
+    "area": "construccion",
+    "categoria": {
+      "es": "Construcción y Mantenimiento",
+      "en": "Construction & Maintenance",
+      "fr": "Construction et maintenance",
+      "ar": "البناء والصيانة",
+      "pt": "Construção e Manutenção"
+    },
+    "puesto": {
+      "es": "Personal de servicio móvil de neumáticos (3 plazas)",
+      "en": "Mobile tyre service staff (3 vacancies)",
+      "fr": "Personnel de service mobile pneus (3 postes)",
+      "ar": "عمال/عاملات الخدمة المتنقلة للإطارات (3 شواغر)",
+      "pt": "Pessoal de serviço móvel de pneus (3 vagas)"
+    },
+    "empresa": "Neumáticos Atlántico",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "40 horas semanales. Contrato indefinido. 3 plazas. Salario: 1.750 € brutos/mes.",
+      "en": "40 hours a week. Permanent contract. 3 vacancies. Pay: 1.750 € brutos/mes.",
+      "fr": "40 heures par semaine. CDI (contrat à durée indéterminée). 3 postes. Salaire : 1.750 € brutos/mes.",
+      "ar": "40 ساعة أسبوعيًا. عقد دائم. 3 شواغر. الأجر: 1.750 € brutos/mes.",
+      "pt": "40 horas semanais. Contrato sem termo. 3 vagas. Salário: 1.750 € brutos/mes."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Carné de conducir B.",
+      "en": "Driving licence (B).",
+      "fr": "Permis de conduire B.",
+      "ar": "رخصة قيادة B.",
+      "pt": "Carta de condução B."
+    },
+    "enlace": "https://www.infojobs.net/las-palmas-de-gran-canaria/personal-servicio-movil-las-palmas-gran-canaria/of-i7abeece7b841bb8c1c2df7c06904fe"
+  },
+  {
+    "area": "administracion",
+    "categoria": {
+      "es": "Administración/Oficinas",
+      "en": "Administration/Office",
+      "fr": "Administration/Bureau",
+      "ar": "الإدارة/المكاتب",
+      "pt": "Administração/Escritórios"
+    },
+    "puesto": {
+      "es": "Secretario/a personal de dirección",
+      "en": "Executive personal assistant",
+      "fr": "Assistant·e personnel·le de direction",
+      "ar": "سكرتير/ة شخصي/ة للإدارة",
+      "pt": "Secretário/a pessoal de direção"
+    },
+    "empresa": "Empresa privada",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "Contrato indefinido. Salario: 1.250 € brutos/mes.",
+      "en": "Permanent contract. Pay: 1.250 € brutos/mes.",
+      "fr": "CDI (contrat à durée indéterminée). Salaire : 1.250 € brutos/mes.",
+      "ar": "عقد دائم. الأجر: 1.250 € brutos/mes.",
+      "pt": "Contrato sem termo. Salário: 1.250 € brutos/mes."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Se valora experiencia. ⚠️ Oferta no verificada por Ubuntu Canarias: anuncio de un particular o sin nombre de empresa. Ubuntu Canarias no se hace responsable. Antes de aceptar, confirma por escrito quién contrata, el contrato, el salario y el horario. No entregues documentos originales ni pagues nada.",
+      "en": "Experience is a plus. ⚠️ Offer not verified by Ubuntu Canarias: private advert or no company name given. Ubuntu Canarias is not responsible. Before accepting, confirm in writing who is hiring, the contract, pay and hours. Do not hand over original documents or pay anything.",
+      "fr": "L’expérience est un plus. ⚠️ Offre non vérifiée par Ubuntu Canarias : annonce d’un particulier ou sans nom d’entreprise. Ubuntu Canarias décline toute responsabilité. Avant d’accepter, confirme par écrit qui embauche, le contrat, le salaire et les horaires. Ne remets pas de documents originaux et ne paie rien.",
+      "ar": "تُقدَّر الخبرة. ⚠️ عرض لم تتحقق منه Ubuntu Canarias: إعلان من فرد أو بدون اسم شركة. Ubuntu Canarias غير مسؤولة. قبل القبول، تأكد كتابيًا من الجهة المشغّلة والعقد والأجر والتوقيت. لا تسلّم وثائق أصلية ولا تدفع أي مبلغ.",
+      "pt": "Valoriza-se experiência. ⚠️ Oferta não verificada pela Ubuntu Canarias: anúncio de um particular ou sem nome de empresa. A Ubuntu Canarias não se responsabiliza. Antes de aceitar, confirme por escrito quem contrata, o contrato, o salário e o horário. Não entregue documentos originais nem pague nada."
+    },
+    "enlace": "https://www.fulp.es/empleos/secretarioa-personal-de-direccion-119010"
+  },
+  {
+    "area": "administracion",
+    "categoria": {
+      "es": "Administración/Oficinas",
+      "en": "Administration/Office",
+      "fr": "Administration/Bureau",
+      "ar": "الإدارة/المكاتب",
+      "pt": "Administração/Escritórios"
+    },
+    "puesto": {
+      "es": "Consultor/a junior de subvenciones",
+      "en": "Junior grants consultant",
+      "fr": "Consultant·e junior en subventions",
+      "ar": "مستشار/ة مبتدئ/ة في المنح",
+      "pt": "Consultor/a júnior de subsídios"
+    },
+    "empresa": "Orbalia",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "Salario: 1.833,33 € brutos/mes.",
+      "en": "Pay: 1.833,33 € brutos/mes.",
+      "fr": "Salaire : 1.833,33 € brutos/mes.",
+      "ar": "الأجر: 1.833,33 € brutos/mes.",
+      "pt": "Salário: 1.833,33 € brutos/mes."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Titulación universitaria.",
+      "en": "University degree.",
+      "fr": "Diplôme universitaire.",
+      "ar": "شهادة جامعية.",
+      "pt": "Licenciatura."
+    },
+    "enlace": "https://es.linkedin.com/jobs/view/consultor-junior-de-subvenciones-at-orbalia-4495509582"
+  },
+  {
+    "area": "hosteleria",
+    "categoria": {
+      "es": "Hostelería y Restauración",
+      "en": "Hospitality & Catering",
+      "fr": "Hôtellerie et restauration",
+      "ar": "الضيافة والمطاعم",
+      "pt": "Hotelaria e Restauração"
+    },
+    "puesto": {
+      "es": "Friegaplatos (40 h, de miércoles a domingo)",
+      "en": "Dishwasher (40 h, Wednesday to Sunday)",
+      "fr": "Plongeur·se (40 h, du mercredi au dimanche)",
+      "ar": "غاسل/ة أواني (40 ساعة، من الأربعاء إلى الأحد)",
+      "pt": "Copeiro/a (40 h, de quarta a domingo)"
+    },
+    "empresa": "Restaurante",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "40 horas semanales. Salario según convenio.",
+      "en": "40 hours a week. Pay according to collective agreement.",
+      "fr": "40 heures par semaine. Salaire selon la convention collective.",
+      "ar": "40 ساعة أسبوعيًا. الأجر حسب الاتفاقية الجماعية.",
+      "pt": "40 horas semanais. Salário segundo a convenção coletiva."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Contacto: 660 094 677. ⚠️ Oferta no verificada por Ubuntu Canarias: anuncio de un particular o sin nombre de empresa. Ubuntu Canarias no se hace responsable. Antes de aceptar, confirma por escrito quién contrata, el contrato, el salario y el horario. No entregues documentos originales ni pagues nada.",
+      "en": "Contact: 660 094 677. ⚠️ Offer not verified by Ubuntu Canarias: private advert or no company name given. Ubuntu Canarias is not responsible. Before accepting, confirm in writing who is hiring, the contract, pay and hours. Do not hand over original documents or pay anything.",
+      "fr": "Contact : 660 094 677. ⚠️ Offre non vérifiée par Ubuntu Canarias : annonce d’un particulier ou sans nom d’entreprise. Ubuntu Canarias décline toute responsabilité. Avant d’accepter, confirme par écrit qui embauche, le contrat, le salaire et les horaires. Ne remets pas de documents originaux et ne paie rien.",
+      "ar": "للتواصل: 660 094 677. ⚠️ عرض لم تتحقق منه Ubuntu Canarias: إعلان من فرد أو بدون اسم شركة. Ubuntu Canarias غير مسؤولة. قبل القبول، تأكد كتابيًا من الجهة المشغّلة والعقد والأجر والتوقيت. لا تسلّم وثائق أصلية ولا تدفع أي مبلغ.",
+      "pt": "Contacto: 660 094 677. ⚠️ Oferta não verificada pela Ubuntu Canarias: anúncio de um particular ou sem nome de empresa. A Ubuntu Canarias não se responsabiliza. Antes de aceitar, confirme por escrito quem contrata, o contrato, o salário e o horário. Não entregue documentos originais nem pague nada."
+    },
+    "enlace": "tel:+34660094677"
+  },
+  {
+    "area": "otros",
+    "categoria": {
+      "es": "Deporte y Ocio",
+      "en": "Sport & Leisure",
+      "fr": "Sport et loisirs",
+      "ar": "الرياضة والترفيه",
+      "pt": "Desporto e Lazer"
+    },
+    "puesto": {
+      "es": "Atención al público",
+      "en": "Front desk / customer service",
+      "fr": "Accueil du public",
+      "ar": "استقبال الجمهور",
+      "pt": "Atendimento ao público"
+    },
+    "empresa": "Club Natación Las Palmas",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "Jornada completa.",
+      "en": "Full time.",
+      "fr": "Temps plein.",
+      "ar": "دوام كامل.",
+      "pt": "Tempo inteiro."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "CV a sdelgado@cnlaspalmas.es.",
+      "en": "Send your CV to sdelgado@cnlaspalmas.es.",
+      "fr": "CV à sdelgado@cnlaspalmas.es.",
+      "ar": "أرسل سيرتك الذاتية إلى sdelgado@cnlaspalmas.es.",
+      "pt": "CV para sdelgado@cnlaspalmas.es."
+    },
+    "enlace": "mailto:sdelgado@cnlaspalmas.es"
+  },
+  {
+    "area": "otros",
+    "categoria": {
+      "es": "Comunicación y Audiovisual",
+      "en": "Media & Audiovisual",
+      "fr": "Communication et audiovisuel",
+      "ar": "الاتصال والسمعي البصري",
+      "pt": "Comunicação e Audiovisual"
+    },
+    "puesto": {
+      "es": "Técnico/a artístico/a y de formación",
+      "en": "Arts and education officer",
+      "fr": "Technicien·ne artistique et de formation",
+      "ar": "تقني/ة فني/ة وتكويني/ة",
+      "pt": "Técnico/a artístico/a e de formação"
+    },
+    "empresa": "Orquesta Filarmónica de Gran Canaria",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Titulación universitaria. Plazo hasta el 3/12/2026 (23:59).",
+      "en": "University degree. Deadline: 3/12/2026 (23:59).",
+      "fr": "Diplôme universitaire. Date limite : 3/12/2026 (23:59).",
+      "ar": "شهادة جامعية. آخر أجل: 3/12/2026 (23:59).",
+      "pt": "Licenciatura. Prazo até 3/12/2026 (23:59)."
+    },
+    "enlace": "https://filarmonicadegrancanaria.sedelectronica.es/info.0"
+  },
+  {
+    "area": "hosteleria",
+    "categoria": {
+      "es": "Hostelería y Restauración",
+      "en": "Hospitality & Catering",
+      "fr": "Hôtellerie et restauration",
+      "ar": "الضيافة والمطاعم",
+      "pt": "Hotelaria e Restauração"
+    },
+    "puesto": {
+      "es": "Personal de heladería y cafetería",
+      "en": "Ice cream parlour and café staff",
+      "fr": "Personnel de glacier et cafétéria",
+      "ar": "موظفو/ات محل مثلجات ومقهى",
+      "pt": "Pessoal de gelataria e cafetaria"
+    },
+    "empresa": "Heladería Lima Limón",
+    "ubicacion": "Arucas",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "CV a hclimalimon@gmail.com. Contacto: 699 578 389.",
+      "en": "Send your CV to hclimalimon@gmail.com. Contact: 699 578 389.",
+      "fr": "CV à hclimalimon@gmail.com. Contact : 699 578 389.",
+      "ar": "أرسل سيرتك الذاتية إلى hclimalimon@gmail.com. للتواصل: 699 578 389.",
+      "pt": "CV para hclimalimon@gmail.com. Contacto: 699 578 389."
+    },
+    "enlace": "mailto:hclimalimon@gmail.com"
+  },
+  {
+    "area": "construccion",
+    "categoria": {
+      "es": "Construcción y Mantenimiento",
+      "en": "Construction & Maintenance",
+      "fr": "Construction et maintenance",
+      "ar": "البناء والصيانة",
+      "pt": "Construção e Manutenção"
+    },
+    "puesto": {
+      "es": "Varias vacantes (electricidad, mecánica, albañilería, pintura, limpieza industrial, comercial, conducción de guaguas y fábrica)",
+      "en": "Several vacancies (electrical, mechanics, bricklaying, painting, industrial cleaning, sales, bus driving and factory)",
+      "fr": "Plusieurs postes (électricité, mécanique, maçonnerie, peinture, nettoyage industriel, commercial, conduite de bus et usine)",
+      "ar": "عدة شواغر (كهرباء، ميكانيك، بناء، دهان، تنظيف صناعي، مبيعات، سياقة حافلات ومصنع)",
+      "pt": "Várias vagas (eletricidade, mecânica, alvenaria, pintura, limpeza industrial, comercial, condução de autocarros e fábrica)"
+    },
+    "empresa": "Employment and Life",
+    "ubicacion": "Telde, Arinaga, Valsequillo y Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "A través de ETT.",
+      "en": "Through a temp agency.",
+      "fr": "Via une agence d’intérim.",
+      "ar": "عبر وكالة توظيف مؤقت.",
+      "pt": "Através de empresa de trabalho temporário."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Inscripción en el enlace de la oferta.",
+      "en": "Apply through the job link.",
+      "fr": "Candidature via le lien de l’offre.",
+      "ar": "التقديم عبر رابط العرض.",
+      "pt": "Candidatura através da ligação da oferta."
+    },
+    "enlace": "https://employmentandlife.es/empleo/"
+  },
+  {
+    "area": "tercer-sector",
+    "categoria": {
+      "es": "Tercer Sector",
+      "en": "Third Sector",
+      "fr": "Secteur associatif",
+      "ar": "القطاع الثالث",
+      "pt": "Terceiro Setor"
+    },
+    "puesto": {
+      "es": "Trabajador/a social (coordinación y gestión de proyectos)",
+      "en": "Social worker (project coordination and management)",
+      "fr": "Assistant·e social·e (coordination et gestion de projets)",
+      "ar": "مساعد/ة اجتماعي/ة (تنسيق وتدبير المشاريع)",
+      "pt": "Assistente social (coordenação e gestão de projetos)"
+    },
+    "empresa": "Amigos Contra el SIDA",
+    "ubicacion": "Lomo Apolinario (Las Palmas de Gran Canaria)",
+    "jornada": {
+      "es": "Jornada completa. De lunes a viernes. Contrato temporal. Salario según convenio.",
+      "en": "Full time. Monday to Friday. Temporary contract. Pay according to collective agreement.",
+      "fr": "Temps plein. Du lundi au vendredi. Contrat temporaire. Salaire selon la convention collective.",
+      "ar": "دوام كامل. من الاثنين إلى الجمعة. عقد مؤقت. الأجر حسب الاتفاقية الجماعية.",
+      "pt": "Tempo inteiro. De segunda a sexta. Contrato a termo. Salário segundo a convenção coletiva."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Titulación universitaria. Experiencia previa en el puesto. Plazo hasta el 18/12/2026. CV a amigos@amigoscontraelsida.org.",
+      "en": "University degree. Previous experience in the job. Deadline: 18/12/2026. Send your CV to amigos@amigoscontraelsida.org.",
+      "fr": "Diplôme universitaire. Expérience préalable dans le poste. Date limite : 18/12/2026. CV à amigos@amigoscontraelsida.org.",
+      "ar": "شهادة جامعية. خبرة سابقة في الوظيفة. آخر أجل: 18/12/2026. أرسل سيرتك الذاتية إلى amigos@amigoscontraelsida.org.",
+      "pt": "Licenciatura. Experiência prévia na função. Prazo até 18/12/2026. CV para amigos@amigoscontraelsida.org."
+    },
+    "enlace": "mailto:amigos@amigoscontraelsida.org"
+  },
+  {
+    "area": "comercio",
+    "categoria": {
+      "es": "Comercio y Ventas",
+      "en": "Retail & Sales",
+      "fr": "Commerce et vente",
+      "ar": "التجارة والمبيعات",
+      "pt": "Comércio e Vendas"
+    },
+    "puesto": {
+      "es": "Dependiente/a de joyería (media jornada)",
+      "en": "Jewellery shop assistant (part time)",
+      "fr": "Vendeur·se en bijouterie (temps partiel)",
+      "ar": "بائع/ة مجوهرات (دوام جزئي)",
+      "pt": "Empregado/a de joalharia (tempo parcial)"
+    },
+    "empresa": "Oro Express",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "Jornada parcial.",
+      "en": "Part time.",
+      "fr": "Temps partiel.",
+      "ar": "دوام جزئي.",
+      "pt": "Tempo parcial."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "CV a laspalmas@oro-express.es.",
+      "en": "Send your CV to laspalmas@oro-express.es.",
+      "fr": "CV à laspalmas@oro-express.es.",
+      "ar": "أرسل سيرتك الذاتية إلى laspalmas@oro-express.es.",
+      "pt": "CV para laspalmas@oro-express.es."
+    },
+    "enlace": "mailto:laspalmas@oro-express.es"
+  },
+  {
+    "area": "hosteleria",
+    "categoria": {
+      "es": "Hostelería y Restauración",
+      "en": "Hospitality & Catering",
+      "fr": "Hôtellerie et restauration",
+      "ar": "الضيافة والمطاعم",
+      "pt": "Hotelaria e Restauração"
+    },
+    "puesto": {
+      "es": "Planchista (churrería-cafetería)",
+      "en": "Griddle cook (churros café)",
+      "fr": "Cuisinier·ère à la plancha (churrería-cafétéria)",
+      "ar": "طباخ/ة على الصفيحة (محل تشوروس ومقهى)",
+      "pt": "Cozinheiro/a de chapa (churrosaria-cafetaria)"
+    },
+    "empresa": "Churrería-cafetería",
+    "ubicacion": "Arucas",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Experiencia previa en el puesto. Contacto: 676 822 050. ⚠️ Oferta no verificada por Ubuntu Canarias: anuncio de un particular o sin nombre de empresa. Ubuntu Canarias no se hace responsable. Antes de aceptar, confirma por escrito quién contrata, el contrato, el salario y el horario. No entregues documentos originales ni pagues nada.",
+      "en": "Previous experience in the job. Contact: 676 822 050. ⚠️ Offer not verified by Ubuntu Canarias: private advert or no company name given. Ubuntu Canarias is not responsible. Before accepting, confirm in writing who is hiring, the contract, pay and hours. Do not hand over original documents or pay anything.",
+      "fr": "Expérience préalable dans le poste. Contact : 676 822 050. ⚠️ Offre non vérifiée par Ubuntu Canarias : annonce d’un particulier ou sans nom d’entreprise. Ubuntu Canarias décline toute responsabilité. Avant d’accepter, confirme par écrit qui embauche, le contrat, le salaire et les horaires. Ne remets pas de documents originaux et ne paie rien.",
+      "ar": "خبرة سابقة في الوظيفة. للتواصل: 676 822 050. ⚠️ عرض لم تتحقق منه Ubuntu Canarias: إعلان من فرد أو بدون اسم شركة. Ubuntu Canarias غير مسؤولة. قبل القبول، تأكد كتابيًا من الجهة المشغّلة والعقد والأجر والتوقيت. لا تسلّم وثائق أصلية ولا تدفع أي مبلغ.",
+      "pt": "Experiência prévia na função. Contacto: 676 822 050. ⚠️ Oferta não verificada pela Ubuntu Canarias: anúncio de um particular ou sem nome de empresa. A Ubuntu Canarias não se responsabiliza. Antes de aceitar, confirme por escrito quem contrata, o contrato, o salário e o horário. Não entregue documentos originais nem pague nada."
+    },
+    "enlace": "tel:+34676822050"
+  },
+  {
+    "area": "construccion",
+    "categoria": {
+      "es": "Construcción y Mantenimiento",
+      "en": "Construction & Maintenance",
+      "fr": "Construction et maintenance",
+      "ar": "البناء والصيانة",
+      "pt": "Construção e Manutenção"
+    },
+    "puesto": {
+      "es": "Mecánica, chapa y pintura, y administración (varias vacantes)",
+      "en": "Mechanics, bodywork and paint, and administration (several vacancies)",
+      "fr": "Mécanique, carrosserie et peinture, et administration (plusieurs postes)",
+      "ar": "الميكانيك وهياكل وطلاء السيارات والإدارة (عدة شواغر)",
+      "pt": "Mecânica, bate-chapa e pintura, e administração (várias vagas)"
+    },
+    "empresa": "Peugeot Canarias",
+    "ubicacion": "Gran Canaria",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Inscripción en el enlace de la oferta.",
+      "en": "Apply through the job link.",
+      "fr": "Candidature via le lien de l’offre.",
+      "ar": "التقديم عبر رابط العرض.",
+      "pt": "Candidatura através da ligação da oferta."
+    },
+    "enlace": "https://peugeotcanarias.com/trabaja-con-nosotros/"
+  },
+  {
+    "area": "tercer-sector",
+    "categoria": {
+      "es": "Tercer Sector",
+      "en": "Third Sector",
+      "fr": "Secteur associatif",
+      "ar": "القطاع الثالث",
+      "pt": "Terceiro Setor"
+    },
+    "puesto": {
+      "es": "Auxiliar técnico/a educativo/a (vacaciones del 1 al 23 de diciembre)",
+      "en": "Educational support worker (holiday cover 1 to 23 December)",
+      "fr": "Auxiliaire technique éducatif·ve (vacances du 1er au 23 décembre)",
+      "ar": "مساعد/ة تقني/ة تربوي/ة (عطلة من 1 إلى 23 ديسمبر)",
+      "pt": "Auxiliar técnico/a educativo/a (férias de 1 a 23 de dezembro)"
+    },
+    "empresa": "Asociación Nuevo Futuro",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "Sustitución. Contrato temporal.",
+      "en": "Cover contract. Temporary contract.",
+      "fr": "Remplacement. Contrat temporaire.",
+      "ar": "عقد تعويض. عقد مؤقت.",
+      "pt": "Substituição. Contrato a termo."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "CV a direccionfrailes@nuevofuturolp.org.",
+      "en": "Send your CV to direccionfrailes@nuevofuturolp.org.",
+      "fr": "CV à direccionfrailes@nuevofuturolp.org.",
+      "ar": "أرسل سيرتك الذاتية إلى direccionfrailes@nuevofuturolp.org.",
+      "pt": "CV para direccionfrailes@nuevofuturolp.org."
+    },
+    "enlace": "mailto:direccionfrailes@nuevofuturolp.org"
+  },
+  {
+    "area": "hosteleria",
+    "categoria": {
+      "es": "Hostelería y Restauración",
+      "en": "Hospitality & Catering",
+      "fr": "Hôtellerie et restauration",
+      "ar": "الضيافة والمطاعم",
+      "pt": "Hotelaria e Restauração"
+    },
+    "puesto": {
+      "es": "Ayudante de cocina (catering para rodajes)",
+      "en": "Kitchen assistant (film set catering)",
+      "fr": "Commis de cuisine (traiteur pour tournages)",
+      "ar": "مساعد/ة طباخ (تموين التصوير السينمائي)",
+      "pt": "Ajudante de cozinha (catering para filmagens)"
+    },
+    "empresa": "Cuchara de Palo",
+    "ubicacion": "Arucas",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Carné de conducir B. Vehículo propio. Carné de manipulador de alimentos.",
+      "en": "Driving licence (B). Own vehicle. Food handler certificate.",
+      "fr": "Permis de conduire B. Véhicule personnel. Certificat de manipulation des aliments.",
+      "ar": "رخصة قيادة B. سيارة خاصة. شهادة تداول الأغذية.",
+      "pt": "Carta de condução B. Veículo próprio. Certificado de manipulador de alimentos."
+    },
+    "enlace": "https://jobtoday.com/es/trabajo/ayudante-a-de-cocina-Zk9jrn"
+  },
+  {
+    "area": "tercer-sector",
+    "categoria": {
+      "es": "Tercer Sector",
+      "en": "Third Sector",
+      "fr": "Secteur associatif",
+      "ar": "القطاع الثالث",
+      "pt": "Terceiro Setor"
+    },
+    "puesto": {
+      "es": "Educadores/as y monitores/as",
+      "en": "Educators and youth leaders",
+      "fr": "Éducateurs·rices et animateurs·rices",
+      "ar": "مربون/ات ومنشطون/ات",
+      "pt": "Educadores/as e monitores/as"
+    },
+    "empresa": "Fundación IDEO",
+    "ubicacion": "Gran Canaria",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "CV a cv@fundacionideo.com. Para inscribirte tienes que estar registrado/a como demandante de empleo en el SCE (tel. 928 117 733).",
+      "en": "Send your CV to cv@fundacionideo.com. To apply, you must be registered as a job seeker with the SCE (Canary Islands Employment Service, tel. 928 117 733).",
+      "fr": "CV à cv@fundacionideo.com. Pour postuler, tu dois être inscrit·e comme demandeur·se d’emploi au SCE (Service canarien de l’emploi, tél. 928 117 733).",
+      "ar": "أرسل سيرتك الذاتية إلى cv@fundacionideo.com. للتقديم يجب أن تكون مسجلاً كباحث عن عمل في SCE (خدمة التشغيل الكنارية، الهاتف 928 117 733).",
+      "pt": "CV para cv@fundacionideo.com. Para se inscrever tem de estar registado/a como candidato/a a emprego no SCE (Serviço Canário de Emprego, tel. 928 117 733)."
+    },
+    "enlace": "mailto:cv@fundacionideo.com"
+  },
+  {
+    "area": "construccion",
+    "categoria": {
+      "es": "Construcción y Mantenimiento",
+      "en": "Construction & Maintenance",
+      "fr": "Construction et maintenance",
+      "ar": "البناء والصيانة",
+      "pt": "Construção e Manutenção"
+    },
+    "puesto": {
+      "es": "2.º/2.ª jefe/a de servicios técnicos (Hotel Gold)",
+      "en": "Assistant head of technical services (Hotel Gold)",
+      "fr": "Adjoint·e au/à la responsable des services techniques (Hotel Gold)",
+      "ar": "مساعد/ة رئيس/ة المصالح التقنية (فندق Gold)",
+      "pt": "Segundo/a chefe de serviços técnicos (Hotel Gold)"
+    },
+    "empresa": "Grupo Satocan",
+    "ubicacion": "Playa del Inglés (San Bartolomé de Tirajana)",
+    "jornada": {
+      "es": "40 horas semanales. Turnos rotativos. Contrato temporal. Salario: 2.170 € brutos/mes.",
+      "en": "40 hours a week. Rotating shifts. Temporary contract. Pay: 2.170 € brutos/mes.",
+      "fr": "40 heures par semaine. Horaires tournants. Contrat temporaire. Salaire : 2.170 € brutos/mes.",
+      "ar": "40 ساعة أسبوعيًا. نوبات متناوبة. عقد مؤقت. الأجر: 2.170 € brutos/mes.",
+      "pt": "40 horas semanais. Turnos rotativos. Contrato a termo. Salário: 2.170 € brutos/mes."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Experiencia previa en el puesto.",
+      "en": "Previous experience in the job.",
+      "fr": "Expérience préalable dans le poste.",
+      "ar": "خبرة سابقة في الوظيفة.",
+      "pt": "Experiência prévia na função."
+    },
+    "enlace": "https://empleo.gruposatocan.es/job/Segundoa-Jefe-SSTT-Hotel-Gold/667-es_ES/"
+  },
+  {
+    "area": "hosteleria",
+    "categoria": {
+      "es": "Hostelería y Restauración",
+      "en": "Hospitality & Catering",
+      "fr": "Hôtellerie et restauration",
+      "ar": "الضيافة والمطاعم",
+      "pt": "Hotelaria e Restauração"
+    },
+    "puesto": {
+      "es": "Friegaplatos de hotel (sustitución)",
+      "en": "Hotel dishwasher (cover contract)",
+      "fr": "Plongeur·se d’hôtel (remplacement)",
+      "ar": "غاسل/ة أواني في فندق (عقد تعويض)",
+      "pt": "Copeiro/a de hotel (substituição)"
+    },
+    "empresa": "Eurofirms",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "Sustitución. Incorporación inmediata. A través de ETT.",
+      "en": "Cover contract. Immediate start. Through a temp agency.",
+      "fr": "Remplacement. Démarrage immédiat. Via une agence d’intérim.",
+      "ar": "عقد تعويض. الالتحاق فورًا. عبر وكالة توظيف مؤقت.",
+      "pt": "Substituição. Início imediato. Através de empresa de trabalho temporário."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "No se requiere experiencia.",
+      "en": "No experience needed.",
+      "fr": "Sans expérience requise.",
+      "ar": "لا تُشترط خبرة.",
+      "pt": "Não é necessária experiência."
+    },
+    "enlace": "https://jobtoday.com/es/trabajo/friegaplatos-de-hotel-sustitucion-las-palmas-de-gran-canaria-YRagln"
+  },
+  {
+    "area": "hosteleria",
+    "categoria": {
+      "es": "Hostelería y Restauración",
+      "en": "Hospitality & Catering",
+      "fr": "Hôtellerie et restauration",
+      "ar": "الضيافة والمطاعم",
+      "pt": "Hotelaria e Restauração"
+    },
+    "puesto": {
+      "es": "Camarero/a y ayudante de camarero/a",
+      "en": "Waiter/waitress and assistant waiter/waitress",
+      "fr": "Serveur·se et commis de salle",
+      "ar": "نادل/ة ومساعد/ة نادل",
+      "pt": "Empregado/a de mesa e ajudante de empregado/a de mesa"
+    },
+    "empresa": "Restaurante del muelle deportivo",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Se valora experiencia.",
+      "en": "Experience is a plus.",
+      "fr": "L’expérience est un plus.",
+      "ar": "تُقدَّر الخبرة.",
+      "pt": "Valoriza-se experiência."
+    },
+    "enlace": "https://jobtoday.com/es/trabajo/ayudante-de-camarero-a-o-camarero-a-QK7Nm2"
+  },
+  {
+    "area": "hosteleria",
+    "categoria": {
+      "es": "Hostelería y Restauración",
+      "en": "Hospitality & Catering",
+      "fr": "Hôtellerie et restauration",
+      "ar": "الضيافة والمطاعم",
+      "pt": "Hotelaria e Restauração"
+    },
+    "puesto": {
+      "es": "Ayudante de cocina (40 h)",
+      "en": "Kitchen assistant (40 h)",
+      "fr": "Commis de cuisine (40 h)",
+      "ar": "مساعد/ة طباخ (40 ساعة)",
+      "pt": "Ajudante de cozinha (40 h)"
+    },
+    "empresa": "Mucho Jaleo",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "40 horas semanales.",
+      "en": "40 hours a week.",
+      "fr": "40 heures par semaine.",
+      "ar": "40 ساعة أسبوعيًا.",
+      "pt": "40 horas semanais."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Se valora experiencia.",
+      "en": "Experience is a plus.",
+      "fr": "L’expérience est un plus.",
+      "ar": "تُقدَّر الخبرة.",
+      "pt": "Valoriza-se experiência."
+    },
+    "enlace": "https://jobtoday.com/es/trabajo/ayudante-a-de-cocina-lZG8b7"
+  },
+  {
+    "area": "comercio",
+    "categoria": {
+      "es": "Comercio y Ventas",
+      "en": "Retail & Sales",
+      "fr": "Commerce et vente",
+      "ar": "التجارة والمبيعات",
+      "pt": "Comércio e Vendas"
+    },
+    "puesto": {
+      "es": "Area manager (responsable de zona)",
+      "en": "Area manager",
+      "fr": "Responsable de secteur (area manager)",
+      "ar": "مدير/ة منطقة",
+      "pt": "Gestor/a de área (area manager)"
+    },
+    "empresa": "Lidl",
+    "ubicacion": "Provincia de Las Palmas",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Titulación universitaria. Experiencia previa en el puesto.",
+      "en": "University degree. Previous experience in the job.",
+      "fr": "Diplôme universitaire. Expérience préalable dans le poste.",
+      "ar": "شهادة جامعية. خبرة سابقة في الوظيفة.",
+      "pt": "Licenciatura. Experiência prévia na função."
+    },
+    "enlace": "https://www.linkedin.com/jobs/view/4493996745/"
+  },
+  {
+    "area": "comercio",
+    "categoria": {
+      "es": "Comercio y Ventas",
+      "en": "Retail & Sales",
+      "fr": "Commerce et vente",
+      "ar": "التجارة والمبيعات",
+      "pt": "Comércio e Vendas"
+    },
+    "puesto": {
+      "es": "Venta de tarjetas regalo en stand (21 de diciembre al 5 de enero)",
+      "en": "Gift card sales at a stand (21 December to 5 January)",
+      "fr": "Vente de cartes cadeaux sur stand (du 21 décembre au 5 janvier)",
+      "ar": "بيع بطاقات الهدايا في جناح (من 21 ديسمبر إلى 5 يناير)",
+      "pt": "Venda de cartões-presente em stand (de 21 de dezembro a 5 de janeiro)"
+    },
+    "empresa": "Spacio Telde",
+    "ubicacion": "C.C. Alcampo (Telde)",
+    "jornada": {
+      "es": "Campaña de Navidad. Contrato temporal. Turno partido. Fijo más comisiones.",
+      "en": "Christmas season. Temporary contract. Split shift. Base pay plus commission.",
+      "fr": "Campagne de Noël. Contrat temporaire. Horaire coupé. Fixe plus commissions.",
+      "ar": "موسم عيد الميلاد. عقد مؤقت. دوام مقسّم. راتب ثابت مع عمولات.",
+      "pt": "Campanha de Natal. Contrato a termo. Turno repartido. Fixo mais comissões."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "CV a info@spatelde.com.",
+      "en": "Send your CV to info@spatelde.com.",
+      "fr": "CV à info@spatelde.com.",
+      "ar": "أرسل سيرتك الذاتية إلى info@spatelde.com.",
+      "pt": "CV para info@spatelde.com."
+    },
+    "enlace": "mailto:info@spatelde.com"
+  },
+  {
+    "area": "administracion",
+    "categoria": {
+      "es": "Administración/Oficinas",
+      "en": "Administration/Office",
+      "fr": "Administration/Bureau",
+      "ar": "الإدارة/المكاتب",
+      "pt": "Administração/Escritórios"
+    },
+    "puesto": {
+      "es": "Coordinador/a multisectorial de emergencias",
+      "en": "Multi-sector emergency coordinator",
+      "fr": "Coordinateur·rice multisectoriel·le des urgences",
+      "ar": "منسق/ة متعدد/ة القطاعات للطوارئ",
+      "pt": "Coordenador/a multissetorial de emergências"
+    },
+    "empresa": "Gesplan",
+    "ubicacion": "Gran Canaria",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Titulación universitaria. Experiencia previa en el puesto. Plazo hasta el 2/12/2026.",
+      "en": "University degree. Previous experience in the job. Deadline: 2/12/2026.",
+      "fr": "Diplôme universitaire. Expérience préalable dans le poste. Date limite : 2/12/2026.",
+      "ar": "شهادة جامعية. خبرة سابقة في الوظيفة. آخر أجل: 2/12/2026.",
+      "pt": "Licenciatura. Experiência prévia na função. Prazo até 2/12/2026."
+    },
+    "enlace": "https://www.gesplan.es/ofertas_de_empleo/tf-gc-coordinador-a-multisectorial-emergencias/"
+  },
+  {
+    "area": "sociosanitario",
+    "categoria": {
+      "es": "Sociosanitario",
+      "en": "Health & Social Care",
+      "fr": "Socio-sanitaire",
+      "ar": "الرعاية الصحية والاجتماعية",
+      "pt": "Sociossanitário"
+    },
+    "puesto": {
+      "es": "Auxiliares de atención domiciliaria (bolsa, de 10 a 30 h)",
+      "en": "Home care assistants (pool, 10 to 30 h)",
+      "fr": "Auxiliaires d’aide à domicile (vivier, de 10 à 30 h)",
+      "ar": "مساعدون/ات في الرعاية المنزلية (لائحة احتياط، من 10 إلى 30 ساعة)",
+      "pt": "Auxiliares de apoio domiciliário (bolsa, de 10 a 30 h)"
+    },
+    "empresa": "Ángeles a Domicilio (Centro Médico Trébol)",
+    "ubicacion": "Vecindario, Arinaga, Cruce de Arinaga, Agüimes, Ingenio y Carrizal",
+    "jornada": {
+      "es": "Jornada parcial. De lunes a viernes.",
+      "en": "Part time. Monday to Friday.",
+      "fr": "Temps partiel. Du lundi au vendredi.",
+      "ar": "دوام جزئي. من الاثنين إلى الجمعة.",
+      "pt": "Tempo parcial. De segunda a sexta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Formación sociosanitaria (auxiliar de enfermería, atención a la dependencia o certificado de profesionalidad). Experiencia previa en el puesto. CV a coordinacionangelesgc@gmail.com.",
+      "en": "Health and social care training (nursing assistant, dependency care or professional certificate). Previous experience in the job. Send your CV to coordinacionangelesgc@gmail.com.",
+      "fr": "Formation socio-sanitaire (aide-soignant·e, aide aux personnes dépendantes ou certificat professionnel). Expérience préalable dans le poste. CV à coordinacionangelesgc@gmail.com.",
+      "ar": "تكوين صحي اجتماعي (مساعد/ة تمريض أو رعاية المعالين أو شهادة مهنية). خبرة سابقة في الوظيفة. أرسل سيرتك الذاتية إلى coordinacionangelesgc@gmail.com.",
+      "pt": "Formação sociossanitária (auxiliar de enfermagem, apoio à dependência ou certificado profissional). Experiência prévia na função. CV para coordinacionangelesgc@gmail.com."
+    },
+    "enlace": "mailto:coordinacionangelesgc@gmail.com"
+  },
+  {
+    "area": "sociosanitario",
+    "categoria": {
+      "es": "Sociosanitario",
+      "en": "Health & Social Care",
+      "fr": "Socio-sanitaire",
+      "ar": "الرعاية الصحية والاجتماعية",
+      "pt": "Sociossanitário"
+    },
+    "puesto": {
+      "es": "Enfermero/a",
+      "en": "Nurse",
+      "fr": "Infirmier·ère",
+      "ar": "ممرض/ة",
+      "pt": "Enfermeiro/a"
+    },
+    "empresa": "Cardiavant Canarias",
+    "ubicacion": "Gran Canaria",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Titulación universitaria. Si el título es extranjero, tiene que estar homologado. CV a rrhh@cardiavant.com.",
+      "en": "University degree. If your degree is foreign, it must be officially recognised in Spain. Send your CV to rrhh@cardiavant.com.",
+      "fr": "Diplôme universitaire. Si le diplôme est étranger, il doit être homologué en Espagne. CV à rrhh@cardiavant.com.",
+      "ar": "شهادة جامعية. إذا كانت الشهادة أجنبية، يجب أن تكون معادلة في إسبانيا. أرسل سيرتك الذاتية إلى rrhh@cardiavant.com.",
+      "pt": "Licenciatura. Se o diploma for estrangeiro, tem de estar homologado em Espanha. CV para rrhh@cardiavant.com."
+    },
+    "enlace": "mailto:rrhh@cardiavant.com"
+  },
+  {
+    "area": "construccion",
+    "categoria": {
+      "es": "Construcción y Mantenimiento",
+      "en": "Construction & Maintenance",
+      "fr": "Construction et maintenance",
+      "ar": "البناء والصيانة",
+      "pt": "Construção e Manutenção"
+    },
+    "puesto": {
+      "es": "Operario/a de servicios generales",
+      "en": "General services operative",
+      "fr": "Agent·e des services généraux",
+      "ar": "عامل/ة الخدمات العامة",
+      "pt": "Operador/a de serviços gerais"
+    },
+    "empresa": "Orquesta Filarmónica de Gran Canaria",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Plazo hasta el 3/12/2026 (23:59). CV a rrhh.orquesta@ofgrancanaria.com.",
+      "en": "Deadline: 3/12/2026 (23:59). Send your CV to rrhh.orquesta@ofgrancanaria.com.",
+      "fr": "Date limite : 3/12/2026 (23:59). CV à rrhh.orquesta@ofgrancanaria.com.",
+      "ar": "آخر أجل: 3/12/2026 (23:59). أرسل سيرتك الذاتية إلى rrhh.orquesta@ofgrancanaria.com.",
+      "pt": "Prazo até 3/12/2026 (23:59). CV para rrhh.orquesta@ofgrancanaria.com."
+    },
+    "enlace": "https://filarmonicadegrancanaria.sedelectronica.es/info.0"
+  },
+  {
+    "area": "comercio",
+    "categoria": {
+      "es": "Comercio y Ventas",
+      "en": "Retail & Sales",
+      "fr": "Commerce et vente",
+      "ar": "التجارة والمبيعات",
+      "pt": "Comércio e Vendas"
+    },
+    "puesto": {
+      "es": "Vendedor/a",
+      "en": "Salesperson",
+      "fr": "Vendeur·se",
+      "ar": "بائع/ة",
+      "pt": "Vendedor/a"
+    },
+    "empresa": "Base (Somos Deporte)",
+    "ubicacion": "Gran Canaria",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Se valora experiencia. CV a cv@basebazarsport.com.",
+      "en": "Experience is a plus. Send your CV to cv@basebazarsport.com.",
+      "fr": "L’expérience est un plus. CV à cv@basebazarsport.com.",
+      "ar": "تُقدَّر الخبرة. أرسل سيرتك الذاتية إلى cv@basebazarsport.com.",
+      "pt": "Valoriza-se experiência. CV para cv@basebazarsport.com."
+    },
+    "enlace": "mailto:cv@basebazarsport.com?subject=Vendedor%20Gran%20Canaria"
+  },
+  {
+    "area": "comercio",
+    "categoria": {
+      "es": "Comercio y Ventas",
+      "en": "Retail & Sales",
+      "fr": "Commerce et vente",
+      "ar": "التجارة والمبيعات",
+      "pt": "Comércio e Vendas"
+    },
+    "puesto": {
+      "es": "Personal de caja (campaña de Navidad)",
+      "en": "Checkout staff (Christmas season)",
+      "fr": "Personnel de caisse (campagne de Noël)",
+      "ar": "موظفو/ات الصندوق (موسم عيد الميلاد)",
+      "pt": "Pessoal de caixa (campanha de Natal)"
+    },
+    "empresa": "Base (Somos Deporte)",
+    "ubicacion": "Gran Canaria",
+    "jornada": {
+      "es": "Campaña de Navidad. Contrato temporal. Fines de semana.",
+      "en": "Christmas season. Temporary contract. Weekends.",
+      "fr": "Campagne de Noël. Contrat temporaire. Week-ends.",
+      "ar": "موسم عيد الميلاد. عقد مؤقت. عطلات نهاية الأسبوع.",
+      "pt": "Campanha de Natal. Contrato a termo. Fins de semana."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Se valora experiencia. CV a cv@basebazarsport.com.",
+      "en": "Experience is a plus. Send your CV to cv@basebazarsport.com.",
+      "fr": "L’expérience est un plus. CV à cv@basebazarsport.com.",
+      "ar": "تُقدَّر الخبرة. أرسل سيرتك الذاتية إلى cv@basebazarsport.com.",
+      "pt": "Valoriza-se experiência. CV para cv@basebazarsport.com."
+    },
+    "enlace": "mailto:cv@basebazarsport.com?subject=Personal%20de%20caja-%20Campa%C3%B1a%20Navidad"
+  },
+  {
+    "area": "comercio",
+    "categoria": {
+      "es": "Comercio y Ventas",
+      "en": "Retail & Sales",
+      "fr": "Commerce et vente",
+      "ar": "التجارة والمبيعات",
+      "pt": "Comércio e Vendas"
+    },
+    "puesto": {
+      "es": "Manicurista",
+      "en": "Manicurist",
+      "fr": "Prothésiste ongulaire",
+      "ar": "أخصائي/ة عناية بالأظافر",
+      "pt": "Manicure"
+    },
+    "empresa": "Centro de estética",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Experiencia previa en el puesto. WhatsApp: 635 22 23 46. ⚠️ Oferta no verificada por Ubuntu Canarias: anuncio de un particular o sin nombre de empresa. Ubuntu Canarias no se hace responsable. Antes de aceptar, confirma por escrito quién contrata, el contrato, el salario y el horario. No entregues documentos originales ni pagues nada.",
+      "en": "Previous experience in the job. WhatsApp: 635 22 23 46. ⚠️ Offer not verified by Ubuntu Canarias: private advert or no company name given. Ubuntu Canarias is not responsible. Before accepting, confirm in writing who is hiring, the contract, pay and hours. Do not hand over original documents or pay anything.",
+      "fr": "Expérience préalable dans le poste. WhatsApp : 635 22 23 46. ⚠️ Offre non vérifiée par Ubuntu Canarias : annonce d’un particulier ou sans nom d’entreprise. Ubuntu Canarias décline toute responsabilité. Avant d’accepter, confirme par écrit qui embauche, le contrat, le salaire et les horaires. Ne remets pas de documents originaux et ne paie rien.",
+      "ar": "خبرة سابقة في الوظيفة. واتساب: 635 22 23 46. ⚠️ عرض لم تتحقق منه Ubuntu Canarias: إعلان من فرد أو بدون اسم شركة. Ubuntu Canarias غير مسؤولة. قبل القبول، تأكد كتابيًا من الجهة المشغّلة والعقد والأجر والتوقيت. لا تسلّم وثائق أصلية ولا تدفع أي مبلغ.",
+      "pt": "Experiência prévia na função. WhatsApp: 635 22 23 46. ⚠️ Oferta não verificada pela Ubuntu Canarias: anúncio de um particular ou sem nome de empresa. A Ubuntu Canarias não se responsabiliza. Antes de aceitar, confirme por escrito quem contrata, o contrato, o salário e o horário. Não entregue documentos originais nem pague nada."
+    },
+    "enlace": "https://wa.me/34635222346"
+  },
+  {
+    "area": "hosteleria",
+    "categoria": {
+      "es": "Hostelería y Restauración",
+      "en": "Hospitality & Catering",
+      "fr": "Hôtellerie et restauration",
+      "ar": "الضيافة والمطاعم",
+      "pt": "Hotelaria e Restauração"
+    },
+    "puesto": {
+      "es": "Jefe/a de recepción y recepcionista",
+      "en": "Head receptionist and receptionist",
+      "fr": "Chef de réception et réceptionniste",
+      "ar": "رئيس/ة الاستقبال وموظف/ة استقبال",
+      "pt": "Chefe de receção e rececionista"
+    },
+    "empresa": "IG Premium Apartments (Iguecar)",
+    "ubicacion": "Puerto Rico (Mogán)",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Experiencia previa en el puesto. Inglés. Se valoran idiomas. CV a marimar.santana@iguecar.com.",
+      "en": "Previous experience in the job. English. Languages are a plus. Send your CV to marimar.santana@iguecar.com.",
+      "fr": "Expérience préalable dans le poste. Anglais. Les langues sont un plus. CV à marimar.santana@iguecar.com.",
+      "ar": "خبرة سابقة في الوظيفة. الإنجليزية. تُقدَّر اللغات. أرسل سيرتك الذاتية إلى marimar.santana@iguecar.com.",
+      "pt": "Experiência prévia na função. Inglês. Valorizam-se línguas. CV para marimar.santana@iguecar.com."
+    },
+    "enlace": "mailto:marimar.santana@iguecar.com"
+  },
+  {
+    "area": "sociosanitario",
+    "categoria": {
+      "es": "Sociosanitario",
+      "en": "Health & Social Care",
+      "fr": "Socio-sanitaire",
+      "ar": "الرعاية الصحية والاجتماعية",
+      "pt": "Sociossanitário"
+    },
+    "puesto": {
+      "es": "Auxiliares de enfermería o técnicos/as en atención sociosanitaria",
+      "en": "Nursing assistants or social care technicians",
+      "fr": "Aides-soignant·e·s ou technicien·ne·s en soins sociaux et de santé",
+      "ar": "مساعدو/ات تمريض أو تقنيو/ات الرعاية الاجتماعية والصحية",
+      "pt": "Auxiliares de enfermagem ou técnicos/as de cuidados sociossanitários"
+    },
+    "empresa": "Vohale",
+    "ubicacion": "Gran Canaria (Maspalomas, Vecindario y Las Palmas de Gran Canaria)",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Formación sociosanitaria (auxiliar de enfermería, atención a la dependencia o certificado de profesionalidad). CV a rrhh@vohale.com. Contacto: 928 778 003.",
+      "en": "Health and social care training (nursing assistant, dependency care or professional certificate). Send your CV to rrhh@vohale.com. Contact: 928 778 003.",
+      "fr": "Formation socio-sanitaire (aide-soignant·e, aide aux personnes dépendantes ou certificat professionnel). CV à rrhh@vohale.com. Contact : 928 778 003.",
+      "ar": "تكوين صحي اجتماعي (مساعد/ة تمريض أو رعاية المعالين أو شهادة مهنية). أرسل سيرتك الذاتية إلى rrhh@vohale.com. للتواصل: 928 778 003.",
+      "pt": "Formação sociossanitária (auxiliar de enfermagem, apoio à dependência ou certificado profissional). CV para rrhh@vohale.com. Contacto: 928 778 003."
+    },
+    "enlace": "mailto:rrhh@vohale.com"
+  },
+  {
+    "area": "almacen",
+    "categoria": {
+      "es": "Transporte y Conducción",
+      "en": "Transport & Driving",
+      "fr": "Transport et conduite",
+      "ar": "النقل والسياقة",
+      "pt": "Transporte e Condução"
+    },
+    "puesto": {
+      "es": "Personal de reparto",
+      "en": "Delivery staff",
+      "fr": "Personnel de livraison",
+      "ar": "موظفو/ات التوصيل",
+      "pt": "Pessoal de distribuição"
+    },
+    "empresa": "Quesos Cardona de Valsendero",
+    "ubicacion": "Valleseco",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Carné de conducir B. Contacto: 629 688 074. CV a quesoscardona@hotmail.com.",
+      "en": "Driving licence (B). Contact: 629 688 074. Send your CV to quesoscardona@hotmail.com.",
+      "fr": "Permis de conduire B. Contact : 629 688 074. CV à quesoscardona@hotmail.com.",
+      "ar": "رخصة قيادة B. للتواصل: 629 688 074. أرسل سيرتك الذاتية إلى quesoscardona@hotmail.com.",
+      "pt": "Carta de condução B. Contacto: 629 688 074. CV para quesoscardona@hotmail.com."
+    },
+    "enlace": "mailto:quesoscardona@hotmail.com"
+  },
+  {
+    "area": "tercer-sector",
+    "categoria": {
+      "es": "Tercer Sector",
+      "en": "Third Sector",
+      "fr": "Secteur associatif",
+      "ar": "القطاع الثالث",
+      "pt": "Terceiro Setor"
+    },
+    "puesto": {
+      "es": "Integrador/a social (promoción de la autonomía a domicilio)",
+      "en": "Social integration worker (home-based independence support)",
+      "fr": "Intégrateur·rice social·e (promotion de l’autonomie à domicile)",
+      "ar": "مُدمِج/ة اجتماعي/ة (تعزيز الاستقلالية في المنزل)",
+      "pt": "Integrador/a social (promoção da autonomia ao domicílio)"
+    },
+    "empresa": "Centro de Día Casa Hortensia",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "Jornada completa. Contrato indefinido. De lunes a viernes. Salario según convenio. Incorporación inmediata.",
+      "en": "Full time. Permanent contract. Monday to Friday. Pay according to collective agreement. Immediate start.",
+      "fr": "Temps plein. CDI (contrat à durée indéterminée). Du lundi au vendredi. Salaire selon la convention collective. Démarrage immédiat.",
+      "ar": "دوام كامل. عقد دائم. من الاثنين إلى الجمعة. الأجر حسب الاتفاقية الجماعية. الالتحاق فورًا.",
+      "pt": "Tempo inteiro. Contrato sem termo. De segunda a sexta. Salário segundo a convenção coletiva. Início imediato."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "FP de grado superior. Carné de conducir B. Vehículo propio. Carné de manipulador de alimentos. Contacto: 663 349 725. CV a spap1@casahortensia.org.",
+      "en": "Higher vocational qualification. Driving licence (B). Own vehicle. Food handler certificate. Contact: 663 349 725. Send your CV to spap1@casahortensia.org.",
+      "fr": "Diplôme professionnel supérieur (BTS). Permis de conduire B. Véhicule personnel. Certificat de manipulation des aliments. Contact : 663 349 725. CV à spap1@casahortensia.org.",
+      "ar": "تكوين مهني عالٍ. رخصة قيادة B. سيارة خاصة. شهادة تداول الأغذية. للتواصل: 663 349 725. أرسل سيرتك الذاتية إلى spap1@casahortensia.org.",
+      "pt": "Curso profissional de nível superior. Carta de condução B. Veículo próprio. Certificado de manipulador de alimentos. Contacto: 663 349 725. CV para spap1@casahortensia.org."
+    },
+    "enlace": "mailto:spap1@casahortensia.org"
+  },
+  {
+    "area": "hosteleria",
+    "categoria": {
+      "es": "Hostelería y Restauración",
+      "en": "Hospitality & Catering",
+      "fr": "Hôtellerie et restauration",
+      "ar": "الضيافة والمطاعم",
+      "pt": "Hotelaria e Restauração"
+    },
+    "puesto": {
+      "es": "Ayudante de camarero/a (15 h ampliables, de viernes a domingo)",
+      "en": "Assistant waiter/waitress (15 h, can increase, Friday to Sunday)",
+      "fr": "Commis de salle (15 h extensibles, du vendredi au dimanche)",
+      "ar": "مساعد/ة نادل (15 ساعة قابلة للزيادة، من الجمعة إلى الأحد)",
+      "pt": "Ajudante de empregado/a de mesa (15 h alargáveis, de sexta a domingo)"
+    },
+    "empresa": "Brasas & Arroces El Bejeque «Las Canteras»",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "15 horas semanales. Fines de semana. Incorporación inmediata. Salario: 400-700 €/mes.",
+      "en": "15 hours a week. Weekends. Immediate start. Pay: 400-700 €/mes.",
+      "fr": "15 heures par semaine. Week-ends. Démarrage immédiat. Salaire : 400-700 €/mes.",
+      "ar": "15 ساعة أسبوعيًا. عطلات نهاية الأسبوع. الالتحاق فورًا. الأجر: 400-700 €/mes.",
+      "pt": "15 horas semanais. Fins de semana. Início imediato. Salário: 400-700 €/mes."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Experiencia previa en el puesto. Inglés.",
+      "en": "Previous experience in the job. English.",
+      "fr": "Expérience préalable dans le poste. Anglais.",
+      "ar": "خبرة سابقة في الوظيفة. الإنجليزية.",
+      "pt": "Experiência prévia na função. Inglês."
+    },
+    "enlace": "https://jobtoday.com/es/trabajo/ayudante-de-camarero-a-yGb68Q"
+  },
+  {
+    "area": "construccion",
+    "categoria": {
+      "es": "Construcción y Mantenimiento",
+      "en": "Construction & Maintenance",
+      "fr": "Construction et maintenance",
+      "ar": "البناء والصيانة",
+      "pt": "Construção e Manutenção"
+    },
+    "puesto": {
+      "es": "Mecánicos/as de mantenimiento de edificios y equipamientos urbanos",
+      "en": "Building and public facilities maintenance mechanics",
+      "fr": "Mécaniciens·nes de maintenance de bâtiments et équipements urbains",
+      "ar": "ميكانيكيو/ات صيانة المباني والتجهيزات الحضرية",
+      "pt": "Mecânicos/as de manutenção de edifícios e equipamentos urbanos"
+    },
+    "empresa": "Servicio Canario de Empleo",
+    "ubicacion": "Telde",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "FP de grado medio. Para inscribirte tienes que estar registrado/a como demandante de empleo en el SCE (tel. 928 117 733).",
+      "en": "Intermediate vocational qualification. To apply, you must be registered as a job seeker with the SCE (Canary Islands Employment Service, tel. 928 117 733).",
+      "fr": "Diplôme professionnel de niveau intermédiaire. Pour postuler, tu dois être inscrit·e comme demandeur·se d’emploi au SCE (Service canarien de l’emploi, tél. 928 117 733).",
+      "ar": "تكوين مهني متوسط. للتقديم يجب أن تكون مسجلاً كباحث عن عمل في SCE (خدمة التشغيل الكنارية، الهاتف 928 117 733).",
+      "pt": "Curso profissional de nível médio. Para se inscrever tem de estar registado/a como candidato/a a emprego no SCE (Serviço Canário de Emprego, tel. 928 117 733)."
+    },
+    "enlace": "https://www.gobiernodecanarias.org/empleo/sce/principal/areas_tematicas/empleo/demanda_y_ofertas_de_empleo/buscador_ofertas_empleo.html?cod_buscar=008100&is_open=true"
+  },
+  {
+    "area": "comercio",
+    "categoria": {
+      "es": "Comercio y Ventas",
+      "en": "Retail & Sales",
+      "fr": "Commerce et vente",
+      "ar": "التجارة والمبيعات",
+      "pt": "Comércio e Vendas"
+    },
+    "puesto": {
+      "es": "Vendedores/as técnicos/as de vehículos",
+      "en": "Technical car salespeople",
+      "fr": "Vendeurs·ses techniques automobiles",
+      "ar": "بائعو/ات سيارات تقنيون/ات",
+      "pt": "Vendedores/as técnicos/as de automóveis"
+    },
+    "empresa": "Servicio Canario de Empleo",
+    "ubicacion": "Santa Lucía de Tirajana",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Carné de conducir B. Experiencia mínima de 6 meses. Para inscribirte tienes que estar registrado/a como demandante de empleo en el SCE (tel. 928 117 733).",
+      "en": "Driving licence (B). At least 6 months of experience. To apply, you must be registered as a job seeker with the SCE (Canary Islands Employment Service, tel. 928 117 733).",
+      "fr": "Permis de conduire B. Au moins 6 mois d’expérience. Pour postuler, tu dois être inscrit·e comme demandeur·se d’emploi au SCE (Service canarien de l’emploi, tél. 928 117 733).",
+      "ar": "رخصة قيادة B. خبرة لا تقل عن 6 أشهر. للتقديم يجب أن تكون مسجلاً كباحث عن عمل في SCE (خدمة التشغيل الكنارية، الهاتف 928 117 733).",
+      "pt": "Carta de condução B. Experiência mínima de 6 meses. Para se inscrever tem de estar registado/a como candidato/a a emprego no SCE (Serviço Canário de Emprego, tel. 928 117 733)."
+    },
+    "enlace": "https://www.gobiernodecanarias.org/empleo/sce/principal/areas_tematicas/empleo/demanda_y_ofertas_de_empleo/buscador_ofertas_empleo.html?cod_buscar=008098&is_open=true"
+  },
+  {
+    "area": "otros",
+    "categoria": {
+      "es": "Seguridad",
+      "en": "Security",
+      "fr": "Sécurité",
+      "ar": "الأمن والحراسة",
+      "pt": "Segurança"
+    },
+    "puesto": {
+      "es": "Portero/a",
+      "en": "Doorman / concierge",
+      "fr": "Concierge / gardien·ne",
+      "ar": "بواب/ة",
+      "pt": "Porteiro/a"
+    },
+    "empresa": "Servicio Canario de Empleo",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Oferta para personas con certificado de discapacidad. Para inscribirte tienes que estar registrado/a como demandante de empleo en el SCE (tel. 928 117 733).",
+      "en": "Job for people with an official disability certificate. To apply, you must be registered as a job seeker with the SCE (Canary Islands Employment Service, tel. 928 117 733).",
+      "fr": "Offre réservée aux personnes avec certificat de handicap. Pour postuler, tu dois être inscrit·e comme demandeur·se d’emploi au SCE (Service canarien de l’emploi, tél. 928 117 733).",
+      "ar": "عرض للأشخاص الحاصلين على شهادة إعاقة. للتقديم يجب أن تكون مسجلاً كباحث عن عمل في SCE (خدمة التشغيل الكنارية، الهاتف 928 117 733).",
+      "pt": "Oferta para pessoas com certificado de deficiência. Para se inscrever tem de estar registado/a como candidato/a a emprego no SCE (Serviço Canário de Emprego, tel. 928 117 733)."
+    },
+    "enlace": "https://www.gobiernodecanarias.org/empleo/sce/principal/areas_tematicas/empleo/demanda_y_ofertas_de_empleo/buscador_ofertas_empleo.html?cod_buscar=007189&is_open=true"
+  },
+  {
+    "area": "comercio",
+    "categoria": {
+      "es": "Comercio y Ventas",
+      "en": "Retail & Sales",
+      "fr": "Commerce et vente",
+      "ar": "التجارة والمبيعات",
+      "pt": "Comércio e Vendas"
+    },
+    "puesto": {
+      "es": "Comercial",
+      "en": "Sales representative",
+      "fr": "Commercial·e",
+      "ar": "مندوب/ة مبيعات",
+      "pt": "Comercial"
+    },
+    "empresa": "Servicio Canario de Empleo",
+    "ubicacion": "Telde",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Oferta para personas con certificado de discapacidad. Experiencia mínima de 1 año. Carné de conducir B. Vehículo propio. Para inscribirte tienes que estar registrado/a como demandante de empleo en el SCE (tel. 928 117 733).",
+      "en": "Job for people with an official disability certificate. At least 1 year of experience. Driving licence (B). Own vehicle. To apply, you must be registered as a job seeker with the SCE (Canary Islands Employment Service, tel. 928 117 733).",
+      "fr": "Offre réservée aux personnes avec certificat de handicap. Au moins 1 an d’expérience. Permis de conduire B. Véhicule personnel. Pour postuler, tu dois être inscrit·e comme demandeur·se d’emploi au SCE (Service canarien de l’emploi, tél. 928 117 733).",
+      "ar": "عرض للأشخاص الحاصلين على شهادة إعاقة. خبرة لا تقل عن 1 سنة. رخصة قيادة B. سيارة خاصة. للتقديم يجب أن تكون مسجلاً كباحث عن عمل في SCE (خدمة التشغيل الكنارية، الهاتف 928 117 733).",
+      "pt": "Oferta para pessoas com certificado de deficiência. Experiência mínima de 1 ano. Carta de condução B. Veículo próprio. Para se inscrever tem de estar registado/a como candidato/a a emprego no SCE (Serviço Canário de Emprego, tel. 928 117 733)."
+    },
+    "enlace": "https://www.gobiernodecanarias.org/empleo/sce/principal/areas_tematicas/empleo/demanda_y_ofertas_de_empleo/buscador_ofertas_empleo.html?cod_buscar=007501&is_open=true"
+  },
+  {
+    "area": "tercer-sector",
+    "categoria": {
+      "es": "Tercer Sector",
+      "en": "Third Sector",
+      "fr": "Secteur associatif",
+      "ar": "القطاع الثالث",
+      "pt": "Terceiro Setor"
+    },
+    "puesto": {
+      "es": "Técnico/a de intervención (sustitución)",
+      "en": "Intervention officer (cover contract)",
+      "fr": "Technicien·ne d’intervention sociale (remplacement)",
+      "ar": "تقني/ة تدخل اجتماعي (عقد تعويض)",
+      "pt": "Técnico/a de intervenção (substituição)"
+    },
+    "empresa": "CEAR",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "Jornada completa. De lunes a viernes. Turno de mañana. Sustitución.",
+      "en": "Full time. Monday to Friday. Morning shift. Cover contract.",
+      "fr": "Temps plein. Du lundi au vendredi. Horaire du matin. Remplacement.",
+      "ar": "دوام كامل. من الاثنين إلى الجمعة. نوبة صباحية. عقد تعويض.",
+      "pt": "Tempo inteiro. De segunda a sexta. Turno da manhã. Substituição."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Titulación universitaria. Experiencia mínima de 3 años. Francés. Inglés.",
+      "en": "University degree. At least 3 years of experience. French. English.",
+      "fr": "Diplôme universitaire. Au moins 3 ans d’expérience. Français. Anglais.",
+      "ar": "شهادة جامعية. خبرة لا تقل عن 3 سنوات. الفرنسية. الإنجليزية.",
+      "pt": "Licenciatura. Experiência mínima de 3 anos. Francês. Inglês."
+    },
+    "enlace": "https://www.spainjobs.io/es/empresas/cear/tecnicoa-de-intervencion-sustitucion-gran-canaria-delegacion-canarias--0637df8c4c"
+  },
+  {
+    "area": "tercer-sector",
+    "categoria": {
+      "es": "Tercer Sector",
+      "en": "Third Sector",
+      "fr": "Secteur associatif",
+      "ar": "القطاع الثالث",
+      "pt": "Terceiro Setor"
+    },
+    "puesto": {
+      "es": "Educador/a social (suplencias e interinidades)",
+      "en": "Social educator (cover and temporary posts)",
+      "fr": "Éducateur·rice spécialisé·e (remplacements et intérims)",
+      "ar": "مربي/ة اجتماعي/ة (تعويضات ومناصب مؤقتة)",
+      "pt": "Educador/a social (substituições e interinidades)"
+    },
+    "empresa": "Fundación SAMU",
+    "ubicacion": "Gran Canaria",
+    "jornada": {
+      "es": "Sustitución.",
+      "en": "Cover contract.",
+      "fr": "Remplacement.",
+      "ar": "عقد تعويض.",
+      "pt": "Substituição."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Titulación universitaria.",
+      "en": "University degree.",
+      "fr": "Diplôme universitaire.",
+      "ar": "شهادة جامعية.",
+      "pt": "Licenciatura."
+    },
+    "enlace": "https://empleo.samu.es/ubicacion-empleo/gran-canaria/"
+  },
+  {
+    "area": "tercer-sector",
+    "categoria": {
+      "es": "Tercer Sector",
+      "en": "Third Sector",
+      "fr": "Secteur associatif",
+      "ar": "القطاع الثالث",
+      "pt": "Terceiro Setor"
+    },
+    "puesto": {
+      "es": "Educador/a social (menores y familias)",
+      "en": "Social educator (children and families)",
+      "fr": "Éducateur·rice spécialisé·e (mineurs et familles)",
+      "ar": "مربي/ة اجتماعي/ة (القاصرون والأسر)",
+      "pt": "Educador/a social (menores e famílias)"
+    },
+    "empresa": "Fundación SAMU",
+    "ubicacion": "Santa Brígida",
+    "jornada": {
+      "es": "Hasta el 31/12/2026.",
+      "en": "Until 31/12/2026.",
+      "fr": "Jusqu’au 31/12/2026.",
+      "ar": "حتى 31/12/2026.",
+      "pt": "Até 31/12/2026."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Titulación universitaria. Carné de conducir B.",
+      "en": "University degree. Driving licence (B).",
+      "fr": "Diplôme universitaire. Permis de conduire B.",
+      "ar": "شهادة جامعية. رخصة قيادة B.",
+      "pt": "Licenciatura. Carta de condução B."
+    },
+    "enlace": "https://empleo.samu.es/ubicacion-empleo/gran-canaria/"
+  },
+  {
+    "area": "construccion",
+    "categoria": {
+      "es": "Construcción y Mantenimiento",
+      "en": "Construction & Maintenance",
+      "fr": "Construction et maintenance",
+      "ar": "البناء والصيانة",
+      "pt": "Construção e Manutenção"
+    },
+    "puesto": {
+      "es": "Encargado/a de mantenimiento",
+      "en": "Maintenance supervisor",
+      "fr": "Responsable de maintenance",
+      "ar": "مسؤول/ة الصيانة",
+      "pt": "Encarregado/a de manutenção"
+    },
+    "empresa": "Fundación SAMU",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Experiencia previa en el puesto.",
+      "en": "Previous experience in the job.",
+      "fr": "Expérience préalable dans le poste.",
+      "ar": "خبرة سابقة في الوظيفة.",
+      "pt": "Experiência prévia na função."
+    },
+    "enlace": "https://empleo.samu.es/ubicacion-empleo/gran-canaria/"
+  },
+  {
+    "area": "construccion",
+    "categoria": {
+      "es": "Construcción y Mantenimiento",
+      "en": "Construction & Maintenance",
+      "fr": "Construction et maintenance",
+      "ar": "البناء والصيانة",
+      "pt": "Construção e Manutenção"
+    },
+    "puesto": {
+      "es": "Técnico/a de mantenimiento multidisciplinar (BMS)",
+      "en": "Multi-skilled maintenance technician (BMS)",
+      "fr": "Technicien·ne de maintenance polyvalent·e (GTB/BMS)",
+      "ar": "تقني/ة صيانة متعدد/ة المهارات (BMS)",
+      "pt": "Técnico/a de manutenção multidisciplinar (BMS)"
+    },
+    "empresa": "Grupo Tecman",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "FP de grado medio. Experiencia previa en el puesto. Formación en PRL.",
+      "en": "Intermediate vocational qualification. Previous experience in the job. Occupational health and safety training (PRL).",
+      "fr": "Diplôme professionnel de niveau intermédiaire. Expérience préalable dans le poste. Formation en prévention des risques (PRL).",
+      "ar": "تكوين مهني متوسط. خبرة سابقة في الوظيفة. تكوين في الوقاية من المخاطر المهنية.",
+      "pt": "Curso profissional de nível médio. Experiência prévia na função. Formação em segurança no trabalho."
+    },
+    "enlace": "https://www.jobijoba.es/oferta-empleo/69/2eddb3cd1f42504e457b82fd9b09f659"
+  },
+  {
+    "area": "construccion",
+    "categoria": {
+      "es": "Construcción y Mantenimiento",
+      "en": "Construction & Maintenance",
+      "fr": "Construction et maintenance",
+      "ar": "البناء والصيانة",
+      "pt": "Construção e Manutenção"
+    },
+    "puesto": {
+      "es": "Ayudante de mantenimiento (hotel)",
+      "en": "Maintenance assistant (hotel)",
+      "fr": "Aide de maintenance (hôtel)",
+      "ar": "مساعد/ة صيانة (فندق)",
+      "pt": "Ajudante de manutenção (hotel)"
+    },
+    "empresa": "Temporing",
+    "ubicacion": "Arguineguín (Mogán) y Vecindario",
+    "jornada": {
+      "es": "A través de ETT.",
+      "en": "Through a temp agency.",
+      "fr": "Via une agence d’intérim.",
+      "ar": "عبر وكالة توظيف مؤقت.",
+      "pt": "Através de empresa de trabalho temporário."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Se valora experiencia.",
+      "en": "Experience is a plus.",
+      "fr": "L’expérience est un plus.",
+      "ar": "تُقدَّر الخبرة.",
+      "pt": "Valoriza-se experiência."
+    },
+    "enlace": "https://www.spainjobs.io/es/empresas/temporing/ayudante-de-mantenimiento-zona-sur-de-gran-canaria--22e9747fa0"
+  },
+  {
+    "area": "construccion",
+    "categoria": {
+      "es": "Construcción y Mantenimiento",
+      "en": "Construction & Maintenance",
+      "fr": "Construction et maintenance",
+      "ar": "البناء والصيانة",
+      "pt": "Construção e Manutenção"
+    },
+    "puesto": {
+      "es": "Operario/a de mantenimiento (12 h, horario flexible)",
+      "en": "Maintenance operative (12 h, flexible hours)",
+      "fr": "Agent·e de maintenance (12 h, horaires flexibles)",
+      "ar": "عامل/ة صيانة (12 ساعة، توقيت مرن)",
+      "pt": "Operador/a de manutenção (12 h, horário flexível)"
+    },
+    "empresa": "Leonar Creations",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "12 horas semanales. Incorporación inmediata.",
+      "en": "12 hours a week. Immediate start.",
+      "fr": "12 heures par semaine. Démarrage immédiat.",
+      "ar": "12 ساعة أسبوعيًا. الالتحاق فورًا.",
+      "pt": "12 horas semanais. Início imediato."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Carné de conducir B.",
+      "en": "Driving licence (B).",
+      "fr": "Permis de conduire B.",
+      "ar": "رخصة قيادة B.",
+      "pt": "Carta de condução B."
+    },
+    "enlace": "https://jobtoday.com/es/trabajo/operario-a-de-mantenimiento-yGb1ZA"
+  },
+  {
+    "area": "limpieza",
+    "categoria": {
+      "es": "Limpieza y Mantenimiento",
+      "en": "Cleaning & Maintenance",
+      "fr": "Nettoyage et entretien",
+      "ar": "التنظيف والصيانة",
+      "pt": "Limpeza e Manutenção"
+    },
+    "puesto": {
+      "es": "Personal de limpieza (sustitución de unos 80 días)",
+      "en": "Cleaning staff (about 80-day cover)",
+      "fr": "Personnel de nettoyage (remplacement d’environ 80 jours)",
+      "ar": "عمال/عاملات النظافة (تعويض لمدة 80 يومًا تقريبًا)",
+      "pt": "Pessoal de limpeza (substituição de cerca de 80 dias)"
+    },
+    "empresa": "Grupo Armonia",
+    "ubicacion": "Gáldar",
+    "jornada": {
+      "es": "27 horas semanales. Sustitución. Incorporación inmediata.",
+      "en": "27 hours a week. Cover contract. Immediate start.",
+      "fr": "27 heures par semaine. Remplacement. Démarrage immédiat.",
+      "ar": "27 ساعة أسبوعيًا. عقد تعويض. الالتحاق فورًا.",
+      "pt": "27 horas semanais. Substituição. Início imediato."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Experiencia previa en el puesto.",
+      "en": "Previous experience in the job.",
+      "fr": "Expérience préalable dans le poste.",
+      "ar": "خبرة سابقة في الوظيفة.",
+      "pt": "Experiência prévia na função."
+    },
+    "enlace": "https://www.infojobs.net/galdar/personal-limpieza-las-palmas-gran-canaria-incorporacion-inmediata/of-i42b1342f544fba83571e519383773e"
+  },
+  {
+    "area": "limpieza",
+    "categoria": {
+      "es": "Limpieza y Mantenimiento",
+      "en": "Cleaning & Maintenance",
+      "fr": "Nettoyage et entretien",
+      "ar": "التنظيف والصيانة",
+      "pt": "Limpeza e Manutenção"
+    },
+    "puesto": {
+      "es": "Limpiador/a para parque temático",
+      "en": "Theme park cleaner",
+      "fr": "Agent·e d’entretien pour parc d’attractions",
+      "ar": "عامل/ة نظافة في مدينة ألعاب",
+      "pt": "Empregado/a de limpeza para parque temático"
+    },
+    "empresa": "Clece",
+    "ubicacion": "San Bartolomé de Tirajana",
+    "jornada": {
+      "es": "Jornada parcial. Contrato temporal.",
+      "en": "Part time. Temporary contract.",
+      "fr": "Temps partiel. Contrat temporaire.",
+      "ar": "دوام جزئي. عقد مؤقت.",
+      "pt": "Tempo parcial. Contrato a termo."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Se valora experiencia.",
+      "en": "Experience is a plus.",
+      "fr": "L’expérience est un plus.",
+      "ar": "تُقدَّر الخبرة.",
+      "pt": "Valoriza-se experiência."
+    },
+    "enlace": "https://static.oficinaempleo.com/oferta-empleo/limpiadora-para-parque-tematico-en-san-bartolome-197912742"
+  },
+  {
+    "area": "limpieza",
+    "categoria": {
+      "es": "Limpieza y Mantenimiento",
+      "en": "Cleaning & Maintenance",
+      "fr": "Nettoyage et entretien",
+      "ar": "التنظيف والصيانة",
+      "pt": "Limpeza e Manutenção"
+    },
+    "puesto": {
+      "es": "Limpiador/a (2 plazas)",
+      "en": "Cleaner (2 vacancies)",
+      "fr": "Agent·e d’entretien (2 postes)",
+      "ar": "عامل/ة نظافة (شاغران)",
+      "pt": "Empregado/a de limpeza (2 vagas)"
+    },
+    "empresa": "Grupo EULEN",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "Jornada parcial. Fijo discontinuo. 2 plazas. Incorporación inmediata.",
+      "en": "Part time. Seasonal permanent contract (fijo discontinuo). 2 vacancies. Immediate start.",
+      "fr": "Temps partiel. Contrat permanent discontinu. 2 postes. Démarrage immédiat.",
+      "ar": "دوام جزئي. عقد دائم متقطع. 2 شواغر. الالتحاق فورًا.",
+      "pt": "Tempo parcial. Contrato permanente intermitente. 2 vagas. Início imediato."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Experiencia mínima de 1 año.",
+      "en": "At least 1 year of experience.",
+      "fr": "Au moins 1 an d’expérience.",
+      "ar": "خبرة لا تقل عن 1 سنة.",
+      "pt": "Experiência mínima de 1 ano."
+    },
+    "enlace": "https://www.infojobs.net/vacante/limpiador/of-i26fd74f89e4bbb8bce14dd43324e04"
+  },
+  {
+    "area": "limpieza",
+    "categoria": {
+      "es": "Limpieza y Mantenimiento",
+      "en": "Cleaning & Maintenance",
+      "fr": "Nettoyage et entretien",
+      "ar": "التنظيف والصيانة",
+      "pt": "Limpeza e Manutenção"
+    },
+    "puesto": {
+      "es": "Limpiador/a",
+      "en": "Cleaner",
+      "fr": "Agent·e de nettoyage",
+      "ar": "عامل/ة تنظيف",
+      "pt": "Empregado/a de limpeza"
+    },
+    "empresa": "Grupo SIFU",
+    "ubicacion": "Arinaga, Telde y sur de Gran Canaria",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Oferta para personas con certificado de discapacidad.",
+      "en": "Job for people with an official disability certificate.",
+      "fr": "Offre réservée aux personnes avec certificat de handicap.",
+      "ar": "عرض للأشخاص الحاصلين على شهادة إعاقة.",
+      "pt": "Oferta para pessoas com certificado de deficiência."
+    },
+    "enlace": "https://www.voxjobs.es/ofertas/limpiador-a-zona-arinaga-maspalomas-33-discapacidad-las-palmas-de-34ca6747"
+  },
+  {
+    "area": "limpieza",
+    "categoria": {
+      "es": "Limpieza y Mantenimiento",
+      "en": "Cleaning & Maintenance",
+      "fr": "Nettoyage et entretien",
+      "ar": "التنظيف والصيانة",
+      "pt": "Limpeza e Manutenção"
+    },
+    "puesto": {
+      "es": "Limpiador/a (centro logístico El Rincón)",
+      "en": "Cleaner (El Rincón logistics centre)",
+      "fr": "Agent·e d’entretien (centre logistique El Rincón)",
+      "ar": "عامل/ة نظافة (المركز اللوجستي El Rincón)",
+      "pt": "Empregado/a de limpeza (centro logístico El Rincón)"
+    },
+    "empresa": "Clece",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Se valora experiencia.",
+      "en": "Experience is a plus.",
+      "fr": "L’expérience est un plus.",
+      "ar": "تُقدَّر الخبرة.",
+      "pt": "Valoriza-se experiência."
+    },
+    "enlace": "https://canaldeempleo.es/CLECE/go/CLECE/910702/"
+  },
+  {
+    "area": "limpieza",
+    "categoria": {
+      "es": "Limpieza y Mantenimiento",
+      "en": "Cleaning & Maintenance",
+      "fr": "Nettoyage et entretien",
+      "ar": "التنظيف والصيانة",
+      "pt": "Limpeza e Manutenção"
+    },
+    "puesto": {
+      "es": "Limpiador/a especialista con maquinaria (Auditorio)",
+      "en": "Specialist machine cleaner (Auditorium)",
+      "fr": "Agent·e d’entretien spécialisé·e avec machines (Auditorium)",
+      "ar": "عامل/ة نظافة متخصص/ة بالآلات (قاعة المؤتمرات Auditorio)",
+      "pt": "Empregado/a de limpeza especializado/a com máquinas (Auditório)"
+    },
+    "empresa": "Clece",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Experiencia previa en el puesto.",
+      "en": "Previous experience in the job.",
+      "fr": "Expérience préalable dans le poste.",
+      "ar": "خبرة سابقة في الوظيفة.",
+      "pt": "Experiência prévia na função."
+    },
+    "enlace": "https://canaldeempleo.es/CLECE/go/CLECE/910702/"
+  },
+  {
+    "area": "tercer-sector",
+    "categoria": {
+      "es": "Tercer Sector",
+      "en": "Third Sector",
+      "fr": "Secteur associatif",
+      "ar": "القطاع الثالث",
+      "pt": "Terceiro Setor"
+    },
+    "puesto": {
+      "es": "Técnico/a en integración social (atención a domicilio, SPAP)",
+      "en": "Social integration technician (home care, SPAP)",
+      "fr": "Technicien·ne en intégration sociale (à domicile, SPAP)",
+      "ar": "تقني/ة إدماج اجتماعي (رعاية منزلية، SPAP)",
+      "pt": "Técnico/a de integração social (apoio domiciliário, SPAP)"
+    },
+    "empresa": "APROSU",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "24 horas semanales. Contrato indefinido. Salario: 12.383,98 € brutos/año.",
+      "en": "24 hours a week. Permanent contract. Pay: 12.383,98 € brutos/año.",
+      "fr": "24 heures par semaine. CDI (contrat à durée indéterminée). Salaire : 12.383,98 € brutos/año.",
+      "ar": "24 ساعة أسبوعيًا. عقد دائم. الأجر: 12.383,98 € brutos/año.",
+      "pt": "24 horas semanais. Contrato sem termo. Salário: 12.383,98 € brutos/año."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "FP de grado superior. Certificado de delitos de naturaleza sexual.",
+      "en": "Higher vocational qualification. Certificate of no sexual offences.",
+      "fr": "Diplôme professionnel supérieur (BTS). Certificat d’absence d’infractions sexuelles.",
+      "ar": "تكوين مهني عالٍ. شهادة خلو السوابق في الجرائم الجنسية.",
+      "pt": "Curso profissional de nível superior. Certificado de ausência de crimes sexuais."
+    },
+    "enlace": "https://talento.aprosu.com/jobs/tecnico-a-en-integracion-social-spap"
+  },
+  {
+    "area": "limpieza",
+    "categoria": {
+      "es": "Limpieza y Mantenimiento",
+      "en": "Cleaning & Maintenance",
+      "fr": "Nettoyage et entretien",
+      "ar": "التنظيف والصيانة",
+      "pt": "Limpeza e Manutenção"
+    },
+    "puesto": {
+      "es": "Retén de limpieza y control de accesos en vertederos (Salto del Negro y Juan Grande)",
+      "en": "Standby cleaning and access control staff at landfills (Salto del Negro and Juan Grande)",
+      "fr": "Agent·e de réserve nettoyage et contrôle des accès en décharges (Salto del Negro et Juan Grande)",
+      "ar": "عامل/ة احتياطي/ة للنظافة ومراقبة الدخول في مطارح النفايات (Salto del Negro وJuan Grande)",
+      "pt": "Pessoal de reserva de limpeza e controlo de acessos em aterros (Salto del Negro e Juan Grande)"
+    },
+    "empresa": "Integra CEE (Clece)",
+    "ubicacion": "Las Palmas de Gran Canaria y San Bartolomé de Tirajana",
+    "jornada": {
+      "es": "32 horas semanales. De lunes a domingo. Sustitución. Salario: 1.014,85 € brutos/mes.",
+      "en": "32 hours a week. Monday to Sunday. Cover contract. Pay: 1.014,85 € brutos/mes.",
+      "fr": "32 heures par semaine. Du lundi au dimanche. Remplacement. Salaire : 1.014,85 € brutos/mes.",
+      "ar": "32 ساعة أسبوعيًا. من الاثنين إلى الأحد. عقد تعويض. الأجر: 1.014,85 € brutos/mes.",
+      "pt": "32 horas semanais. De segunda a domingo. Substituição. Salário: 1.014,85 € brutos/mes."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Carné de conducir B. Vehículo propio. Prioridad para personas con certificado de discapacidad (33 % o más).",
+      "en": "Driving licence (B). Own vehicle. Priority for people with a disability certificate (33% or more).",
+      "fr": "Permis de conduire B. Véhicule personnel. Priorité aux personnes avec un certificat de handicap (33 % ou plus).",
+      "ar": "رخصة قيادة B. سيارة خاصة. الأولوية للأشخاص الحاصلين على شهادة إعاقة (33٪ أو أكثر).",
+      "pt": "Carta de condução B. Veículo próprio. Prioridade para pessoas com certificado de incapacidade (33 % ou mais)."
+    },
+    "enlace": "https://canaldeempleo.es/INTEGRACEE/job/Palmas-De-Gran-Canaria%2C-Las-Ret%C3%A9n-Limpieza-y-Gesti%C3%B3n-de-Residuos-Vertederos-%28Salto-del-Negro-y-Juan-Grande%29-Las-35016/1377570857/"
+  },
+  {
+    "area": "limpieza",
+    "categoria": {
+      "es": "Limpieza y Mantenimiento",
+      "en": "Cleaning & Maintenance",
+      "fr": "Nettoyage et entretien",
+      "ar": "التنظيف والصيانة",
+      "pt": "Limpeza e Manutenção"
+    },
+    "puesto": {
+      "es": "Limpiador/a de instalaciones (lavandería industrial)",
+      "en": "Facilities cleaner (industrial laundry)",
+      "fr": "Agent·e d’entretien des locaux (blanchisserie industrielle)",
+      "ar": "عامل/ة نظافة المرافق (مصبنة صناعية)",
+      "pt": "Empregado/a de limpeza de instalações (lavandaria industrial)"
+    },
+    "empresa": "ILUNION TextilCare",
+    "ubicacion": "Polígono El Goro (Telde)",
+    "jornada": {
+      "es": "Turnos rotativos.",
+      "en": "Rotating shifts.",
+      "fr": "Horaires tournants.",
+      "ar": "نوبات متناوبة.",
+      "pt": "Turnos rotativos."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Oferta para personas con certificado de discapacidad. Carné de conducir B.",
+      "en": "Job for people with an official disability certificate. Driving licence (B).",
+      "fr": "Offre réservée aux personnes avec certificat de handicap. Permis de conduire B.",
+      "ar": "عرض للأشخاص الحاصلين على شهادة إعاقة. رخصة قيادة B.",
+      "pt": "Oferta para pessoas com certificado de deficiência. Carta de condução B."
+    },
+    "enlace": "https://freehire.me/jobs/ilunion-textilcare-limpiador-de-instalaciones-h-m-d-con-discapacidad-telde-ilunion-ijizgm6i"
+  },
+  {
+    "area": "sociosanitario",
+    "categoria": {
+      "es": "Sociosanitario",
+      "en": "Health & Social Care",
+      "fr": "Socio-sanitaire",
+      "ar": "الرعاية الصحية والاجتماعية",
+      "pt": "Sociossanitário"
+    },
+    "puesto": {
+      "es": "Auxiliar de enfermería o gerocultor/a",
+      "en": "Nursing assistant or geriatric care assistant",
+      "fr": "Aide-soignant·e ou auxiliaire en gérontologie",
+      "ar": "مساعد/ة تمريض أو مرافق/ة كبار السن",
+      "pt": "Auxiliar de enfermagem ou auxiliar de geriatria"
+    },
+    "empresa": "Hogar de Ancianos Nuestra Señora del Pino",
+    "ubicacion": "Tafira Baja (Las Palmas de Gran Canaria)",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Formación sociosanitaria (auxiliar de enfermería, atención a la dependencia o certificado de profesionalidad). WhatsApp: 623 99 94 21.",
+      "en": "Health and social care training (nursing assistant, dependency care or professional certificate). WhatsApp: 623 99 94 21.",
+      "fr": "Formation socio-sanitaire (aide-soignant·e, aide aux personnes dépendantes ou certificat professionnel). WhatsApp : 623 99 94 21.",
+      "ar": "تكوين صحي اجتماعي (مساعد/ة تمريض أو رعاية المعالين أو شهادة مهنية). واتساب: 623 99 94 21.",
+      "pt": "Formação sociossanitária (auxiliar de enfermagem, apoio à dependência ou certificado profissional). WhatsApp: 623 99 94 21."
+    },
+    "enlace": "https://wa.me/34623999421"
+  },
+  {
+    "area": "administracion",
+    "categoria": {
+      "es": "Administración/Oficinas",
+      "en": "Administration/Office",
+      "fr": "Administration/Bureau",
+      "ar": "الإدارة/المكاتب",
+      "pt": "Administração/Escritórios"
+    },
+    "puesto": {
+      "es": "Atención al cliente, administración y apoyo al taller",
+      "en": "Customer service, administration and workshop support",
+      "fr": "Service client, administration et soutien à l’atelier",
+      "ar": "خدمة العملاء والإدارة ودعم الورشة",
+      "pt": "Atendimento ao cliente, administração e apoio à oficina"
+    },
+    "empresa": "Grabados Canarias",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "Jornada completa. Contrato indefinido. Salario: 19.000-21.000 € brutos/año.",
+      "en": "Full time. Permanent contract. Pay: 19.000-21.000 € brutos/año.",
+      "fr": "Temps plein. CDI (contrat à durée indéterminée). Salaire : 19.000-21.000 € brutos/año.",
+      "ar": "دوام كامل. عقد دائم. الأجر: 19.000-21.000 € brutos/año.",
+      "pt": "Tempo inteiro. Contrato sem termo. Salário: 19.000-21.000 € brutos/año."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Se valora experiencia.",
+      "en": "Experience is a plus.",
+      "fr": "L’expérience est un plus.",
+      "ar": "تُقدَّر الخبرة.",
+      "pt": "Valoriza-se experiência."
+    },
+    "enlace": "https://www.infojobs.net/las-palmas-de-gran-canaria/atencion-al-cliente-administracion-apoyo-taller/of-iadc4134c2b4017be49939ce498d0b0"
+  },
+  {
+    "area": "administracion",
+    "categoria": {
+      "es": "Administración/Oficinas",
+      "en": "Administration/Office",
+      "fr": "Administration/Bureau",
+      "ar": "الإدارة/المكاتب",
+      "pt": "Administração/Escritórios"
+    },
+    "puesto": {
+      "es": "Administrativo/a de tráfico y operaciones de transporte internacional",
+      "en": "International transport traffic and operations administrator",
+      "fr": "Employé·e administratif·ve trafic et opérations de transport international",
+      "ar": "موظف/ة إداري/ة لحركة وعمليات النقل الدولي",
+      "pt": "Administrativo/a de tráfego e operações de transporte internacional"
+    },
+    "empresa": "Empresa de transporte",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "Contrato indefinido. Turno de mañana. Salario: 18.000-22.000 € brutos/año.",
+      "en": "Permanent contract. Morning shift. Pay: 18.000-22.000 € brutos/año.",
+      "fr": "CDI (contrat à durée indéterminée). Horaire du matin. Salaire : 18.000-22.000 € brutos/año.",
+      "ar": "عقد دائم. نوبة صباحية. الأجر: 18.000-22.000 € brutos/año.",
+      "pt": "Contrato sem termo. Turno da manhã. Salário: 18.000-22.000 € brutos/año."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Experiencia previa en el puesto. ⚠️ Oferta no verificada por Ubuntu Canarias: anuncio de un particular o sin nombre de empresa. Ubuntu Canarias no se hace responsable. Antes de aceptar, confirma por escrito quién contrata, el contrato, el salario y el horario. No entregues documentos originales ni pagues nada.",
+      "en": "Previous experience in the job. ⚠️ Offer not verified by Ubuntu Canarias: private advert or no company name given. Ubuntu Canarias is not responsible. Before accepting, confirm in writing who is hiring, the contract, pay and hours. Do not hand over original documents or pay anything.",
+      "fr": "Expérience préalable dans le poste. ⚠️ Offre non vérifiée par Ubuntu Canarias : annonce d’un particulier ou sans nom d’entreprise. Ubuntu Canarias décline toute responsabilité. Avant d’accepter, confirme par écrit qui embauche, le contrat, le salaire et les horaires. Ne remets pas de documents originaux et ne paie rien.",
+      "ar": "خبرة سابقة في الوظيفة. ⚠️ عرض لم تتحقق منه Ubuntu Canarias: إعلان من فرد أو بدون اسم شركة. Ubuntu Canarias غير مسؤولة. قبل القبول، تأكد كتابيًا من الجهة المشغّلة والعقد والأجر والتوقيت. لا تسلّم وثائق أصلية ولا تدفع أي مبلغ.",
+      "pt": "Experiência prévia na função. ⚠️ Oferta não verificada pela Ubuntu Canarias: anúncio de um particular ou sem nome de empresa. A Ubuntu Canarias não se responsabiliza. Antes de aceitar, confirme por escrito quem contrata, o contrato, o salário e o horário. Não entregue documentos originais nem pague nada."
+    },
+    "enlace": "https://www.infojobs.net/las-palmas-de-gran-canaria/administrativo-trafico-operaciones-transporte-internacional/of-iec1e12d155461692ec977b3009ee11"
+  },
+  {
+    "area": "administracion",
+    "categoria": {
+      "es": "Administración/Oficinas",
+      "en": "Administration/Office",
+      "fr": "Administration/Bureau",
+      "ar": "الإدارة/المكاتب",
+      "pt": "Administração/Escritórios"
+    },
+    "puesto": {
+      "es": "Administrativo/a",
+      "en": "Administrative officer",
+      "fr": "Employé·e administratif·ve",
+      "ar": "موظف/ة إداري/ة",
+      "pt": "Administrativo/a"
+    },
+    "empresa": "Alisios Shipping Lines",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "Jornada completa. Contrato indefinido. Salario: 18.000-25.000 € brutos/año.",
+      "en": "Full time. Permanent contract. Pay: 18.000-25.000 € brutos/año.",
+      "fr": "Temps plein. CDI (contrat à durée indéterminée). Salaire : 18.000-25.000 € brutos/año.",
+      "ar": "دوام كامل. عقد دائم. الأجر: 18.000-25.000 € brutos/año.",
+      "pt": "Tempo inteiro. Contrato sem termo. Salário: 18.000-25.000 € brutos/año."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Inglés.",
+      "en": "English.",
+      "fr": "Anglais.",
+      "ar": "الإنجليزية.",
+      "pt": "Inglês."
+    },
+    "enlace": "https://www.infojobs.net/las-palmas-de-gran-canaria/administrativo/of-id79966377445e291a3b64df5cc74c7"
+  },
+  {
+    "area": "administracion",
+    "categoria": {
+      "es": "Administración/Oficinas",
+      "en": "Administration/Office",
+      "fr": "Administration/Bureau",
+      "ar": "الإدارة/المكاتب",
+      "pt": "Administração/Escritórios"
+    },
+    "puesto": {
+      "es": "Administrativo/a de taller",
+      "en": "Workshop administrator",
+      "fr": "Employé·e administratif·ve d’atelier",
+      "ar": "موظف/ة إداري/ة في الورشة",
+      "pt": "Administrativo/a de oficina"
+    },
+    "empresa": "Gestican Automóviles",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "Jornada completa. Contrato indefinido.",
+      "en": "Full time. Permanent contract.",
+      "fr": "Temps plein. CDI (contrat à durée indéterminée).",
+      "ar": "دوام كامل. عقد دائم.",
+      "pt": "Tempo inteiro. Contrato sem termo."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Se valora experiencia.",
+      "en": "Experience is a plus.",
+      "fr": "L’expérience est un plus.",
+      "ar": "تُقدَّر الخبرة.",
+      "pt": "Valoriza-se experiência."
+    },
+    "enlace": "https://www.infojobs.net/las-palmas-de-gran-canaria/administrativo-taller/of-i8a604e8d2548988512d27d985f81f3"
+  },
+  {
+    "area": "comercio",
+    "categoria": {
+      "es": "Comercio y Ventas",
+      "en": "Retail & Sales",
+      "fr": "Commerce et vente",
+      "ar": "التجارة والمبيعات",
+      "pt": "Comércio e Vendas"
+    },
+    "puesto": {
+      "es": "Promotores/as de venta (campaña Magic Snow)",
+      "en": "Sales promoters (Magic Snow campaign)",
+      "fr": "Animateurs·rices des ventes (campagne Magic Snow)",
+      "ar": "مروجو/ات مبيعات (حملة Magic Snow)",
+      "pt": "Promotores/as de vendas (campanha Magic Snow)"
+    },
+    "empresa": "La Casa de las Carcasas",
+    "ubicacion": "C.C. Vecindario (Santa Lucía de Tirajana)",
+    "jornada": {
+      "es": "Jornada parcial. Contrato temporal. Campaña de Navidad. Salario: 900-1.050 € brutos/mes.",
+      "en": "Part time. Temporary contract. Christmas season. Pay: 900-1.050 € brutos/mes.",
+      "fr": "Temps partiel. Contrat temporaire. Campagne de Noël. Salaire : 900-1.050 € brutos/mes.",
+      "ar": "دوام جزئي. عقد مؤقت. موسم عيد الميلاد. الأجر: 900-1.050 € brutos/mes.",
+      "pt": "Tempo parcial. Contrato a termo. Campanha de Natal. Salário: 900-1.050 € brutos/mes."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "No se requiere experiencia.",
+      "en": "No experience needed.",
+      "fr": "Sans expérience requise.",
+      "ar": "لا تُشترط خبرة.",
+      "pt": "Não é necessária experiência."
+    },
+    "enlace": "https://www.infojobs.net/las-palmas-de-gran-canaria/promotores-venta-cc.-vecindario-gran-canaria/of-if3ef38dd6e40679eedce3c5bc4f4a1"
+  },
+  {
+    "area": "administracion",
+    "categoria": {
+      "es": "Administración/Oficinas",
+      "en": "Administration/Office",
+      "fr": "Administration/Bureau",
+      "ar": "الإدارة/المكاتب",
+      "pt": "Administração/Escritórios"
+    },
+    "puesto": {
+      "es": "Contador/a pagador/a de cámara",
+      "en": "Cash-in-transit counting and payment officer",
+      "fr": "Agent·e de comptage et de caisse (salle des fonds)",
+      "ar": "موظف/ة عد وصرف الأموال",
+      "pt": "Contador/a pagador/a de valores"
+    },
+    "empresa": "Prosegur",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "Jornada completa. Contrato temporal. Salario: 19.900-21.000 € brutos/año.",
+      "en": "Full time. Temporary contract. Pay: 19.900-21.000 € brutos/año.",
+      "fr": "Temps plein. Contrat temporaire. Salaire : 19.900-21.000 € brutos/año.",
+      "ar": "دوام كامل. عقد مؤقت. الأجر: 19.900-21.000 € brutos/año.",
+      "pt": "Tempo inteiro. Contrato a termo. Salário: 19.900-21.000 € brutos/año."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Se valora experiencia.",
+      "en": "Experience is a plus.",
+      "fr": "L’expérience est un plus.",
+      "ar": "تُقدَّر الخبرة.",
+      "pt": "Valoriza-se experiência."
+    },
+    "enlace": "https://es.indeed.com/viewjob?jk=c799ffb88e8e718a"
+  },
+  {
+    "area": "almacen",
+    "categoria": {
+      "es": "Logística y Almacén",
+      "en": "Logistics & Warehouse",
+      "fr": "Logistique et entrepôt",
+      "ar": "اللوجستيات والمستودعات",
+      "pt": "Logística e Armazém"
+    },
+    "puesto": {
+      "es": "2.º/2.ª encargado/a de almacén",
+      "en": "Assistant warehouse manager",
+      "fr": "Adjoint·e au/à la responsable d’entrepôt",
+      "ar": "مساعد/ة مسؤول/ة المستودع",
+      "pt": "Segundo/a encarregado/a de armazém"
+    },
+    "empresa": "Distribuciones David Castellano",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "Jornada completa. Salario: desde 1.550 € brutos/mes.",
+      "en": "Full time. Pay: desde 1.550 € brutos/mes.",
+      "fr": "Temps plein. Salaire : desde 1.550 € brutos/mes.",
+      "ar": "دوام كامل. الأجر: desde 1.550 € brutos/mes.",
+      "pt": "Tempo inteiro. Salário: desde 1.550 € brutos/mes."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Experiencia previa en el puesto. Carné de carretillero.",
+      "en": "Previous experience in the job. Forklift licence.",
+      "fr": "Expérience préalable dans le poste. Permis cariste.",
+      "ar": "خبرة سابقة في الوظيفة. رخصة سائق رافعة شوكية.",
+      "pt": "Experiência prévia na função. Carta de operador de empilhador."
+    },
+    "enlace": "https://es.indeed.com/viewjob?jk=2479ea753c7da8e3"
+  },
+  {
+    "area": "administracion",
+    "categoria": {
+      "es": "Administración/Oficinas",
+      "en": "Administration/Office",
+      "fr": "Administration/Bureau",
+      "ar": "الإدارة/المكاتب",
+      "pt": "Administração/Escritórios"
+    },
+    "puesto": {
+      "es": "Auxiliar administrativo/a (ayuda a domicilio, sustitución de unas 6 semanas)",
+      "en": "Administrative assistant (home care, about 6-week cover)",
+      "fr": "Assistant·e administratif·ve (aide à domicile, remplacement d’environ 6 semaines)",
+      "ar": "مساعد/ة إداري/ة (المساعدة المنزلية، تعويض لمدة 6 أسابيع تقريبًا)",
+      "pt": "Assistente administrativo/a (apoio domiciliário, substituição de cerca de 6 semanas)"
+    },
+    "empresa": "Domestiko",
+    "ubicacion": "Teror",
+    "jornada": {
+      "es": "De lunes a viernes. Turno de mañana. Sustitución.",
+      "en": "Monday to Friday. Morning shift. Cover contract.",
+      "fr": "Du lundi au vendredi. Horaire du matin. Remplacement.",
+      "ar": "من الاثنين إلى الجمعة. نوبة صباحية. عقد تعويض.",
+      "pt": "De segunda a sexta. Turno da manhã. Substituição."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Vehículo propio.",
+      "en": "Own vehicle.",
+      "fr": "Véhicule personnel.",
+      "ar": "سيارة خاصة.",
+      "pt": "Veículo próprio."
+    },
+    "enlace": "https://es.indeed.com/viewjob?jk=a2f2e49796494e8b"
+  },
+  {
+    "area": "sociosanitario",
+    "categoria": {
+      "es": "Sociosanitario",
+      "en": "Health & Social Care",
+      "fr": "Socio-sanitaire",
+      "ar": "الرعاية الصحية والاجتماعية",
+      "pt": "Sociossanitário"
+    },
+    "puesto": {
+      "es": "Coordinador/a de auxiliares (residencia de mayores)",
+      "en": "Care assistants coordinator (care home)",
+      "fr": "Coordinateur·rice des aides-soignant·e·s (résidence pour personnes âgées)",
+      "ar": "منسق/ة المساعدين (دار المسنين)",
+      "pt": "Coordenador/a de auxiliares (lar de idosos)"
+    },
+    "empresa": "Amavir",
+    "ubicacion": "Tamaraceite (Las Palmas de Gran Canaria)",
+    "jornada": {
+      "es": "Jornada completa. Contrato indefinido.",
+      "en": "Full time. Permanent contract.",
+      "fr": "Temps plein. CDI (contrat à durée indéterminée).",
+      "ar": "دوام كامل. عقد دائم.",
+      "pt": "Tempo inteiro. Contrato sem termo."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Formación sociosanitaria (auxiliar de enfermería, atención a la dependencia o certificado de profesionalidad). Experiencia previa en el puesto.",
+      "en": "Health and social care training (nursing assistant, dependency care or professional certificate). Previous experience in the job.",
+      "fr": "Formation socio-sanitaire (aide-soignant·e, aide aux personnes dépendantes ou certificat professionnel). Expérience préalable dans le poste.",
+      "ar": "تكوين صحي اجتماعي (مساعد/ة تمريض أو رعاية المعالين أو شهادة مهنية). خبرة سابقة في الوظيفة.",
+      "pt": "Formação sociossanitária (auxiliar de enfermagem, apoio à dependência ou certificado profissional). Experiência prévia na função."
+    },
+    "enlace": "https://es.indeed.com/viewjob?jk=4689942e84137543"
+  },
+  {
+    "area": "comercio",
+    "categoria": {
+      "es": "Comercio y Ventas",
+      "en": "Retail & Sales",
+      "fr": "Commerce et vente",
+      "ar": "التجارة والمبيعات",
+      "pt": "Comércio e Vendas"
+    },
+    "puesto": {
+      "es": "Sales assistant (20 h, relevo por baja)",
+      "en": "Sales assistant (20 h, sick leave cover)",
+      "fr": "Vendeur·se (20 h, remplacement d’un arrêt)",
+      "ar": "مساعد/ة مبيعات (20 ساعة، تعويض إجازة)",
+      "pt": "Assistente de vendas (20 h, substituição de baixa)"
+    },
+    "empresa": "Grupo Pampling (Citees)",
+    "ubicacion": "C.C. El Muelle (Las Palmas de Gran Canaria)",
+    "jornada": {
+      "es": "20 horas semanales. Sustitución. Incorporación inmediata.",
+      "en": "20 hours a week. Cover contract. Immediate start.",
+      "fr": "20 heures par semaine. Remplacement. Démarrage immédiat.",
+      "ar": "20 ساعة أسبوعيًا. عقد تعويض. الالتحاق فورًا.",
+      "pt": "20 horas semanais. Substituição. Início imediato."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Se valora experiencia.",
+      "en": "Experience is a plus.",
+      "fr": "L’expérience est un plus.",
+      "ar": "تُقدَّر الخبرة.",
+      "pt": "Valoriza-se experiência."
+    },
+    "enlace": "https://es.indeed.com/viewjob?jk=6484ec7822c53f2e"
+  },
+  {
+    "area": "hosteleria",
+    "categoria": {
+      "es": "Hostelería y Restauración",
+      "en": "Hospitality & Catering",
+      "fr": "Hôtellerie et restauration",
+      "ar": "الضيافة والمطاعم",
+      "pt": "Hotelaria e Restauração"
+    },
+    "puesto": {
+      "es": "Dependiente/a de restaurante",
+      "en": "Restaurant counter staff",
+      "fr": "Équipier·ère de restaurant",
+      "ar": "موظف/ة في مطعم (الكاونتر)",
+      "pt": "Empregado/a de restaurante (balcão)"
+    },
+    "empresa": "Popeyes",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "Contrato indefinido. Turnos rotativos.",
+      "en": "Permanent contract. Rotating shifts.",
+      "fr": "CDI (contrat à durée indéterminée). Horaires tournants.",
+      "ar": "عقد دائم. نوبات متناوبة.",
+      "pt": "Contrato sem termo. Turnos rotativos."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "No se requiere experiencia.",
+      "en": "No experience needed.",
+      "fr": "Sans expérience requise.",
+      "ar": "لا تُشترط خبرة.",
+      "pt": "Não é necessária experiência."
+    },
+    "enlace": "https://es.indeed.com/viewjob?jk=161963454d825025"
+  },
+  {
+    "area": "hosteleria",
+    "categoria": {
+      "es": "Hostelería y Restauración",
+      "en": "Hospitality & Catering",
+      "fr": "Hôtellerie et restauration",
+      "ar": "الضيافة والمطاعم",
+      "pt": "Hotelaria e Restauração"
+    },
+    "puesto": {
+      "es": "Camarero/a de restaurante",
+      "en": "Restaurant waiter/waitress",
+      "fr": "Serveur·se de restaurant",
+      "ar": "نادل/ة مطعم",
+      "pt": "Empregado/a de mesa de restaurante"
+    },
+    "empresa": "Maspalomas & Princess",
+    "ubicacion": "San Bartolomé de Tirajana",
+    "jornada": {
+      "es": "Contrato temporal. Salario: 1.900-2.000 € brutos/mes.",
+      "en": "Temporary contract. Pay: 1.900-2.000 € brutos/mes.",
+      "fr": "Contrat temporaire. Salaire : 1.900-2.000 € brutos/mes.",
+      "ar": "عقد مؤقت. الأجر: 1.900-2.000 € brutos/mes.",
+      "pt": "Contrato a termo. Salário: 1.900-2.000 € brutos/mes."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Experiencia previa en el puesto.",
+      "en": "Previous experience in the job.",
+      "fr": "Expérience préalable dans le poste.",
+      "ar": "خبرة سابقة في الوظيفة.",
+      "pt": "Experiência prévia na função."
+    },
+    "enlace": "https://es.indeed.com/viewjob?jk=0366b815280a6580"
+  },
+  {
+    "area": "hosteleria",
+    "categoria": {
+      "es": "Hostelería y Restauración",
+      "en": "Hospitality & Catering",
+      "fr": "Hôtellerie et restauration",
+      "ar": "الضيافة والمطاعم",
+      "pt": "Hotelaria e Restauração"
+    },
+    "puesto": {
+      "es": "Camarero/a de pisos",
+      "en": "Room attendant",
+      "fr": "Femme/valet de chambre",
+      "ar": "عامل/ة تنظيف الغرف",
+      "pt": "Empregado/a de andares"
+    },
+    "empresa": "Anfi Group",
+    "ubicacion": "Maspalomas (San Bartolomé de Tirajana)",
+    "jornada": {
+      "es": "Jornada completa. Salario: 1.911,07 € brutos/mes.",
+      "en": "Full time. Pay: 1.911,07 € brutos/mes.",
+      "fr": "Temps plein. Salaire : 1.911,07 € brutos/mes.",
+      "ar": "دوام كامل. الأجر: 1.911,07 € brutos/mes.",
+      "pt": "Tempo inteiro. Salário: 1.911,07 € brutos/mes."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Se valora experiencia.",
+      "en": "Experience is a plus.",
+      "fr": "L’expérience est un plus.",
+      "ar": "تُقدَّر الخبرة.",
+      "pt": "Valoriza-se experiência."
+    },
+    "enlace": "https://es.indeed.com/viewjob?jk=1c546238992e6024"
+  },
+  {
+    "area": "hosteleria",
+    "categoria": {
+      "es": "Hostelería y Restauración",
+      "en": "Hospitality & Catering",
+      "fr": "Hôtellerie et restauration",
+      "ar": "الضيافة والمطاعم",
+      "pt": "Hotelaria e Restauração"
+    },
+    "puesto": {
+      "es": "Camarero/a de pisos (16 h semanales)",
+      "en": "Room attendant (16 hours a week)",
+      "fr": "Femme/valet de chambre (16 heures par semaine)",
+      "ar": "عامل/ة تنظيف الغرف (16 ساعة أسبوعيًا)",
+      "pt": "Empregado/a de andares (16 horas semanais)"
+    },
+    "empresa": "Anfi Group",
+    "ubicacion": "Arguineguín (Mogán)",
+    "jornada": {
+      "es": "16 horas semanales.",
+      "en": "16 hours a week.",
+      "fr": "16 heures par semaine.",
+      "ar": "16 ساعة أسبوعيًا.",
+      "pt": "16 horas semanais."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Se valora experiencia.",
+      "en": "Experience is a plus.",
+      "fr": "L’expérience est un plus.",
+      "ar": "تُقدَّر الخبرة.",
+      "pt": "Valoriza-se experiência."
+    },
+    "enlace": "https://es.indeed.com/viewjob?jk=31e40ea7b85846a5"
+  },
+  {
+    "area": "hosteleria",
+    "categoria": {
+      "es": "Hostelería y Restauración",
+      "en": "Hospitality & Catering",
+      "fr": "Hôtellerie et restauration",
+      "ar": "الضيافة والمطاعم",
+      "pt": "Hotelaria e Restauração"
+    },
+    "puesto": {
+      "es": "Camarero/a de pisos (8 h semanales)",
+      "en": "Room attendant (8 hours a week)",
+      "fr": "Femme/valet de chambre (8 heures par semaine)",
+      "ar": "عامل/ة تنظيف الغرف (8 ساعات أسبوعيًا)",
+      "pt": "Empregado/a de andares (8 horas semanais)"
+    },
+    "empresa": "Anfi Group",
+    "ubicacion": "Arguineguín (Mogán)",
+    "jornada": {
+      "es": "8 horas semanales.",
+      "en": "8 hours a week.",
+      "fr": "8 heures par semaine.",
+      "ar": "8 ساعة أسبوعيًا.",
+      "pt": "8 horas semanais."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Se valora experiencia.",
+      "en": "Experience is a plus.",
+      "fr": "L’expérience est un plus.",
+      "ar": "تُقدَّر الخبرة.",
+      "pt": "Valoriza-se experiência."
+    },
+    "enlace": "https://es.indeed.com/viewjob?jk=56ff5dbf7b0787d5"
+  },
+  {
+    "area": "otros",
+    "categoria": {
+      "es": "Deporte y Ocio",
+      "en": "Sport & Leisure",
+      "fr": "Sport et loisirs",
+      "ar": "الرياضة والترفيه",
+      "pt": "Desporto e Lazer"
+    },
+    "puesto": {
+      "es": "Monitor/a de pilates en máquinas (suplencia)",
+      "en": "Reformer Pilates instructor (cover)",
+      "fr": "Instructeur·rice de Pilates sur machines (remplacement)",
+      "ar": "مدرب/ة بيلاتس على الآلات (تعويض)",
+      "pt": "Monitor/a de pilates em máquinas (substituição)"
+    },
+    "empresa": "Shiba Pilates Studio",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "Sustitución.",
+      "en": "Cover contract.",
+      "fr": "Remplacement.",
+      "ar": "عقد تعويض.",
+      "pt": "Substituição."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Experiencia previa en el puesto.",
+      "en": "Previous experience in the job.",
+      "fr": "Expérience préalable dans le poste.",
+      "ar": "خبرة سابقة في الوظيفة.",
+      "pt": "Experiência prévia na função."
+    },
+    "enlace": "https://jobtoday.com/es/trabajo/monitora-de-pilates-en-maquinas-para-suplencia-o4G0yz"
+  },
+  {
+    "area": "almacen",
+    "categoria": {
+      "es": "Logística y Almacén",
+      "en": "Logistics & Warehouse",
+      "fr": "Logistique et entrepôt",
+      "ar": "اللوجستيات والمستودعات",
+      "pt": "Logística e Armazém"
+    },
+    "puesto": {
+      "es": "Mozo/a de almacén",
+      "en": "Warehouse operative",
+      "fr": "Manutentionnaire",
+      "ar": "عامل/ة مستودع",
+      "pt": "Operador/a de armazém"
+    },
+    "empresa": "Manpower",
+    "ubicacion": "Tamaraceite (Las Palmas de Gran Canaria)",
+    "jornada": {
+      "es": "Contrato temporal. A través de ETT. Salario: 9,77 € brutos/hora.",
+      "en": "Temporary contract. Through a temp agency. Pay: 9,77 € brutos/hora.",
+      "fr": "Contrat temporaire. Via une agence d’intérim. Salaire : 9,77 € brutos/hora.",
+      "ar": "عقد مؤقت. عبر وكالة توظيف مؤقت. الأجر: 9,77 € brutos/hora.",
+      "pt": "Contrato a termo. Através de empresa de trabalho temporário. Salário: 9,77 € brutos/hora."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "No se requiere experiencia.",
+      "en": "No experience needed.",
+      "fr": "Sans expérience requise.",
+      "ar": "لا تُشترط خبرة.",
+      "pt": "Não é necessária experiência."
+    },
+    "enlace": "https://jobtoday.com/es/trabajo/mozo-de-almacen-h-m-x-tamaraceite-agApAX"
+  },
+  {
+    "area": "hosteleria",
+    "categoria": {
+      "es": "Hostelería y Restauración",
+      "en": "Hospitality & Catering",
+      "fr": "Hôtellerie et restauration",
+      "ar": "الضيافة والمطاعم",
+      "pt": "Hotelaria e Restauração"
+    },
+    "puesto": {
+      "es": "Encargado/a gerente",
+      "en": "Restaurant manager",
+      "fr": "Gérant·e",
+      "ar": "مسير/ة مطعم",
+      "pt": "Encarregado/a gerente"
+    },
+    "empresa": "Puerto Astur",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "Jornada completa. Contrato indefinido. Salario: 20.000-22.000 € brutos/año.",
+      "en": "Full time. Permanent contract. Pay: 20.000-22.000 € brutos/año.",
+      "fr": "Temps plein. CDI (contrat à durée indéterminée). Salaire : 20.000-22.000 € brutos/año.",
+      "ar": "دوام كامل. عقد دائم. الأجر: 20.000-22.000 € brutos/año.",
+      "pt": "Tempo inteiro. Contrato sem termo. Salário: 20.000-22.000 € brutos/año."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Experiencia previa en el puesto.",
+      "en": "Previous experience in the job.",
+      "fr": "Expérience préalable dans le poste.",
+      "ar": "خبرة سابقة في الوظيفة.",
+      "pt": "Experiência prévia na função."
+    },
+    "enlace": "https://jobtoday.com/es/trabajo/encargado-gerente-V4D0D4"
+  },
+  {
+    "area": "comercio",
+    "categoria": {
+      "es": "Comercio y Ventas",
+      "en": "Retail & Sales",
+      "fr": "Commerce et vente",
+      "ar": "التجارة والمبيعات",
+      "pt": "Comércio e Vendas"
+    },
+    "puesto": {
+      "es": "Vendedor/a (16 h)",
+      "en": "Sales assistant (16 h)",
+      "fr": "Vendeur·se (16 h)",
+      "ar": "بائع/ة (16 ساعة)",
+      "pt": "Vendedor/a (16 h)"
+    },
+    "empresa": "Beonit",
+    "ubicacion": "C.C. Las Arenas (Las Palmas de Gran Canaria)",
+    "jornada": {
+      "es": "16 horas semanales. Salario: 569,80 € brutos/mes.",
+      "en": "16 hours a week. Pay: 569,80 € brutos/mes.",
+      "fr": "16 heures par semaine. Salaire : 569,80 € brutos/mes.",
+      "ar": "16 ساعة أسبوعيًا. الأجر: 569,80 € brutos/mes.",
+      "pt": "16 horas semanais. Salário: 569,80 € brutos/mes."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "No se requiere experiencia.",
+      "en": "No experience needed.",
+      "fr": "Sans expérience requise.",
+      "ar": "لا تُشترط خبرة.",
+      "pt": "Não é necessária experiência."
+    },
+    "enlace": "https://jobtoday.com/es/trabajo/estudiante-con-habilidades-comerciales-16h-s-las-arenas-wKlV8w"
+  },
+  {
+    "area": "comercio",
+    "categoria": {
+      "es": "Comercio y Ventas",
+      "en": "Retail & Sales",
+      "fr": "Commerce et vente",
+      "ar": "التجارة والمبيعات",
+      "pt": "Comércio e Vendas"
+    },
+    "puesto": {
+      "es": "Promotor/a de ventas (OPPO, 30 h)",
+      "en": "Sales promoter (OPPO, 30 h)",
+      "fr": "Animateur·rice des ventes (OPPO, 30 h)",
+      "ar": "مروج/ة مبيعات (OPPO، 30 ساعة)",
+      "pt": "Promotor/a de vendas (OPPO, 30 h)"
+    },
+    "empresa": "Merchanservis",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "30 horas semanales. Salario: 1.000-1.200 € brutos/mes.",
+      "en": "30 hours a week. Pay: 1.000-1.200 € brutos/mes.",
+      "fr": "30 heures par semaine. Salaire : 1.000-1.200 € brutos/mes.",
+      "ar": "30 ساعة أسبوعيًا. الأجر: 1.000-1.200 € brutos/mes.",
+      "pt": "30 horas semanais. Salário: 1.000-1.200 € brutos/mes."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Se valora experiencia.",
+      "en": "Experience is a plus.",
+      "fr": "L’expérience est un plus.",
+      "ar": "تُقدَّر الخبرة.",
+      "pt": "Valoriza-se experiência."
+    },
+    "enlace": "https://jobtoday.com/es/trabajo/promotor-a-de-ventas-oppo-yGbyYb"
+  },
+  {
+    "area": "hosteleria",
+    "categoria": {
+      "es": "Hostelería y Restauración",
+      "en": "Hospitality & Catering",
+      "fr": "Hôtellerie et restauration",
+      "ar": "الضيافة والمطاعم",
+      "pt": "Hotelaria e Restauração"
+    },
+    "puesto": {
+      "es": "Camarero/a",
+      "en": "Waiter/waitress",
+      "fr": "Serveur/serveuse",
+      "ar": "نادل/ة",
+      "pt": "Empregado/a de mesa"
+    },
+    "empresa": "Lima y Ceviche",
+    "ubicacion": "C.C. Las Ramblas (Las Palmas de Gran Canaria)",
+    "jornada": {
+      "es": "Jornada parcial.",
+      "en": "Part time.",
+      "fr": "Temps partiel.",
+      "ar": "دوام جزئي.",
+      "pt": "Tempo parcial."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Se valora experiencia.",
+      "en": "Experience is a plus.",
+      "fr": "L’expérience est un plus.",
+      "ar": "تُقدَّر الخبرة.",
+      "pt": "Valoriza-se experiência."
+    },
+    "enlace": "https://jobtoday.com/es/trabajo/camarero-a-mBG0oM"
+  },
+  {
+    "area": "comercio",
+    "categoria": {
+      "es": "Comercio y Ventas",
+      "en": "Retail & Sales",
+      "fr": "Commerce et vente",
+      "ar": "التجارة والمبيعات",
+      "pt": "Comércio e Vendas"
+    },
+    "puesto": {
+      "es": "Dependiente/a de tienda (fines de semana)",
+      "en": "Shop assistant (weekends)",
+      "fr": "Vendeur·se (week-ends)",
+      "ar": "بائع/ة (عطلات نهاية الأسبوع)",
+      "pt": "Empregado/a de loja (fins de semana)"
+    },
+    "empresa": "TOYCAR",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "Jornada parcial. Fines de semana.",
+      "en": "Part time. Weekends.",
+      "fr": "Temps partiel. Week-ends.",
+      "ar": "دوام جزئي. عطلات نهاية الأسبوع.",
+      "pt": "Tempo parcial. Fins de semana."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Se valora experiencia.",
+      "en": "Experience is a plus.",
+      "fr": "L’expérience est un plus.",
+      "ar": "تُقدَّر الخبرة.",
+      "pt": "Valoriza-se experiência."
+    },
+    "enlace": "https://jobtoday.com/es/trabajo/dependiente-a-de-tienda-agAGM8"
+  },
+  {
+    "area": "comercio",
+    "categoria": {
+      "es": "Comercio y Ventas",
+      "en": "Retail & Sales",
+      "fr": "Commerce et vente",
+      "ar": "التجارة والمبيعات",
+      "pt": "Comércio e Vendas"
+    },
+    "puesto": {
+      "es": "Asistente de ventas en showroom de moda (incorporación en enero)",
+      "en": "Fashion showroom sales assistant (starts in January)",
+      "fr": "Assistant·e de vente en showroom de mode (début en janvier)",
+      "ar": "مساعد/ة مبيعات في صالة عرض أزياء (البدء في يناير)",
+      "pt": "Assistente de vendas em showroom de moda (início em janeiro)"
+    },
+    "empresa": "Showroom Canarias",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "Salario: 18.000-19.000 € brutos/año.",
+      "en": "Pay: 18.000-19.000 € brutos/año.",
+      "fr": "Salaire : 18.000-19.000 € brutos/año.",
+      "ar": "الأجر: 18.000-19.000 € brutos/año.",
+      "pt": "Salário: 18.000-19.000 € brutos/año."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Se valora experiencia.",
+      "en": "Experience is a plus.",
+      "fr": "L’expérience est un plus.",
+      "ar": "تُقدَّر الخبرة.",
+      "pt": "Valoriza-se experiência."
+    },
+    "enlace": "https://jobtoday.com/es/trabajo/asistente-de-ventas-en-showroom-de-moda-yGbyM8"
+  },
+  {
+    "area": "sociosanitario",
+    "categoria": {
+      "es": "Sociosanitario",
+      "en": "Health & Social Care",
+      "fr": "Socio-sanitaire",
+      "ar": "الرعاية الصحية والاجتماعية",
+      "pt": "Sociossanitário"
+    },
+    "puesto": {
+      "es": "Auxiliar de ayuda a domicilio",
+      "en": "Home care assistant",
+      "fr": "Aide à domicile",
+      "ar": "مساعد/ة رعاية منزلية",
+      "pt": "Auxiliar de apoio domiciliário"
+    },
+    "empresa": "Adiper",
+    "ubicacion": "Teror",
+    "jornada": {
+      "es": "Jornada parcial.",
+      "en": "Part time.",
+      "fr": "Temps partiel.",
+      "ar": "دوام جزئي.",
+      "pt": "Tempo parcial."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Experiencia previa en el puesto. Formación sociosanitaria (auxiliar de enfermería, atención a la dependencia o certificado de profesionalidad).",
+      "en": "Previous experience in the job. Health and social care training (nursing assistant, dependency care or professional certificate).",
+      "fr": "Expérience préalable dans le poste. Formation socio-sanitaire (aide-soignant·e, aide aux personnes dépendantes ou certificat professionnel).",
+      "ar": "خبرة سابقة في الوظيفة. تكوين صحي اجتماعي (مساعد/ة تمريض أو رعاية المعالين أو شهادة مهنية).",
+      "pt": "Experiência prévia na função. Formação sociossanitária (auxiliar de enfermagem, apoio à dependência ou certificado profissional)."
+    },
+    "enlace": "https://www.domestiko.com/empleo/oferta/teror-auxiliar-de-ayuda-a-domicilio-teror-gran-canaria-59tk/"
+  },
+  {
+    "area": "sociosanitario",
+    "categoria": {
+      "es": "Sociosanitario",
+      "en": "Health & Social Care",
+      "fr": "Socio-sanitaire",
+      "ar": "الرعاية الصحية والاجتماعية",
+      "pt": "Sociossanitário"
+    },
+    "puesto": {
+      "es": "Cuidador/a de persona dependiente (2 plazas)",
+      "en": "Carer for a dependent person (2 vacancies)",
+      "fr": "Aide à une personne dépendante (2 postes)",
+      "ar": "مرافق/ة لشخص في وضعية تبعية (شاغران)",
+      "pt": "Cuidador/a de pessoa dependente (2 vagas)"
+    },
+    "empresa": "Particular",
+    "ubicacion": "Arenales (Las Palmas de Gran Canaria)",
+    "jornada": {
+      "es": "2 plazas.",
+      "en": "2 vacancies.",
+      "fr": "2 postes.",
+      "ar": "2 شواغر.",
+      "pt": "2 vagas."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Se valora experiencia. ⚠️ Oferta no verificada por Ubuntu Canarias: anuncio de un particular o sin nombre de empresa. Ubuntu Canarias no se hace responsable. Antes de aceptar, confirma por escrito quién contrata, el contrato, el salario y el horario. No entregues documentos originales ni pagues nada.",
+      "en": "Experience is a plus. ⚠️ Offer not verified by Ubuntu Canarias: private advert or no company name given. Ubuntu Canarias is not responsible. Before accepting, confirm in writing who is hiring, the contract, pay and hours. Do not hand over original documents or pay anything.",
+      "fr": "L’expérience est un plus. ⚠️ Offre non vérifiée par Ubuntu Canarias : annonce d’un particulier ou sans nom d’entreprise. Ubuntu Canarias décline toute responsabilité. Avant d’accepter, confirme par écrit qui embauche, le contrat, le salaire et les horaires. Ne remets pas de documents originaux et ne paie rien.",
+      "ar": "تُقدَّر الخبرة. ⚠️ عرض لم تتحقق منه Ubuntu Canarias: إعلان من فرد أو بدون اسم شركة. Ubuntu Canarias غير مسؤولة. قبل القبول، تأكد كتابيًا من الجهة المشغّلة والعقد والأجر والتوقيت. لا تسلّم وثائق أصلية ولا تدفع أي مبلغ.",
+      "pt": "Valoriza-se experiência. ⚠️ Oferta não verificada pela Ubuntu Canarias: anúncio de um particular ou sem nome de empresa. A Ubuntu Canarias não se responsabiliza. Antes de aceitar, confirme por escrito quem contrata, o contrato, o salário e o horário. Não entregue documentos originais nem pague nada."
+    },
+    "enlace": "https://www.domestiko.com/empleo/oferta/las-palmas-de-gran-canaria-buscamos-cuidador-a-para-atencion-y-acompanamiento-de-persona-dependiente-f0q6/"
+  },
+  {
+    "area": "administracion",
+    "categoria": {
+      "es": "Administración/Oficinas",
+      "en": "Administration/Office",
+      "fr": "Administration/Bureau",
+      "ar": "الإدارة/المكاتب",
+      "pt": "Administração/Escritórios"
+    },
+    "puesto": {
+      "es": "Auxiliar administrativo/a",
+      "en": "Administrative assistant",
+      "fr": "Assistant·e administratif·ve",
+      "ar": "مساعد/ة إداري/ة",
+      "pt": "Auxiliar administrativo/a"
+    },
+    "empresa": "Empresa privada",
+    "ubicacion": "Arucas",
+    "jornada": {
+      "es": "40 horas semanales. Contrato indefinido.",
+      "en": "40 hours a week. Permanent contract.",
+      "fr": "40 heures par semaine. CDI (contrat à durée indéterminée).",
+      "ar": "40 ساعة أسبوعيًا. عقد دائم.",
+      "pt": "40 horas semanais. Contrato sem termo."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Se valora experiencia. ⚠️ Oferta no verificada por Ubuntu Canarias: anuncio de un particular o sin nombre de empresa. Ubuntu Canarias no se hace responsable. Antes de aceptar, confirma por escrito quién contrata, el contrato, el salario y el horario. No entregues documentos originales ni pagues nada.",
+      "en": "Experience is a plus. ⚠️ Offer not verified by Ubuntu Canarias: private advert or no company name given. Ubuntu Canarias is not responsible. Before accepting, confirm in writing who is hiring, the contract, pay and hours. Do not hand over original documents or pay anything.",
+      "fr": "L’expérience est un plus. ⚠️ Offre non vérifiée par Ubuntu Canarias : annonce d’un particulier ou sans nom d’entreprise. Ubuntu Canarias décline toute responsabilité. Avant d’accepter, confirme par écrit qui embauche, le contrat, le salaire et les horaires. Ne remets pas de documents originaux et ne paie rien.",
+      "ar": "تُقدَّر الخبرة. ⚠️ عرض لم تتحقق منه Ubuntu Canarias: إعلان من فرد أو بدون اسم شركة. Ubuntu Canarias غير مسؤولة. قبل القبول، تأكد كتابيًا من الجهة المشغّلة والعقد والأجر والتوقيت. لا تسلّم وثائق أصلية ولا تدفع أي مبلغ.",
+      "pt": "Valoriza-se experiência. ⚠️ Oferta não verificada pela Ubuntu Canarias: anúncio de um particular ou sem nome de empresa. A Ubuntu Canarias não se responsabiliza. Antes de aceitar, confirme por escrito quem contrata, o contrato, o salário e o horário. Não entregue documentos originais nem pague nada."
+    },
+    "enlace": "https://static.oficinaempleo.com/oferta-empleo/auxiliar-administrativoa-196964746"
+  },
+  {
+    "area": "almacen",
+    "categoria": {
+      "es": "Logística y Almacén",
+      "en": "Logistics & Warehouse",
+      "fr": "Logistique et entrepôt",
+      "ar": "اللوجستيات والمستودعات",
+      "pt": "Logística e Armazém"
+    },
+    "puesto": {
+      "es": "Operario/a de taller y almacén (artes gráficas)",
+      "en": "Workshop and warehouse operative (graphic arts)",
+      "fr": "Opérateur·rice d’atelier et d’entrepôt (arts graphiques)",
+      "ar": "عامل/ة ورشة ومستودع (فنون الطباعة)",
+      "pt": "Operador/a de oficina e armazém (artes gráficas)"
+    },
+    "empresa": "Empresa de artes gráficas",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "No se requiere experiencia. ⚠️ Oferta no verificada por Ubuntu Canarias: anuncio de un particular o sin nombre de empresa. Ubuntu Canarias no se hace responsable. Antes de aceptar, confirma por escrito quién contrata, el contrato, el salario y el horario. No entregues documentos originales ni pagues nada.",
+      "en": "No experience needed. ⚠️ Offer not verified by Ubuntu Canarias: private advert or no company name given. Ubuntu Canarias is not responsible. Before accepting, confirm in writing who is hiring, the contract, pay and hours. Do not hand over original documents or pay anything.",
+      "fr": "Sans expérience requise. ⚠️ Offre non vérifiée par Ubuntu Canarias : annonce d’un particulier ou sans nom d’entreprise. Ubuntu Canarias décline toute responsabilité. Avant d’accepter, confirme par écrit qui embauche, le contrat, le salaire et les horaires. Ne remets pas de documents originaux et ne paie rien.",
+      "ar": "لا تُشترط خبرة. ⚠️ عرض لم تتحقق منه Ubuntu Canarias: إعلان من فرد أو بدون اسم شركة. Ubuntu Canarias غير مسؤولة. قبل القبول، تأكد كتابيًا من الجهة المشغّلة والعقد والأجر والتوقيت. لا تسلّم وثائق أصلية ولا تدفع أي مبلغ.",
+      "pt": "Não é necessária experiência. ⚠️ Oferta não verificada pela Ubuntu Canarias: anúncio de um particular ou sem nome de empresa. A Ubuntu Canarias não se responsabiliza. Antes de aceitar, confirme por escrito quem contrata, o contrato, o salário e o horário. Não entregue documentos originais nem pague nada."
+    },
+    "enlace": "https://static.oficinaempleo.com/oferta-empleo/operarioa-de-taller-y-almacen--grafica-formacio-197659415"
+  },
+  {
+    "area": "otros",
+    "categoria": {
+      "es": "Seguridad",
+      "en": "Security",
+      "fr": "Sécurité",
+      "ar": "الأمن والحراسة",
+      "pt": "Segurança"
+    },
+    "puesto": {
+      "es": "Personal de control de accesos y aforo (parque temático FUNBOX)",
+      "en": "Access and capacity control staff (FUNBOX theme park)",
+      "fr": "Agent·e de contrôle des accès et de la jauge (parc FUNBOX)",
+      "ar": "موظفو/ات مراقبة الدخول والطاقة الاستيعابية (مدينة الألعاب FUNBOX)",
+      "pt": "Pessoal de controlo de acessos e lotação (parque temático FUNBOX)"
+    },
+    "empresa": "Productores de Sonrisas",
+    "ubicacion": "Telde",
+    "jornada": {
+      "es": "Jornada completa. Contrato temporal. Hasta el 17/12/2026.",
+      "en": "Full time. Temporary contract. Until 17/12/2026.",
+      "fr": "Temps plein. Contrat temporaire. Jusqu’au 17/12/2026.",
+      "ar": "دوام كامل. عقد مؤقت. حتى 17/12/2026.",
+      "pt": "Tempo inteiro. Contrato a termo. Até 17/12/2026."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "No se requiere experiencia.",
+      "en": "No experience needed.",
+      "fr": "Sans expérience requise.",
+      "ar": "لا تُشترط خبرة.",
+      "pt": "Não é necessária experiência."
+    },
+    "enlace": "https://www.infoempleo.com/ofertasdetrabajo/personal-de-seguridad-parque-tematico/telde/3210518/"
+  },
+  {
+    "area": "otros",
+    "categoria": {
+      "es": "Deporte y Ocio",
+      "en": "Sport & Leisure",
+      "fr": "Sport et loisirs",
+      "ar": "الرياضة والترفيه",
+      "pt": "Desporto e Lazer"
+    },
+    "puesto": {
+      "es": "Equipo de montaje y desmontaje (FUNBOX)",
+      "en": "Assembly and dismantling crew (FUNBOX)",
+      "fr": "Équipe de montage et démontage (FUNBOX)",
+      "ar": "فريق التركيب والتفكيك (FUNBOX)",
+      "pt": "Equipa de montagem e desmontagem (FUNBOX)"
+    },
+    "empresa": "Productores de Sonrisas",
+    "ubicacion": "Telde",
+    "jornada": {
+      "es": "Jornada completa. Contrato temporal.",
+      "en": "Full time. Temporary contract.",
+      "fr": "Temps plein. Contrat temporaire.",
+      "ar": "دوام كامل. عقد مؤقت.",
+      "pt": "Tempo inteiro. Contrato a termo."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "No se requiere experiencia.",
+      "en": "No experience needed.",
+      "fr": "Sans expérience requise.",
+      "ar": "لا تُشترط خبرة.",
+      "pt": "Não é necessária experiência."
+    },
+    "enlace": "https://www.infoempleo.com/ofertasdetrabajo/equipo-montaje-y-desmontaje-fun-box-telde/telde/3210493/"
+  },
+  {
+    "area": "otros",
+    "categoria": {
+      "es": "Deporte y Ocio",
+      "en": "Sport & Leisure",
+      "fr": "Sport et loisirs",
+      "ar": "الرياضة والترفيه",
+      "pt": "Desporto e Lazer"
+    },
+    "puesto": {
+      "es": "Atención al público (FUNBOX)",
+      "en": "Front desk / customer service (FUNBOX)",
+      "fr": "Accueil du public (FUNBOX)",
+      "ar": "استقبال الجمهور (FUNBOX)",
+      "pt": "Atendimento ao público (FUNBOX)"
+    },
+    "empresa": "Productores de Sonrisas",
+    "ubicacion": "Telde",
+    "jornada": {
+      "es": "Jornada completa. Contrato temporal.",
+      "en": "Full time. Temporary contract.",
+      "fr": "Temps plein. Contrat temporaire.",
+      "ar": "دوام كامل. عقد مؤقت.",
+      "pt": "Tempo inteiro. Contrato a termo."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "No se requiere experiencia.",
+      "en": "No experience needed.",
+      "fr": "Sans expérience requise.",
+      "ar": "لا تُشترط خبرة.",
+      "pt": "Não é necessária experiência."
+    },
+    "enlace": "https://www.infoempleo.com/ofertasdetrabajo/staff-fun-box-parque-tematico-teldea/telde/3210491/"
+  },
+  {
+    "area": "construccion",
+    "categoria": {
+      "es": "Construcción y Mantenimiento",
+      "en": "Construction & Maintenance",
+      "fr": "Construction et maintenance",
+      "ar": "البناء والصيانة",
+      "pt": "Construção e Manutenção"
+    },
+    "puesto": {
+      "es": "Operario/a de carpintería de aluminio (4 plazas)",
+      "en": "Aluminium joinery operative (4 vacancies)",
+      "fr": "Opérateur·rice en menuiserie aluminium (4 postes)",
+      "ar": "عامل/ة نجارة الألمنيوم (4 شواغر)",
+      "pt": "Operador/a de caixilharia de alumínio (4 vagas)"
+    },
+    "empresa": "Manpower",
+    "ubicacion": "Santa María de Guía",
+    "jornada": {
+      "es": "Contrato indefinido. De lunes a viernes. Incorporación inmediata. 4 plazas. Salario: 11,14 € brutos/hora.",
+      "en": "Permanent contract. Monday to Friday. Immediate start. 4 vacancies. Pay: 11,14 € brutos/hora.",
+      "fr": "CDI (contrat à durée indéterminée). Du lundi au vendredi. Démarrage immédiat. 4 postes. Salaire : 11,14 € brutos/hora.",
+      "ar": "عقد دائم. من الاثنين إلى الجمعة. الالتحاق فورًا. 4 شواغر. الأجر: 11,14 € brutos/hora.",
+      "pt": "Contrato sem termo. De segunda a sexta. Início imediato. 4 vagas. Salário: 11,14 € brutos/hora."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "No se requiere experiencia.",
+      "en": "No experience needed.",
+      "fr": "Sans expérience requise.",
+      "ar": "لا تُشترط خبرة.",
+      "pt": "Não é necessária experiência."
+    },
+    "enlace": "https://www.infoempleo.com/ofertasdetrabajo/operarioa-de-carpinteria-de-aluminio-hmx/santa-maria-de-guia/3208234/"
+  },
+  {
+    "area": "construccion",
+    "categoria": {
+      "es": "Construcción y Mantenimiento",
+      "en": "Construction & Maintenance",
+      "fr": "Construction et maintenance",
+      "ar": "البناء والصيانة",
+      "pt": "Construção e Manutenção"
+    },
+    "puesto": {
+      "es": "Especialista de operación (central térmica)",
+      "en": "Operations specialist (power plant)",
+      "fr": "Spécialiste d’exploitation (centrale thermique)",
+      "ar": "أخصائي/ة تشغيل (محطة حرارية)",
+      "pt": "Especialista de operação (central térmica)"
+    },
+    "empresa": "Enel",
+    "ubicacion": "Jinámar (Las Palmas de Gran Canaria)",
+    "jornada": {
+      "es": "Jornada completa. Contrato indefinido.",
+      "en": "Full time. Permanent contract.",
+      "fr": "Temps plein. CDI (contrat à durée indéterminée).",
+      "ar": "دوام كامل. عقد دائم.",
+      "pt": "Tempo inteiro. Contrato sem termo."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "FP de grado superior.",
+      "en": "Higher vocational qualification.",
+      "fr": "Diplôme professionnel supérieur (BTS).",
+      "ar": "تكوين مهني عالٍ.",
+      "pt": "Curso profissional de nível superior."
+    },
+    "enlace": "https://www.adzuna.es/details/5978057674"
+  },
+  {
+    "area": "hosteleria",
+    "categoria": {
+      "es": "Hostelería y Restauración",
+      "en": "Hospitality & Catering",
+      "fr": "Hôtellerie et restauration",
+      "ar": "الضيافة والمطاعم",
+      "pt": "Hotelaria e Restauração"
+    },
+    "puesto": {
+      "es": "2.º/2.ª gobernante/a",
+      "en": "Assistant head housekeeper",
+      "fr": "Gouvernant·e adjoint·e",
+      "ar": "مساعد/ة رئيس/ة قسم الغرف",
+      "pt": "Segundo/a governante"
+    },
+    "empresa": "Santa Catalina Royal Hideaway Hotel (Barceló)",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "Jornada completa. Contrato indefinido.",
+      "en": "Full time. Permanent contract.",
+      "fr": "Temps plein. CDI (contrat à durée indéterminée).",
+      "ar": "دوام كامل. عقد دائم.",
+      "pt": "Tempo inteiro. Contrato sem termo."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Experiencia mínima de 1 año. Inglés.",
+      "en": "At least 1 year of experience. English.",
+      "fr": "Au moins 1 an d’expérience. Anglais.",
+      "ar": "خبرة لا تقل عن 1 سنة. الإنجليزية.",
+      "pt": "Experiência mínima de 1 ano. Inglês."
+    },
+    "enlace": "https://www.turijobs.com/es-es/oferta-trabajo/las-palmas/segunda-o-gobernanta-e-santa-catalina-royal-hideaway-hotel/363435"
+  },
+  {
+    "area": "hosteleria",
+    "categoria": {
+      "es": "Hostelería y Restauración",
+      "en": "Hospitality & Catering",
+      "fr": "Hôtellerie et restauration",
+      "ar": "الضيافة والمطاعم",
+      "pt": "Hotelaria e Restauração"
+    },
+    "puesto": {
+      "es": "Ayudante de camarero/a",
+      "en": "Assistant waiter",
+      "fr": "Commis de salle",
+      "ar": "مساعد/ة نادل",
+      "pt": "Ajudante de empregado/a de mesa"
+    },
+    "empresa": "Barceló Hotel Group",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "Jornada completa. Contrato indefinido.",
+      "en": "Full time. Permanent contract.",
+      "fr": "Temps plein. CDI (contrat à durée indéterminée).",
+      "ar": "دوام كامل. عقد دائم.",
+      "pt": "Tempo inteiro. Contrato sem termo."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "FP de grado medio. Experiencia mínima de 1 año. Inglés.",
+      "en": "Intermediate vocational qualification. At least 1 year of experience. English.",
+      "fr": "Diplôme professionnel de niveau intermédiaire. Au moins 1 an d’expérience. Anglais.",
+      "ar": "تكوين مهني متوسط. خبرة لا تقل عن 1 سنة. الإنجليزية.",
+      "pt": "Curso profissional de nível médio. Experiência mínima de 1 ano. Inglês."
+    },
+    "enlace": "https://www.turijobs.com/es-es/oferta-trabajo/las-palmas/ay-camarerao/363412"
+  },
+  {
+    "area": "otros",
+    "categoria": {
+      "es": "Deporte y Ocio",
+      "en": "Sport & Leisure",
+      "fr": "Sport et loisirs",
+      "ar": "الرياضة والترفيه",
+      "pt": "Desporto e Lazer"
+    },
+    "puesto": {
+      "es": "Childcare host (animación infantil, 5 plazas)",
+      "en": "Childcare host (children’s entertainment, 5 vacancies)",
+      "fr": "Animateur·rice enfants (5 postes)",
+      "ar": "منشط/ة أطفال (5 شواغر)",
+      "pt": "Animador/a infantil (5 vagas)"
+    },
+    "empresa": "TUI Musement",
+    "ubicacion": "Maspalomas (San Bartolomé de Tirajana)",
+    "jornada": {
+      "es": "Jornada completa. Fijo discontinuo. 5 plazas. Salario: 1.912-2.314 € brutos/mes.",
+      "en": "Full time. Seasonal permanent contract (fijo discontinuo). 5 vacancies. Pay: 1.912-2.314 € brutos/mes.",
+      "fr": "Temps plein. Contrat permanent discontinu. 5 postes. Salaire : 1.912-2.314 € brutos/mes.",
+      "ar": "دوام كامل. عقد دائم متقطع. 5 شواغر. الأجر: 1.912-2.314 € brutos/mes.",
+      "pt": "Tempo inteiro. Contrato permanente intermitente. 5 vagas. Salário: 1.912-2.314 € brutos/mes."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Experiencia previa en el puesto. Inglés.",
+      "en": "Previous experience in the job. English.",
+      "fr": "Expérience préalable dans le poste. Anglais.",
+      "ar": "خبرة سابقة في الوظيفة. الإنجليزية.",
+      "pt": "Experiência prévia na função. Inglês."
+    },
+    "enlace": "https://www.turijobs.com/es-es/oferta-trabajo/las-palmas/childcare-host-multilingual-local-residents/363114"
+  },
+  {
+    "area": "otros",
+    "categoria": {
+      "es": "Deporte y Ocio",
+      "en": "Sport & Leisure",
+      "fr": "Sport et loisirs",
+      "ar": "الرياضة والترفيه",
+      "pt": "Desporto e Lazer"
+    },
+    "puesto": {
+      "es": "Swim coach (monitor/a de natación, 2 plazas)",
+      "en": "Swim coach (2 vacancies)",
+      "fr": "Moniteur·rice de natation (2 postes)",
+      "ar": "مدرب/ة سباحة (شاغران)",
+      "pt": "Monitor/a de natação (2 vagas)"
+    },
+    "empresa": "TUI Musement",
+    "ubicacion": "San Bartolomé de Tirajana",
+    "jornada": {
+      "es": "Jornada completa. Fijo discontinuo. 2 plazas. Salario: 2.100 € brutos/mes.",
+      "en": "Full time. Seasonal permanent contract (fijo discontinuo). 2 vacancies. Pay: 2.100 € brutos/mes.",
+      "fr": "Temps plein. Contrat permanent discontinu. 2 postes. Salaire : 2.100 € brutos/mes.",
+      "ar": "دوام كامل. عقد دائم متقطع. 2 شواغر. الأجر: 2.100 € brutos/mes.",
+      "pt": "Tempo inteiro. Contrato permanente intermitente. 2 vagas. Salário: 2.100 € brutos/mes."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Experiencia mínima de 1 año. Inglés.",
+      "en": "At least 1 year of experience. English.",
+      "fr": "Au moins 1 an d’expérience. Anglais.",
+      "ar": "خبرة لا تقل عن 1 سنة. الإنجليزية.",
+      "pt": "Experiência mínima de 1 ano. Inglês."
+    },
+    "enlace": "https://www.turijobs.com/es-es/oferta-trabajo/las-palmas/swim-coach-english-speaking-gran-canaria-local-residents/363111"
+  },
+  {
+    "area": "construccion",
+    "categoria": {
+      "es": "Construcción y Mantenimiento",
+      "en": "Construction & Maintenance",
+      "fr": "Construction et maintenance",
+      "ar": "البناء والصيانة",
+      "pt": "Construção e Manutenção"
+    },
+    "puesto": {
+      "es": "Peón/a",
+      "en": "Labourer",
+      "fr": "Manœuvre",
+      "ar": "عامل/ة",
+      "pt": "Servente"
+    },
+    "empresa": "Fundación Laboral de la Construcción",
+    "ubicacion": "Gáldar",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Formación en PRL.",
+      "en": "Occupational health and safety training (PRL).",
+      "fr": "Formation en prévention des risques (PRL).",
+      "ar": "تكوين في الوقاية من المخاطر المهنية.",
+      "pt": "Formação em segurança no trabalho."
+    },
+    "enlace": "https://laspalmas.fundacionlaboral.org/"
+  },
+  {
+    "area": "construccion",
+    "categoria": {
+      "es": "Construcción y Mantenimiento",
+      "en": "Construction & Maintenance",
+      "fr": "Construction et maintenance",
+      "ar": "البناء والصيانة",
+      "pt": "Construção e Manutenção"
+    },
+    "puesto": {
+      "es": "Oficial/a de 1.ª",
+      "en": "Qualified tradesperson (1st grade)",
+      "fr": "Ouvrier·ère qualifié·e (1re catégorie)",
+      "ar": "عامل/ة مؤهل/ة (الدرجة الأولى)",
+      "pt": "Oficial de 1.ª"
+    },
+    "empresa": "Fundación Laboral de la Construcción",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Experiencia previa en el puesto. Formación en PRL.",
+      "en": "Previous experience in the job. Occupational health and safety training (PRL).",
+      "fr": "Expérience préalable dans le poste. Formation en prévention des risques (PRL).",
+      "ar": "خبرة سابقة في الوظيفة. تكوين في الوقاية من المخاطر المهنية.",
+      "pt": "Experiência prévia na função. Formação em segurança no trabalho."
+    },
+    "enlace": "https://laspalmas.fundacionlaboral.org/"
+  },
+  {
+    "area": "construccion",
+    "categoria": {
+      "es": "Construcción y Mantenimiento",
+      "en": "Construction & Maintenance",
+      "fr": "Construction et maintenance",
+      "ar": "البناء والصيانة",
+      "pt": "Construção e Manutenção"
+    },
+    "puesto": {
+      "es": "Técnico/a de proyectos",
+      "en": "Project technician",
+      "fr": "Technicien·ne de projets",
+      "ar": "تقني/ة مشاريع",
+      "pt": "Técnico/a de projetos"
+    },
+    "empresa": "Fundación Laboral de la Construcción",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Titulación universitaria.",
+      "en": "University degree.",
+      "fr": "Diplôme universitaire.",
+      "ar": "شهادة جامعية.",
+      "pt": "Licenciatura."
+    },
+    "enlace": "https://laspalmas.fundacionlaboral.org/"
+  },
+  {
+    "area": "administracion",
+    "categoria": {
+      "es": "Administración/Oficinas",
+      "en": "Administration/Office",
+      "fr": "Administration/Bureau",
+      "ar": "الإدارة/المكاتب",
+      "pt": "Administração/Escritórios"
+    },
+    "puesto": {
+      "es": "Auxiliar de oficina técnica",
+      "en": "Technical office assistant",
+      "fr": "Assistant·e de bureau technique",
+      "ar": "مساعد/ة في المكتب التقني",
+      "pt": "Auxiliar de gabinete técnico"
+    },
+    "empresa": "Fundación Laboral de la Construcción",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "FP de grado superior.",
+      "en": "Higher vocational qualification.",
+      "fr": "Diplôme professionnel supérieur (BTS).",
+      "ar": "تكوين مهني عالٍ.",
+      "pt": "Curso profissional de nível superior."
+    },
+    "enlace": "https://laspalmas.fundacionlaboral.org/"
+  },
+  {
+    "area": "construccion",
+    "categoria": {
+      "es": "Construcción y Mantenimiento",
+      "en": "Construction & Maintenance",
+      "fr": "Construction et maintenance",
+      "ar": "البناء والصيانة",
+      "pt": "Construção e Manutenção"
+    },
+    "puesto": {
+      "es": "Oficial/a de 2.ª",
+      "en": "Tradesperson (2nd grade)",
+      "fr": "Ouvrier·ère qualifié·e (2e catégorie)",
+      "ar": "عامل/ة مؤهل/ة (الدرجة الثانية)",
+      "pt": "Oficial de 2.ª"
+    },
+    "empresa": "Fundación Laboral de la Construcción",
+    "ubicacion": "Agüimes",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Experiencia previa en el puesto. Formación en PRL.",
+      "en": "Previous experience in the job. Occupational health and safety training (PRL).",
+      "fr": "Expérience préalable dans le poste. Formation en prévention des risques (PRL).",
+      "ar": "خبرة سابقة في الوظيفة. تكوين في الوقاية من المخاطر المهنية.",
+      "pt": "Experiência prévia na função. Formação em segurança no trabalho."
+    },
+    "enlace": "https://laspalmas.fundacionlaboral.org/"
+  },
+  {
+    "area": "construccion",
+    "categoria": {
+      "es": "Construcción y Mantenimiento",
+      "en": "Construction & Maintenance",
+      "fr": "Construction et maintenance",
+      "ar": "البناء والصيانة",
+      "pt": "Construção e Manutenção"
+    },
+    "puesto": {
+      "es": "Peón/a",
+      "en": "Labourer",
+      "fr": "Manœuvre",
+      "ar": "عامل/ة",
+      "pt": "Servente"
+    },
+    "empresa": "Fundación Laboral de la Construcción",
+    "ubicacion": "Agüimes",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Formación en PRL.",
+      "en": "Occupational health and safety training (PRL).",
+      "fr": "Formation en prévention des risques (PRL).",
+      "ar": "تكوين في الوقاية من المخاطر المهنية.",
+      "pt": "Formação em segurança no trabalho."
+    },
+    "enlace": "https://laspalmas.fundacionlaboral.org/"
+  },
+  {
+    "area": "construccion",
+    "categoria": {
+      "es": "Construcción y Mantenimiento",
+      "en": "Construction & Maintenance",
+      "fr": "Construction et maintenance",
+      "ar": "البناء والصيانة",
+      "pt": "Construção e Manutenção"
+    },
+    "puesto": {
+      "es": "Encargado/a del servicio de trituración (Ecoparque)",
+      "en": "Shredding service supervisor (Ecoparque)",
+      "fr": "Responsable du service de broyage (Ecoparque)",
+      "ar": "مسؤول/ة خدمة الطحن (Ecoparque)",
+      "pt": "Encarregado/a do serviço de trituração (Ecoparque)"
+    },
+    "empresa": "Grupo Pérez Moreno",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "Jornada completa. Contrato indefinido.",
+      "en": "Full time. Permanent contract.",
+      "fr": "Temps plein. CDI (contrat à durée indéterminée).",
+      "ar": "دوام كامل. عقد دائم.",
+      "pt": "Tempo inteiro. Contrato sem termo."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Experiencia previa en el puesto.",
+      "en": "Previous experience in the job.",
+      "fr": "Expérience préalable dans le poste.",
+      "ar": "خبرة سابقة في الوظيفة.",
+      "pt": "Experiência prévia na função."
+    },
+    "enlace": "https://tablon.grupoperezmoreno.com/jobs/encargado-a-servicio-de-trituracion-14bd7ec8-0f57-4671-996a-d9ecf222c030"
+  },
+  {
+    "area": "administracion",
+    "categoria": {
+      "es": "Administración/Oficinas",
+      "en": "Administration/Office",
+      "fr": "Administration/Bureau",
+      "ar": "الإدارة/المكاتب",
+      "pt": "Administração/Escritórios"
+    },
+    "puesto": {
+      "es": "Controller de obras",
+      "en": "Construction controller",
+      "fr": "Contrôleur·se de gestion de chantiers",
+      "ar": "مراقب/ة تسيير الأشغال",
+      "pt": "Controller de obras"
+    },
+    "empresa": "Grupo Pérez Moreno",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "Contrato indefinido.",
+      "en": "Permanent contract.",
+      "fr": "CDI (contrat à durée indéterminée).",
+      "ar": "عقد دائم.",
+      "pt": "Contrato sem termo."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Titulación universitaria. Experiencia previa en el puesto.",
+      "en": "University degree. Previous experience in the job.",
+      "fr": "Diplôme universitaire. Expérience préalable dans le poste.",
+      "ar": "شهادة جامعية. خبرة سابقة في الوظيفة.",
+      "pt": "Licenciatura. Experiência prévia na função."
+    },
+    "enlace": "https://tablon.grupoperezmoreno.com/jobs"
+  },
+  {
+    "area": "hosteleria",
+    "categoria": {
+      "es": "Hostelería y Restauración",
+      "en": "Hospitality & Catering",
+      "fr": "Hôtellerie et restauration",
+      "ar": "الضيافة والمطاعم",
+      "pt": "Hotelaria e Restauração"
+    },
+    "puesto": {
+      "es": "Personal de hostelería",
+      "en": "Hospitality staff",
+      "fr": "Personnel d’hôtellerie-restauration",
+      "ar": "موظفو/ات الضيافة",
+      "pt": "Pessoal de hotelaria"
+    },
+    "empresa": "Grupo Pérez Moreno",
+    "ubicacion": "San Bartolomé de Tirajana",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Oferta para personas con certificado de discapacidad.",
+      "en": "Job for people with an official disability certificate.",
+      "fr": "Offre réservée aux personnes avec certificat de handicap.",
+      "ar": "عرض للأشخاص الحاصلين على شهادة إعاقة.",
+      "pt": "Oferta para pessoas com certificado de deficiência."
+    },
+    "enlace": "https://tablon.grupoperezmoreno.com/jobs"
+  },
+  {
+    "area": "administracion",
+    "categoria": {
+      "es": "Administración/Oficinas",
+      "en": "Administration/Office",
+      "fr": "Administration/Bureau",
+      "ar": "الإدارة/المكاتب",
+      "pt": "Administração/Escritórios"
+    },
+    "puesto": {
+      "es": "Administrativo/a de recursos humanos",
+      "en": "Human resources administrator",
+      "fr": "Employé·e administratif·ve ressources humaines",
+      "ar": "موظف/ة إداري/ة في الموارد البشرية",
+      "pt": "Administrativo/a de recursos humanos"
+    },
+    "empresa": "GAIC (Sistema Binter)",
+    "ubicacion": "Telde",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "FP de grado superior. Inglés.",
+      "en": "Higher vocational qualification. English.",
+      "fr": "Diplôme professionnel supérieur (BTS). Anglais.",
+      "ar": "تكوين مهني عالٍ. الإنجليزية.",
+      "pt": "Curso profissional de nível superior. Inglês."
+    },
+    "enlace": "https://www.spainjobs.io/es/empresas/binter/administrativoa-de-rrhh--dce001e24c"
+  },
+  {
+    "area": "administracion",
+    "categoria": {
+      "es": "Administración/Oficinas",
+      "en": "Administration/Office",
+      "fr": "Administration/Bureau",
+      "ar": "الإدارة/المكاتب",
+      "pt": "Administração/Escritórios"
+    },
+    "puesto": {
+      "es": "Jefe/a de control de gestión",
+      "en": "Management control manager",
+      "fr": "Responsable du contrôle de gestion",
+      "ar": "رئيس/ة مراقبة التسيير",
+      "pt": "Chefe de controlo de gestão"
+    },
+    "empresa": "Binter",
+    "ubicacion": "Ingenio",
+    "jornada": {
+      "es": "Contrato indefinido.",
+      "en": "Permanent contract.",
+      "fr": "CDI (contrat à durée indéterminée).",
+      "ar": "عقد دائم.",
+      "pt": "Contrato sem termo."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Titulación universitaria. Experiencia previa en el puesto.",
+      "en": "University degree. Previous experience in the job.",
+      "fr": "Diplôme universitaire. Expérience préalable dans le poste.",
+      "ar": "شهادة جامعية. خبرة سابقة في الوظيفة.",
+      "pt": "Licenciatura. Experiência prévia na função."
+    },
+    "enlace": "https://static.oficinaempleo.com/oferta-empleo/control-de-gestion-senior-impacto-estrategico-197301270"
+  },
+  {
+    "area": "administracion",
+    "categoria": {
+      "es": "Administración/Oficinas",
+      "en": "Administration/Office",
+      "fr": "Administration/Bureau",
+      "ar": "الإدارة/المكاتب",
+      "pt": "Administração/Escritórios"
+    },
+    "puesto": {
+      "es": "Auxiliar administrativo/a de recepción (centro deportivo)",
+      "en": "Reception administrative assistant (sports centre)",
+      "fr": "Assistant·e administratif·ve d’accueil (centre sportif)",
+      "ar": "مساعد/ة إداري/ة في الاستقبال (مركز رياضي)",
+      "pt": "Assistente administrativo/a de receção (centro desportivo)"
+    },
+    "empresa": "Clece",
+    "ubicacion": "Tamaraceite (Las Palmas de Gran Canaria)",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Se valora experiencia.",
+      "en": "Experience is a plus.",
+      "fr": "L’expérience est un plus.",
+      "ar": "تُقدَّر الخبرة.",
+      "pt": "Valoriza-se experiência."
+    },
+    "enlace": "https://static.oficinaempleo.com/oferta-empleo/auxiliar-administrativoa-para-recepcion-de-centro-197003269"
+  },
+  {
+    "area": "sociosanitario",
+    "categoria": {
+      "es": "Sociosanitario",
+      "en": "Health & Social Care",
+      "fr": "Socio-sanitaire",
+      "ar": "الرعاية الصحية والاجتماعية",
+      "pt": "Sociossanitário"
+    },
+    "puesto": {
+      "es": "Auxiliar de ayuda a domicilio",
+      "en": "Home care assistant",
+      "fr": "Aide à domicile",
+      "ar": "مساعد/ة رعاية منزلية",
+      "pt": "Auxiliar de apoio domiciliário"
+    },
+    "empresa": "Clece",
+    "ubicacion": "Tamaraceite (Las Palmas de Gran Canaria)",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Formación sociosanitaria (auxiliar de enfermería, atención a la dependencia o certificado de profesionalidad).",
+      "en": "Health and social care training (nursing assistant, dependency care or professional certificate).",
+      "fr": "Formation socio-sanitaire (aide-soignant·e, aide aux personnes dépendantes ou certificat professionnel).",
+      "ar": "تكوين صحي اجتماعي (مساعد/ة تمريض أو رعاية المعالين أو شهادة مهنية).",
+      "pt": "Formação sociossanitária (auxiliar de enfermagem, apoio à dependência ou certificado profissional)."
+    },
+    "enlace": "https://www.jobijoba.es/oferta-empleo/69/57cfff8c3e9b66e44a82833185817af5"
+  },
+  {
+    "area": "sociosanitario",
+    "categoria": {
+      "es": "Sociosanitario",
+      "en": "Health & Social Care",
+      "fr": "Socio-sanitaire",
+      "ar": "الرعاية الصحية والاجتماعية",
+      "pt": "Sociossanitário"
+    },
+    "puesto": {
+      "es": "Jefe/a de servicio sociosanitario",
+      "en": "Social care service manager",
+      "fr": "Responsable de service sociosanitaire",
+      "ar": "رئيس/ة مصلحة الرعاية الاجتماعية والصحية",
+      "pt": "Chefe de serviço sociossanitário"
+    },
+    "empresa": "Clece",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Titulación universitaria. Experiencia previa en el puesto.",
+      "en": "University degree. Previous experience in the job.",
+      "fr": "Diplôme universitaire. Expérience préalable dans le poste.",
+      "ar": "شهادة جامعية. خبرة سابقة في الوظيفة.",
+      "pt": "Licenciatura. Experiência prévia na função."
+    },
+    "enlace": "https://canaldeempleo.es/CLECE/go/CLECE/910702/"
+  },
+  {
+    "area": "construccion",
+    "categoria": {
+      "es": "Construcción y Mantenimiento",
+      "en": "Construction & Maintenance",
+      "fr": "Construction et maintenance",
+      "ar": "البناء والصيانة",
+      "pt": "Construção e Manutenção"
+    },
+    "puesto": {
+      "es": "Oficial/a polivalente (centro deportivo)",
+      "en": "Multi-skilled maintenance worker (sports centre)",
+      "fr": "Agent·e polyvalent·e (centre sportif)",
+      "ar": "عامل/ة متعدد/ة المهام (مركز رياضي)",
+      "pt": "Oficial polivalente (centro desportivo)"
+    },
+    "empresa": "Clece",
+    "ubicacion": "Escaleritas (Las Palmas de Gran Canaria)",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Experiencia previa en el puesto.",
+      "en": "Previous experience in the job.",
+      "fr": "Expérience préalable dans le poste.",
+      "ar": "خبرة سابقة في الوظيفة.",
+      "pt": "Experiência prévia na função."
+    },
+    "enlace": "https://canaldeempleo.es/CLECE/go/CLECE/910702/"
+  },
+  {
+    "area": "sociosanitario",
+    "categoria": {
+      "es": "Sociosanitario",
+      "en": "Health & Social Care",
+      "fr": "Socio-sanitaire",
+      "ar": "الرعاية الصحية والاجتماعية",
+      "pt": "Sociossanitário"
+    },
+    "puesto": {
+      "es": "Psicólogo/a",
+      "en": "Psychologist",
+      "fr": "Psychologue",
+      "ar": "أخصائي/ة نفسي/ة",
+      "pt": "Psicólogo/a"
+    },
+    "empresa": "Clece",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Titulación universitaria.",
+      "en": "University degree.",
+      "fr": "Diplôme universitaire.",
+      "ar": "شهادة جامعية.",
+      "pt": "Licenciatura."
+    },
+    "enlace": "https://canaldeempleo.es/CLECE/go/CLECE/910702/"
+  },
+  {
+    "area": "tercer-sector",
+    "categoria": {
+      "es": "Tercer Sector",
+      "en": "Third Sector",
+      "fr": "Secteur associatif",
+      "ar": "القطاع الثالث",
+      "pt": "Terceiro Setor"
+    },
+    "puesto": {
+      "es": "Animador/a sociocultural",
+      "en": "Sociocultural activities organiser",
+      "fr": "Animateur·rice socioculturel·le",
+      "ar": "منشط/ة سوسيوثقافي/ة",
+      "pt": "Animador/a sociocultural"
+    },
+    "empresa": "Clece",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "FP de grado superior.",
+      "en": "Higher vocational qualification.",
+      "fr": "Diplôme professionnel supérieur (BTS).",
+      "ar": "تكوين مهني عالٍ.",
+      "pt": "Curso profissional de nível superior."
+    },
+    "enlace": "https://canaldeempleo.es/CLECE/go/CLECE/910702/"
+  },
+  {
+    "area": "construccion",
+    "categoria": {
+      "es": "Construcción y Mantenimiento",
+      "en": "Construction & Maintenance",
+      "fr": "Construction et maintenance",
+      "ar": "البناء والصيانة",
+      "pt": "Construção e Manutenção"
+    },
+    "puesto": {
+      "es": "Oficial/a de mantenimiento (centro deportivo)",
+      "en": "Maintenance tradesperson (sports centre)",
+      "fr": "Ouvrier·ère de maintenance (centre sportif)",
+      "ar": "عامل/ة صيانة (مركز رياضي)",
+      "pt": "Oficial de manutenção (centro desportivo)"
+    },
+    "empresa": "Clece",
+    "ubicacion": "Tamaraceite (Las Palmas de Gran Canaria)",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Experiencia previa en el puesto.",
+      "en": "Previous experience in the job.",
+      "fr": "Expérience préalable dans le poste.",
+      "ar": "خبرة سابقة في الوظيفة.",
+      "pt": "Experiência prévia na função."
+    },
+    "enlace": "https://canaldeempleo.es/CLECE/go/CLECE/910702/"
+  },
+  {
+    "area": "construccion",
+    "categoria": {
+      "es": "Construcción y Mantenimiento",
+      "en": "Construction & Maintenance",
+      "fr": "Construction et maintenance",
+      "ar": "البناء والصيانة",
+      "pt": "Construção e Manutenção"
+    },
+    "puesto": {
+      "es": "Oficial/a de jardinería (hospital)",
+      "en": "Gardener (hospital)",
+      "fr": "Jardinier·ère qualifié·e (hôpital)",
+      "ar": "بستاني/ة مؤهل/ة (مستشفى)",
+      "pt": "Oficial de jardinagem (hospital)"
+    },
+    "empresa": "Clece",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Experiencia previa en el puesto.",
+      "en": "Previous experience in the job.",
+      "fr": "Expérience préalable dans le poste.",
+      "ar": "خبرة سابقة في الوظيفة.",
+      "pt": "Experiência prévia na função."
+    },
+    "enlace": "https://canaldeempleo.es/CLECE/go/CLECE/910702/"
+  },
+  {
+    "area": "hosteleria",
+    "categoria": {
+      "es": "Hostelería y Restauración",
+      "en": "Hospitality & Catering",
+      "fr": "Hôtellerie et restauration",
+      "ar": "الضيافة والمطاعم",
+      "pt": "Hotelaria e Restauração"
+    },
+    "puesto": {
+      "es": "Cocinero/a",
+      "en": "Cook",
+      "fr": "Cuisinier·ère",
+      "ar": "طباخ/ة",
+      "pt": "Cozinheiro/a"
+    },
+    "empresa": "Clece",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Experiencia previa en el puesto.",
+      "en": "Previous experience in the job.",
+      "fr": "Expérience préalable dans le poste.",
+      "ar": "خبرة سابقة في الوظيفة.",
+      "pt": "Experiência prévia na função."
+    },
+    "enlace": "https://canaldeempleo.es/CLECE/go/CLECE/910702/"
+  },
+  {
+    "area": "administracion",
+    "categoria": {
+      "es": "Administración/Oficinas",
+      "en": "Administration/Office",
+      "fr": "Administration/Bureau",
+      "ar": "الإدارة/المكاتب",
+      "pt": "Administração/Escritórios"
+    },
+    "puesto": {
+      "es": "Técnico/a de prevención de riesgos laborales",
+      "en": "Occupational health and safety officer",
+      "fr": "Technicien·ne en prévention des risques professionnels",
+      "ar": "تقني/ة الوقاية من المخاطر المهنية",
+      "pt": "Técnico/a de prevenção de riscos laborais"
+    },
+    "empresa": "Grupo EULEN",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "Jornada completa. Contrato indefinido.",
+      "en": "Full time. Permanent contract.",
+      "fr": "Temps plein. CDI (contrat à durée indéterminée).",
+      "ar": "دوام كامل. عقد دائم.",
+      "pt": "Tempo inteiro. Contrato sem termo."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Titulación universitaria. Experiencia mínima de 2 años. Carné de conducir B.",
+      "en": "University degree. At least 2 years of experience. Driving licence (B).",
+      "fr": "Diplôme universitaire. Au moins 2 ans d’expérience. Permis de conduire B.",
+      "ar": "شهادة جامعية. خبرة لا تقل عن 2 سنوات. رخصة قيادة B.",
+      "pt": "Licenciatura. Experiência mínima de 2 anos. Carta de condução B."
+    },
+    "enlace": "https://eulen.referrals.selectminds.com/grupoeulenespana/jobs/t%C3%A9cnico-a-de-prevenci%C3%B3n-de-riesgos-laborales-66586"
+  },
+  {
+    "area": "formacion",
+    "categoria": {
+      "es": "Educación/Formación",
+      "en": "Education/Training",
+      "fr": "Éducation/Formation",
+      "ar": "التعليم/التدريب",
+      "pt": "Educação/Formação"
+    },
+    "puesto": {
+      "es": "Profesor/a de percusión (titulación superior)",
+      "en": "Percussion teacher (higher degree)",
+      "fr": "Professeur·e de percussion (diplôme supérieur)",
+      "ar": "أستاذ/ة إيقاع (شهادة عليا)",
+      "pt": "Professor/a de percussão (curso superior)"
+    },
+    "empresa": "Grupo EULEN",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "Fijo discontinuo. De lunes a viernes. Turno de tarde.",
+      "en": "Seasonal permanent contract (fijo discontinuo). Monday to Friday. Afternoon/evening shift.",
+      "fr": "Contrat permanent discontinu. Du lundi au vendredi. Horaire de l’après-midi.",
+      "ar": "عقد دائم متقطع. من الاثنين إلى الجمعة. نوبة مسائية.",
+      "pt": "Contrato permanente intermitente. De segunda a sexta. Turno da tarde."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Titulación universitaria.",
+      "en": "University degree.",
+      "fr": "Diplôme universitaire.",
+      "ar": "شهادة جامعية.",
+      "pt": "Licenciatura."
+    },
+    "enlace": "https://eulen.referrals.selectminds.com/grupoeulenespana/jobs/percusi%C3%B3n-t%C3%ADtulado-superior-58393"
+  },
+  {
+    "area": "construccion",
+    "categoria": {
+      "es": "Construcción y Mantenimiento",
+      "en": "Construction & Maintenance",
+      "fr": "Construction et maintenance",
+      "ar": "البناء والصيانة",
+      "pt": "Construção e Manutenção"
+    },
+    "puesto": {
+      "es": "Técnico/a de mantenimiento (supermercado)",
+      "en": "Maintenance technician (supermarket)",
+      "fr": "Technicien·ne de maintenance (supermarché)",
+      "ar": "تقني/ة صيانة (سوبرماركت)",
+      "pt": "Técnico/a de manutenção (supermercado)"
+    },
+    "empresa": "Supermercado",
+    "ubicacion": "Gáldar",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Experiencia previa en el puesto. ⚠️ Oferta no verificada por Ubuntu Canarias: anuncio de un particular o sin nombre de empresa. Ubuntu Canarias no se hace responsable. Antes de aceptar, confirma por escrito quién contrata, el contrato, el salario y el horario. No entregues documentos originales ni pagues nada.",
+      "en": "Previous experience in the job. ⚠️ Offer not verified by Ubuntu Canarias: private advert or no company name given. Ubuntu Canarias is not responsible. Before accepting, confirm in writing who is hiring, the contract, pay and hours. Do not hand over original documents or pay anything.",
+      "fr": "Expérience préalable dans le poste. ⚠️ Offre non vérifiée par Ubuntu Canarias : annonce d’un particulier ou sans nom d’entreprise. Ubuntu Canarias décline toute responsabilité. Avant d’accepter, confirme par écrit qui embauche, le contrat, le salaire et les horaires. Ne remets pas de documents originaux et ne paie rien.",
+      "ar": "خبرة سابقة في الوظيفة. ⚠️ عرض لم تتحقق منه Ubuntu Canarias: إعلان من فرد أو بدون اسم شركة. Ubuntu Canarias غير مسؤولة. قبل القبول، تأكد كتابيًا من الجهة المشغّلة والعقد والأجر والتوقيت. لا تسلّم وثائق أصلية ولا تدفع أي مبلغ.",
+      "pt": "Experiência prévia na função. ⚠️ Oferta não verificada pela Ubuntu Canarias: anúncio de um particular ou sem nome de empresa. A Ubuntu Canarias não se responsabiliza. Antes de aceitar, confirme por escrito quem contrata, o contrato, o salário e o horário. Não entregue documentos originais nem pague nada."
+    },
+    "enlace": "https://www.infojobs.net/galdar/tecnico-mantenimiento-para-supermercado-galdar/of-ic2c69780db44f7863f0b8b8f653b6f"
+  },
+  {
+    "area": "comercio",
+    "categoria": {
+      "es": "Comercio y Ventas",
+      "en": "Retail & Sales",
+      "fr": "Commerce et vente",
+      "ar": "التجارة والمبيعات",
+      "pt": "Comércio e Vendas"
+    },
+    "puesto": {
+      "es": "Dependiente/a de tienda de moda",
+      "en": "Fashion shop assistant",
+      "fr": "Vendeur·se en boutique de mode",
+      "ar": "بائع/ة في متجر ملابس",
+      "pt": "Empregado/a de loja de moda"
+    },
+    "empresa": "Tienda de moda",
+    "ubicacion": "Meloneras (San Bartolomé de Tirajana)",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Se valora experiencia. ⚠️ Oferta no verificada por Ubuntu Canarias: anuncio de un particular o sin nombre de empresa. Ubuntu Canarias no se hace responsable. Antes de aceptar, confirma por escrito quién contrata, el contrato, el salario y el horario. No entregues documentos originales ni pagues nada.",
+      "en": "Experience is a plus. ⚠️ Offer not verified by Ubuntu Canarias: private advert or no company name given. Ubuntu Canarias is not responsible. Before accepting, confirm in writing who is hiring, the contract, pay and hours. Do not hand over original documents or pay anything.",
+      "fr": "L’expérience est un plus. ⚠️ Offre non vérifiée par Ubuntu Canarias : annonce d’un particulier ou sans nom d’entreprise. Ubuntu Canarias décline toute responsabilité. Avant d’accepter, confirme par écrit qui embauche, le contrat, le salaire et les horaires. Ne remets pas de documents originaux et ne paie rien.",
+      "ar": "تُقدَّر الخبرة. ⚠️ عرض لم تتحقق منه Ubuntu Canarias: إعلان من فرد أو بدون اسم شركة. Ubuntu Canarias غير مسؤولة. قبل القبول، تأكد كتابيًا من الجهة المشغّلة والعقد والأجر والتوقيت. لا تسلّم وثائق أصلية ولا تدفع أي مبلغ.",
+      "pt": "Valoriza-se experiência. ⚠️ Oferta não verificada pela Ubuntu Canarias: anúncio de um particular ou sem nome de empresa. A Ubuntu Canarias não se responsabiliza. Antes de aceitar, confirme por escrito quem contrata, o contrato, o salário e o horário. Não entregue documentos originais nem pague nada."
+    },
+    "enlace": "https://www.infojobs.net/meloneras-gran-canaria/dependiente-tienda-moda/of-if7c1dea4cb48d59bced17225cfb2e4"
+  },
+  {
+    "area": "hosteleria",
+    "categoria": {
+      "es": "Hostelería y Restauración",
+      "en": "Hospitality & Catering",
+      "fr": "Hôtellerie et restauration",
+      "ar": "الضيافة والمطاعم",
+      "pt": "Hotelaria e Restauração"
+    },
+    "puesto": {
+      "es": "Ayudante de cocina",
+      "en": "Kitchen assistant",
+      "fr": "Aide de cuisine",
+      "ar": "مساعد/ة مطبخ",
+      "pt": "Ajudante de cozinha"
+    },
+    "empresa": "Anuncio particular",
+    "ubicacion": "Gran Canaria",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Contacto: 627 110 380. ⚠️ Oferta no verificada por Ubuntu Canarias: anuncio de un particular o sin nombre de empresa. Ubuntu Canarias no se hace responsable. Antes de aceptar, confirma por escrito quién contrata, el contrato, el salario y el horario. No entregues documentos originales ni pagues nada.",
+      "en": "Contact: 627 110 380. ⚠️ Offer not verified by Ubuntu Canarias: private advert or no company name given. Ubuntu Canarias is not responsible. Before accepting, confirm in writing who is hiring, the contract, pay and hours. Do not hand over original documents or pay anything.",
+      "fr": "Contact : 627 110 380. ⚠️ Offre non vérifiée par Ubuntu Canarias : annonce d’un particulier ou sans nom d’entreprise. Ubuntu Canarias décline toute responsabilité. Avant d’accepter, confirme par écrit qui embauche, le contrat, le salaire et les horaires. Ne remets pas de documents originaux et ne paie rien.",
+      "ar": "للتواصل: 627 110 380. ⚠️ عرض لم تتحقق منه Ubuntu Canarias: إعلان من فرد أو بدون اسم شركة. Ubuntu Canarias غير مسؤولة. قبل القبول، تأكد كتابيًا من الجهة المشغّلة والعقد والأجر والتوقيت. لا تسلّم وثائق أصلية ولا تدفع أي مبلغ.",
+      "pt": "Contacto: 627 110 380. ⚠️ Oferta não verificada pela Ubuntu Canarias: anúncio de um particular ou sem nome de empresa. A Ubuntu Canarias não se responsabiliza. Antes de aceitar, confirme por escrito quem contrata, o contrato, o salário e o horário. Não entregue documentos originais nem pague nada."
+    },
+    "enlace": "tel:+34627110380"
+  },
+  {
+    "area": "comercio",
+    "categoria": {
+      "es": "Comercio y Ventas",
+      "en": "Retail & Sales",
+      "fr": "Commerce et vente",
+      "ar": "التجارة والمبيعات",
+      "pt": "Comércio e Vendas"
+    },
+    "puesto": {
+      "es": "Dependiente/a de joyería",
+      "en": "Jewellery shop assistant",
+      "fr": "Vendeur·se en bijouterie",
+      "ar": "بائع/ة مجوهرات",
+      "pt": "Empregado/a de joalharia"
+    },
+    "empresa": "Anuncio particular",
+    "ubicacion": "Gran Canaria",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Contacto: 627 166 842. ⚠️ Oferta no verificada por Ubuntu Canarias: anuncio de un particular o sin nombre de empresa. Ubuntu Canarias no se hace responsable. Antes de aceptar, confirma por escrito quién contrata, el contrato, el salario y el horario. No entregues documentos originales ni pagues nada.",
+      "en": "Contact: 627 166 842. ⚠️ Offer not verified by Ubuntu Canarias: private advert or no company name given. Ubuntu Canarias is not responsible. Before accepting, confirm in writing who is hiring, the contract, pay and hours. Do not hand over original documents or pay anything.",
+      "fr": "Contact : 627 166 842. ⚠️ Offre non vérifiée par Ubuntu Canarias : annonce d’un particulier ou sans nom d’entreprise. Ubuntu Canarias décline toute responsabilité. Avant d’accepter, confirme par écrit qui embauche, le contrat, le salaire et les horaires. Ne remets pas de documents originaux et ne paie rien.",
+      "ar": "للتواصل: 627 166 842. ⚠️ عرض لم تتحقق منه Ubuntu Canarias: إعلان من فرد أو بدون اسم شركة. Ubuntu Canarias غير مسؤولة. قبل القبول، تأكد كتابيًا من الجهة المشغّلة والعقد والأجر والتوقيت. لا تسلّم وثائق أصلية ولا تدفع أي مبلغ.",
+      "pt": "Contacto: 627 166 842. ⚠️ Oferta não verificada pela Ubuntu Canarias: anúncio de um particular ou sem nome de empresa. A Ubuntu Canarias não se responsabiliza. Antes de aceitar, confirme por escrito quem contrata, o contrato, o salário e o horário. Não entregue documentos originais nem pague nada."
+    },
+    "enlace": "tel:+34627166842"
+  },
+  {
+    "area": "administracion",
+    "categoria": {
+      "es": "Administración/Oficinas",
+      "en": "Administration/Office",
+      "fr": "Administration/Bureau",
+      "ar": "الإدارة/المكاتب",
+      "pt": "Administração/Escritórios"
+    },
+    "puesto": {
+      "es": "Jefe/a de compras (obras y mantenimiento)",
+      "en": "Purchasing manager (works and maintenance)",
+      "fr": "Responsable des achats (travaux et maintenance)",
+      "ar": "رئيس/ة المشتريات (الأشغال والصيانة)",
+      "pt": "Chefe de compras (obras e manutenção)"
+    },
+    "empresa": "HiperDino (Grupo DinoSol)",
+    "ubicacion": "Gran Canaria",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Titulación universitaria. Experiencia previa en el puesto. CV a monica.pineda@grupodinosol.es.",
+      "en": "University degree. Previous experience in the job. Send your CV to monica.pineda@grupodinosol.es.",
+      "fr": "Diplôme universitaire. Expérience préalable dans le poste. CV à monica.pineda@grupodinosol.es.",
+      "ar": "شهادة جامعية. خبرة سابقة في الوظيفة. أرسل سيرتك الذاتية إلى monica.pineda@grupodinosol.es.",
+      "pt": "Licenciatura. Experiência prévia na função. CV para monica.pineda@grupodinosol.es."
+    },
+    "enlace": "mailto:monica.pineda@grupodinosol.es"
+  },
+  {
+    "area": "construccion",
+    "categoria": {
+      "es": "Construcción y Mantenimiento",
+      "en": "Construction & Maintenance",
+      "fr": "Construction et maintenance",
+      "ar": "البناء والصيانة",
+      "pt": "Construção e Manutenção"
+    },
+    "puesto": {
+      "es": "Jefe/a de obras",
+      "en": "Site manager",
+      "fr": "Chef·fe de chantier",
+      "ar": "رئيس/ة الأشغال",
+      "pt": "Chefe de obra"
+    },
+    "empresa": "HiperDino (Grupo DinoSol)",
+    "ubicacion": "Gran Canaria",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Titulación universitaria. Experiencia previa en el puesto. CV a monica.pineda@grupodinosol.es.",
+      "en": "University degree. Previous experience in the job. Send your CV to monica.pineda@grupodinosol.es.",
+      "fr": "Diplôme universitaire. Expérience préalable dans le poste. CV à monica.pineda@grupodinosol.es.",
+      "ar": "شهادة جامعية. خبرة سابقة في الوظيفة. أرسل سيرتك الذاتية إلى monica.pineda@grupodinosol.es.",
+      "pt": "Licenciatura. Experiência prévia na função. CV para monica.pineda@grupodinosol.es."
+    },
+    "enlace": "mailto:monica.pineda@grupodinosol.es"
+  },
+  {
+    "area": "construccion",
+    "categoria": {
+      "es": "Construcción y Mantenimiento",
+      "en": "Construction & Maintenance",
+      "fr": "Construction et maintenance",
+      "ar": "البناء والصيانة",
+      "pt": "Construção e Manutenção"
+    },
+    "puesto": {
+      "es": "Ingeniero/a de luz y energía",
+      "en": "Electricity and energy engineer",
+      "fr": "Ingénieur·e électricité et énergie",
+      "ar": "مهندس/ة الكهرباء والطاقة",
+      "pt": "Engenheiro/a de eletricidade e energia"
+    },
+    "empresa": "HiperDino (Grupo DinoSol)",
+    "ubicacion": "Gran Canaria",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Titulación universitaria. CV a monica.pineda@grupodinosol.es.",
+      "en": "University degree. Send your CV to monica.pineda@grupodinosol.es.",
+      "fr": "Diplôme universitaire. CV à monica.pineda@grupodinosol.es.",
+      "ar": "شهادة جامعية. أرسل سيرتك الذاتية إلى monica.pineda@grupodinosol.es.",
+      "pt": "Licenciatura. CV para monica.pineda@grupodinosol.es."
+    },
+    "enlace": "mailto:monica.pineda@grupodinosol.es"
+  },
+  {
+    "area": "construccion",
+    "categoria": {
+      "es": "Construcción y Mantenimiento",
+      "en": "Construction & Maintenance",
+      "fr": "Construction et maintenance",
+      "ar": "البناء والصيانة",
+      "pt": "Construção e Manutenção"
+    },
+    "puesto": {
+      "es": "Ingeniero/a de legalizaciones",
+      "en": "Licensing and permits engineer",
+      "fr": "Ingénieur·e chargé·e des autorisations",
+      "ar": "مهندس/ة الترخيصات",
+      "pt": "Engenheiro/a de licenciamentos"
+    },
+    "empresa": "HiperDino (Grupo DinoSol)",
+    "ubicacion": "Gran Canaria",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Titulación universitaria. CV a monica.pineda@grupodinosol.es.",
+      "en": "University degree. Send your CV to monica.pineda@grupodinosol.es.",
+      "fr": "Diplôme universitaire. CV à monica.pineda@grupodinosol.es.",
+      "ar": "شهادة جامعية. أرسل سيرتك الذاتية إلى monica.pineda@grupodinosol.es.",
+      "pt": "Licenciatura. CV para monica.pineda@grupodinosol.es."
+    },
+    "enlace": "mailto:monica.pineda@grupodinosol.es"
+  },
+  {
+    "area": "tercer-sector",
+    "categoria": {
+      "es": "Tercer Sector",
+      "en": "Third Sector",
+      "fr": "Secteur associatif",
+      "ar": "القطاع الثالث",
+      "pt": "Terceiro Setor"
+    },
+    "puesto": {
+      "es": "Trabajador/a social (recurso alojativo, 37,5 h)",
+      "en": "Social worker (housing resource, 37.5 h)",
+      "fr": "Assistant·e social·e (structure d’hébergement, 37,5 h)",
+      "ar": "مساعد/ة اجتماعي/ة (مرفق إيواء، 37,5 ساعة)",
+      "pt": "Assistente social (recurso de alojamento, 37,5 h)"
+    },
+    "empresa": "Asociación Diversas LGBTIQA+",
+    "ubicacion": "Gran Canaria",
+    "jornada": {
+      "es": "Contrato indefinido. Salario según convenio.",
+      "en": "Permanent contract. Pay according to collective agreement.",
+      "fr": "CDI (contrat à durée indéterminée). Salaire selon la convention collective.",
+      "ar": "عقد دائم. الأجر حسب الاتفاقية الجماعية.",
+      "pt": "Contrato sem termo. Salário segundo a convenção coletiva."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Titulación universitaria. Plazo hasta el 13/12/2026. CV a seleccion@diversascanarias.com.",
+      "en": "University degree. Deadline: 13/12/2026. Send your CV to seleccion@diversascanarias.com.",
+      "fr": "Diplôme universitaire. Date limite : 13/12/2026. CV à seleccion@diversascanarias.com.",
+      "ar": "شهادة جامعية. آخر أجل: 13/12/2026. أرسل سيرتك الذاتية إلى seleccion@diversascanarias.com.",
+      "pt": "Licenciatura. Prazo até 13/12/2026. CV para seleccion@diversascanarias.com."
+    },
+    "enlace": "https://diversascanarias.com/proceso-de-seleccion-recurso-alojativo/"
+  },
+  {
+    "area": "tercer-sector",
+    "categoria": {
+      "es": "Tercer Sector",
+      "en": "Third Sector",
+      "fr": "Secteur associatif",
+      "ar": "القطاع الثالث",
+      "pt": "Terceiro Setor"
+    },
+    "puesto": {
+      "es": "Técnico/a de integración social (recurso alojativo, 20 h)",
+      "en": "Social integration technician (housing resource, 20 h)",
+      "fr": "Technicien·ne en intégration sociale (structure d’hébergement, 20 h)",
+      "ar": "تقني/ة إدماج اجتماعي (مرفق إيواء، 20 ساعة)",
+      "pt": "Técnico/a de integração social (recurso de alojamento, 20 h)"
+    },
+    "empresa": "Asociación Diversas LGBTIQA+",
+    "ubicacion": "Gran Canaria",
+    "jornada": {
+      "es": "20 horas semanales. Contrato indefinido. Salario según convenio.",
+      "en": "20 hours a week. Permanent contract. Pay according to collective agreement.",
+      "fr": "20 heures par semaine. CDI (contrat à durée indéterminée). Salaire selon la convention collective.",
+      "ar": "20 ساعة أسبوعيًا. عقد دائم. الأجر حسب الاتفاقية الجماعية.",
+      "pt": "20 horas semanais. Contrato sem termo. Salário segundo a convenção coletiva."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "FP de grado superior. Plazo hasta el 13/12/2026. CV a seleccion@diversascanarias.com.",
+      "en": "Higher vocational qualification. Deadline: 13/12/2026. Send your CV to seleccion@diversascanarias.com.",
+      "fr": "Diplôme professionnel supérieur (BTS). Date limite : 13/12/2026. CV à seleccion@diversascanarias.com.",
+      "ar": "تكوين مهني عالٍ. آخر أجل: 13/12/2026. أرسل سيرتك الذاتية إلى seleccion@diversascanarias.com.",
+      "pt": "Curso profissional de nível superior. Prazo até 13/12/2026. CV para seleccion@diversascanarias.com."
+    },
+    "enlace": "https://diversascanarias.com/proceso-de-seleccion-recurso-alojativo/"
+  },
+  {
+    "area": "tercer-sector",
+    "categoria": {
+      "es": "Tercer Sector",
+      "en": "Third Sector",
+      "fr": "Secteur associatif",
+      "ar": "القطاع الثالث",
+      "pt": "Terceiro Setor"
+    },
+    "puesto": {
+      "es": "Psicólogo/a (recurso alojativo, 37,5 h)",
+      "en": "Psychologist (housing resource, 37.5 h)",
+      "fr": "Psychologue (structure d’hébergement, 37,5 h)",
+      "ar": "أخصائي/ة نفسي/ة (مرفق إيواء، 37,5 ساعة)",
+      "pt": "Psicólogo/a (recurso de alojamento, 37,5 h)"
+    },
+    "empresa": "Asociación Diversas LGBTIQA+",
+    "ubicacion": "Gran Canaria",
+    "jornada": {
+      "es": "Contrato indefinido. Salario según convenio.",
+      "en": "Permanent contract. Pay according to collective agreement.",
+      "fr": "CDI (contrat à durée indéterminée). Salaire selon la convention collective.",
+      "ar": "عقد دائم. الأجر حسب الاتفاقية الجماعية.",
+      "pt": "Contrato sem termo. Salário segundo a convenção coletiva."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Titulación universitaria. Máster habilitante en Psicología General Sanitaria. Plazo hasta el 13/12/2026. CV a seleccion@diversascanarias.com.",
+      "en": "University degree. Master’s degree qualifying as a General Health Psychologist. Deadline: 13/12/2026. Send your CV to seleccion@diversascanarias.com.",
+      "fr": "Diplôme universitaire. Master habilitant en psychologie de la santé. Date limite : 13/12/2026. CV à seleccion@diversascanarias.com.",
+      "ar": "شهادة جامعية. ماستر مؤهِّل في علم النفس الصحي العام. آخر أجل: 13/12/2026. أرسل سيرتك الذاتية إلى seleccion@diversascanarias.com.",
+      "pt": "Licenciatura. Mestrado habilitante em Psicologia Geral Sanitária. Prazo até 13/12/2026. CV para seleccion@diversascanarias.com."
+    },
+    "enlace": "https://diversascanarias.com/proceso-de-seleccion-recurso-alojativo/"
+  },
+  {
+    "area": "comercio",
+    "categoria": {
+      "es": "Comercio y Ventas",
+      "en": "Retail & Sales",
+      "fr": "Commerce et vente",
+      "ar": "التجارة والمبيعات",
+      "pt": "Comércio e Vendas"
+    },
+    "puesto": {
+      "es": "Dependiente/a",
+      "en": "Shop assistant",
+      "fr": "Vendeur·se",
+      "ar": "بائع/ة",
+      "pt": "Empregado/a de loja"
+    },
+    "empresa": "Pacomartínez",
+    "ubicacion": "Vecindario (Santa Lucía de Tirajana)",
+    "jornada": {
+      "es": "24 horas semanales. Campaña de Navidad.",
+      "en": "24 hours a week. Christmas season.",
+      "fr": "24 heures par semaine. Campagne de Noël.",
+      "ar": "24 ساعة أسبوعيًا. موسم عيد الميلاد.",
+      "pt": "24 horas semanais. Campanha de Natal."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Se valora experiencia.",
+      "en": "Experience is a plus.",
+      "fr": "L’expérience est un plus.",
+      "ar": "تُقدَّر الخبرة.",
+      "pt": "Valoriza-se experiência."
+    },
+    "enlace": "https://www.infojobs.net/las-palmas-de-gran-canaria/dependiente-c.c.-atlantico-24h-campana-navidad/of-i0aac4b8c874342bc03a6acf4f49d96"
+  },
+  {
+    "area": "comercio",
+    "categoria": {
+      "es": "Comercio y Ventas",
+      "en": "Retail & Sales",
+      "fr": "Commerce et vente",
+      "ar": "التجارة والمبيعات",
+      "pt": "Comércio e Vendas"
+    },
+    "puesto": {
+      "es": "Dependiente/a (zona sur)",
+      "en": "Shop assistant (south area)",
+      "fr": "Vendeur·se (zone sud)",
+      "ar": "بائع/ة (المنطقة الجنوبية)",
+      "pt": "Empregado/a de loja (zona sul)"
+    },
+    "empresa": "ALE-HOP",
+    "ubicacion": "San Bartolomé de Tirajana",
+    "jornada": {
+      "es": "40 horas semanales. Contrato indefinido. Salario: 1.700-1.800 €/mes.",
+      "en": "40 hours a week. Permanent contract. Pay: 1.700-1.800 €/mes.",
+      "fr": "40 heures par semaine. CDI (contrat à durée indéterminée). Salaire : 1.700-1.800 €/mes.",
+      "ar": "40 ساعة أسبوعيًا. عقد دائم. الأجر: 1.700-1.800 €/mes.",
+      "pt": "40 horas semanais. Contrato sem termo. Salário: 1.700-1.800 €/mes."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Experiencia mínima de 1 año.",
+      "en": "At least 1 year of experience.",
+      "fr": "Au moins 1 an d’expérience.",
+      "ar": "خبرة لا تقل عن 1 سنة.",
+      "pt": "Experiência mínima de 1 ano."
+    },
+    "enlace": "https://www.infojobs.net/san-bartolome-de-tirajana/dependiente-40-h-zona-sur-gran-canaria-contrato-indefinido/of-i108a5a4079499aae759b8d5480e907"
+  },
+  {
+    "area": "almacen",
+    "categoria": {
+      "es": "Logística y Almacén",
+      "en": "Logistics & Warehouse",
+      "fr": "Logistique et entrepôt",
+      "ar": "اللوجستيات والمستودعات",
+      "pt": "Logística e Armazém"
+    },
+    "puesto": {
+      "es": "Mozo/a de almacén",
+      "en": "Warehouse operative",
+      "fr": "Manutentionnaire",
+      "ar": "عامل/ة مستودع",
+      "pt": "Operador/a de armazém"
+    },
+    "empresa": "Adecco",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "20 horas semanales. A través de ETT.",
+      "en": "20 hours a week. Through a temp agency.",
+      "fr": "20 heures par semaine. Via une agence d’intérim.",
+      "ar": "20 ساعة أسبوعيًا. عبر وكالة توظيف مؤقت.",
+      "pt": "20 horas semanais. Através de empresa de trabalho temporário."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Consulta los requisitos en la oferta.",
+      "en": "See the requirements in the job offer.",
+      "fr": "Consulte les exigences dans l’offre.",
+      "ar": "راجع المتطلبات في العرض.",
+      "pt": "Consulte os requisitos na oferta."
+    },
+    "enlace": "https://www.infojobs.net/las-palmas-de-gran-canaria/mozo-almacen/of-ieb168d636a411ea58437b827251b69"
+  },
+  {
+    "area": "comercio",
+    "categoria": {
+      "es": "Comercio y Ventas",
+      "en": "Retail & Sales",
+      "fr": "Commerce et vente",
+      "ar": "التجارة والمبيعات",
+      "pt": "Comércio e Vendas"
+    },
+    "puesto": {
+      "es": "Dependiente/a campaña de Navidad (C/ Triana)",
+      "en": "Shop assistant – Christmas season (Calle Triana)",
+      "fr": "Vendeur·se – campagne de Noël (rue Triana)",
+      "ar": "بائع/ة – موسم عيد الميلاد (شارع تريانا)",
+      "pt": "Empregado/a de loja – campanha de Natal (Rua Triana)"
+    },
+    "empresa": "Pacomartínez",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "12 horas semanales. Fijo discontinuo. Campaña de Navidad.",
+      "en": "12 hours a week. Seasonal permanent contract (fijo discontinuo). Christmas season.",
+      "fr": "12 heures par semaine. Contrat permanent discontinu. Campagne de Noël.",
+      "ar": "12 ساعة أسبوعيًا. عقد دائم متقطع. موسم عيد الميلاد.",
+      "pt": "12 horas semanais. Contrato permanente intermitente. Campanha de Natal."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Consulta los requisitos en la oferta.",
+      "en": "See the requirements in the job offer.",
+      "fr": "Consulte les exigences dans l’offre.",
+      "ar": "راجع المتطلبات في العرض.",
+      "pt": "Consulte os requisitos na oferta."
+    },
+    "enlace": "https://www.infojobs.net/las-palmas-de-gran-canaria/dependiente-c-triana-12h-campana-navidad/of-iac3c77271b4f3a923836394669fb3e"
+  },
+  {
+    "area": "almacen",
+    "categoria": {
+      "es": "Transporte y Conducción",
+      "en": "Transport & Driving",
+      "fr": "Transport et conduite",
+      "ar": "النقل والسياقة",
+      "pt": "Transporte e Condução"
+    },
+    "puesto": {
+      "es": "Conductor/a repartidor/a",
+      "en": "Delivery driver",
+      "fr": "Chauffeur-livreur/euse",
+      "ar": "سائق/ة توصيل",
+      "pt": "Motorista-distribuidor/a"
+    },
+    "empresa": "Piopío",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "",
+      "en": "",
+      "fr": "",
+      "ar": "",
+      "pt": ""
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Reparto de bebidas a comercios.",
+      "en": "Delivering drinks to shops and bars.",
+      "fr": "Livraison de boissons aux commerces.",
+      "ar": "توزيع المشروبات على المحلات.",
+      "pt": "Distribuição de bebidas a estabelecimentos."
+    },
+    "enlace": "https://www.infojobs.net/las-palmas-de-gran-canaria/conductor-repartidor/of-i1d7ecb98794471a42968d0d2c5dae9"
+  },
+  {
+    "area": "limpieza",
+    "categoria": {
+      "es": "Limpieza y Mantenimiento",
+      "en": "Cleaning & Maintenance",
+      "fr": "Nettoyage et entretien",
+      "ar": "التنظيف والصيانة",
+      "pt": "Limpeza e Manutenção"
+    },
+    "puesto": {
+      "es": "Limpiador/a",
+      "en": "Cleaner",
+      "fr": "Agent·e de nettoyage",
+      "ar": "عامل/ة تنظيف",
+      "pt": "Empregado/a de limpeza"
+    },
+    "empresa": "Click and Guest",
+    "ubicacion": "Ingenio",
+    "jornada": {
+      "es": "Consultar en el enlace.",
+      "en": "Check the link.",
+      "fr": "Voir le lien.",
+      "ar": "راجع الرابط.",
+      "pt": "Consulte a ligação."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "en": "Shared this week (checked 11/28/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+    },
+    "requisitos": {
+      "es": "Consulta los requisitos en el enlace.",
+      "en": "Check the requirements at the link.",
+      "fr": "Consulte les conditions sur le lien.",
+      "ar": "راجع الشروط في الرابط.",
+      "pt": "Consulte os requisitos na ligação."
+    },
+    "enlace": "https://www.infojobs.net/ingenio/limpiador/of-i1a5b4df2124408a6c4a936fcc897ff"
+  },
+  {
+    "area": "hosteleria",
+    "categoria": {
+      "es": "Hostelería y Restauración",
+      "en": "Hospitality & Catering",
+      "fr": "Hôtellerie et restauration",
+      "ar": "الضيافة والمطاعم",
+      "pt": "Hotelaria e Restauração"
+    },
+    "puesto": {
+      "es": "Apoyo en sala (camarero/a)",
+      "en": "Front-of-house support (waiter/waitress)",
+      "fr": "Renfort en salle (serveur·se)",
+      "ar": "دعم في الصالة (نادل/ة)",
+      "pt": "Apoio de sala (empregado/a de mesa)"
+    },
+    "empresa": "Magua",
+    "ubicacion": "Telde",
+    "jornada": {
+      "es": "Pregunta las condiciones al contactar.",
+      "en": "Ask about the conditions when you get in touch.",
+      "fr": "Demande les conditions lors du contact.",
+      "ar": "اسأل عن الشروط عند التواصل.",
+      "pt": "Pergunte as condições ao entrar em contacto."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 23/11/2026)",
+      "en": "Shared this week (checked 11/23/2026)",
+      "fr": "Partagée cette semaine (vérifié le 23/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 23/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 23/11/2026)"
+    },
+    "requisitos": {
+      "es": "Experiencia previa en el puesto. Escribe a antoniojaviemontoyamelian@gmail.com para enviar tu CV y preguntar los requisitos.",
+      "en": "Previous experience in the job. Write to antoniojaviemontoyamelian@gmail.com to send your CV and ask about the requirements.",
+      "fr": "Expérience préalable dans le poste. Écris à antoniojaviemontoyamelian@gmail.com pour envoyer ton CV et demander les conditions.",
+      "ar": "خبرة سابقة في الوظيفة. راسل antoniojaviemontoyamelian@gmail.com لإرسال سيرتك الذاتية والسؤال عن المتطلبات.",
+      "pt": "Experiência prévia na função. Escreva para antoniojaviemontoyamelian@gmail.com para enviar o CV e perguntar os requisitos."
+    },
+    "enlace": "mailto:antoniojaviemontoyamelian@gmail.com"
+  },
+  {
+    "area": "hosteleria",
+    "categoria": {
+      "es": "Hostelería y Restauración",
+      "en": "Hospitality & Catering",
+      "fr": "Hôtellerie et restauration",
+      "ar": "الضيافة والمطاعم",
+      "pt": "Hotelaria e Restauração"
+    },
+    "puesto": {
+      "es": "Auxiliar de limpieza de cocina",
+      "en": "Kitchen cleaning assistant",
+      "fr": "Agent·e de nettoyage de cuisine",
+      "ar": "مساعد/ة تنظيف المطبخ",
+      "pt": "Auxiliar de limpeza de cozinha"
+    },
+    "empresa": "Magua",
+    "ubicacion": "Telde",
+    "jornada": {
+      "es": "Pregunta las condiciones al contactar.",
+      "en": "Ask about the conditions when you get in touch.",
+      "fr": "Demande les conditions lors du contact.",
+      "ar": "اسأل عن الشروط عند التواصل.",
+      "pt": "Pergunte as condições ao entrar em contacto."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 23/11/2026)",
+      "en": "Shared this week (checked 11/23/2026)",
+      "fr": "Partagée cette semaine (vérifié le 23/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 23/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 23/11/2026)"
+    },
+    "requisitos": {
+      "es": "Experiencia previa en el puesto. Escribe a antoniojaviemontoyamelian@gmail.com para enviar tu CV y preguntar los requisitos.",
+      "en": "Previous experience in the job. Write to antoniojaviemontoyamelian@gmail.com to send your CV and ask about the requirements.",
+      "fr": "Expérience préalable dans le poste. Écris à antoniojaviemontoyamelian@gmail.com pour envoyer ton CV et demander les conditions.",
+      "ar": "خبرة سابقة في الوظيفة. راسل antoniojaviemontoyamelian@gmail.com لإرسال سيرتك الذاتية والسؤال عن المتطلبات.",
+      "pt": "Experiência prévia na função. Escreva para antoniojaviemontoyamelian@gmail.com para enviar o CV e perguntar os requisitos."
+    },
+    "enlace": "mailto:antoniojaviemontoyamelian@gmail.com"
+  },
+  {
     "area": "hosteleria",
     "categoria": {
       "es": "Hostelería y Restauración",
@@ -736,47 +12011,6 @@ const OFERTAS_SEMANA = [
       "pt": "Experiência prévia na função. Formação em segurança no trabalho."
     },
     "enlace": "https://www.infojobs.net/las-palmas-de-gran-canaria/frigorista/of-i63a0a3de5c42bda85946efc2ebbf5f"
-  },
-  {
-    "area": "comercio",
-    "categoria": {
-      "es": "Comercio y Ventas",
-      "en": "Retail & Sales",
-      "fr": "Commerce et vente",
-      "ar": "التجارة والمبيعات",
-      "pt": "Comércio e Vendas"
-    },
-    "puesto": {
-      "es": "Dependiente/a",
-      "en": "Shop assistant",
-      "fr": "Vendeur·se",
-      "ar": "بائع/ة",
-      "pt": "Empregado/a de loja"
-    },
-    "empresa": "Pacomartínez",
-    "ubicacion": "Vecindario (Santa Lucía de Tirajana)",
-    "jornada": {
-      "es": "24 horas semanales. Campaña de Navidad.",
-      "en": "24 hours a week. Christmas season.",
-      "fr": "24 heures par semaine. Campagne de Noël.",
-      "ar": "24 ساعة أسبوعيًا. موسم عيد الميلاد.",
-      "pt": "24 horas semanais. Campanha de Natal."
-    },
-    "fecha": {
-      "es": "Compartida esta semana (consultado 21/11/2026)",
-      "en": "Shared this week (checked 11/21/2026)",
-      "fr": "Partagée cette semaine (vérifié le 21/11/2026)",
-      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 21/11/2026)",
-      "pt": "Partilhada esta semana (verificado em 21/11/2026)"
-    },
-    "requisitos": {
-      "es": "Se valora experiencia.",
-      "en": "Experience is a plus.",
-      "fr": "L’expérience est un plus.",
-      "ar": "تُقدَّر الخبرة.",
-      "pt": "Valoriza-se experiência."
-    },
-    "enlace": "https://www.infojobs.net/las-palmas-de-gran-canaria/dependiente-c.c.-atlantico-24h-campana-navidad/of-i0aac4b8c874342bc03a6acf4f49d96"
   },
   {
     "area": "comercio",
@@ -6068,47 +17302,6 @@ const OFERTAS_SEMANA = [
     "enlace": "https://www.gobiernodecanarias.org/empleo/sce/principal/areas_tematicas/empleo/demanda_y_ofertas_de_empleo/buscador_ofertas_empleo.html?cod_buscar=007993&is_open=true"
   },
   {
-    "area": "tercer-sector",
-    "categoria": {
-      "es": "Tercer Sector",
-      "en": "Third Sector",
-      "fr": "Secteur associatif",
-      "ar": "القطاع الثالث",
-      "pt": "Terceiro Setor"
-    },
-    "puesto": {
-      "es": "Educadores/as sociales (centro de menores)",
-      "en": "Social educators (youth care centre)",
-      "fr": "Éducateur·rice·s spécialisé·e·s (centre pour mineurs)",
-      "ar": "مربون/ات اجتماعيون/ات (مركز قاصرين)",
-      "pt": "Educadores/as sociais (centro de menores)"
-    },
-    "empresa": "Servicio Canario de Empleo",
-    "ubicacion": "Arucas",
-    "jornada": {
-      "es": "Consulta las condiciones en la oferta.",
-      "en": "See the conditions in the job offer.",
-      "fr": "Consulte les conditions dans l’offre.",
-      "ar": "راجع الشروط في العرض.",
-      "pt": "Consulte as condições na oferta."
-    },
-    "fecha": {
-      "es": "Compartida esta semana (consultado 21/11/2026)",
-      "en": "Shared this week (checked 11/21/2026)",
-      "fr": "Partagée cette semaine (vérifié le 21/11/2026)",
-      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 21/11/2026)",
-      "pt": "Partilhada esta semana (verificado em 21/11/2026)"
-    },
-    "requisitos": {
-      "es": "Plazo hasta el 27/11/2026. Titulación universitaria. Carné de conducir B. Si el título es extranjero, tiene que estar homologado. Para inscribirte tienes que estar registrado/a como demandante de empleo en el SCE (tel. 928 117 733).",
-      "en": "Deadline: 27/11/2026. University degree. Driving licence (B). If your degree is foreign, it must be officially recognised in Spain. To apply, you must be registered as a job seeker with the SCE (Canary Islands Employment Service, tel. 928 117 733).",
-      "fr": "Date limite : 27/11/2026. Diplôme universitaire. Permis de conduire B. Si le diplôme est étranger, il doit être homologué en Espagne. Pour postuler, tu dois être inscrit·e comme demandeur·se d’emploi au SCE (Service canarien de l’emploi, tél. 928 117 733).",
-      "ar": "آخر أجل: 27/11/2026. شهادة جامعية. رخصة قيادة B. إذا كانت الشهادة أجنبية، يجب أن تكون معادلة في إسبانيا. للتقديم يجب أن تكون مسجلاً كباحث عن عمل في SCE (خدمة التشغيل الكنارية، الهاتف 928 117 733).",
-      "pt": "Prazo até 27/11/2026. Licenciatura. Carta de condução B. Se o diploma for estrangeiro, tem de estar homologado em Espanha. Para se inscrever tem de estar registado/a como candidato/a a emprego no SCE (Serviço Canário de Emprego, tel. 928 117 733)."
-    },
-    "enlace": "https://www.gobiernodecanarias.org/empleo/sce/principal/areas_tematicas/empleo/demanda_y_ofertas_de_empleo/buscador_ofertas_empleo.html?cod_buscar=007989&is_open=true"
-  },
-  {
     "area": "construccion",
     "categoria": {
       "es": "Construcción y Oficios",
@@ -6845,47 +18038,6 @@ const OFERTAS_SEMANA = [
       "pt": "Consulte os requisitos na oferta."
     },
     "enlace": "https://es.indeed.com/viewjob?jk=6c86e15d4a90cff7"
-  },
-  {
-    "area": "tercer-sector",
-    "categoria": {
-      "es": "Tercer Sector",
-      "en": "Third Sector",
-      "fr": "Secteur associatif",
-      "ar": "القطاع الثالث",
-      "pt": "Terceiro Setor"
-    },
-    "puesto": {
-      "es": "Técnico/a de familia",
-      "en": "Family support worker",
-      "fr": "Intervenant·e familial·e",
-      "ar": "فني/ة شؤون الأسرة",
-      "pt": "Técnico/a de família"
-    },
-    "empresa": "Asociación Más Familia",
-    "ubicacion": "Gran Canaria",
-    "jornada": {
-      "es": "39 horas semanales. De lunes a viernes. Contrato temporal.",
-      "en": "39 hours a week. Monday to Friday. Temporary contract.",
-      "fr": "39 heures par semaine. Du lundi au vendredi. Contrat temporaire.",
-      "ar": "39 ساعة أسبوعيًا. من الاثنين إلى الجمعة. عقد مؤقت.",
-      "pt": "39 horas semanais. De segunda a sexta. Contrato a termo."
-    },
-    "fecha": {
-      "es": "Compartida esta semana (consultado 21/11/2026)",
-      "en": "Shared this week (checked 11/21/2026)",
-      "fr": "Partagée cette semaine (vérifié le 21/11/2026)",
-      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 21/11/2026)",
-      "pt": "Partilhada esta semana (verificado em 21/11/2026)"
-    },
-    "requisitos": {
-      "es": "Titulación universitaria. Experiencia previa en el puesto. CV a admon@asociacionmasfamilia.com. Plazo hasta el 25/11/2026.",
-      "en": "University degree. Previous experience in the job. Send your CV to admon@asociacionmasfamilia.com. Deadline: 25/11/2026.",
-      "fr": "Diplôme universitaire. Expérience préalable dans le poste. CV à admon@asociacionmasfamilia.com. Date limite : 25/11/2026.",
-      "ar": "شهادة جامعية. خبرة سابقة في الوظيفة. أرسل سيرتك الذاتية إلى admon@asociacionmasfamilia.com. آخر أجل: 25/11/2026.",
-      "pt": "Licenciatura. Experiência prévia na função. CV para admon@asociacionmasfamilia.com. Prazo até 25/11/2026."
-    },
-    "enlace": "mailto:admon@asociacionmasfamilia.com"
   },
   {
     "area": "comercio",
@@ -8200,47 +19352,6 @@ const OFERTAS_SEMANA = [
     "enlace": "https://empleoconde.empleactiva.com/oferta/administracion-gc-nov"
   },
   {
-    "area": "construccion",
-    "categoria": {
-      "es": "Construcción y Oficios",
-      "en": "Construction & Trades",
-      "fr": "Construction et métiers",
-      "ar": "البناء والحرف",
-      "pt": "Construção e Ofícios"
-    },
-    "puesto": {
-      "es": "Arquitecto/a técnico/a",
-      "en": "Building engineer (arquitecto técnico)",
-      "fr": "Architecte technique / conducteur·rice de travaux",
-      "ar": "مهندس/ة معماري/ة تقني/ة",
-      "pt": "Arquiteto/a técnico/a (engenheiro/a civil)"
-    },
-    "empresa": "Gesplan",
-    "ubicacion": "Gran Canaria",
-    "jornada": {
-      "es": "Consulta las condiciones en la oferta.",
-      "en": "See the conditions in the job offer.",
-      "fr": "Consulte les conditions dans l’offre.",
-      "ar": "راجع الشروط في العرض.",
-      "pt": "Consulte as condições na oferta."
-    },
-    "fecha": {
-      "es": "Compartida esta semana (consultado 21/11/2026)",
-      "en": "Shared this week (checked 11/21/2026)",
-      "fr": "Partagée cette semaine (vérifié le 21/11/2026)",
-      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 21/11/2026)",
-      "pt": "Partilhada esta semana (verificado em 21/11/2026)"
-    },
-    "requisitos": {
-      "es": "Plazo hasta el 24/11/2026. Titulación universitaria.",
-      "en": "Deadline: 24/11/2026. University degree.",
-      "fr": "Date limite : 24/11/2026. Diplôme universitaire.",
-      "ar": "آخر أجل: 24/11/2026. شهادة جامعية.",
-      "pt": "Prazo até 24/11/2026. Licenciatura."
-    },
-    "enlace": "https://www.gesplan.es/ofertas_de_empleo/gc-arquitecto-a-tecnico-a-proyectos-servicios-e-infraestructuras-2/"
-  },
-  {
     "area": "tercer-sector",
     "categoria": {
       "es": "Tercer Sector",
@@ -8321,47 +19432,6 @@ const OFERTAS_SEMANA = [
       "pt": "Não é necessária experiência. CV para sidrerialareineta@gmail.com."
     },
     "enlace": "mailto:sidrerialareineta@gmail.com"
-  },
-  {
-    "area": "tercer-sector",
-    "categoria": {
-      "es": "Tercer Sector",
-      "en": "Third Sector",
-      "fr": "Secteur associatif",
-      "ar": "القطاع الثالث",
-      "pt": "Terceiro Setor"
-    },
-    "puesto": {
-      "es": "Técnico/a de prospección e intermediación laboral",
-      "en": "Job development and placement worker",
-      "fr": "Chargé·e de prospection et d’intermédiation emploi",
-      "ar": "فني/ة البحث عن فرص العمل والوساطة",
-      "pt": "Técnico/a de prospeção e intermediação laboral"
-    },
-    "empresa": "Sic4Change",
-    "ubicacion": "Gran Canaria",
-    "jornada": {
-      "es": "40 horas semanales. Contrato indefinido.",
-      "en": "40 hours a week. Permanent contract.",
-      "fr": "40 heures par semaine. CDI (contrat à durée indéterminée).",
-      "ar": "40 ساعة أسبوعيًا. عقد دائم.",
-      "pt": "40 horas semanais. Contrato sem termo."
-    },
-    "fecha": {
-      "es": "Compartida esta semana (consultado 21/11/2026)",
-      "en": "Shared this week (checked 11/21/2026)",
-      "fr": "Partagée cette semaine (vérifié le 21/11/2026)",
-      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 21/11/2026)",
-      "pt": "Partilhada esta semana (verificado em 21/11/2026)"
-    },
-    "requisitos": {
-      "es": "Plazo hasta el 30/11/2026. Titulación universitaria. CV a lgarcia@sic4change.org.",
-      "en": "Deadline: 30/11/2026. University degree. Send your CV to lgarcia@sic4change.org.",
-      "fr": "Date limite : 30/11/2026. Diplôme universitaire. CV à lgarcia@sic4change.org.",
-      "ar": "آخر أجل: 30/11/2026. شهادة جامعية. أرسل سيرتك الذاتية إلى lgarcia@sic4change.org.",
-      "pt": "Prazo até 30/11/2026. Licenciatura. CV para lgarcia@sic4change.org."
-    },
-    "enlace": "mailto:lgarcia@sic4change.org"
   },
   {
     "area": "comercio",
@@ -9922,47 +20992,6 @@ const OFERTAS_SEMANA = [
     "enlace": "mailto:rrhh@cebraculture.com"
   },
   {
-    "area": "formacion",
-    "categoria": {
-      "es": "Educación/Formación",
-      "en": "Education/Training",
-      "fr": "Éducation/Formation",
-      "ar": "التعليم/التدريب",
-      "pt": "Educação/Formação"
-    },
-    "puesto": {
-      "es": "Monitor/a de acogida tardía en colegio (sustitución)",
-      "en": "After-school care monitor (cover)",
-      "fr": "Animateur·rice d’accueil périscolaire (remplacement)",
-      "ar": "مشرف/ة رعاية بعد المدرسة (تعويض)",
-      "pt": "Monitor/a de prolongamento escolar (substituição)"
-    },
-    "empresa": "Enfórmate",
-    "ubicacion": "Las Palmas de Gran Canaria",
-    "jornada": {
-      "es": "Sustitución. Incorporación inmediata. Hasta el 30/11/2026.",
-      "en": "Cover contract. Immediate start. Until 30/11/2026.",
-      "fr": "Remplacement. Démarrage immédiat. Jusqu’au 30/11/2026.",
-      "ar": "عقد تعويض. الالتحاق فورًا. حتى 30/11/2026.",
-      "pt": "Substituição. Início imediato. Até 30/11/2026."
-    },
-    "fecha": {
-      "es": "Compartida esta semana (consultado 21/11/2026)",
-      "en": "Shared this week (checked 11/21/2026)",
-      "fr": "Partagée cette semaine (vérifié le 21/11/2026)",
-      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 21/11/2026)",
-      "pt": "Partilhada esta semana (verificado em 21/11/2026)"
-    },
-    "requisitos": {
-      "es": "CV a rrhh@enformate.net.",
-      "en": "Send your CV to rrhh@enformate.net.",
-      "fr": "CV à rrhh@enformate.net.",
-      "ar": "أرسل سيرتك الذاتية إلى rrhh@enformate.net.",
-      "pt": "CV para rrhh@enformate.net."
-    },
-    "enlace": "mailto:rrhh@enformate.net"
-  },
-  {
     "area": "construccion",
     "categoria": {
       "es": "Construcción y Oficios",
@@ -10997,47 +22026,6 @@ const OFERTAS_SEMANA = [
       "pt": "Comércio e Vendas"
     },
     "puesto": {
-      "es": "Dependiente/a (zona sur)",
-      "en": "Shop assistant (south area)",
-      "fr": "Vendeur·se (zone sud)",
-      "ar": "بائع/ة (المنطقة الجنوبية)",
-      "pt": "Empregado/a de loja (zona sul)"
-    },
-    "empresa": "ALE-HOP",
-    "ubicacion": "San Bartolomé de Tirajana",
-    "jornada": {
-      "es": "40 horas semanales. Contrato indefinido. Salario: 1.700-1.800 €/mes.",
-      "en": "40 hours a week. Permanent contract. Pay: 1.700-1.800 €/mes.",
-      "fr": "40 heures par semaine. CDI (contrat à durée indéterminée). Salaire : 1.700-1.800 €/mes.",
-      "ar": "40 ساعة أسبوعيًا. عقد دائم. الأجر: 1.700-1.800 €/mes.",
-      "pt": "40 horas semanais. Contrato sem termo. Salário: 1.700-1.800 €/mes."
-    },
-    "fecha": {
-      "es": "Compartida esta semana (consultado 21/11/2026)",
-      "en": "Shared this week (checked 11/21/2026)",
-      "fr": "Partagée cette semaine (vérifié le 21/11/2026)",
-      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 21/11/2026)",
-      "pt": "Partilhada esta semana (verificado em 21/11/2026)"
-    },
-    "requisitos": {
-      "es": "Experiencia mínima de 1 año.",
-      "en": "At least 1 year of experience.",
-      "fr": "Au moins 1 an d’expérience.",
-      "ar": "خبرة لا تقل عن 1 سنة.",
-      "pt": "Experiência mínima de 1 ano."
-    },
-    "enlace": "https://www.infojobs.net/san-bartolome-de-tirajana/dependiente-40-h-zona-sur-gran-canaria-contrato-indefinido/of-i108a5a4079499aae759b8d5480e907"
-  },
-  {
-    "area": "comercio",
-    "categoria": {
-      "es": "Comercio y Ventas",
-      "en": "Retail & Sales",
-      "fr": "Commerce et vente",
-      "ar": "التجارة والمبيعات",
-      "pt": "Comércio e Vendas"
-    },
-    "puesto": {
       "es": "Vigilante de seguridad (campaña de Navidad)",
       "en": "Security guard (Christmas season)",
       "fr": "Agent·e de sécurité (campagne de Noël)",
@@ -11644,47 +22632,6 @@ const OFERTAS_SEMANA = [
     "enlace": "https://www.infojobs.net/las-palmas-de-gran-canaria/higienista-bucodental/of-i2435379f174de89380963a432fd497"
   },
   {
-    "area": "almacen",
-    "categoria": {
-      "es": "Logística y Almacén",
-      "en": "Logistics & Warehouse",
-      "fr": "Logistique et entrepôt",
-      "ar": "اللوجستيات والمستودعات",
-      "pt": "Logística e Armazém"
-    },
-    "puesto": {
-      "es": "Mozo/a de almacén",
-      "en": "Warehouse operative",
-      "fr": "Manutentionnaire",
-      "ar": "عامل/ة مستودع",
-      "pt": "Operador/a de armazém"
-    },
-    "empresa": "Adecco",
-    "ubicacion": "Las Palmas de Gran Canaria",
-    "jornada": {
-      "es": "20 horas semanales. A través de ETT.",
-      "en": "20 hours a week. Through a temp agency.",
-      "fr": "20 heures par semaine. Via une agence d’intérim.",
-      "ar": "20 ساعة أسبوعيًا. عبر وكالة توظيف مؤقت.",
-      "pt": "20 horas semanais. Através de empresa de trabalho temporário."
-    },
-    "fecha": {
-      "es": "Compartida esta semana (consultado 21/11/2026)",
-      "en": "Shared this week (checked 11/21/2026)",
-      "fr": "Partagée cette semaine (vérifié le 21/11/2026)",
-      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 21/11/2026)",
-      "pt": "Partilhada esta semana (verificado em 21/11/2026)"
-    },
-    "requisitos": {
-      "es": "Consulta los requisitos en la oferta.",
-      "en": "See the requirements in the job offer.",
-      "fr": "Consulte les exigences dans l’offre.",
-      "ar": "راجع المتطلبات في العرض.",
-      "pt": "Consulte os requisitos na oferta."
-    },
-    "enlace": "https://www.infojobs.net/las-palmas-de-gran-canaria/mozo-almacen/of-ieb168d636a411ea58437b827251b69"
-  },
-  {
     "area": "construccion",
     "categoria": {
       "es": "Construcción y Oficios",
@@ -12013,47 +22960,6 @@ const OFERTAS_SEMANA = [
     "enlace": "mailto:rrhh@kraftwerk-fitnessclub.com"
   },
   {
-    "area": "tercer-sector",
-    "categoria": {
-      "es": "Tercer Sector",
-      "en": "Third Sector",
-      "fr": "Secteur associatif",
-      "ar": "القطاع الثالث",
-      "pt": "Terceiro Setor"
-    },
-    "puesto": {
-      "es": "Técnico/a de inserción sociolaboral (proyecto ENREDA)",
-      "en": "Social and employment integration worker (ENREDA project)",
-      "fr": "Conseiller·ère en insertion socioprofessionnelle (projet ENREDA)",
-      "ar": "فني/ة إدماج اجتماعي مهني (مشروع ENREDA)",
-      "pt": "Técnico/a de inserção sociolaboral (projeto ENREDA)"
-    },
-    "empresa": "Sic4Change",
-    "ubicacion": "Gran Canaria",
-    "jornada": {
-      "es": "40 horas semanales. Contrato indefinido. Incorporación inmediata.",
-      "en": "40 hours a week. Permanent contract. Immediate start.",
-      "fr": "40 heures par semaine. CDI (contrat à durée indéterminée). Démarrage immédiat.",
-      "ar": "40 ساعة أسبوعيًا. عقد دائم. الالتحاق فورًا.",
-      "pt": "40 horas semanais. Contrato sem termo. Início imediato."
-    },
-    "fecha": {
-      "es": "Compartida esta semana (consultado 21/11/2026)",
-      "en": "Shared this week (checked 11/21/2026)",
-      "fr": "Partagée cette semaine (vérifié le 21/11/2026)",
-      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 21/11/2026)",
-      "pt": "Partilhada esta semana (verificado em 21/11/2026)"
-    },
-    "requisitos": {
-      "es": "Plazo hasta el 30/11/2026. Titulación universitaria. Experiencia mínima de 2 años. CV a iquintero@sic4change.org.",
-      "en": "Deadline: 30/11/2026. University degree. At least 2 years of experience. Send your CV to iquintero@sic4change.org.",
-      "fr": "Date limite : 30/11/2026. Diplôme universitaire. Au moins 2 ans d’expérience. CV à iquintero@sic4change.org.",
-      "ar": "آخر أجل: 30/11/2026. شهادة جامعية. خبرة لا تقل عن 2 سنوات. أرسل سيرتك الذاتية إلى iquintero@sic4change.org.",
-      "pt": "Prazo até 30/11/2026. Licenciatura. Experiência mínima de 2 anos. CV para iquintero@sic4change.org."
-    },
-    "enlace": "https://lnkd.in/eZEXejYW"
-  },
-  {
     "area": "hosteleria",
     "categoria": {
       "es": "Hostelería y Restauración",
@@ -12298,170 +23204,6 @@ const OFERTAS_SEMANA = [
       "pt": "Experiência prévia na função."
     },
     "enlace": "https://www.gestionandote.com/agencia/hecansa/oferta/cocinero-a/267191"
-  },
-  {
-    "area": "tercer-sector",
-    "categoria": {
-      "es": "Tercer Sector",
-      "en": "Third Sector",
-      "fr": "Secteur associatif",
-      "ar": "القطاع الثالث",
-      "pt": "Terceiro Setor"
-    },
-    "puesto": {
-      "es": "Auxiliar de recurso (atención humanitaria a personas migrantes)",
-      "en": "Facility assistant (humanitarian care for migrants)",
-      "fr": "Agent·e d’accueil (aide humanitaire aux personnes migrantes)",
-      "ar": "مساعد/ة في مركز (الرعاية الإنسانية للمهاجرين)",
-      "pt": "Auxiliar de recurso (apoio humanitário a pessoas migrantes)"
-    },
-    "empresa": "Cruz Roja",
-    "ubicacion": "Gran Canaria",
-    "jornada": {
-      "es": "Jornada completa. Sustitución. 4 plazas.",
-      "en": "Full time. Cover contract. 4 vacancies.",
-      "fr": "Temps plein. Remplacement. 4 postes.",
-      "ar": "دوام كامل. عقد تعويض. 4 شواغر.",
-      "pt": "Tempo inteiro. Substituição. 4 vagas."
-    },
-    "fecha": {
-      "es": "Compartida esta semana (consultado 21/11/2026)",
-      "en": "Shared this week (checked 11/21/2026)",
-      "fr": "Partagée cette semaine (vérifié le 21/11/2026)",
-      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 21/11/2026)",
-      "pt": "Partilhada esta semana (verificado em 21/11/2026)"
-    },
-    "requisitos": {
-      "es": "Plazo hasta el 27/11/2026. ESO.",
-      "en": "Deadline: 27/11/2026. Compulsory secondary education (ESO).",
-      "fr": "Date limite : 27/11/2026. Niveau fin de collège (ESO).",
-      "ar": "آخر أجل: 27/11/2026. التعليم الثانوي الإلزامي (ESO).",
-      "pt": "Prazo até 27/11/2026. Ensino secundário obrigatório (ESO)."
-    },
-    "enlace": "https://www.infojobs.net/las-palmas-de-gran-canaria/auxiliar-recurso-gran-canaria-ayuda-humanitaria-migraciones/of-i7fbf5468bc4c8584596c3cac994348"
-  },
-  {
-    "area": "tercer-sector",
-    "categoria": {
-      "es": "Tercer Sector",
-      "en": "Third Sector",
-      "fr": "Secteur associatif",
-      "ar": "القطاع الثالث",
-      "pt": "Terceiro Setor"
-    },
-    "puesto": {
-      "es": "Responsable de recurso (violencia de género e inclusión)",
-      "en": "Facility manager (gender violence and inclusion)",
-      "fr": "Responsable de structure (violences de genre et inclusion)",
-      "ar": "مسؤول/ة مركز (العنف القائم على النوع والإدماج)",
-      "pt": "Responsável de recurso (violência de género e inclusão)"
-    },
-    "empresa": "Cruz Roja",
-    "ubicacion": "Telde",
-    "jornada": {
-      "es": "Consulta las condiciones en la oferta.",
-      "en": "See the conditions in the job offer.",
-      "fr": "Consulte les conditions dans l’offre.",
-      "ar": "راجع الشروط في العرض.",
-      "pt": "Consulte as condições na oferta."
-    },
-    "fecha": {
-      "es": "Compartida esta semana (consultado 21/11/2026)",
-      "en": "Shared this week (checked 11/21/2026)",
-      "fr": "Partagée cette semaine (vérifié le 21/11/2026)",
-      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 21/11/2026)",
-      "pt": "Partilhada esta semana (verificado em 21/11/2026)"
-    },
-    "requisitos": {
-      "es": "Plazo hasta el 27/11/2026. Titulación universitaria.",
-      "en": "Deadline: 27/11/2026. University degree.",
-      "fr": "Date limite : 27/11/2026. Diplôme universitaire.",
-      "ar": "آخر أجل: 27/11/2026. شهادة جامعية.",
-      "pt": "Prazo até 27/11/2026. Licenciatura."
-    },
-    "enlace": "https://www2.cruzroja.es/trabaja-con-nosotros"
-  },
-  {
-    "area": "tercer-sector",
-    "categoria": {
-      "es": "Tercer Sector",
-      "en": "Third Sector",
-      "fr": "Secteur associatif",
-      "ar": "القطاع الثالث",
-      "pt": "Terceiro Setor"
-    },
-    "puesto": {
-      "es": "Técnico/a de empleo",
-      "en": "Employment advisor",
-      "fr": "Conseiller·ère emploi",
-      "ar": "فني/ة تشغيل",
-      "pt": "Técnico/a de emprego"
-    },
-    "empresa": "Cruz Roja",
-    "ubicacion": "Sur de Gran Canaria y Las Palmas de Gran Canaria",
-    "jornada": {
-      "es": "2 plazas.",
-      "en": "2 vacancies.",
-      "fr": "2 postes.",
-      "ar": "2 شواغر.",
-      "pt": "2 vagas."
-    },
-    "fecha": {
-      "es": "Compartida esta semana (consultado 21/11/2026)",
-      "en": "Shared this week (checked 11/21/2026)",
-      "fr": "Partagée cette semaine (vérifié le 21/11/2026)",
-      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 21/11/2026)",
-      "pt": "Partilhada esta semana (verificado em 21/11/2026)"
-    },
-    "requisitos": {
-      "es": "Plazo hasta el 27/11/2026. Titulación universitaria.",
-      "en": "Deadline: 27/11/2026. University degree.",
-      "fr": "Date limite : 27/11/2026. Diplôme universitaire.",
-      "ar": "آخر أجل: 27/11/2026. شهادة جامعية.",
-      "pt": "Prazo até 27/11/2026. Licenciatura."
-    },
-    "enlace": "https://www2.cruzroja.es/trabaja-con-nosotros"
-  },
-  {
-    "area": "tercer-sector",
-    "categoria": {
-      "es": "Tercer Sector",
-      "en": "Third Sector",
-      "fr": "Secteur associatif",
-      "ar": "القطاع الثالث",
-      "pt": "Terceiro Setor"
-    },
-    "puesto": {
-      "es": "Psicólogo/a (área de empleo)",
-      "en": "Psychologist (employment area)",
-      "fr": "Psychologue (pôle emploi)",
-      "ar": "أخصائي/ة نفسي/ة (مجال التشغيل)",
-      "pt": "Psicólogo/a (área de emprego)"
-    },
-    "empresa": "Cruz Roja",
-    "ubicacion": "Gran Canaria",
-    "jornada": {
-      "es": "Consulta las condiciones en la oferta.",
-      "en": "See the conditions in the job offer.",
-      "fr": "Consulte les conditions dans l’offre.",
-      "ar": "راجع الشروط في العرض.",
-      "pt": "Consulte as condições na oferta."
-    },
-    "fecha": {
-      "es": "Compartida esta semana (consultado 21/11/2026)",
-      "en": "Shared this week (checked 11/21/2026)",
-      "fr": "Partagée cette semaine (vérifié le 21/11/2026)",
-      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 21/11/2026)",
-      "pt": "Partilhada esta semana (verificado em 21/11/2026)"
-    },
-    "requisitos": {
-      "es": "Plazo hasta el 27/11/2026. Titulación universitaria. Si el título es extranjero, tiene que estar homologado.",
-      "en": "Deadline: 27/11/2026. University degree. If your degree is foreign, it must be officially recognised in Spain.",
-      "fr": "Date limite : 27/11/2026. Diplôme universitaire. Si le diplôme est étranger, il doit être homologué en Espagne.",
-      "ar": "آخر أجل: 27/11/2026. شهادة جامعية. إذا كانت الشهادة أجنبية، يجب أن تكون معادلة في إسبانيا.",
-      "pt": "Prazo até 27/11/2026. Licenciatura. Se o diploma for estrangeiro, tem de estar homologado em Espanha."
-    },
-    "enlace": "https://www.infojobs.net/las-palmas-de-gran-canaria/psicologo-gran-canaria-activando-empleo-habilidad-reduciendo-brechas-empleo/of-i9dcb7f2fd4405da03c1582f125c268"
   },
   {
     "area": "tercer-sector",
@@ -13118,47 +23860,6 @@ const OFERTAS_SEMANA = [
       "pt": "Valoriza-se experiência."
     },
     "enlace": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/reponedor-a-fruteria-30h-carrefour-arenas-3024609/"
-  },
-  {
-    "area": "comercio",
-    "categoria": {
-      "es": "Comercio y Ventas",
-      "en": "Retail & Sales",
-      "fr": "Commerce et vente",
-      "ar": "التجارة والمبيعات",
-      "pt": "Comércio e Vendas"
-    },
-    "puesto": {
-      "es": "Promotor/a de perfumería (26 al 29 de noviembre)",
-      "en": "Perfume promoter (26 to 29 November)",
-      "fr": "Promoteur·rice parfumerie (26 au 29 novembre)",
-      "ar": "مروّج/ة عطور (26 إلى 29 نوفمبر)",
-      "pt": "Promotor/a de perfumaria (26 a 29 de novembro)"
-    },
-    "empresa": "Randstad",
-    "ubicacion": "Las Palmas de Gran Canaria",
-    "jornada": {
-      "es": "Jornada parcial. Fijo discontinuo. 2 plazas. Salario: 9,47 €/hora. Hasta el 29/11/2026.",
-      "en": "Part time. Seasonal permanent contract (fijo discontinuo). 2 vacancies. Pay: 9,47 €/hora. Until 29/11/2026.",
-      "fr": "Temps partiel. Contrat permanent discontinu. 2 postes. Salaire : 9,47 €/hora. Jusqu’au 29/11/2026.",
-      "ar": "دوام جزئي. عقد دائم متقطع. 2 شواغر. الأجر: 9,47 €/hora. حتى 29/11/2026.",
-      "pt": "Tempo parcial. Contrato permanente intermitente. 2 vagas. Salário: 9,47 €/hora. Até 29/11/2026."
-    },
-    "fecha": {
-      "es": "Compartida esta semana (consultado 21/11/2026)",
-      "en": "Shared this week (checked 11/21/2026)",
-      "fr": "Partagée cette semaine (vérifié le 21/11/2026)",
-      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 21/11/2026)",
-      "pt": "Partilhada esta semana (verificado em 21/11/2026)"
-    },
-    "requisitos": {
-      "es": "ESO.",
-      "en": "Compulsory secondary education (ESO).",
-      "fr": "Niveau fin de collège (ESO).",
-      "ar": "التعليم الثانوي الإلزامي (ESO).",
-      "pt": "Ensino secundário obrigatório (ESO)."
-    },
-    "enlace": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/promotor-o-promotora-perfumeria-cosmetica-palmas-3024850/"
   },
   {
     "area": "sociosanitario",
@@ -14061,47 +24762,6 @@ const OFERTAS_SEMANA = [
       "pt": "Consulte os requisitos na oferta."
     },
     "enlace": "https://www.infojobs.net/las-palmas-de-gran-canaria/dependiente-campana-navidad-24-horas-brownie-las-palmas/of-i46b61c14b64861b29abaea048be9af"
-  },
-  {
-    "area": "comercio",
-    "categoria": {
-      "es": "Comercio y Ventas",
-      "en": "Retail & Sales",
-      "fr": "Commerce et vente",
-      "ar": "التجارة والمبيعات",
-      "pt": "Comércio e Vendas"
-    },
-    "puesto": {
-      "es": "Dependiente/a campaña de Navidad (C/ Triana)",
-      "en": "Shop assistant – Christmas season (Calle Triana)",
-      "fr": "Vendeur·se – campagne de Noël (rue Triana)",
-      "ar": "بائع/ة – موسم عيد الميلاد (شارع تريانا)",
-      "pt": "Empregado/a de loja – campanha de Natal (Rua Triana)"
-    },
-    "empresa": "Pacomartínez",
-    "ubicacion": "Las Palmas de Gran Canaria",
-    "jornada": {
-      "es": "12 horas semanales. Fijo discontinuo. Campaña de Navidad.",
-      "en": "12 hours a week. Seasonal permanent contract (fijo discontinuo). Christmas season.",
-      "fr": "12 heures par semaine. Contrat permanent discontinu. Campagne de Noël.",
-      "ar": "12 ساعة أسبوعيًا. عقد دائم متقطع. موسم عيد الميلاد.",
-      "pt": "12 horas semanais. Contrato permanente intermitente. Campanha de Natal."
-    },
-    "fecha": {
-      "es": "Compartida esta semana (consultado 21/11/2026)",
-      "en": "Shared this week (checked 11/21/2026)",
-      "fr": "Partagée cette semaine (vérifié le 21/11/2026)",
-      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 21/11/2026)",
-      "pt": "Partilhada esta semana (verificado em 21/11/2026)"
-    },
-    "requisitos": {
-      "es": "Consulta los requisitos en la oferta.",
-      "en": "See the requirements in the job offer.",
-      "fr": "Consulte les exigences dans l’offre.",
-      "ar": "راجع المتطلبات في العرض.",
-      "pt": "Consulte os requisitos na oferta."
-    },
-    "enlace": "https://www.infojobs.net/las-palmas-de-gran-canaria/dependiente-c-triana-12h-campana-navidad/of-iac3c77271b4f3a923836394669fb3e"
   },
   {
     "area": "administracion",
@@ -15209,47 +25869,6 @@ const OFERTAS_SEMANA = [
       "pt": "Consulta os requisitos no link."
     },
     "enlace": "https://www.glassdoor.es/job-listing/cuidador-a-indefinido-cadi-el-tablero-JV_IC2528538_KO0,37_IE5.htm?jl=1010330847951"
-  },
-  {
-    "area": "almacen",
-    "categoria": {
-      "es": "Transporte y Conducción",
-      "en": "Transport & Driving",
-      "fr": "Transport et conduite",
-      "ar": "النقل والسياقة",
-      "pt": "Transporte e Condução"
-    },
-    "puesto": {
-      "es": "Conductor/a repartidor/a",
-      "en": "Delivery driver",
-      "fr": "Chauffeur-livreur/euse",
-      "ar": "سائق/ة توصيل",
-      "pt": "Motorista-distribuidor/a"
-    },
-    "empresa": "Piopío",
-    "ubicacion": "Las Palmas de Gran Canaria",
-    "jornada": {
-      "es": "",
-      "en": "",
-      "fr": "",
-      "ar": "",
-      "pt": ""
-    },
-    "fecha": {
-      "es": "Compartida esta semana (consultado 21/11/2026)",
-      "en": "Shared this week (checked 11/21/2026)",
-      "fr": "Partagée cette semaine (vérifié le 21/11/2026)",
-      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 21/11/2026)",
-      "pt": "Partilhada esta semana (verificado em 21/11/2026)"
-    },
-    "requisitos": {
-      "es": "Reparto de bebidas a comercios.",
-      "en": "Delivering drinks to shops and bars.",
-      "fr": "Livraison de boissons aux commerces.",
-      "ar": "توزيع المشروبات على المحلات.",
-      "pt": "Distribuição de bebidas a estabelecimentos."
-    },
-    "enlace": "https://www.infojobs.net/las-palmas-de-gran-canaria/conductor-repartidor/of-i1d7ecb98794471a42968d0d2c5dae9"
   },
   {
     "area": "comercio",
@@ -20251,7 +30870,7 @@ const OFERTAS_SEMANA = [
       "ar": "تكوين مهني عالٍ في الإدماج الاجتماعي أو ما يعادله. الإنجليزية أو الفرنسية ورخصة القيادة. تُقدَّر العربية والولوف والبامبارا ولغات أخرى.",
       "pt": "Técnico Superior em Integração Social ou equivalente. Inglês ou francês e carta de condução. Valoriza-se árabe, wolof, bambara e outras línguas."
     },
-    "enlace": "https://static.oficinaempleo.com/oferta-empleo/integradora-social-de-intervencion----sustitucio-188324153"
+    "enlace": "https://cear.viterbit.site/integrador-a-social-de-intervencion-sustitucion-vecindario-delegacion-canarias-7m1yF0iCkO6-/"
   },
   {
     "area": "tercer-sector",
@@ -23297,47 +33916,6 @@ const OFERTAS_SEMANA = [
       "pt": "Educação/Formação"
     },
     "puesto": {
-      "es": "Docente de ayudante de camarero/a",
-      "en": "Trainer for assistant waiter/waitress course",
-      "fr": "Formateur/trice commis de salle",
-      "ar": "مكون/ة في دورة مساعد/ة نادل",
-      "pt": "Docente de ajudante de empregado/a de mesa"
-    },
-    "empresa": "Fundación Canaria ISBS (agencia de colocación)",
-    "ubicacion": "Las Palmas de Gran Canaria",
-    "jornada": {
-      "es": "23 y 24 de noviembre. Contrato temporal. Inscripción hasta el 23/11.",
-      "en": "23 and 24 November. Temporary contract. Apply by 23/11.",
-      "fr": "23 et 24 novembre. CDD. Inscription jusqu’au 23/11.",
-      "ar": "23 و24 نوفمبر. عقد مؤقت. التسجيل حتى 23/11.",
-      "pt": "23 e 24 de novembro. Contrato temporário. Inscrição até 23/11."
-    },
-    "fecha": {
-      "es": "Compartida esta semana (consultado 14/11/2026)",
-      "en": "Shared this week (checked 11/14/2026)",
-      "fr": "Partagée cette semaine (vérifié le 14/11/2026)",
-      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 14/11/2026)",
-      "pt": "Partilhada esta semana (verificado em 14/11/2026)"
-    },
-    "requisitos": {
-      "es": "Capacitación docente (Máster, CAP o SSCE0110), titulación universitaria o CFGS relacionada y un año de experiencia en el área.",
-      "en": "Teaching qualification (Master’s, CAP or SSCE0110), related university degree or higher vocational training and one year of experience in the field.",
-      "fr": "Compétence pédagogique (master, CAP ou SSCE0110), diplôme universitaire ou BTS lié et un an d’expérience dans le domaine.",
-      "ar": "تأهيل في التدريس (ماستر أو CAP أو SSCE0110)، شهادة جامعية أو تكوين مهني عالٍ ذو صلة وسنة خبرة في المجال.",
-      "pt": "Capacitação docente (Mestrado, CAP ou SSCE0110), formação universitária ou Técnico Superior relacionado e um ano de experiência na área."
-    },
-    "enlace": "https://empleoisbs.empleactiva.com/oferta/camarero-gc"
-  },
-  {
-    "area": "formacion",
-    "categoria": {
-      "es": "Educación/Formación",
-      "en": "Education/Training",
-      "fr": "Éducation/Formation",
-      "ar": "التعليم/التدريب",
-      "pt": "Educação/Formação"
-    },
-    "puesto": {
       "es": "Docente ADGD04 (mediación en asuntos civiles y mercantiles)",
       "en": "Trainer for ADGD04 (civil and commercial mediation)",
       "fr": "Formateur/trice ADGD04 (médiation civile et commerciale)",
@@ -24188,47 +34766,6 @@ const OFERTAS_SEMANA = [
       "pt": "Experiência. Ligar para o 686 581 616. ⚠️ Oferta não verificada pela Ubuntu Canarias: não consta o nome da empresa. A Ubuntu Canarias não se responsabiliza. Antes de aceitar, confirme por escrito quem contrata, o contrato, o salário e o horário. Não entregue documentos originais nem pague nada."
     },
     "enlace": "tel:+34686581616"
-  },
-  {
-    "area": "comercio",
-    "categoria": {
-      "es": "Comercio y Ventas",
-      "en": "Retail & Sales",
-      "fr": "Commerce et vente",
-      "ar": "التجارة والمبيعات",
-      "pt": "Comércio e Vendas"
-    },
-    "puesto": {
-      "es": "Dependiente/a de charcutería",
-      "en": "Deli counter assistant",
-      "fr": "Vendeur/euse en charcuterie",
-      "ar": "بائع/ة في قسم اللحوم المقددة",
-      "pt": "Empregado/a de charcutaria"
-    },
-    "empresa": "SPAR (vía Randstad)",
-    "ubicacion": "La Atalaya, Santa María de Guía",
-    "jornada": {
-      "es": "Jornada parcial de tarde. Temporal con posibilidad de continuidad. 9,52 €/hora. Inscripción hasta el 22/11.",
-      "en": "Part-time afternoons. Temporary with possible continuation. €9.52/hour. Apply by 22/11.",
-      "fr": "Temps partiel l’après-midi. CDD avec possibilité de continuité. 9,52 €/heure. Inscription jusqu’au 22/11.",
-      "ar": "دوام جزئي مسائي. مؤقت مع إمكانية الاستمرار. 9.52 يورو للساعة. التسجيل حتى 22/11.",
-      "pt": "Tempo parcial à tarde. Temporário com possibilidade de continuidade. 9,52 €/hora. Inscrição até 22/11."
-    },
-    "fecha": {
-      "es": "Compartida esta semana (consultado 12/11/2026)",
-      "en": "Shared this week (checked 11/12/2026)",
-      "fr": "Partagée cette semaine (vérifié le 12/11/2026)",
-      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 12/11/2026)",
-      "pt": "Partilhada esta semana (verificado em 12/11/2026)"
-    },
-    "requisitos": {
-      "es": "Un año de experiencia en charcutería. Buscar la oferta en la web de Randstad.",
-      "en": "One year of deli experience. Find the offer on the Randstad website.",
-      "fr": "Un an d’expérience en charcuterie. Chercher l’offre sur le site de Randstad.",
-      "ar": "سنة من الخبرة في قسم اللحوم المقددة. ابحث عن العرض في موقع Randstad.",
-      "pt": "Um ano de experiência em charcutaria. Procurar a oferta no site da Randstad."
-    },
-    "enlace": "https://www.randstad.es/"
   },
   {
     "area": "comercio",
@@ -25830,47 +36367,6 @@ const OFERTAS_SEMANA = [
     "enlace": "https://www.infojobs.net/las-palmas-de-gran-canaria/gerocultor-residencia-mayores-telde/of-i2340c06eb5475696226d1b97010d55"
   },
   {
-    "area": "construccion",
-    "categoria": {
-      "es": "Construcción y Mantenimiento",
-      "en": "Construction & Maintenance",
-      "fr": "Construction et maintenance",
-      "ar": "البناء والصيانة",
-      "pt": "Construção e Manutenção"
-    },
-    "puesto": {
-      "es": "Graduado/a o ingeniero/a, área de aguas (ref. 58605)",
-      "en": "Graduate or engineer, water area (ref. 58605)",
-      "fr": "Diplômé·e ou ingénieur·e, secteur de l’eau (réf. 58605)",
-      "ar": "خريج/ة أو مهندس/ة، قطاع المياه (مرجع 58605)",
-      "pt": "Licenciado/a ou engenheiro/a, área de águas (ref. 58605)"
-    },
-    "empresa": "Tragsa",
-    "ubicacion": "Mogán",
-    "jornada": {
-      "es": "Cierre: 24 de noviembre de 2026.",
-      "en": "Closing date: 24 November 2026.",
-      "fr": "Clôture : 24 novembre 2026.",
-      "ar": "آخر أجل: 24 نوفمبر 2026.",
-      "pt": "Encerramento: 24 de novembro de 2026."
-    },
-    "fecha": {
-      "es": "Compartida esta semana (consultado 12/11/2026)",
-      "en": "Shared this week (checked 11/12/2026)",
-      "fr": "Partagée cette semaine (vérifié le 12/11/2026)",
-      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 12/11/2026)",
-      "pt": "Partilhada esta semana (verificado em 12/11/2026)"
-    },
-    "requisitos": {
-      "es": "Consulta los requisitos en el enlace.",
-      "en": "Check the requirements at the link.",
-      "fr": "Consulte les conditions sur le lien.",
-      "ar": "راجع الشروط في الرابط.",
-      "pt": "Consulte os requisitos na ligação."
-    },
-    "enlace": "https://www.tragsa.es/_layouts/15/grupotragsa/ficha-oferta-empleo.aspx?tipo=ftg&jobid=58605"
-  },
-  {
     "area": "comercio",
     "categoria": {
       "es": "Comercio y Ventas",
@@ -27468,4761 +37964,5 @@ const OFERTAS_SEMANA = [
       "pt": "Consulte os requisitos na ligação."
     },
     "enlace": "https://www.infojobs.net/san-bartolome-de-tirajana/guia-senderismo-chofer/of-i6fdf874111425c9484d87934da4427"
-  },
-  {
-    "area": "sociosanitario",
-    "categoria": {
-      "es": "Sociosanitario",
-      "en": "Health & Social Care",
-      "fr": "Socio-sanitaire",
-      "ar": "الرعاية الصحية والاجتماعية",
-      "pt": "Sociossanitário"
-    },
-    "puesto": {
-      "es": "Técnico/a de farmacia para centro sociosanitario",
-      "en": "Pharmacy technician for a social and health care centre",
-      "fr": "Technicien·ne en pharmacie pour un centre médico-social",
-      "ar": "فني/ة صيدلة لمركز رعاية صحية واجتماعية",
-      "pt": "Técnico/a de farmácia para centro sociossanitário"
-    },
-    "empresa": "Clece",
-    "ubicacion": "Telde",
-    "jornada": {
-      "es": "35 h semanales, de lunes a viernes de 7:30 a 14:30. Contrato temporal.",
-      "en": "35 hours a week, Monday to Friday 7:30 to 14:30. Temporary contract.",
-      "fr": "35 h par semaine, du lundi au vendredi de 7 h 30 à 14 h 30. Contrat temporaire.",
-      "ar": "35 ساعة أسبوعيًا، من الاثنين إلى الجمعة من 7:30 إلى 14:30. عقد مؤقت.",
-      "pt": "35 h semanais, de segunda a sexta das 7:30 às 14:30. Contrato temporário."
-    },
-    "fecha": {
-      "es": "Compartida esta semana (consultado 10/11/2026)",
-      "en": "Shared this week (checked 11/10/2026)",
-      "fr": "Partagée cette semaine (vérifié le 10/11/2026)",
-      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 10/11/2026)",
-      "pt": "Partilhada esta semana (verificado em 10/11/2026)"
-    },
-    "requisitos": {
-      "es": "Ciclo de Grado Superior en Farmacia y Parafarmacia. Incorporación inmediata.",
-      "en": "Higher Vocational Training in Pharmacy and Parapharmacy. Immediate start.",
-      "fr": "BTS en pharmacie et parapharmacie (Grado Superior). Prise de poste immédiate.",
-      "ar": "دبلوم تقني عالٍ في الصيدلة وشبه الصيدلة. بدء فوري.",
-      "pt": "Curso Técnico Superior em Farmácia e Parafarmácia. Início imediato."
-    },
-    "enlace": "https://canaldeempleo.es/CLECE/job/Telde-T%C3%A9cnicoa-de-Farmacia-para-centro-sociosanitario-en-Telde-Las-35210/1377012457/"
-  },
-  {
-    "area": "sociosanitario",
-    "categoria": {
-      "es": "Sociosanitario",
-      "en": "Health & Social Care",
-      "fr": "Socio-sanitaire",
-      "ar": "الرعاية الصحية والاجتماعية",
-      "pt": "Sociossanitário"
-    },
-    "puesto": {
-      "es": "Enfermero/a para centro sociosanitario",
-      "en": "Nurse for a social and health care centre",
-      "fr": "Infirmier·ère pour un centre médico-social",
-      "ar": "ممرض/ة لمركز رعاية صحية واجتماعية",
-      "pt": "Enfermeiro/a para centro sociossanitário"
-    },
-    "empresa": "Clece",
-    "ubicacion": "Telde",
-    "jornada": {
-      "es": "35 h semanales, de lunes a viernes de 7:30 a 14:30.",
-      "en": "35 hours a week, Monday to Friday 7:30 to 14:30.",
-      "fr": "35 h par semaine, du lundi au vendredi de 7 h 30 à 14 h 30.",
-      "ar": "35 ساعة أسبوعيًا، من الاثنين إلى الجمعة من 7:30 إلى 14:30.",
-      "pt": "35 h semanais, de segunda a sexta das 7:30 às 14:30."
-    },
-    "fecha": {
-      "es": "Compartida esta semana (consultado 10/11/2026)",
-      "en": "Shared this week (checked 11/10/2026)",
-      "fr": "Partagée cette semaine (vérifié le 10/11/2026)",
-      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 10/11/2026)",
-      "pt": "Partilhada esta semana (verificado em 10/11/2026)"
-    },
-    "requisitos": {
-      "es": "Grado o Diplomatura en Enfermería y colegiación en vigor. Incorporación inmediata.",
-      "en": "Degree in Nursing and current professional registration. Immediate start.",
-      "fr": "Diplôme d’infirmier·ère et inscription à l’ordre en vigueur. Prise de poste immédiate.",
-      "ar": "شهادة في التمريض وتسجيل مهني ساري المفعول. بدء فوري.",
-      "pt": "Licenciatura em Enfermagem e inscrição na ordem em vigor. Início imediato."
-    },
-    "enlace": "https://canaldeempleo.es/CLECE/job/Telde-Enfermeroa-para-centro-sociosanitario-en-Telde-Las-35210/1377007557/"
-  },
-  {
-    "area": "sociosanitario",
-    "categoria": {
-      "es": "Sociosanitario",
-      "en": "Health & Social Care",
-      "fr": "Socio-sanitaire",
-      "ar": "الرعاية الصحية والاجتماعية",
-      "pt": "Sociossanitário"
-    },
-    "puesto": {
-      "es": "Enfermeros/as",
-      "en": "Nurses",
-      "fr": "Infirmier·ère·s",
-      "ar": "ممرضون/ات",
-      "pt": "Enfermeiros/as"
-    },
-    "empresa": "ICOT Hospital Cajal",
-    "ubicacion": "Las Palmas de Gran Canaria",
-    "jornada": {
-      "es": "Pregunta las condiciones al contactar.",
-      "en": "Ask about the conditions when you get in touch.",
-      "fr": "Demande les conditions lors du contact.",
-      "ar": "اسأل عن الشروط عند التواصل.",
-      "pt": "Pergunte as condições ao entrar em contacto."
-    },
-    "fecha": {
-      "es": "Compartida esta semana (consultado 10/11/2026)",
-      "en": "Shared this week (checked 11/10/2026)",
-      "fr": "Partagée cette semaine (vérifié le 10/11/2026)",
-      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 10/11/2026)",
-      "pt": "Partilhada esta semana (verificado em 10/11/2026)"
-    },
-    "requisitos": {
-      "es": "Titulación en Enfermería.",
-      "en": "Nursing qualification.",
-      "fr": "Diplôme d’infirmier·ère.",
-      "ar": "شهادة في التمريض.",
-      "pt": "Formação em Enfermagem."
-    },
-    "enlace": "mailto:rrhh@grupoicot.es"
-  },
-  {
-    "area": "sociosanitario",
-    "categoria": {
-      "es": "Sociosanitario",
-      "en": "Health & Social Care",
-      "fr": "Socio-sanitaire",
-      "ar": "الرعاية الصحية والاجتماعية",
-      "pt": "Sociossanitário"
-    },
-    "puesto": {
-      "es": "Gerocultor/a, auxiliar de clínica o TCAE",
-      "en": "Care assistant, clinical assistant or nursing care technician (TCAE)",
-      "fr": "Aide-soignant·e en gériatrie, auxiliaire clinique ou TCAE",
-      "ar": "مساعد/ة رعاية المسنين، مساعد/ة سريري/ة أو TCAE",
-      "pt": "Gerocultor/a, auxiliar de clínica ou TCAE"
-    },
-    "empresa": "ICOT · Centro Sociosanitario María Eugenia Quintana (Cabildo de Gran Canaria)",
-    "ubicacion": "Taliarte, Telde",
-    "jornada": {
-      "es": "Contrato indefinido. Turnos rotativos de mañana, tarde y noche. Contratación urgente.",
-      "en": "Permanent contract. Rotating morning, afternoon and night shifts. Urgent hiring.",
-      "fr": "CDI. Roulement matin, après-midi et nuit. Recrutement urgent.",
-      "ar": "عقد دائم. مناوبات متناوبة صباحًا ومساءً وليلًا. توظيف عاجل.",
-      "pt": "Contrato sem termo. Turnos rotativos de manhã, tarde e noite. Contratação urgente."
-    },
-    "fecha": {
-      "es": "Compartida esta semana (consultado 10/11/2026)",
-      "en": "Shared this week (checked 11/10/2026)",
-      "fr": "Partagée cette semaine (vérifié le 10/11/2026)",
-      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 10/11/2026)",
-      "pt": "Partilhada esta semana (verificado em 10/11/2026)"
-    },
-    "requisitos": {
-      "es": "TCAE, auxiliar de clínica, gerocultor/a o certificado de profesionalidad de Atención sociosanitaria a personas dependientes en instituciones sociales.",
-      "en": "TCAE, clinical assistant, care assistant or the professional certificate in social and health care for dependent people in institutions.",
-      "fr": "TCAE, auxiliaire clinique, aide-soignant·e en gériatrie ou certificat professionnel d’aide sociosanitaire aux personnes dépendantes en établissement.",
-      "ar": "شهادة TCAE أو مساعد/ة سريري/ة أو مساعد/ة رعاية المسنين أو شهادة مهنية في الرعاية الاجتماعية والصحية للأشخاص المعالين في المؤسسات.",
-      "pt": "TCAE, auxiliar de clínica, gerocultor/a ou certificado profissional de Atendimento sociossanitário a pessoas dependentes em instituições."
-    },
-    "enlace": "mailto:direccion.taliarte@grupoicot.es"
-  },
-  {
-    "area": "sociosanitario",
-    "categoria": {
-      "es": "Cuidado de Personas",
-      "en": "Personal Care",
-      "fr": "Aide à la personne",
-      "ar": "رعاية الأشخاص",
-      "pt": "Cuidado de Pessoas"
-    },
-    "puesto": {
-      "es": "Auxiliar de ayuda a domicilio",
-      "en": "Home help assistant",
-      "fr": "Auxiliaire d’aide à domicile",
-      "ar": "مساعد/ة رعاية منزلية",
-      "pt": "Auxiliar de apoio domiciliário"
-    },
-    "empresa": "",
-    "ubicacion": "Arucas, Gáldar, Guía y Teror",
-    "jornada": {
-      "es": "Media jornada, 30 h semanales. Contrato indefinido. Salario según convenio.",
-      "en": "Part time, 30 hours a week. Permanent contract. Salary as per collective agreement.",
-      "fr": "Temps partiel, 30 h par semaine. CDI. Salaire selon la convention collective.",
-      "ar": "دوام جزئي، 30 ساعة أسبوعيًا. عقد دائم. الراتب حسب الاتفاقية الجماعية.",
-      "pt": "Tempo parcial, 30 h semanais. Contrato sem termo. Salário segundo convenção."
-    },
-    "fecha": {
-      "es": "Compartida esta semana (consultado 10/11/2026)",
-      "en": "Shared this week (checked 11/10/2026)",
-      "fr": "Partagée cette semaine (vérifié le 10/11/2026)",
-      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 10/11/2026)",
-      "pt": "Partilhada esta semana (verificado em 10/11/2026)"
-    },
-    "requisitos": {
-      "es": "Formación, certificado de profesionalidad o ciclo de Cuidados Auxiliares de Enfermería o Atención a la Dependencia. Vehículo propio. ⚠️ Oferta no verificada por Ubuntu Canarias: no consta el nombre de la empresa. Ubuntu Canarias no se hace responsable. Antes de aceptar, confirma por escrito quién contrata, el contrato, el salario y el horario. No entregues documentos originales ni pagues nada.",
-      "en": "Training, professional certificate or vocational course in Nursing Care Assistance or Care for Dependent People. Own vehicle. ⚠️ Offer not verified by Ubuntu Canarias: the company name is not given. Ubuntu Canarias is not responsible. Before accepting, confirm in writing who is hiring, the contract, pay and hours. Do not hand over original documents or pay anything.",
-      "fr": "Formation, certificat professionnel ou diplôme en soins infirmiers auxiliaires ou en aide aux personnes dépendantes. Véhicule personnel. ⚠️ Offre non vérifiée par Ubuntu Canarias : le nom de l’entreprise n’est pas indiqué. Ubuntu Canarias décline toute responsabilité. Avant d’accepter, confirme par écrit qui embauche, le contrat, le salaire et les horaires. Ne remets pas de documents originaux et ne paie rien.",
-      "ar": "تكوين أو شهادة مهنية أو دبلوم في المساعدة التمريضية أو رعاية الأشخاص المعالين. سيارة خاصة. ⚠️ عرض لم تتحقق منه Ubuntu Canarias: اسم الشركة غير مذكور. Ubuntu Canarias غير مسؤولة. قبل القبول، تأكد كتابيًا من الجهة المشغّلة والعقد والأجر والتوقيت. لا تسلّم وثائق أصلية ولا تدفع أي مبلغ.",
-      "pt": "Formação, certificado profissional ou curso de Cuidados Auxiliares de Enfermagem ou Atendimento à Dependência. Veículo próprio. ⚠️ Oferta não verificada pela Ubuntu Canarias: não consta o nome da empresa. A Ubuntu Canarias não se responsabiliza. Antes de aceitar, confirme por escrito quem contrata, o contrato, o salário e o horário. Não entregue documentos originais nem pague nada."
-    },
-    "enlace": "https://workeo.es/oferta/auxiliar-de-ayuda-a-domicilio-en-el-norte-de-gran-canaria-arucas/"
-  },
-  {
-    "area": "sociosanitario",
-    "categoria": {
-      "es": "Cuidado de Personas",
-      "en": "Personal Care",
-      "fr": "Aide à la personne",
-      "ar": "رعاية الأشخاص",
-      "pt": "Cuidado de Pessoas"
-    },
-    "puesto": {
-      "es": "Asistente domiciliario/a (sustituciones)",
-      "en": "Home care assistant (cover)",
-      "fr": "Assistant·e à domicile (remplacements)",
-      "ar": "مساعد/ة منزلي/ة (استخلاف)",
-      "pt": "Assistente domiciliário/a (substituições)"
-    },
-    "empresa": "",
-    "ubicacion": "Las Palmas de Gran Canaria",
-    "jornada": {
-      "es": "30 h semanales, mañana y tarde, de lunes a domingo con dos días de descanso. Contrato temporal por sustitución. Salario según convenio.",
-      "en": "30 hours a week, mornings and afternoons, Monday to Sunday with two days off. Temporary cover contract. Salary as per collective agreement.",
-      "fr": "30 h par semaine, matin et après-midi, du lundi au dimanche avec deux jours de repos. Contrat de remplacement. Salaire selon la convention.",
-      "ar": "30 ساعة أسبوعيًا، صباحًا ومساءً، من الاثنين إلى الأحد مع يومي راحة. عقد مؤقت للاستخلاف. الراتب حسب الاتفاقية.",
-      "pt": "30 h semanais, manhã e tarde, de segunda a domingo com dois dias de descanso. Contrato de substituição. Salário segundo convenção."
-    },
-    "fecha": {
-      "es": "Compartida esta semana (consultado 10/11/2026)",
-      "en": "Shared this week (checked 11/10/2026)",
-      "fr": "Partagée cette semaine (vérifié le 10/11/2026)",
-      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 10/11/2026)",
-      "pt": "Partilhada esta semana (verificado em 10/11/2026)"
-    },
-    "requisitos": {
-      "es": "Formación o certificado de profesionalidad en Cuidados Auxiliares de Enfermería o Atención a la Dependencia. Vehículo propio. ⚠️ Oferta no verificada por Ubuntu Canarias: no consta el nombre de la empresa. Ubuntu Canarias no se hace responsable. Antes de aceptar, confirma por escrito quién contrata, el contrato, el salario y el horario. No entregues documentos originales ni pagues nada.",
-      "en": "Training or professional certificate in Nursing Care Assistance or Care for Dependent People. Own vehicle. ⚠️ Offer not verified by Ubuntu Canarias: the company name is not given. Ubuntu Canarias is not responsible. Before accepting, confirm in writing who is hiring, the contract, pay and hours. Do not hand over original documents or pay anything.",
-      "fr": "Formation ou certificat professionnel en soins infirmiers auxiliaires ou en aide aux personnes dépendantes. Véhicule personnel. ⚠️ Offre non vérifiée par Ubuntu Canarias : le nom de l’entreprise n’est pas indiqué. Ubuntu Canarias décline toute responsabilité. Avant d’accepter, confirme par écrit qui embauche, le contrat, le salaire et les horaires. Ne remets pas de documents originaux et ne paie rien.",
-      "ar": "تكوين أو شهادة مهنية في المساعدة التمريضية أو رعاية الأشخاص المعالين. سيارة خاصة. ⚠️ عرض لم تتحقق منه Ubuntu Canarias: اسم الشركة غير مذكور. Ubuntu Canarias غير مسؤولة. قبل القبول، تأكد كتابيًا من الجهة المشغّلة والعقد والأجر والتوقيت. لا تسلّم وثائق أصلية ولا تدفع أي مبلغ.",
-      "pt": "Formação ou certificado profissional em Cuidados Auxiliares de Enfermagem ou Atendimento à Dependência. Veículo próprio. ⚠️ Oferta não verificada pela Ubuntu Canarias: não consta o nome da empresa. A Ubuntu Canarias não se responsabiliza. Antes de aceitar, confirme por escrito quem contrata, o contrato, o salário e o horário. Não entregue documentos originais nem pague nada."
-    },
-    "enlace": "https://workeo.es/oferta/asistente-a-domiciliario-a-en-las-palmas-de-gran-canaria/"
-  },
-  {
-    "area": "sociosanitario",
-    "categoria": {
-      "es": "Cuidado de Personas",
-      "en": "Personal Care",
-      "fr": "Aide à la personne",
-      "ar": "رعاية الأشخاص",
-      "pt": "Cuidado de Pessoas"
-    },
-    "puesto": {
-      "es": "Empleado/a de hogar interno/a y cuidador/a de una persona mayor",
-      "en": "Live-in domestic worker and carer for an older person",
-      "fr": "Employé·e de maison logé·e et aide-soignant·e pour une personne âgée",
-      "ar": "عامل/ة منزلي/ة مقيم/ة ومقدّم/ة رعاية لشخص مسن",
-      "pt": "Empregado/a doméstico/a interno/a e cuidador/a de uma pessoa idosa"
-    },
-    "empresa": "",
-    "ubicacion": "Teror",
-    "jornada": {
-      "es": "40 h semanales, régimen interno con salida del sábado a las 10:00 al domingo a las 22:00. Contrato indefinido. 1.424 € brutos al mes.",
-      "en": "40 hours a week, live-in, off from Saturday 10:00 to Sunday 22:00. Permanent contract. €1,424 gross a month.",
-      "fr": "40 h par semaine, logé·e, repos du samedi 10 h au dimanche 22 h. CDI. 1 424 € bruts par mois.",
-      "ar": "40 ساعة أسبوعيًا، إقامة داخلية مع خروج من السبت 10:00 إلى الأحد 22:00. عقد دائم. 1424 يورو إجمالي شهريًا.",
-      "pt": "40 h semanais, regime interno com saída de sábado às 10:00 a domingo às 22:00. Contrato sem termo. 1424 € brutos por mês."
-    },
-    "fecha": {
-      "es": "Compartida esta semana (consultado 10/11/2026)",
-      "en": "Shared this week (checked 11/10/2026)",
-      "fr": "Partagée cette semaine (vérifié le 10/11/2026)",
-      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 10/11/2026)",
-      "pt": "Partilhada esta semana (verificado em 10/11/2026)"
-    },
-    "requisitos": {
-      "es": "Un año de experiencia en cuidado de personas mayores o formación relacionada. Carné de conducir y vehículo propio. Permiso de trabajo. ⚠️ Oferta no verificada por Ubuntu Canarias: no consta el nombre de la empresa. Ubuntu Canarias no se hace responsable. Antes de aceptar, confirma por escrito quién contrata, el contrato, el salario y el horario. No entregues documentos originales ni pagues nada.",
-      "en": "One year’s experience caring for older people or related training. Driving licence and own vehicle. Work permit. ⚠️ Offer not verified by Ubuntu Canarias: the company name is not given. Ubuntu Canarias is not responsible. Before accepting, confirm in writing who is hiring, the contract, pay and hours. Do not hand over original documents or pay anything.",
-      "fr": "Un an d’expérience auprès de personnes âgées ou formation liée. Permis de conduire et véhicule personnel. Autorisation de travail. ⚠️ Offre non vérifiée par Ubuntu Canarias : le nom de l’entreprise n’est pas indiqué. Ubuntu Canarias décline toute responsabilité. Avant d’accepter, confirme par écrit qui embauche, le contrat, le salaire et les horaires. Ne remets pas de documents originaux et ne paie rien.",
-      "ar": "سنة خبرة في رعاية المسنين أو تكوين ذو صلة. رخصة قيادة وسيارة خاصة. تصريح عمل. ⚠️ عرض لم تتحقق منه Ubuntu Canarias: اسم الشركة غير مذكور. Ubuntu Canarias غير مسؤولة. قبل القبول، تأكد كتابيًا من الجهة المشغّلة والعقد والأجر والتوقيت. لا تسلّم وثائق أصلية ولا تدفع أي مبلغ.",
-      "pt": "Um ano de experiência no cuidado de idosos ou formação relacionada. Carta de condução e veículo próprio. Autorização de trabalho. ⚠️ Oferta não verificada pela Ubuntu Canarias: não consta o nome da empresa. A Ubuntu Canarias não se responsabiliza. Antes de aceitar, confirme por escrito quem contrata, o contrato, o salário e o horário. Não entregue documentos originais nem pague nada."
-    },
-    "enlace": "https://workeo.es/oferta/empleado-a-de-hogar-interno-a-y-cuidador-a-de-persona-mayor-en-teror-las-palmas/"
-  },
-  {
-    "area": "tercer-sector",
-    "categoria": {
-      "es": "Tercer Sector",
-      "en": "Third Sector",
-      "fr": "Secteur associatif",
-      "ar": "القطاع الثالث",
-      "pt": "Terceiro Setor"
-    },
-    "puesto": {
-      "es": "Integrador/a social (turno de tarde)",
-      "en": "Social integration worker (afternoon shift)",
-      "fr": "Intégrateur·rice social·e (poste d’après-midi)",
-      "ar": "أخصائي/ة إدماج اجتماعي (فترة مسائية)",
-      "pt": "Técnico/a de integração social (turno da tarde)"
-    },
-    "empresa": "Fundación Cruz Blanca",
-    "ubicacion": "Las Palmas de Gran Canaria",
-    "jornada": {
-      "es": "Turno de tarde.",
-      "en": "Afternoon shift.",
-      "fr": "Poste d’après-midi.",
-      "ar": "فترة مسائية.",
-      "pt": "Turno da tarde."
-    },
-    "fecha": {
-      "es": "Compartida esta semana (consultado 10/11/2026)",
-      "en": "Shared this week (checked 11/10/2026)",
-      "fr": "Partagée cette semaine (vérifié le 10/11/2026)",
-      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 10/11/2026)",
-      "pt": "Partilhada esta semana (verificado em 10/11/2026)"
-    },
-    "requisitos": {
-      "es": "Consulta los requisitos en el enlace.",
-      "en": "Check the requirements at the link.",
-      "fr": "Consulte les conditions sur le lien.",
-      "ar": "راجع المتطلبات في الرابط.",
-      "pt": "Consulta os requisitos no link."
-    },
-    "enlace": "https://app.sesametime.com/jobs/fundacioncruzblanca/826858d4-75c2-4a60-bade-97b1eb67b3e2/overview"
-  },
-  {
-    "area": "tercer-sector",
-    "categoria": {
-      "es": "Tercer Sector",
-      "en": "Third Sector",
-      "fr": "Secteur associatif",
-      "ar": "القطاع الثالث",
-      "pt": "Terceiro Setor"
-    },
-    "puesto": {
-      "es": "Auxiliar técnico/a educativo/a (ATE)",
-      "en": "Educational support worker (ATE)",
-      "fr": "Auxiliaire technique éducatif·ve (ATE)",
-      "ar": "مساعد/ة تقني/ة تربوي/ة (ATE)",
-      "pt": "Auxiliar técnico/a educativo/a (ATE)"
-    },
-    "empresa": "Asociación Engloba",
-    "ubicacion": "Telde",
-    "jornada": {
-      "es": "Varios puestos, uno de ellos en turno fijo de noche.",
-      "en": "Several posts, one of them on a fixed night shift.",
-      "fr": "Plusieurs postes, dont un en horaire fixe de nuit.",
-      "ar": "عدة وظائف، إحداها بمناوبة ليلية ثابتة.",
-      "pt": "Vários postos, um deles em turno fixo de noite."
-    },
-    "fecha": {
-      "es": "Compartida esta semana (consultado 10/11/2026)",
-      "en": "Shared this week (checked 11/10/2026)",
-      "fr": "Partagée cette semaine (vérifié le 10/11/2026)",
-      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 10/11/2026)",
-      "pt": "Partilhada esta semana (verificado em 10/11/2026)"
-    },
-    "requisitos": {
-      "es": "Consulta los requisitos al contactar. Contacto: Cris, por WhatsApp.",
-      "en": "Ask about requirements when you get in touch. Contact: Cris, by WhatsApp.",
-      "fr": "Renseigne-toi sur les conditions en prenant contact. Contact : Cris, par WhatsApp.",
-      "ar": "استفسر عن المتطلبات عند التواصل. جهة الاتصال: كريس، عبر واتساب.",
-      "pt": "Pergunta pelos requisitos ao contactar. Contacto: Cris, por WhatsApp."
-    },
-    "enlace": "https://wa.me/34611675400"
-  },
-  {
-    "area": "hosteleria",
-    "categoria": {
-      "es": "Hostelería y Restauración",
-      "en": "Hospitality & Catering",
-      "fr": "Hôtellerie et restauration",
-      "ar": "الضيافة والمطاعم",
-      "pt": "Hotelaria e Restauração"
-    },
-    "puesto": {
-      "es": "Fregador/a",
-      "en": "Kitchen porter",
-      "fr": "Plongeur·se",
-      "ar": "عامل/ة غسيل الأواني",
-      "pt": "Copeiro/a"
-    },
-    "empresa": "Grupo Satocan · Gold by Marina",
-    "ubicacion": "San Bartolomé de Tirajana",
-    "jornada": {
-      "es": "Media jornada, 22 h semanales, turnos rotativos. Contrato temporal. Unos 1.031 € brutos al mes.",
-      "en": "Part time, 22 hours a week, rotating shifts. Temporary contract. About €1,031 gross a month.",
-      "fr": "Temps partiel, 22 h par semaine, horaires tournants. Contrat temporaire. Environ 1 031 € bruts par mois.",
-      "ar": "دوام جزئي، 22 ساعة أسبوعيًا، مناوبات متناوبة. عقد مؤقت. حوالي 1031 يورو إجمالي شهريًا.",
-      "pt": "Tempo parcial, 22 h semanais, turnos rotativos. Contrato temporário. Cerca de 1031 € brutos por mês."
-    },
-    "fecha": {
-      "es": "Compartida esta semana (consultado 10/11/2026)",
-      "en": "Shared this week (checked 11/10/2026)",
-      "fr": "Partagée cette semaine (vérifié le 10/11/2026)",
-      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 10/11/2026)",
-      "pt": "Partilhada esta semana (verificado em 10/11/2026)"
-    },
-    "requisitos": {
-      "es": "Consulta los requisitos en el enlace.",
-      "en": "Check the requirements at the link.",
-      "fr": "Consulte les conditions sur le lien.",
-      "ar": "راجع المتطلبات في الرابط.",
-      "pt": "Consulta os requisitos no link."
-    },
-    "enlace": "https://www.infojobs.net/san-bartolome-de-tirajana/fregador-jornada-parcial-22h-s-gold-by-marina/of-i9228bd16564e379430c1a4fcaa7f8d"
-  },
-  {
-    "area": "otros",
-    "categoria": {
-      "es": "Estética y Peluquería",
-      "en": "Beauty & Hairdressing",
-      "fr": "Esthétique et coiffure",
-      "ar": "التجميل والحلاقة",
-      "pt": "Estética e Cabeleireiro"
-    },
-    "puesto": {
-      "es": "Manicurista",
-      "en": "Manicurist",
-      "fr": "Manucure",
-      "ar": "أخصائي/ة عناية بالأظافر",
-      "pt": "Manicure"
-    },
-    "empresa": "",
-    "ubicacion": "Playa del Inglés, San Bartolomé de Tirajana",
-    "jornada": {
-      "es": "Jornada a convenir. Sueldo más comisión.",
-      "en": "Hours to be agreed. Salary plus commission.",
-      "fr": "Horaires à convenir. Salaire plus commission.",
-      "ar": "الدوام بالاتفاق. راتب مع عمولة.",
-      "pt": "Horário a combinar. Salário mais comissão."
-    },
-    "fecha": {
-      "es": "Compartida esta semana (consultado 10/11/2026)",
-      "en": "Shared this week (checked 11/10/2026)",
-      "fr": "Partagée cette semaine (vérifié le 10/11/2026)",
-      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 10/11/2026)",
-      "pt": "Partilhada esta semana (verificado em 10/11/2026)"
-    },
-    "requisitos": {
-      "es": "Experiencia como manicurista. Contacto solo por WhatsApp. ⚠️ Oferta no verificada por Ubuntu Canarias: no consta el nombre de la empresa. Ubuntu Canarias no se hace responsable. Antes de aceptar, confirma por escrito quién contrata, el contrato, el salario y el horario. No entregues documentos originales ni pagues nada.",
-      "en": "Experience as a manicurist. Contact by WhatsApp only. ⚠️ Offer not verified by Ubuntu Canarias: the company name is not given. Ubuntu Canarias is not responsible. Before accepting, confirm in writing who is hiring, the contract, pay and hours. Do not hand over original documents or pay anything.",
-      "fr": "Expérience en manucure. Contact uniquement par WhatsApp. ⚠️ Offre non vérifiée par Ubuntu Canarias : le nom de l’entreprise n’est pas indiqué. Ubuntu Canarias décline toute responsabilité. Avant d’accepter, confirme par écrit qui embauche, le contrat, le salaire et les horaires. Ne remets pas de documents originaux et ne paie rien.",
-      "ar": "خبرة في العناية بالأظافر. التواصل عبر واتساب فقط. ⚠️ عرض لم تتحقق منه Ubuntu Canarias: اسم الشركة غير مذكور. Ubuntu Canarias غير مسؤولة. قبل القبول، تأكد كتابيًا من الجهة المشغّلة والعقد والأجر والتوقيت. لا تسلّم وثائق أصلية ولا تدفع أي مبلغ.",
-      "pt": "Experiência como manicure. Contacto apenas por WhatsApp. ⚠️ Oferta não verificada pela Ubuntu Canarias: não consta o nome da empresa. A Ubuntu Canarias não se responsabiliza. Antes de aceitar, confirme por escrito quem contrata, o contrato, o salário e o horário. Não entregue documentos originais nem pague nada."
-    },
-    "enlace": "https://wa.me/34634025128"
-  },
-  {
-    "area": "comercio",
-    "categoria": {
-      "es": "Comercio y Ventas",
-      "en": "Retail & Sales",
-      "fr": "Commerce et vente",
-      "ar": "التجارة والمبيعات",
-      "pt": "Comércio e Vendas"
-    },
-    "puesto": {
-      "es": "Dependiente/a para la campaña de Navidad y rebajas",
-      "en": "Sales assistant for the Christmas and sales season",
-      "fr": "Vendeur·se pour la période de Noël et des soldes",
-      "ar": "بائع/ة لموسم عيد الميلاد والتخفيضات",
-      "pt": "Vendedor/a para a campanha de Natal e saldos"
-    },
-    "empresa": "Timberland",
-    "ubicacion": "Las Palmas de Gran Canaria",
-    "jornada": {
-      "es": "30 h semanales, del 23 de noviembre al 17 de enero.",
-      "en": "30 hours a week, from 23 November to 17 January.",
-      "fr": "30 h par semaine, du 23 novembre au 17 janvier.",
-      "ar": "30 ساعة أسبوعيًا، من 23 نوفمبر إلى 17 يناير.",
-      "pt": "30 h semanais, de 23 de novembro a 17 de janeiro."
-    },
-    "fecha": {
-      "es": "Compartida esta semana (consultado 10/11/2026)",
-      "en": "Shared this week (checked 11/10/2026)",
-      "fr": "Partagée cette semaine (vérifié le 10/11/2026)",
-      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 10/11/2026)",
-      "pt": "Partilhada esta semana (verificado em 10/11/2026)"
-    },
-    "requisitos": {
-      "es": "Experiencia en venta de moda o comercio y orientación al cliente. Se valora inglés básico.",
-      "en": "Experience in fashion retail or sales and customer focus. Basic English valued.",
-      "fr": "Expérience dans la vente de mode ou le commerce et sens du client. Anglais de base apprécié.",
-      "ar": "خبرة في بيع الأزياء أو التجارة والاهتمام بالزبائن. تُقدَّر الإنجليزية الأساسية.",
-      "pt": "Experiência em venda de moda ou comércio e orientação para o cliente. Valoriza-se inglês básico."
-    },
-    "enlace": "https://www.jobijoba.es/oferta-empleo/69/2ac34bb11a254b3829a80147ee204403"
-  },
-  {
-    "area": "comercio",
-    "categoria": {
-      "es": "Comercio y Ventas",
-      "en": "Retail & Sales",
-      "fr": "Commerce et vente",
-      "ar": "التجارة والمبيعات",
-      "pt": "Comércio e Vendas"
-    },
-    "puesto": {
-      "es": "Vendedor/a de joyería (nueva tienda)",
-      "en": "Jewellery sales assistant (new shop)",
-      "fr": "Vendeur·se en bijouterie (nouvelle boutique)",
-      "ar": "بائع/ة مجوهرات (متجر جديد)",
-      "pt": "Vendedor/a de joalharia (nova loja)"
-    },
-    "empresa": "TOUS",
-    "ubicacion": "C.C. Los Alisios, Las Palmas de Gran Canaria",
-    "jornada": {
-      "es": "8 h semanales, fines de semana en turno partido. Contrato indefinido.",
-      "en": "8 hours a week, weekends, split shift. Permanent contract.",
-      "fr": "8 h par semaine, le week-end en horaire coupé. CDI.",
-      "ar": "8 ساعات أسبوعيًا، في عطل نهاية الأسبوع بدوام مقسّم. عقد دائم.",
-      "pt": "8 h semanais, fins de semana em turno repartido. Contrato sem termo."
-    },
-    "fecha": {
-      "es": "Compartida esta semana (consultado 10/11/2026)",
-      "en": "Shared this week (checked 11/10/2026)",
-      "fr": "Partagée cette semaine (vérifié le 10/11/2026)",
-      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 10/11/2026)",
-      "pt": "Partilhada esta semana (verificado em 10/11/2026)"
-    },
-    "requisitos": {
-      "es": "De 3 a 5 años de experiencia en venta de joyería o primeras marcas. Se valora inglés.",
-      "en": "3 to 5 years’ experience selling jewellery or premium brands. English valued.",
-      "fr": "3 à 5 ans d’expérience dans la vente de bijoux ou de grandes marques. Anglais apprécié.",
-      "ar": "من 3 إلى 5 سنوات خبرة في بيع المجوهرات أو العلامات الكبرى. تُقدَّر الإنجليزية.",
-      "pt": "De 3 a 5 anos de experiência em venda de joalharia ou marcas de topo. Valoriza-se inglês."
-    },
-    "enlace": "https://career.iamtous.com/jobs/vendedor-a-joyeria-cc-los-alisios-8h-nueva-apertura"
-  },
-  {
-    "area": "comercio",
-    "categoria": {
-      "es": "Comercio y Ventas",
-      "en": "Retail & Sales",
-      "fr": "Commerce et vente",
-      "ar": "التجارة والمبيعات",
-      "pt": "Comércio e Vendas"
-    },
-    "puesto": {
-      "es": "Asesor/a de ventas online (2 plazas)",
-      "en": "Online sales adviser (2 posts)",
-      "fr": "Conseiller·ère de vente en ligne (2 postes)",
-      "ar": "مستشار/ة مبيعات عبر الإنترنت (وظيفتان)",
-      "pt": "Assessor/a de vendas online (2 vagas)"
-    },
-    "empresa": "Grupo Miguel León",
-    "ubicacion": "Las Palmas de Gran Canaria",
-    "jornada": {
-      "es": "Jornada completa. Contrato indefinido. Unos 2.208 € brutos al mes más comisiones.",
-      "en": "Full time. Permanent contract. About €2,208 gross a month plus commission.",
-      "fr": "Temps plein. CDI. Environ 2 208 € bruts par mois plus commissions.",
-      "ar": "دوام كامل. عقد دائم. حوالي 2208 يورو إجمالي شهريًا مع عمولات.",
-      "pt": "Tempo inteiro. Contrato sem termo. Cerca de 2208 € brutos por mês mais comissões."
-    },
-    "fecha": {
-      "es": "Compartida esta semana (consultado 10/11/2026)",
-      "en": "Shared this week (checked 11/10/2026)",
-      "fr": "Partagée cette semaine (vérifié le 10/11/2026)",
-      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 10/11/2026)",
-      "pt": "Partilhada esta semana (verificado em 10/11/2026)"
-    },
-    "requisitos": {
-      "es": "Al menos 3 años de experiencia comercial, buen manejo de herramientas digitales. Se valora experiencia en automoción.",
-      "en": "At least 3 years’ sales experience and good digital skills. Experience in the motor trade valued.",
-      "fr": "Au moins 3 ans d’expérience commerciale et bonne maîtrise des outils numériques. Expérience dans l’automobile appréciée.",
-      "ar": "3 سنوات خبرة تجارية على الأقل وإتقان الأدوات الرقمية. تُقدَّر الخبرة في قطاع السيارات.",
-      "pt": "Pelo menos 3 anos de experiência comercial e bom domínio de ferramentas digitais. Valoriza-se experiência no setor automóvel."
-    },
-    "enlace": "https://www.infojobs.net/las-palmas-de-gran-canaria/asesor-ventas-online.-gran-canaria/of-i3e149aa4d249de964236725065d03b"
-  },
-  {
-    "area": "comercio",
-    "categoria": {
-      "es": "Comercio y Ventas",
-      "en": "Retail & Sales",
-      "fr": "Commerce et vente",
-      "ar": "التجارة والمبيعات",
-      "pt": "Comércio e Vendas"
-    },
-    "puesto": {
-      "es": "Reponedor/a de supermercado (fines de semana)",
-      "en": "Supermarket shelf stacker (weekends)",
-      "fr": "Employé·e de mise en rayon en supermarché (week-ends)",
-      "ar": "عامل/ة ترتيب رفوف في سوبرماركت (عطل نهاية الأسبوع)",
-      "pt": "Repositor/a de supermercado (fins de semana)"
-    },
-    "empresa": "",
-    "ubicacion": "Las Palmas",
-    "jornada": {
-      "es": "16 h semanales. Entre 450 y 500 € al mes.",
-      "en": "16 hours a week. Between €450 and €500 a month.",
-      "fr": "16 h par semaine. Entre 450 et 500 € par mois.",
-      "ar": "16 ساعة أسبوعيًا. بين 450 و500 يورو شهريًا.",
-      "pt": "16 h semanais. Entre 450 e 500 € por mês."
-    },
-    "fecha": {
-      "es": "Compartida esta semana (consultado 10/11/2026)",
-      "en": "Shared this week (checked 11/10/2026)",
-      "fr": "Partagée cette semaine (vérifié le 10/11/2026)",
-      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 10/11/2026)",
-      "pt": "Partilhada esta semana (verificado em 10/11/2026)"
-    },
-    "requisitos": {
-      "es": "Un año de experiencia. Se valora haber trabajado en supermercados o alimentación. ⚠️ Oferta no verificada por Ubuntu Canarias: no consta el nombre de la empresa. Ubuntu Canarias no se hace responsable. Antes de aceptar, confirma por escrito quién contrata, el contrato, el salario y el horario. No entregues documentos originales ni pagues nada.",
-      "en": "One year’s experience. Supermarket or food retail experience valued. ⚠️ Offer not verified by Ubuntu Canarias: the company name is not given. Ubuntu Canarias is not responsible. Before accepting, confirm in writing who is hiring, the contract, pay and hours. Do not hand over original documents or pay anything.",
-      "fr": "Un an d’expérience. Expérience en supermarché ou alimentation appréciée. ⚠️ Offre non vérifiée par Ubuntu Canarias : le nom de l’entreprise n’est pas indiqué. Ubuntu Canarias décline toute responsabilité. Avant d’accepter, confirme par écrit qui embauche, le contrat, le salaire et les horaires. Ne remets pas de documents originaux et ne paie rien.",
-      "ar": "سنة خبرة. يُقدَّر العمل السابق في المتاجر الكبرى أو المواد الغذائية. ⚠️ عرض لم تتحقق منه Ubuntu Canarias: اسم الشركة غير مذكور. Ubuntu Canarias غير مسؤولة. قبل القبول، تأكد كتابيًا من الجهة المشغّلة والعقد والأجر والتوقيت. لا تسلّم وثائق أصلية ولا تدفع أي مبلغ.",
-      "pt": "Um ano de experiência. Valoriza-se experiência em supermercados ou alimentação. ⚠️ Oferta não verificada pela Ubuntu Canarias: não consta o nome da empresa. A Ubuntu Canarias não se responsabiliza. Antes de aceitar, confirme por escrito quem contrata, o contrato, o salário e o horário. Não entregue documentos originais nem pague nada."
-    },
-    "enlace": "https://www.trabajos.com/ofertas/1196589163/reponedor-a-de-supermercado-fines-de-semana-16h-/"
-  },
-  {
-    "area": "almacen",
-    "categoria": {
-      "es": "Logística y Almacén",
-      "en": "Logistics & Warehouse",
-      "fr": "Logistique et entrepôt",
-      "ar": "اللوجستيات والمستودعات",
-      "pt": "Logística e Armazém"
-    },
-    "puesto": {
-      "es": "Mozo/a de almacén y carretillero/a",
-      "en": "Warehouse operative and forklift driver",
-      "fr": "Manutentionnaire et cariste",
-      "ar": "عامل/ة مستودع وسائق/ة رافعة شوكية",
-      "pt": "Operador/a de armazém e empilhador/a"
-    },
-    "empresa": "",
-    "ubicacion": "Salinetas, Telde",
-    "jornada": {
-      "es": "Jornada completa, de lunes a viernes de 6:00 a 14:00. Contrato temporal. 1.425,83 € brutos al mes.",
-      "en": "Full time, Monday to Friday 6:00 to 14:00. Temporary contract. €1,425.83 gross a month.",
-      "fr": "Temps plein, du lundi au vendredi de 6 h à 14 h. Contrat temporaire. 1 425,83 € bruts par mois.",
-      "ar": "دوام كامل، من الاثنين إلى الجمعة من 6:00 إلى 14:00. عقد مؤقت. 1425.83 يورو إجمالي شهريًا.",
-      "pt": "Tempo inteiro, de segunda a sexta das 6:00 às 14:00. Contrato temporário. 1425,83 € brutos por mês."
-    },
-    "fecha": {
-      "es": "Compartida esta semana (consultado 10/11/2026)",
-      "en": "Shared this week (checked 11/10/2026)",
-      "fr": "Partagée cette semaine (vérifié le 10/11/2026)",
-      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 10/11/2026)",
-      "pt": "Partilhada esta semana (verificado em 10/11/2026)"
-    },
-    "requisitos": {
-      "es": "Carné B y vehículo propio, carné de carretilla elevadora y algo de experiencia en almacén. ⚠️ Oferta no verificada por Ubuntu Canarias: no consta el nombre de la empresa. Ubuntu Canarias no se hace responsable. Antes de aceptar, confirma por escrito quién contrata, el contrato, el salario y el horario. No entregues documentos originales ni pagues nada.",
-      "en": "B driving licence and own vehicle, forklift licence and some warehouse experience. ⚠️ Offer not verified by Ubuntu Canarias: the company name is not given. Ubuntu Canarias is not responsible. Before accepting, confirm in writing who is hiring, the contract, pay and hours. Do not hand over original documents or pay anything.",
-      "fr": "Permis B et véhicule personnel, permis cariste et un peu d’expérience en entrepôt. ⚠️ Offre non vérifiée par Ubuntu Canarias : le nom de l’entreprise n’est pas indiqué. Ubuntu Canarias décline toute responsabilité. Avant d’accepter, confirme par écrit qui embauche, le contrat, le salaire et les horaires. Ne remets pas de documents originaux et ne paie rien.",
-      "ar": "رخصة قيادة B وسيارة خاصة، رخصة رافعة شوكية وبعض الخبرة في المستودعات. ⚠️ عرض لم تتحقق منه Ubuntu Canarias: اسم الشركة غير مذكور. Ubuntu Canarias غير مسؤولة. قبل القبول، تأكد كتابيًا من الجهة المشغّلة والعقد والأجر والتوقيت. لا تسلّم وثائق أصلية ولا تدفع أي مبلغ.",
-      "pt": "Carta B e veículo próprio, carta de empilhador e alguma experiência em armazém. ⚠️ Oferta não verificada pela Ubuntu Canarias: não consta o nome da empresa. A Ubuntu Canarias não se responsabiliza. Antes de aceitar, confirme por escrito quem contrata, o contrato, o salário e o horário. Não entregue documentos originais nem pague nada."
-    },
-    "enlace": "https://workeo.es/oferta/mozo-a-de-almacen-y-carretillero-a-en-telde-las-palmas/"
-  },
-  {
-    "area": "almacen",
-    "categoria": {
-      "es": "Logística y Almacén",
-      "en": "Logistics & Warehouse",
-      "fr": "Logistique et entrepôt",
-      "ar": "اللوجستيات والمستودعات",
-      "pt": "Logística e Armazém"
-    },
-    "puesto": {
-      "es": "Carretillero/a con experiencia",
-      "en": "Experienced forklift driver",
-      "fr": "Cariste expérimenté·e",
-      "ar": "سائق/ة رافعة شوكية ذو/ذات خبرة",
-      "pt": "Empilhador/a com experiência"
-    },
-    "empresa": "Adecco",
-    "ubicacion": "Telde",
-    "jornada": {
-      "es": "Consultar en el enlace.",
-      "en": "See the link.",
-      "fr": "Voir le lien.",
-      "ar": "راجع الرابط.",
-      "pt": "Consultar no link."
-    },
-    "fecha": {
-      "es": "Compartida esta semana (consultado 10/11/2026)",
-      "en": "Shared this week (checked 11/10/2026)",
-      "fr": "Partagée cette semaine (vérifié le 10/11/2026)",
-      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 10/11/2026)",
-      "pt": "Partilhada esta semana (verificado em 10/11/2026)"
-    },
-    "requisitos": {
-      "es": "Consulta los requisitos en el enlace.",
-      "en": "Check the requirements at the link.",
-      "fr": "Consulte les conditions sur le lien.",
-      "ar": "راجع المتطلبات في الرابط.",
-      "pt": "Consulta os requisitos no link."
-    },
-    "enlace": "https://www.adecco.com/es-es/ofertas-trabajo/jobId/323BA67F53408104C85EC65D41E9C4D5"
-  },
-  {
-    "area": "almacen",
-    "categoria": {
-      "es": "Logística y Almacén",
-      "en": "Logistics & Warehouse",
-      "fr": "Logistique et entrepôt",
-      "ar": "اللوجستيات والمستودعات",
-      "pt": "Logística e Armazém"
-    },
-    "puesto": {
-      "es": "Operario/a de almacén",
-      "en": "Warehouse operative",
-      "fr": "Opérateur·rice d’entrepôt",
-      "ar": "عامل/ة مستودع",
-      "pt": "Operador/a de armazém"
-    },
-    "empresa": "Comercial de Laminados (CDL)",
-    "ubicacion": "Polígono Las Rubiesas, Telde",
-    "jornada": {
-      "es": "Incorporación inmediata y estabilidad laboral.",
-      "en": "Immediate start and job stability.",
-      "fr": "Prise de poste immédiate et stabilité de l’emploi.",
-      "ar": "بدء فوري واستقرار وظيفي.",
-      "pt": "Início imediato e estabilidade laboral."
-    },
-    "fecha": {
-      "es": "Compartida esta semana (consultado 10/11/2026)",
-      "en": "Shared this week (checked 11/10/2026)",
-      "fr": "Partagée cette semaine (vérifié le 10/11/2026)",
-      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 10/11/2026)",
-      "pt": "Partilhada esta semana (verificado em 10/11/2026)"
-    },
-    "requisitos": {
-      "es": "Recepción, carga y descarga de mercancía y preparación de pedidos. Se valora experiencia en almacén.",
-      "en": "Receiving, loading and unloading goods and preparing orders. Warehouse experience valued.",
-      "fr": "Réception, chargement et déchargement de marchandises et préparation de commandes. Expérience en entrepôt appréciée.",
-      "ar": "استلام البضائع وتحميلها وتفريغها وتجهيز الطلبيات. تُقدَّر الخبرة في المستودعات.",
-      "pt": "Receção, carga e descarga de mercadoria e preparação de encomendas. Valoriza-se experiência em armazém."
-    },
-    "enlace": "tel:+34928138940"
-  },
-  {
-    "area": "almacen",
-    "categoria": {
-      "es": "Transporte y Conducción",
-      "en": "Transport & Driving",
-      "fr": "Transport et conduite",
-      "ar": "النقل والسياقة",
-      "pt": "Transporte e Condução"
-    },
-    "puesto": {
-      "es": "Chófer con carné C",
-      "en": "Driver with C licence",
-      "fr": "Chauffeur·e avec permis C",
-      "ar": "سائق/ة برخصة C",
-      "pt": "Motorista com carta C"
-    },
-    "empresa": "Comercial de Laminados (CDL)",
-    "ubicacion": "Polígono Las Rubiesas, Telde",
-    "jornada": {
-      "es": "Incorporación inmediata y estabilidad laboral.",
-      "en": "Immediate start and job stability.",
-      "fr": "Prise de poste immédiate et stabilité de l’emploi.",
-      "ar": "بدء فوري واستقرار وظيفي.",
-      "pt": "Início imediato e estabilidade laboral."
-    },
-    "fecha": {
-      "es": "Compartida esta semana (consultado 10/11/2026)",
-      "en": "Shared this week (checked 11/10/2026)",
-      "fr": "Partagée cette semaine (vérifié le 10/11/2026)",
-      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 10/11/2026)",
-      "pt": "Partilhada esta semana (verificado em 10/11/2026)"
-    },
-    "requisitos": {
-      "es": "Carné C. Reparto de material a clientes por Gran Canaria. Se valora experiencia en reparto y conocer la isla.",
-      "en": "C licence. Delivering materials to customers around Gran Canaria. Delivery experience and knowing the island valued.",
-      "fr": "Permis C. Livraison de matériel aux clients dans toute la Grande Canarie. Expérience en livraison et connaissance de l’île appréciées.",
-      "ar": "رخصة C. توصيل المواد إلى الزبائن في أنحاء غران كناريا. تُقدَّر خبرة التوصيل ومعرفة الجزيرة.",
-      "pt": "Carta C. Entrega de material a clientes por Gran Canaria. Valoriza-se experiência em distribuição e conhecer a ilha."
-    },
-    "enlace": "tel:+34928138940"
-  },
-  {
-    "area": "almacen",
-    "categoria": {
-      "es": "Transporte y Conducción",
-      "en": "Transport & Driving",
-      "fr": "Transport et conduite",
-      "ar": "النقل والسياقة",
-      "pt": "Transporte e Condução"
-    },
-    "puesto": {
-      "es": "Conductor/a-repartidor/a",
-      "en": "Delivery driver",
-      "fr": "Chauffeur·e-livreur·se",
-      "ar": "سائق/ة توصيل",
-      "pt": "Motorista-distribuidor/a"
-    },
-    "empresa": "Grupo Martel",
-    "ubicacion": "Las Palmas",
-    "jornada": {
-      "es": "De lunes a jueves de 8:00 a 16:15 y viernes de 7:30 a 14:30.",
-      "en": "Monday to Thursday 8:00 to 16:15 and Friday 7:30 to 14:30.",
-      "fr": "Du lundi au jeudi de 8 h à 16 h 15 et le vendredi de 7 h 30 à 14 h 30.",
-      "ar": "من الاثنين إلى الخميس من 8:00 إلى 16:15 والجمعة من 7:30 إلى 14:30.",
-      "pt": "De segunda a quinta das 8:00 às 16:15 e sexta das 7:30 às 14:30."
-    },
-    "fecha": {
-      "es": "Compartida esta semana (consultado 10/11/2026)",
-      "en": "Shared this week (checked 11/10/2026)",
-      "fr": "Partagée cette semaine (vérifié le 10/11/2026)",
-      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 10/11/2026)",
-      "pt": "Partilhada esta semana (verificado em 10/11/2026)"
-    },
-    "requisitos": {
-      "es": "De 3 a 5 años de experiencia. Carné de conducir, manejo de transpaleta y carretilla elevadora. Disponibilidad inmediata.",
-      "en": "3 to 5 years’ experience. Driving licence, pallet truck and forklift skills. Available immediately.",
-      "fr": "3 à 5 ans d’expérience. Permis de conduire, maîtrise du transpalette et du chariot élévateur. Disponibilité immédiate.",
-      "ar": "من 3 إلى 5 سنوات خبرة. رخصة قيادة، والتعامل مع رافعة المنصات والرافعة الشوكية. توفر فوري.",
-      "pt": "De 3 a 5 anos de experiência. Carta de condução, manuseamento de porta-paletes e empilhador. Disponibilidade imediata."
-    },
-    "enlace": "mailto:rrhh@grupomartel.com"
-  },
-  {
-    "area": "construccion",
-    "categoria": {
-      "es": "Construcción y Mantenimiento",
-      "en": "Construction & Maintenance",
-      "fr": "Construction et maintenance",
-      "ar": "البناء والصيانة",
-      "pt": "Construção e Manutenção"
-    },
-    "puesto": {
-      "es": "Peón/a de planta",
-      "en": "Plant operative",
-      "fr": "Ouvrier·ère de centrale",
-      "ar": "عامل/ة في المصنع",
-      "pt": "Operário/a de fábrica"
-    },
-    "empresa": "Canary Concrete (Grupo Satocan)",
-    "ubicacion": "Arinaga, Agüimes",
-    "jornada": {
-      "es": "Jornada completa, turnos rotativos de mañana. Contrato indefinido. 21.268 € brutos al año.",
-      "en": "Full time, rotating morning shifts. Permanent contract. €21,268 gross a year.",
-      "fr": "Temps plein, roulement le matin. CDI. 21 268 € bruts par an.",
-      "ar": "دوام كامل، مناوبات صباحية متناوبة. عقد دائم. 21268 يورو إجمالي سنويًا.",
-      "pt": "Tempo inteiro, turnos rotativos de manhã. Contrato sem termo. 21 268 € brutos por ano."
-    },
-    "fecha": {
-      "es": "Compartida esta semana (consultado 10/11/2026)",
-      "en": "Shared this week (checked 11/10/2026)",
-      "fr": "Partagée cette semaine (vérifié le 10/11/2026)",
-      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 10/11/2026)",
-      "pt": "Partilhada esta semana (verificado em 10/11/2026)"
-    },
-    "requisitos": {
-      "es": "Conocimientos de electromecánica, soldadura o mantenimiento. Carné de carretillero y experiencia demostrable en puestos similares. Carné de conducir.",
-      "en": "Knowledge of electromechanics, welding or maintenance. Forklift licence and proven experience in similar jobs. Driving licence.",
-      "fr": "Connaissances en électromécanique, soudure ou maintenance. Permis cariste et expérience prouvée dans des postes similaires. Permis de conduire.",
-      "ar": "معرفة بالكهروميكانيك أو اللحام أو الصيانة. رخصة رافعة شوكية وخبرة مثبتة في وظائف مماثلة. رخصة قيادة.",
-      "pt": "Conhecimentos de eletromecânica, soldadura ou manutenção. Carta de empilhador e experiência comprovada em funções semelhantes. Carta de condução."
-    },
-    "enlace": "https://empleo.gruposatocan.es/job/Pe%C3%B3na-de-planta-Canary-Concrete-%28Gran-Canaria%29/636-es_ES"
-  },
-  {
-    "area": "construccion",
-    "categoria": {
-      "es": "Construcción y Mantenimiento",
-      "en": "Construction & Maintenance",
-      "fr": "Construction et maintenance",
-      "ar": "البناء والصيانة",
-      "pt": "Construção e Manutenção"
-    },
-    "puesto": {
-      "es": "Encargado/a y jefe/a de obra (3 plazas)",
-      "en": "Site supervisor and site manager (3 posts)",
-      "fr": "Chef·fe de chantier et conducteur·rice de travaux (3 postes)",
-      "ar": "مشرف/ة ورئيس/ة ورشة بناء (3 وظائف)",
-      "pt": "Encarregado/a e chefe de obra (3 vagas)"
-    },
-    "empresa": "Construplan",
-    "ubicacion": "Las Palmas",
-    "jornada": {
-      "es": "Jornada completa, modalidad híbrida. Contrato indefinido. Unos 3.458 € brutos al mes.",
-      "en": "Full time, hybrid. Permanent contract. About €3,458 gross a month.",
-      "fr": "Temps plein, en hybride. CDI. Environ 3 458 € bruts par mois.",
-      "ar": "دوام كامل، نظام هجين. عقد دائم. حوالي 3458 يورو إجمالي شهريًا.",
-      "pt": "Tempo inteiro, regime híbrido. Contrato sem termo. Cerca de 3458 € brutos por mês."
-    },
-    "fecha": {
-      "es": "Compartida esta semana (consultado 10/11/2026)",
-      "en": "Shared this week (checked 11/10/2026)",
-      "fr": "Partagée cette semaine (vérifié le 10/11/2026)",
-      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 10/11/2026)",
-      "pt": "Partilhada esta semana (verificado em 10/11/2026)"
-    },
-    "requisitos": {
-      "es": "Consulta los requisitos en el enlace.",
-      "en": "Check the requirements at the link.",
-      "fr": "Consulte les conditions sur le lien.",
-      "ar": "راجع المتطلبات في الرابط.",
-      "pt": "Consulta os requisitos no link."
-    },
-    "enlace": "https://www.infojobs.net/las-palmas-de-gran-canaria/encargado-jefe-obras/of-i82c8d58dbe4fcf80dd8e300f78a84a"
-  },
-  {
-    "area": "construccion",
-    "categoria": {
-      "es": "Construcción y Mantenimiento",
-      "en": "Construction & Maintenance",
-      "fr": "Construction et maintenance",
-      "ar": "البناء والصيانة",
-      "pt": "Construção e Manutenção"
-    },
-    "puesto": {
-      "es": "Chapista oficial de 1.ª",
-      "en": "Qualified panel beater",
-      "fr": "Carrossier·ère confirmé·e",
-      "ar": "عامل/ة سمكرة سيارات مؤهل/ة",
-      "pt": "Bate-chapas oficial de 1.ª"
-    },
-    "empresa": "Grupo ARI",
-    "ubicacion": "Las Palmas de Gran Canaria",
-    "jornada": {
-      "es": "Jornada completa. Contrato indefinido. Entre 24.000 y 30.000 € brutos al año, seguro médico.",
-      "en": "Full time. Permanent contract. €24,000 to €30,000 gross a year, health insurance.",
-      "fr": "Temps plein. CDI. Entre 24 000 et 30 000 € bruts par an, assurance santé.",
-      "ar": "دوام كامل. عقد دائم. بين 24000 و30000 يورو إجمالي سنويًا، مع تأمين صحي.",
-      "pt": "Tempo inteiro. Contrato sem termo. Entre 24 000 e 30 000 € brutos por ano, seguro de saúde."
-    },
-    "fecha": {
-      "es": "Compartida esta semana (consultado 10/11/2026)",
-      "en": "Shared this week (checked 11/10/2026)",
-      "fr": "Partagée cette semaine (vérifié le 10/11/2026)",
-      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 10/11/2026)",
-      "pt": "Partilhada esta semana (verificado em 10/11/2026)"
-    },
-    "requisitos": {
-      "es": "Al menos dos años de experiencia como chapista en taller oficial o especializado.",
-      "en": "At least two years’ experience as a panel beater in an official or specialist garage.",
-      "fr": "Au moins deux ans d’expérience en carrosserie dans un garage agréé ou spécialisé.",
-      "ar": "سنتان على الأقل من الخبرة في السمكرة في ورشة معتمدة أو متخصصة.",
-      "pt": "Pelo menos dois anos de experiência como bate-chapas em oficina oficial ou especializada."
-    },
-    "enlace": "https://www.trabajos.com/ofertas/1196557382/chapista-oficial-1-marca-oficial/"
-  },
-  {
-    "area": "limpieza",
-    "categoria": {
-      "es": "Limpieza y Mantenimiento",
-      "en": "Cleaning & Maintenance",
-      "fr": "Nettoyage et entretien",
-      "ar": "التنظيف والصيانة",
-      "pt": "Limpeza e Manutenção"
-    },
-    "puesto": {
-      "es": "Personal de limpieza",
-      "en": "Cleaning staff",
-      "fr": "Agent·e d’entretien",
-      "ar": "عمال/عاملات نظافة",
-      "pt": "Pessoal de limpeza"
-    },
-    "empresa": "ICOT · Centro Sociosanitario María Eugenia Quintana (Cabildo de Gran Canaria)",
-    "ubicacion": "Taliarte, Telde",
-    "jornada": {
-      "es": "Contrato indefinido. Turnos rotativos de mañana y tarde. Contratación urgente.",
-      "en": "Permanent contract. Rotating morning and afternoon shifts. Urgent hiring.",
-      "fr": "CDI. Roulement matin et après-midi. Recrutement urgent.",
-      "ar": "عقد دائم. مناوبات متناوبة صباحًا ومساءً. توظيف عاجل.",
-      "pt": "Contrato sem termo. Turnos rotativos de manhã e tarde. Contratação urgente."
-    },
-    "fecha": {
-      "es": "Compartida esta semana (consultado 10/11/2026)",
-      "en": "Shared this week (checked 11/10/2026)",
-      "fr": "Partagée cette semaine (vérifié le 10/11/2026)",
-      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 10/11/2026)",
-      "pt": "Partilhada esta semana (verificado em 10/11/2026)"
-    },
-    "requisitos": {
-      "es": "Escribe a direccion.taliarte@grupoicot.es para enviar tu CV y preguntar los requisitos.",
-      "en": "Write to direccion.taliarte@grupoicot.es to send your CV and ask about the requirements.",
-      "fr": "Écris à direccion.taliarte@grupoicot.es pour envoyer ton CV et demander les conditions.",
-      "ar": "راسل direccion.taliarte@grupoicot.es لإرسال سيرتك الذاتية والسؤال عن المتطلبات.",
-      "pt": "Escreva para direccion.taliarte@grupoicot.es para enviar o CV e perguntar os requisitos."
-    },
-    "enlace": "mailto:direccion.taliarte@grupoicot.es"
-  },
-  {
-    "area": "limpieza",
-    "categoria": {
-      "es": "Limpieza y Mantenimiento",
-      "en": "Cleaning & Maintenance",
-      "fr": "Nettoyage et entretien",
-      "ar": "التنظيف والصيانة",
-      "pt": "Limpeza e Manutenção"
-    },
-    "puesto": {
-      "es": "Limpiador/a (personas con discapacidad)",
-      "en": "Cleaner (people with disabilities)",
-      "fr": "Agent·e d’entretien (personnes en situation de handicap)",
-      "ar": "عامل/ة نظافة (للأشخاص ذوي الإعاقة)",
-      "pt": "Empregado/a de limpeza (pessoas com deficiência)"
-    },
-    "empresa": "Centro especial de empleo",
-    "ubicacion": "Arucas",
-    "jornada": {
-      "es": "Media jornada, 30 h semanales. Contrato temporal.",
-      "en": "Part time, 30 hours a week. Temporary contract.",
-      "fr": "Temps partiel, 30 h par semaine. Contrat temporaire.",
-      "ar": "دوام جزئي، 30 ساعة أسبوعيًا. عقد مؤقت.",
-      "pt": "Tempo parcial, 30 h semanais. Contrato temporário."
-    },
-    "fecha": {
-      "es": "Compartida esta semana (consultado 10/11/2026)",
-      "en": "Shared this week (checked 11/10/2026)",
-      "fr": "Partagée cette semaine (vérifié le 10/11/2026)",
-      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 10/11/2026)",
-      "pt": "Partilhada esta semana (verificado em 10/11/2026)"
-    },
-    "requisitos": {
-      "es": "Certificado de discapacidad y al menos tres meses de experiencia en limpieza. ⚠️ Oferta no verificada por Ubuntu Canarias. Ubuntu Canarias no se hace responsable. Antes de aceptar, confirma por escrito el contrato, el salario y el horario. No entregues documentos originales ni pagues nada.",
-      "en": "Disability certificate and at least three months’ cleaning experience. ⚠️ Offer not verified by Ubuntu Canarias. Ubuntu Canarias is not responsible. Before accepting, confirm the contract, pay and hours in writing. Do not hand over original documents or pay anything.",
-      "fr": "Certificat de handicap et au moins trois mois d’expérience en nettoyage. ⚠️ Offre non vérifiée par Ubuntu Canarias. Ubuntu Canarias décline toute responsabilité. Avant d’accepter, confirme par écrit le contrat, le salaire et les horaires. Ne remets pas de documents originaux et ne paie rien.",
-      "ar": "شهادة إعاقة وثلاثة أشهر على الأقل من الخبرة في التنظيف. ⚠️ عرض لم تتحقق منه Ubuntu Canarias. Ubuntu Canarias غير مسؤولة. قبل القبول، تأكد كتابيًا من العقد والأجر والتوقيت. لا تسلّم وثائق أصلية ولا تدفع أي مبلغ.",
-      "pt": "Certificado de deficiência e pelo menos três meses de experiência em limpeza. ⚠️ Oferta não verificada pela Ubuntu Canarias. A Ubuntu Canarias não se responsabiliza. Antes de aceitar, confirme por escrito o contrato, o salário e o horário. Não entregue documentos originais nem pague nada."
-    },
-    "enlace": "https://workeo.es/oferta/limpiador-a-con-discapacidad-en-arucas-las-palmas/"
-  },
-  {
-    "area": "otros",
-    "categoria": {
-      "es": "Informática y Tecnología",
-      "en": "IT & Technology",
-      "fr": "Informatique et technologie",
-      "ar": "المعلوميات والتكنولوجيا",
-      "pt": "Informática e Tecnologia"
-    },
-    "puesto": {
-      "es": "ICT helpdesk agent (soporte informático)",
-      "en": "ICT helpdesk agent",
-      "fr": "Agent·e de support informatique (ICT helpdesk)",
-      "ar": "موظف/ة دعم تقني (ICT helpdesk)",
-      "pt": "Agente de suporte informático (ICT helpdesk)"
-    },
-    "empresa": "4GFlota",
-    "ubicacion": "Las Palmas",
-    "jornada": {
-      "es": "Turno de mañana. Contrato indefinido. Unos 1.583 € brutos al mes.",
-      "en": "Morning shift. Permanent contract. About €1,583 gross a month.",
-      "fr": "Poste du matin. CDI. Environ 1 583 € bruts par mois.",
-      "ar": "فترة صباحية. عقد دائم. حوالي 1583 يورو إجمالي شهريًا.",
-      "pt": "Turno da manhã. Contrato sem termo. Cerca de 1583 € brutos por mês."
-    },
-    "fecha": {
-      "es": "Compartida esta semana (consultado 10/11/2026)",
-      "en": "Shared this week (checked 11/10/2026)",
-      "fr": "Partagée cette semaine (vérifié le 10/11/2026)",
-      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 10/11/2026)",
-      "pt": "Partilhada esta semana (verificado em 10/11/2026)"
-    },
-    "requisitos": {
-      "es": "Consulta los requisitos en el enlace.",
-      "en": "Check the requirements at the link.",
-      "fr": "Consulte les conditions sur le lien.",
-      "ar": "راجع المتطلبات في الرابط.",
-      "pt": "Consulta os requisitos no link."
-    },
-    "enlace": "https://www.infojobs.net/las-palmas-de-gran-canaria/ict-helpdesk-agent/of-i178b90ecc14916bda2a086db18b0dd"
-  },
-  {
-    "area": "otros",
-    "categoria": {
-      "es": "Comunicación y Audiovisual",
-      "en": "Media & Audiovisual",
-      "fr": "Communication et audiovisuel",
-      "ar": "الاتصال والسمعي البصري",
-      "pt": "Comunicação e Audiovisual"
-    },
-    "puesto": {
-      "es": "Ayudante de producción audiovisual",
-      "en": "Audiovisual production assistant",
-      "fr": "Assistant·e de production audiovisuelle",
-      "ar": "مساعد/ة إنتاج سمعي بصري",
-      "pt": "Assistente de produção audiovisual"
-    },
-    "empresa": "Videoreport Canarias",
-    "ubicacion": "Gran Canaria",
-    "jornada": {
-      "es": "Pregunta las condiciones al contactar.",
-      "en": "Ask about the conditions when you get in touch.",
-      "fr": "Demande les conditions lors du contact.",
-      "ar": "اسأل عن الشروط عند التواصل.",
-      "pt": "Pergunte as condições ao entrar em contacto."
-    },
-    "fecha": {
-      "es": "Compartida esta semana (consultado 10/11/2026)",
-      "en": "Shared this week (checked 11/10/2026)",
-      "fr": "Partagée cette semaine (vérifié le 10/11/2026)",
-      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 10/11/2026)",
-      "pt": "Partilhada esta semana (verificado em 10/11/2026)"
-    },
-    "requisitos": {
-      "es": "Escribe a rrhh@videoreportcanarias.es para enviar tu CV y preguntar los requisitos.",
-      "en": "Write to rrhh@videoreportcanarias.es to send your CV and ask about the requirements.",
-      "fr": "Écris à rrhh@videoreportcanarias.es pour envoyer ton CV et demander les conditions.",
-      "ar": "راسل rrhh@videoreportcanarias.es لإرسال سيرتك الذاتية والسؤال عن المتطلبات.",
-      "pt": "Escreva para rrhh@videoreportcanarias.es para enviar o CV e perguntar os requisitos."
-    },
-    "enlace": "mailto:rrhh@videoreportcanarias.es"
-  },
-  {
-    "area": "tercer-sector",
-    "categoria": {
-      "es": "Tercer Sector",
-      "en": "Third Sector",
-      "fr": "Secteur associatif",
-      "ar": "القطاع الثالث",
-      "pt": "Terceiro Setor"
-    },
-    "puesto": {
-      "es": "Trabajador/a social · proyecto Pobreza Cero · Entre Islas Nos Cuidamos",
-      "en": "Social worker · Pobreza Cero · Entre Islas Nos Cuidamos project",
-      "fr": "Travailleur·se social·e · projet Pobreza Cero · Entre Islas Nos Cuidamos",
-      "ar": "أخصائي/ة اجتماعي/ة · مشروع Pobreza Cero · Entre Islas Nos Cuidamos",
-      "pt": "Assistente social · projeto Pobreza Cero · Entre Islas Nos Cuidamos"
-    },
-    "empresa": "Psicólogas sin Fronteras",
-    "ubicacion": "Gran Canaria",
-    "jornada": {
-      "es": "Jornada completa, modalidad híbrida con intervención presencial y desplazamientos entre islas. Incorporación prevista: 1 de diciembre de 2026.",
-      "en": "Full time, hybrid, with in-person work and travel between islands. Expected start: 1 December 2026.",
-      "fr": "Temps plein, en hybride avec interventions sur place et déplacements entre les îles. Prise de poste prévue : 1er décembre 2026.",
-      "ar": "دوام كامل، نظام هجين مع عمل حضوري وتنقلات بين الجزر. البدء المتوقع: 1 ديسمبر 2026.",
-      "pt": "Tempo inteiro, regime híbrido com intervenção presencial e deslocações entre ilhas. Início previsto: 1 de dezembro de 2026."
-    },
-    "fecha": {
-      "es": "Compartida esta semana (consultado 10/11/2026)",
-      "en": "Shared this week (checked 11/10/2026)",
-      "fr": "Partagée cette semaine (vérifié le 10/11/2026)",
-      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 10/11/2026)",
-      "pt": "Partilhada esta semana (verificado em 10/11/2026)"
-    },
-    "requisitos": {
-      "es": "Grado en Trabajo Social. Atención social, acompañamiento en el acceso a derechos y recursos, y participación comunitaria. Requisitos completos en el enlace.",
-      "en": "Degree in Social Work. Social support, helping people access rights and resources, and community participation. Full requirements at the link.",
-      "fr": "Diplôme en travail social. Accompagnement social, accès aux droits et aux ressources, et participation communautaire. Conditions complètes sur le lien.",
-      "ar": "شهادة في العمل الاجتماعي. الرعاية الاجتماعية والمرافقة في الوصول إلى الحقوق والموارد والمشاركة المجتمعية. المتطلبات كاملة في الرابط.",
-      "pt": "Licenciatura em Serviço Social. Atendimento social, acompanhamento no acesso a direitos e recursos, e participação comunitária. Requisitos completos no link."
-    },
-    "enlace": "https://psicologassinfronteras.org/trabajo-canarias/"
-  },
-  {
-    "area": "tercer-sector",
-    "categoria": {
-      "es": "Tercer Sector",
-      "en": "Third Sector",
-      "fr": "Secteur associatif",
-      "ar": "القطاع الثالث",
-      "pt": "Terceiro Setor"
-    },
-    "puesto": {
-      "es": "Psicólogo/a · Inclusión Gran Canaria (2 plazas)",
-      "en": "Psychologist · Inclusion Gran Canaria (2 posts)",
-      "fr": "Psychologue · Inclusion Grande Canarie (2 postes)",
-      "ar": "أخصائي/ة نفسي/ة · الإدماج في غران كناريا (وظيفتان)",
-      "pt": "Psicólogo/a · Inclusão Gran Canaria (2 vagas)"
-    },
-    "empresa": "Psicólogas sin Fronteras",
-    "ubicacion": "Las Palmas de Gran Canaria, Telde, Santa Lucía de Tirajana y Agüimes",
-    "jornada": {
-      "es": "Jornada completa, modalidad híbrida con intervención presencial y desplazamientos entre islas. Incorporación prevista: 1 de diciembre de 2026.",
-      "en": "Full time, hybrid, with in-person work and travel between islands. Expected start: 1 December 2026.",
-      "fr": "Temps plein, en hybride avec interventions sur place et déplacements entre les îles. Prise de poste prévue : 1er décembre 2026.",
-      "ar": "دوام كامل، نظام هجين مع عمل حضوري وتنقلات بين الجزر. البدء المتوقع: 1 ديسمبر 2026.",
-      "pt": "Tempo inteiro, regime híbrido com intervenção presencial e deslocações entre ilhas. Início previsto: 1 de dezembro de 2026."
-    },
-    "fecha": {
-      "es": "Compartida esta semana (consultado 10/11/2026)",
-      "en": "Shared this week (checked 11/10/2026)",
-      "fr": "Partagée cette semaine (vérifié le 10/11/2026)",
-      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 10/11/2026)",
-      "pt": "Partilhada esta semana (verificado em 10/11/2026)"
-    },
-    "requisitos": {
-      "es": "Titulación en Psicología. Intervención psicosocial y comunitaria. Requisitos completos en el enlace.",
-      "en": "Degree in Psychology. Psychosocial and community work. Full requirements at the link.",
-      "fr": "Diplôme en psychologie. Intervention psychosociale et communautaire. Conditions complètes sur le lien.",
-      "ar": "شهادة في علم النفس. التدخل النفسي الاجتماعي والمجتمعي. المتطلبات كاملة في الرابط.",
-      "pt": "Formação em Psicologia. Intervenção psicossocial e comunitária. Requisitos completos no link."
-    },
-    "enlace": "https://psicologassinfronteras.org/trabajo-canarias/"
-  },
-  {
-    "area": "tercer-sector",
-    "categoria": {
-      "es": "Tercer Sector",
-      "en": "Third Sector",
-      "fr": "Secteur associatif",
-      "ar": "القطاع الثالث",
-      "pt": "Terceiro Setor"
-    },
-    "puesto": {
-      "es": "Psicólogo/a · SMAPS Migración",
-      "en": "Psychologist · MHPSS Migration",
-      "fr": "Psychologue · SMAPS Migration",
-      "ar": "أخصائي/ة نفسي/ة · الصحة النفسية والدعم النفسي الاجتماعي للهجرة (SMAPS)",
-      "pt": "Psicólogo/a · SMAPS Migração"
-    },
-    "empresa": "Psicólogas sin Fronteras",
-    "ubicacion": "Gran Canaria y Tenerife (base preferente en Tenerife)",
-    "jornada": {
-      "es": "Jornada completa, modalidad híbrida con intervención presencial y desplazamientos entre islas. Incorporación prevista: 1 de diciembre de 2026.",
-      "en": "Full time, hybrid, with in-person work and travel between islands. Expected start: 1 December 2026.",
-      "fr": "Temps plein, en hybride avec interventions sur place et déplacements entre les îles. Prise de poste prévue : 1er décembre 2026.",
-      "ar": "دوام كامل، نظام هجين مع عمل حضوري وتنقلات بين الجزر. البدء المتوقع: 1 ديسمبر 2026.",
-      "pt": "Tempo inteiro, regime híbrido com intervenção presencial e deslocações entre ilhas. Início previsto: 1 de dezembro de 2026."
-    },
-    "fecha": {
-      "es": "Compartida esta semana (consultado 10/11/2026)",
-      "en": "Shared this week (checked 11/10/2026)",
-      "fr": "Partagée cette semaine (vérifié le 10/11/2026)",
-      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 10/11/2026)",
-      "pt": "Partilhada esta semana (verificado em 10/11/2026)"
-    },
-    "requisitos": {
-      "es": "Titulación en Psicología. Acompañamiento psicosocial a personas migrantes adultas, grupos de apoyo mutuo, formación y cuidado de equipos. Requisitos completos en el enlace.",
-      "en": "Degree in Psychology. Psychosocial support for adult migrants, mutual support groups, training and staff care. Full requirements at the link.",
-      "fr": "Diplôme en psychologie. Accompagnement psychosocial de personnes migrantes adultes, groupes d’entraide, formation et soutien aux équipes. Conditions complètes sur le lien.",
-      "ar": "شهادة في علم النفس. المرافقة النفسية الاجتماعية للمهاجرين البالغين، مجموعات الدعم المتبادل، التكوين ورعاية فرق العمل. المتطلبات كاملة في الرابط.",
-      "pt": "Formação em Psicologia. Acompanhamento psicossocial a pessoas migrantes adultas, grupos de apoio mútuo, formação e cuidado de equipas. Requisitos completos no link."
-    },
-    "enlace": "https://psicologassinfronteras.org/trabajo-canarias/"
-  },
-  {
-    "area": "hosteleria",
-    "categoria": {
-      "es": "Hostelería y Restauración",
-      "en": "Hospitality & Catering",
-      "fr": "Hôtellerie et restauration",
-      "ar": "الضيافة والمطاعم",
-      "pt": "Hotelaria e Restauração"
-    },
-    "puesto": {
-      "es": "Camarero/a de pisos",
-      "en": "Room attendant",
-      "fr": "Femme/valet de chambre",
-      "ar": "عامل/ة تنظيف الغرف",
-      "pt": "Empregado/a de andares"
-    },
-    "empresa": "Resort Venus",
-    "ubicacion": "Sonnenland, San Bartolomé de Tirajana",
-    "jornada": {
-      "es": "De 7:00 a 15:00, dos días libres. Incorporación inmediata.",
-      "en": "7:00 to 15:00, two days off. Immediate start.",
-      "fr": "De 7 h à 15 h, deux jours de repos. Prise de poste immédiate.",
-      "ar": "من 7:00 إلى 15:00، يوما راحة. بدء فوري.",
-      "pt": "Das 7:00 às 15:00, dois dias de folga. Início imediato."
-    },
-    "fecha": {
-      "es": "Compartida esta semana (consultado 10/11/2026)",
-      "en": "Shared this week (checked 11/10/2026)",
-      "fr": "Partagée cette semaine (vérifié le 10/11/2026)",
-      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 10/11/2026)",
-      "pt": "Partilhada esta semana (verificado em 10/11/2026)"
-    },
-    "requisitos": {
-      "es": "Permiso de trabajo.",
-      "en": "Work permit.",
-      "fr": "Permis de travail.",
-      "ar": "تصريح عمل.",
-      "pt": "Autorização de trabalho."
-    },
-    "enlace": "mailto:compras@venusresort.net"
-  },
-  {
-    "area": "construccion",
-    "categoria": {
-      "es": "Construcción y Mantenimiento",
-      "en": "Construction & Maintenance",
-      "fr": "Construction et maintenance",
-      "ar": "البناء والصيانة",
-      "pt": "Construção e Manutenção"
-    },
-    "puesto": {
-      "es": "Personal de mantenimiento",
-      "en": "Maintenance staff",
-      "fr": "Personnel de maintenance",
-      "ar": "عمال صيانة",
-      "pt": "Pessoal de manutenção"
-    },
-    "empresa": "Resort Venus",
-    "ubicacion": "Sonnenland, San Bartolomé de Tirajana",
-    "jornada": {
-      "es": "Turnos rotativos de 8:00 a 16:00 y de 12:00 a 20:00, dos días libres. Incorporación inmediata.",
-      "en": "Rotating shifts 8:00–16:00 and 12:00–20:00, two days off. Immediate start.",
-      "fr": "Roulement de 8 h à 16 h et de 12 h à 20 h, deux jours de repos. Prise de poste immédiate.",
-      "ar": "مناوبات بالتناوب من 8:00 إلى 16:00 ومن 12:00 إلى 20:00، يوما راحة. بدء فوري.",
-      "pt": "Turnos rotativos das 8:00 às 16:00 e das 12:00 às 20:00, dois dias de folga. Início imediato."
-    },
-    "fecha": {
-      "es": "Compartida esta semana (consultado 10/11/2026)",
-      "en": "Shared this week (checked 11/10/2026)",
-      "fr": "Partagée cette semaine (vérifié le 10/11/2026)",
-      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 10/11/2026)",
-      "pt": "Partilhada esta semana (verificado em 10/11/2026)"
-    },
-    "requisitos": {
-      "es": "Permiso de trabajo.",
-      "en": "Work permit.",
-      "fr": "Permis de travail.",
-      "ar": "تصريح عمل.",
-      "pt": "Autorização de trabalho."
-    },
-    "enlace": "mailto:compras@venusresort.net"
-  },
-  {
-    "area": "hosteleria",
-    "categoria": {
-      "es": "Hostelería y Restauración",
-      "en": "Hospitality & Catering",
-      "fr": "Hôtellerie et restauration",
-      "ar": "الضيافة والمطاعم",
-      "pt": "Hotelaria e Restauração"
-    },
-    "puesto": {
-      "es": "Camarero/a (20 h semanales)",
-      "en": "Waiter/waitress (20 h a week)",
-      "fr": "Serveur/serveuse (20 h par semaine)",
-      "ar": "نادل/ة (20 ساعة أسبوعيًا)",
-      "pt": "Empregado/a de mesa (20 h semanais)"
-    },
-    "empresa": "Llaollao",
-    "ubicacion": "C.C. Las Arenas, Las Palmas de Gran Canaria",
-    "jornada": {
-      "es": "Media jornada, 20 h semanales.",
-      "en": "Part-time, 20 hours a week.",
-      "fr": "Mi-temps, 20 h par semaine.",
-      "ar": "دوام جزئي، 20 ساعة أسبوعيًا.",
-      "pt": "Meio período, 20 h semanais."
-    },
-    "fecha": {
-      "es": "Compartida esta semana (consultado 10/11/2026)",
-      "en": "Shared this week (checked 11/10/2026)",
-      "fr": "Partagée cette semaine (vérifié le 10/11/2026)",
-      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 10/11/2026)",
-      "pt": "Partilhada esta semana (verificado em 10/11/2026)"
-    },
-    "requisitos": {
-      "es": "Consulta los requisitos en el enlace.",
-      "en": "Check the requirements at the link.",
-      "fr": "Consulte les conditions sur le lien.",
-      "ar": "راجع الشروط في الرابط.",
-      "pt": "Consulte os requisitos na ligação."
-    },
-    "enlace": "https://www.infojobs.net/las-palmas-de-gran-canaria/camarero-20-horas-semanales-c.c.-las-arenas-las-palmas/of-if9a6c8b0b9468bb6179e1fed6fc83c"
-  },
-  {
-    "area": "hosteleria",
-    "categoria": {
-      "es": "Hostelería y Restauración",
-      "en": "Hospitality & Catering",
-      "fr": "Hôtellerie et restauration",
-      "ar": "الضيافة والمطاعم",
-      "pt": "Hotelaria e Restauração"
-    },
-    "puesto": {
-      "es": "Ayudante de cocina",
-      "en": "Kitchen assistant",
-      "fr": "Aide de cuisine",
-      "ar": "مساعد/ة مطبخ",
-      "pt": "Ajudante de cozinha"
-    },
-    "empresa": "Cervecería La Pintadera",
-    "ubicacion": "Gran Canaria",
-    "jornada": {
-      "es": "Consultar en el enlace.",
-      "en": "Check the link.",
-      "fr": "Voir le lien.",
-      "ar": "راجع الرابط.",
-      "pt": "Consulte a ligação."
-    },
-    "fecha": {
-      "es": "Compartida esta semana (consultado 10/11/2026)",
-      "en": "Shared this week (checked 11/10/2026)",
-      "fr": "Partagée cette semaine (vérifié le 10/11/2026)",
-      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 10/11/2026)",
-      "pt": "Partilhada esta semana (verificado em 10/11/2026)"
-    },
-    "requisitos": {
-      "es": "Consulta los requisitos en el enlace.",
-      "en": "Check the requirements at the link.",
-      "fr": "Consulte les conditions sur le lien.",
-      "ar": "راجع الشروط في الرابط.",
-      "pt": "Consulte os requisitos na ligação."
-    },
-    "enlace": "https://www.infojobs.net/las-palmas-de-gran-canaria/ayudante-cocina/of-i07fafc959a4b2e873e519a4ebbc547"
-  },
-  {
-    "area": "hosteleria",
-    "categoria": {
-      "es": "Hostelería y Restauración",
-      "en": "Hospitality & Catering",
-      "fr": "Hôtellerie et restauration",
-      "ar": "الضيافة والمطاعم",
-      "pt": "Hotelaria e Restauração"
-    },
-    "puesto": {
-      "es": "Camarero/a extra (cafetería)",
-      "en": "Extra waiter/waitress (café)",
-      "fr": "Serveur/serveuse en extra (cafétéria)",
-      "ar": "نادل/ة إضافي/ة (مقهى)",
-      "pt": "Empregado/a de mesa extra (cafetaria)"
-    },
-    "empresa": "",
-    "ubicacion": "Zona del aeropuerto",
-    "jornada": {
-      "es": "Viernes de 6:30 a 13:30.",
-      "en": "Fridays 6:30 to 13:30.",
-      "fr": "Le vendredi de 6 h 30 à 13 h 30.",
-      "ar": "يوم الجمعة من 6:30 إلى 13:30.",
-      "pt": "Sextas-feiras das 6:30 às 13:30."
-    },
-    "fecha": {
-      "es": "Compartida esta semana (consultado 10/11/2026)",
-      "en": "Shared this week (checked 11/10/2026)",
-      "fr": "Partagée cette semaine (vérifié le 10/11/2026)",
-      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 10/11/2026)",
-      "pt": "Partilhada esta semana (verificado em 10/11/2026)"
-    },
-    "requisitos": {
-      "es": "Atención al público y manejo de cafetera. ⚠️ Oferta no verificada por Ubuntu Canarias: no consta el nombre de la empresa. Ubuntu Canarias no se hace responsable. Antes de aceptar, confirma por escrito quién contrata, el contrato, el salario y el horario. No entregues documentos originales ni pagues nada.",
-      "en": "Customer service and using a coffee machine. ⚠️ Offer not verified by Ubuntu Canarias: the company name is not given. Ubuntu Canarias is not responsible. Before accepting, confirm in writing who is hiring, the contract, pay and hours. Do not hand over original documents or pay anything.",
-      "fr": "Service au public et utilisation de la machine à café. ⚠️ Offre non vérifiée par Ubuntu Canarias : le nom de l’entreprise n’est pas indiqué. Ubuntu Canarias décline toute responsabilité. Avant d’accepter, confirme par écrit qui embauche, le contrat, le salaire et les horaires. Ne remets pas de documents originaux et ne paie rien.",
-      "ar": "خدمة الزبائن واستعمال آلة القهوة. ⚠️ عرض لم تتحقق منه Ubuntu Canarias: اسم الشركة غير مذكور. Ubuntu Canarias غير مسؤولة. قبل القبول، تأكد كتابيًا من الجهة المشغّلة والعقد والأجر والتوقيت. لا تسلّم وثائق أصلية ولا تدفع أي مبلغ.",
-      "pt": "Atendimento ao público e uso da máquina de café. ⚠️ Oferta não verificada pela Ubuntu Canarias: não consta o nome da empresa. A Ubuntu Canarias não se responsabiliza. Antes de aceitar, confirme por escrito quem contrata, o contrato, o salário e o horário. Não entregue documentos originais nem pague nada."
-    },
-    "enlace": "https://www.milanuncios.com/cocineros-y-camareros/extra-camarero-624669698.htm"
-  },
-  {
-    "area": "hosteleria",
-    "categoria": {
-      "es": "Hostelería y Restauración",
-      "en": "Hospitality & Catering",
-      "fr": "Hôtellerie et restauration",
-      "ar": "الضيافة والمطاعم",
-      "pt": "Hotelaria e Restauração"
-    },
-    "puesto": {
-      "es": "Camarero/a bilingüe para cafetería",
-      "en": "Bilingual waiter/waitress for a café",
-      "fr": "Serveur/serveuse bilingue pour cafétéria",
-      "ar": "نادل/ة يتحدث لغتين لمقهى",
-      "pt": "Empregado/a de mesa bilingue para cafetaria"
-    },
-    "empresa": "Casa del Perfume Canario, S.L.",
-    "ubicacion": "Teror",
-    "jornada": {
-      "es": "Jornada completa, turnos continuos rotativos de lunes a domingo.",
-      "en": "Full-time, rotating continuous shifts Monday to Sunday.",
-      "fr": "Temps plein, horaires continus en roulement du lundi au dimanche.",
-      "ar": "دوام كامل، مناوبات متواصلة بالتناوب من الاثنين إلى الأحد.",
-      "pt": "Tempo inteiro, turnos contínuos rotativos de segunda a domingo."
-    },
-    "fecha": {
-      "es": "Compartida esta semana (consultado 10/11/2026)",
-      "en": "Shared this week (checked 11/10/2026)",
-      "fr": "Partagée cette semaine (vérifié le 10/11/2026)",
-      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 10/11/2026)",
-      "pt": "Partilhada esta semana (verificado em 10/11/2026)"
-    },
-    "requisitos": {
-      "es": "Atender en dos idiomas.",
-      "en": "Serving customers in two languages.",
-      "fr": "Servir la clientèle en deux langues.",
-      "ar": "خدمة الزبائن بلغتين.",
-      "pt": "Atender em duas línguas."
-    },
-    "enlace": "https://www.infojobs.net/teror/se-contrata-camarera-ro-bilingue-para-cafeteria-teror/of-i4c0ebae9b44bbe84f6173947396552"
-  },
-  {
-    "area": "hosteleria",
-    "categoria": {
-      "es": "Hostelería y Restauración",
-      "en": "Hospitality & Catering",
-      "fr": "Hôtellerie et restauration",
-      "ar": "الضيافة والمطاعم",
-      "pt": "Hotelaria e Restauração"
-    },
-    "puesto": {
-      "es": "Camarero/a de pisos",
-      "en": "Room attendant",
-      "fr": "Femme/valet de chambre",
-      "ar": "عامل/ة تنظيف الغرف",
-      "pt": "Empregado/a de andares"
-    },
-    "empresa": "Hotel Parque Tropical",
-    "ubicacion": "San Bartolomé de Tirajana",
-    "jornada": {
-      "es": "Consultar en el enlace.",
-      "en": "Check the link.",
-      "fr": "Voir le lien.",
-      "ar": "راجع الرابط.",
-      "pt": "Consulte a ligação."
-    },
-    "fecha": {
-      "es": "Compartida esta semana (consultado 10/11/2026)",
-      "en": "Shared this week (checked 11/10/2026)",
-      "fr": "Partagée cette semaine (vérifié le 10/11/2026)",
-      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 10/11/2026)",
-      "pt": "Partilhada esta semana (verificado em 10/11/2026)"
-    },
-    "requisitos": {
-      "es": "Un año de experiencia.",
-      "en": "One year of experience.",
-      "fr": "Un an d’expérience.",
-      "ar": "سنة من الخبرة.",
-      "pt": "Um ano de experiência."
-    },
-    "enlace": "https://www.infojobs.net/san-bartolome-de-tirajana/camarero-pisos/of-i444ef56f714d03baffcacdc42e361f"
-  },
-  {
-    "area": "hosteleria",
-    "categoria": {
-      "es": "Hostelería y Restauración",
-      "en": "Hospitality & Catering",
-      "fr": "Hôtellerie et restauration",
-      "ar": "الضيافة والمطاعم",
-      "pt": "Hotelaria e Restauração"
-    },
-    "puesto": {
-      "es": "Ayudante de cocina",
-      "en": "Kitchen assistant",
-      "fr": "Aide de cuisine",
-      "ar": "مساعد/ة مطبخ",
-      "pt": "Ajudante de cozinha"
-    },
-    "empresa": "Hotel Parque Tropical",
-    "ubicacion": "San Bartolomé de Tirajana",
-    "jornada": {
-      "es": "Consultar en el enlace.",
-      "en": "Check the link.",
-      "fr": "Voir le lien.",
-      "ar": "راجع الرابط.",
-      "pt": "Consulte a ligação."
-    },
-    "fecha": {
-      "es": "Compartida esta semana (consultado 10/11/2026)",
-      "en": "Shared this week (checked 11/10/2026)",
-      "fr": "Partagée cette semaine (vérifié le 10/11/2026)",
-      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 10/11/2026)",
-      "pt": "Partilhada esta semana (verificado em 10/11/2026)"
-    },
-    "requisitos": {
-      "es": "Un año de experiencia.",
-      "en": "One year of experience.",
-      "fr": "Un an d’expérience.",
-      "ar": "سنة من الخبرة.",
-      "pt": "Um ano de experiência."
-    },
-    "enlace": "https://www.infojobs.net/san-bartolome-de-tirajana/ayudante-cocina/of-i79d99656204639acfe687a42722d80"
-  },
-  {
-    "area": "hosteleria",
-    "categoria": {
-      "es": "Hostelería y Restauración",
-      "en": "Hospitality & Catering",
-      "fr": "Hôtellerie et restauration",
-      "ar": "الضيافة والمطاعم",
-      "pt": "Hotelaria e Restauração"
-    },
-    "puesto": {
-      "es": "Planchero/a de hamburguesería",
-      "en": "Grill cook (burger bar)",
-      "fr": "Cuisinier/ère à la plancha (burger)",
-      "ar": "طباخ/ة على الصفيحة (مطعم برغر)",
-      "pt": "Chapeiro/a de hamburgueria"
-    },
-    "empresa": "",
-    "ubicacion": "C/ Guayadeque, 7, La Isleta, Las Palmas de Gran Canaria",
-    "jornada": {
-      "es": "Pregunta las condiciones al contactar.",
-      "en": "Ask about the conditions when you get in touch.",
-      "fr": "Demande les conditions lors du contact.",
-      "ar": "اسأل عن الشروط عند التواصل.",
-      "pt": "Pergunte as condições ao entrar em contacto."
-    },
-    "fecha": {
-      "es": "Compartida esta semana (consultado 10/11/2026)",
-      "en": "Shared this week (checked 11/10/2026)",
-      "fr": "Partagée cette semaine (vérifié le 10/11/2026)",
-      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 10/11/2026)",
-      "pt": "Partilhada esta semana (verificado em 10/11/2026)"
-    },
-    "requisitos": {
-      "es": "Experiencia como planchero/a. ⚠️ Oferta no verificada por Ubuntu Canarias: no consta el nombre de la empresa. Ubuntu Canarias no se hace responsable. Antes de aceptar, confirma por escrito quién contrata, el contrato, el salario y el horario. No entregues documentos originales ni pagues nada.",
-      "en": "Experience as a grill cook. ⚠️ Offer not verified by Ubuntu Canarias: the company name is not given. Ubuntu Canarias is not responsible. Before accepting, confirm in writing who is hiring, the contract, pay and hours. Do not hand over original documents or pay anything.",
-      "fr": "Expérience à la plancha. ⚠️ Offre non vérifiée par Ubuntu Canarias : le nom de l’entreprise n’est pas indiqué. Ubuntu Canarias décline toute responsabilité. Avant d’accepter, confirme par écrit qui embauche, le contrat, le salaire et les horaires. Ne remets pas de documents originaux et ne paie rien.",
-      "ar": "خبرة في الطهي على الصفيحة. ⚠️ عرض لم تتحقق منه Ubuntu Canarias: اسم الشركة غير مذكور. Ubuntu Canarias غير مسؤولة. قبل القبول، تأكد كتابيًا من الجهة المشغّلة والعقد والأجر والتوقيت. لا تسلّم وثائق أصلية ولا تدفع أي مبلغ.",
-      "pt": "Experiência como chapeiro/a. ⚠️ Oferta não verificada pela Ubuntu Canarias: não consta o nome da empresa. A Ubuntu Canarias não se responsabiliza. Antes de aceitar, confirme por escrito quem contrata, o contrato, o salário e o horário. Não entregue documentos originais nem pague nada."
-    },
-    "enlace": "EN MANO: C/ Guayadeque 7 (falta nombre del local; usar Google Maps)"
-  },
-  {
-    "area": "hosteleria",
-    "categoria": {
-      "es": "Hostelería y Restauración",
-      "en": "Hospitality & Catering",
-      "fr": "Hôtellerie et restauration",
-      "ar": "الضيافة والمطاعم",
-      "pt": "Hotelaria e Restauração"
-    },
-    "puesto": {
-      "es": "Cocinero/a",
-      "en": "Cook",
-      "fr": "Cuisinier/ère",
-      "ar": "طباخ/ة",
-      "pt": "Cozinheiro/a"
-    },
-    "empresa": "",
-    "ubicacion": "Las Palmas de Gran Canaria",
-    "jornada": {
-      "es": "Jornada completa, de mediodía a noche. Salario según convenio de hostelería.",
-      "en": "Full-time, midday to night. Pay according to the hospitality collective agreement.",
-      "fr": "Temps plein, du midi au soir. Salaire selon la convention collective de l’hôtellerie.",
-      "ar": "دوام كامل، من الظهر إلى الليل. الراتب حسب الاتفاقية الجماعية للفندقة.",
-      "pt": "Tempo inteiro, do meio-dia à noite. Salário segundo o convénio da hotelaria."
-    },
-    "fecha": {
-      "es": "Compartida esta semana (consultado 10/11/2026)",
-      "en": "Shared this week (checked 11/10/2026)",
-      "fr": "Partagée cette semaine (vérifié le 10/11/2026)",
-      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 10/11/2026)",
-      "pt": "Partilhada esta semana (verificado em 10/11/2026)"
-    },
-    "requisitos": {
-      "es": "Experiencia demostrable, organización de cocina e higiene. ⚠️ Oferta no verificada por Ubuntu Canarias: no consta el nombre de la empresa. Ubuntu Canarias no se hace responsable. Antes de aceptar, confirma por escrito quién contrata, el contrato, el salario y el horario. No entregues documentos originales ni pagues nada.",
-      "en": "Proven experience, kitchen organisation and hygiene. ⚠️ Offer not verified by Ubuntu Canarias: the company name is not given. Ubuntu Canarias is not responsible. Before accepting, confirm in writing who is hiring, the contract, pay and hours. Do not hand over original documents or pay anything.",
-      "fr": "Expérience prouvée, organisation de la cuisine et hygiène. ⚠️ Offre non vérifiée par Ubuntu Canarias : le nom de l’entreprise n’est pas indiqué. Ubuntu Canarias décline toute responsabilité. Avant d’accepter, confirme par écrit qui embauche, le contrat, le salaire et les horaires. Ne remets pas de documents originaux et ne paie rien.",
-      "ar": "خبرة مثبتة، تنظيم المطبخ والنظافة. ⚠️ عرض لم تتحقق منه Ubuntu Canarias: اسم الشركة غير مذكور. Ubuntu Canarias غير مسؤولة. قبل القبول، تأكد كتابيًا من الجهة المشغّلة والعقد والأجر والتوقيت. لا تسلّم وثائق أصلية ولا تدفع أي مبلغ.",
-      "pt": "Experiência comprovada, organização da cozinha e higiene. ⚠️ Oferta não verificada pela Ubuntu Canarias: não consta o nome da empresa. A Ubuntu Canarias não se responsabiliza. Antes de aceitar, confirme por escrito quem contrata, o contrato, o salário e o horário. Não entregue documentos originais nem pague nada."
-    },
-    "enlace": "https://wa.me/34679537455"
-  },
-  {
-    "area": "formacion",
-    "categoria": {
-      "es": "Educación/Formación",
-      "en": "Education/Training",
-      "fr": "Éducation/Formation",
-      "ar": "التعليم/التدريب",
-      "pt": "Educação/Formação"
-    },
-    "puesto": {
-      "es": "Técnico/a superior en Educación Infantil (centro de ocio infantil)",
-      "en": "Early childhood education technician (children’s play centre)",
-      "fr": "Technicien·ne supérieur·e en éducation de la petite enfance (centre de loisirs pour enfants)",
-      "ar": "تقني/ة عالٍ/عالية في تربية الطفولة المبكرة (مركز ترفيه للأطفال)",
-      "pt": "Técnico/a superior de Educação Infantil (centro de lazer infantil)"
-    },
-    "empresa": "",
-    "ubicacion": "Telde",
-    "jornada": {
-      "es": "Media jornada, sobre todo de tarde; posibles turnos partidos sábados y/o domingos.",
-      "en": "Part-time, mostly afternoons; possible split shifts on Saturdays and/or Sundays.",
-      "fr": "Mi-temps, surtout l’après-midi ; horaires coupés possibles le samedi et/ou le dimanche.",
-      "ar": "دوام جزئي، غالبًا مساءً؛ مناوبات مقسمة محتملة يومي السبت و/أو الأحد.",
-      "pt": "Meio período, sobretudo à tarde; possíveis turnos repartidos aos sábados e/ou domingos."
-    },
-    "fecha": {
-      "es": "Compartida esta semana (consultado 10/11/2026)",
-      "en": "Shared this week (checked 11/10/2026)",
-      "fr": "Partagée cette semaine (vérifié le 10/11/2026)",
-      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 10/11/2026)",
-      "pt": "Partilhada esta semana (verificado em 10/11/2026)"
-    },
-    "requisitos": {
-      "es": "Título de Técnico Superior en Educación Infantil. Organizar juegos y animar grupos. ⚠️ Oferta no verificada por Ubuntu Canarias: no consta el nombre de la empresa. Ubuntu Canarias no se hace responsable. Antes de aceptar, confirma por escrito quién contrata, el contrato, el salario y el horario. No entregues documentos originales ni pagues nada.",
-      "en": "Higher Technician qualification in Early Childhood Education. Organising games and leading groups. ⚠️ Offer not verified by Ubuntu Canarias: the company name is not given. Ubuntu Canarias is not responsible. Before accepting, confirm in writing who is hiring, the contract, pay and hours. Do not hand over original documents or pay anything.",
-      "fr": "Diplôme de technicien·ne supérieur·e en éducation de la petite enfance. Organiser des jeux et animer des groupes. ⚠️ Offre non vérifiée par Ubuntu Canarias : le nom de l’entreprise n’est pas indiqué. Ubuntu Canarias décline toute responsabilité. Avant d’accepter, confirme par écrit qui embauche, le contrat, le salaire et les horaires. Ne remets pas de documents originaux et ne paie rien.",
-      "ar": "شهادة تقني عالٍ في تربية الطفولة المبكرة. تنظيم الألعاب وتنشيط المجموعات. ⚠️ عرض لم تتحقق منه Ubuntu Canarias: اسم الشركة غير مذكور. Ubuntu Canarias غير مسؤولة. قبل القبول، تأكد كتابيًا من الجهة المشغّلة والعقد والأجر والتوقيت. لا تسلّم وثائق أصلية ولا تدفع أي مبلغ.",
-      "pt": "Título de Técnico Superior em Educação Infantil. Organizar jogos e animar grupos. ⚠️ Oferta não verificada pela Ubuntu Canarias: não consta o nome da empresa. A Ubuntu Canarias não se responsabiliza. Antes de aceitar, confirme por escrito quem contrata, o contrato, o salário e o horário. Não entregue documentos originais nem pague nada."
-    },
-    "enlace": "https://www.milanuncios.com/profesores-y-formadores/se-precisa-tecnico-educacion-infantil-624702528.htm"
-  },
-  {
-    "area": "comercio",
-    "categoria": {
-      "es": "Comercio y Ventas",
-      "en": "Retail & Sales",
-      "fr": "Commerce et vente",
-      "ar": "التجارة والمبيعات",
-      "pt": "Comércio e Vendas"
-    },
-    "puesto": {
-      "es": "Dependiente/a de panadería y pastelería",
-      "en": "Bakery and pastry shop assistant",
-      "fr": "Vendeur/euse en boulangerie-pâtisserie",
-      "ar": "بائع/ة في مخبزة وحلويات",
-      "pt": "Empregado/a de padaria e pastelaria"
-    },
-    "empresa": "",
-    "ubicacion": "Las Palmas de Gran Canaria",
-    "jornada": {
-      "es": "Para cubrir una jubilación.",
-      "en": "To replace someone who is retiring.",
-      "fr": "Pour remplacer un départ à la retraite.",
-      "ar": "لتعويض شخص متقاعد.",
-      "pt": "Para substituir uma reforma."
-    },
-    "fecha": {
-      "es": "Compartida esta semana (consultado 10/11/2026)",
-      "en": "Shared this week (checked 11/10/2026)",
-      "fr": "Partagée cette semaine (vérifié le 10/11/2026)",
-      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 10/11/2026)",
-      "pt": "Partilhada esta semana (verificado em 10/11/2026)"
-    },
-    "requisitos": {
-      "es": "Atención al público, venta, preparación de bocadillos y bebidas. ⚠️ Oferta no verificada por Ubuntu Canarias: no consta el nombre de la empresa. Ubuntu Canarias no se hace responsable. Antes de aceptar, confirma por escrito quién contrata, el contrato, el salario y el horario. No entregues documentos originales ni pagues nada.",
-      "en": "Customer service, sales, making sandwiches and drinks. ⚠️ Offer not verified by Ubuntu Canarias: the company name is not given. Ubuntu Canarias is not responsible. Before accepting, confirm in writing who is hiring, the contract, pay and hours. Do not hand over original documents or pay anything.",
-      "fr": "Service au public, vente, préparation de sandwichs et de boissons. ⚠️ Offre non vérifiée par Ubuntu Canarias : le nom de l’entreprise n’est pas indiqué. Ubuntu Canarias décline toute responsabilité. Avant d’accepter, confirme par écrit qui embauche, le contrat, le salaire et les horaires. Ne remets pas de documents originaux et ne paie rien.",
-      "ar": "خدمة الزبائن، البيع، تحضير السندويشات والمشروبات. ⚠️ عرض لم تتحقق منه Ubuntu Canarias: اسم الشركة غير مذكور. Ubuntu Canarias غير مسؤولة. قبل القبول، تأكد كتابيًا من الجهة المشغّلة والعقد والأجر والتوقيت. لا تسلّم وثائق أصلية ولا تدفع أي مبلغ.",
-      "pt": "Atendimento ao público, venda, preparação de sandes e bebidas. ⚠️ Oferta não verificada pela Ubuntu Canarias: não consta o nome da empresa. A Ubuntu Canarias não se responsabiliza. Antes de aceitar, confirme por escrito quem contrata, o contrato, o salário e o horário. Não entregue documentos originais nem pague nada."
-    },
-    "enlace": "https://www.milanuncios.com/cocineros-y-camareros/se-busca-dependienta-624678150.htm"
-  },
-  {
-    "area": "almacen",
-    "categoria": {
-      "es": "Transporte y Conducción",
-      "en": "Transport & Driving",
-      "fr": "Transport et conduite",
-      "ar": "النقل والسياقة",
-      "pt": "Transporte e Condução"
-    },
-    "puesto": {
-      "es": "Repartidores/as",
-      "en": "Delivery drivers",
-      "fr": "Livreurs/livreuses",
-      "ar": "عمال توصيل",
-      "pt": "Estafetas"
-    },
-    "empresa": "",
-    "ubicacion": "Las Palmas de Gran Canaria",
-    "jornada": {
-      "es": "Consultar con la empresa.",
-      "en": "Ask the company.",
-      "fr": "Demande à l’entreprise.",
-      "ar": "اسأل الشركة.",
-      "pt": "Pergunte à empresa."
-    },
-    "fecha": {
-      "es": "Compartida esta semana (consultado 10/11/2026)",
-      "en": "Shared this week (checked 11/10/2026)",
-      "fr": "Partagée cette semaine (vérifié le 10/11/2026)",
-      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 10/11/2026)",
-      "pt": "Partilhada esta semana (verificado em 10/11/2026)"
-    },
-    "requisitos": {
-      "es": "Coche o moto. ⚠️ Oferta no verificada por Ubuntu Canarias: no consta el nombre de la empresa. Ubuntu Canarias no se hace responsable. Antes de aceptar, confirma por escrito quién contrata, el contrato, el salario y el horario. No entregues documentos originales ni pagues nada.",
-      "en": "Car or motorbike. ⚠️ Offer not verified by Ubuntu Canarias: the company name is not given. Ubuntu Canarias is not responsible. Before accepting, confirm in writing who is hiring, the contract, pay and hours. Do not hand over original documents or pay anything.",
-      "fr": "Voiture ou moto. ⚠️ Offre non vérifiée par Ubuntu Canarias : le nom de l’entreprise n’est pas indiqué. Ubuntu Canarias décline toute responsabilité. Avant d’accepter, confirme par écrit qui embauche, le contrat, le salaire et les horaires. Ne remets pas de documents originaux et ne paie rien.",
-      "ar": "سيارة أو دراجة نارية. ⚠️ عرض لم تتحقق منه Ubuntu Canarias: اسم الشركة غير مذكور. Ubuntu Canarias غير مسؤولة. قبل القبول، تأكد كتابيًا من الجهة المشغّلة والعقد والأجر والتوقيت. لا تسلّم وثائق أصلية ولا تدفع أي مبلغ.",
-      "pt": "Carro ou mota. ⚠️ Oferta não verificada pela Ubuntu Canarias: não consta o nome da empresa. A Ubuntu Canarias não se responsabiliza. Antes de aceitar, confirme por escrito quem contrata, o contrato, o salário e o horário. Não entregue documentos originais nem pague nada."
-    },
-    "enlace": "https://www.milanuncios.com/mensajeros/repartidores-624746139.htm"
-  },
-  {
-    "area": "almacen",
-    "categoria": {
-      "es": "Logística y Almacén",
-      "en": "Logistics & Warehouse",
-      "fr": "Logistique et entrepôt",
-      "ar": "اللوجستيات والمستودعات",
-      "pt": "Logística e Armazém"
-    },
-    "puesto": {
-      "es": "Carretillero/a",
-      "en": "Forklift operator",
-      "fr": "Cariste",
-      "ar": "سائق/ة رافعة شوكية",
-      "pt": "Operador/a de empilhador"
-    },
-    "empresa": "Calcusan (Copeca)",
-    "ubicacion": "Telde",
-    "jornada": {
-      "es": "Pregunta las condiciones al contactar.",
-      "en": "Ask about the conditions when you get in touch.",
-      "fr": "Demande les conditions lors du contact.",
-      "ar": "اسأل عن الشروط عند التواصل.",
-      "pt": "Pergunte as condições ao entrar em contacto."
-    },
-    "fecha": {
-      "es": "Compartida esta semana (consultado 10/11/2026)",
-      "en": "Shared this week (checked 11/10/2026)",
-      "fr": "Partagée cette semaine (vérifié le 10/11/2026)",
-      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 10/11/2026)",
-      "pt": "Partilhada esta semana (verificado em 10/11/2026)"
-    },
-    "requisitos": {
-      "es": "Experiencia demostrable y carné de carretillero en vigor. Se valora experiencia en almacenes agrícolas o empaquetado.",
-      "en": "Proven experience and valid forklift licence. Experience in farm warehouses or packing is a plus.",
-      "fr": "Expérience prouvée et permis de cariste en cours de validité. Une expérience en entrepôt agricole ou en conditionnement est un plus.",
-      "ar": "خبرة مثبتة ورخصة رافعة شوكية سارية. تُقدَّر الخبرة في المستودعات الزراعية أو التعبئة.",
-      "pt": "Experiência comprovada e carta de empilhador válida. Valoriza-se experiência em armazéns agrícolas ou embalagem."
-    },
-    "enlace": "mailto:cv.calcusan@copeca.net?subject=CANDIDATURA%20-%20CARRETILLERO/A"
-  },
-  {
-    "area": "limpieza",
-    "categoria": {
-      "es": "Limpieza y Mantenimiento",
-      "en": "Cleaning & Maintenance",
-      "fr": "Nettoyage et entretien",
-      "ar": "التنظيف والصيانة",
-      "pt": "Limpeza e Manutenção"
-    },
-    "puesto": {
-      "es": "Limpiador/a",
-      "en": "Cleaner",
-      "fr": "Agent·e de nettoyage",
-      "ar": "عامل/ة تنظيف",
-      "pt": "Empregado/a de limpeza"
-    },
-    "empresa": "Click and Guest",
-    "ubicacion": "Ingenio",
-    "jornada": {
-      "es": "Consultar en el enlace.",
-      "en": "Check the link.",
-      "fr": "Voir le lien.",
-      "ar": "راجع الرابط.",
-      "pt": "Consulte a ligação."
-    },
-    "fecha": {
-      "es": "Compartida esta semana (consultado 10/11/2026)",
-      "en": "Shared this week (checked 11/10/2026)",
-      "fr": "Partagée cette semaine (vérifié le 10/11/2026)",
-      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 10/11/2026)",
-      "pt": "Partilhada esta semana (verificado em 10/11/2026)"
-    },
-    "requisitos": {
-      "es": "Consulta los requisitos en el enlace.",
-      "en": "Check the requirements at the link.",
-      "fr": "Consulte les conditions sur le lien.",
-      "ar": "راجع الشروط في الرابط.",
-      "pt": "Consulte os requisitos na ligação."
-    },
-    "enlace": "https://www.infojobs.net/ingenio/limpiador/of-i1a5b4df2124408a6c4a936fcc897ff"
-  },
-  {
-    "area": "administracion",
-    "categoria": {
-      "es": "Administración/Oficinas",
-      "en": "Administration/Office",
-      "fr": "Administration/Bureau",
-      "ar": "الإدارة/المكاتب",
-      "pt": "Administração/Escritórios"
-    },
-    "puesto": {
-      "es": "Administrativo/a comercial para centro de formación",
-      "en": "Sales and administrative assistant for a training centre",
-      "fr": "Employé·e administratif·ve et commercial·e pour un centre de formation",
-      "ar": "موظف/ة إداري/ة وتجاري/ة لمركز تكوين",
-      "pt": "Administrativo/a comercial para centro de formação"
-    },
-    "empresa": "",
-    "ubicacion": "¿? (falta municipio)",
-    "jornada": {
-      "es": "Pregunta las condiciones al contactar.",
-      "en": "Ask about the conditions when you get in touch.",
-      "fr": "Demande les conditions lors du contact.",
-      "ar": "اسأل عن الشروط عند التواصل.",
-      "pt": "Pergunte as condições ao entrar em contacto."
-    },
-    "fecha": {
-      "es": "Compartida esta semana (consultado 10/11/2026)",
-      "en": "Shared this week (checked 11/10/2026)",
-      "fr": "Partagée cette semaine (vérifié le 10/11/2026)",
-      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 10/11/2026)",
-      "pt": "Partilhada esta semana (verificado em 10/11/2026)"
-    },
-    "requisitos": {
-      "es": "Experiencia administrativa y comercial, formación bonificada (FUNDAE), Office. Se valora formación en construcción. ⚠️ Oferta no verificada por Ubuntu Canarias: no consta el nombre de la empresa. Ubuntu Canarias no se hace responsable. Antes de aceptar, confirma por escrito quién contrata, el contrato, el salario y el horario. No entregues documentos originales ni pagues nada.",
-      "en": "Administrative and sales experience, subsidised training (FUNDAE), Office. Training in construction is a plus. ⚠️ Offer not verified by Ubuntu Canarias: the company name is not given. Ubuntu Canarias is not responsible. Before accepting, confirm in writing who is hiring, the contract, pay and hours. Do not hand over original documents or pay anything.",
-      "fr": "Expérience administrative et commerciale, formation subventionnée (FUNDAE), Office. Une formation en construction est un plus. ⚠️ Offre non vérifiée par Ubuntu Canarias : le nom de l’entreprise n’est pas indiqué. Ubuntu Canarias décline toute responsabilité. Avant d’accepter, confirme par écrit qui embauche, le contrat, le salaire et les horaires. Ne remets pas de documents originaux et ne paie rien.",
-      "ar": "خبرة إدارية وتجارية، التكوين المدعوم (FUNDAE)، برامج Office. يُقدَّر التكوين في البناء. ⚠️ عرض لم تتحقق منه Ubuntu Canarias: اسم الشركة غير مذكور. Ubuntu Canarias غير مسؤولة. قبل القبول، تأكد كتابيًا من الجهة المشغّلة والعقد والأجر والتوقيت. لا تسلّم وثائق أصلية ولا تدفع أي مبلغ.",
-      "pt": "Experiência administrativa e comercial, formação bonificada (FUNDAE), Office. Valoriza-se formação em construção. ⚠️ Oferta não verificada pela Ubuntu Canarias: não consta o nome da empresa. A Ubuntu Canarias não se responsabiliza. Antes de aceitar, confirme por escrito quem contrata, o contrato, o salário e o horário. Não entregue documentos originais nem pague nada."
-    },
-    "enlace": "tel:+34653954860"
-  },
-  {
-    "area": "tercer-sector",
-    "categoria": {
-      "es": "Tercer Sector",
-      "en": "Third Sector",
-      "fr": "Secteur associatif",
-      "ar": "القطاع الثالث",
-      "pt": "Terceiro Setor"
-    },
-    "puesto": {
-      "es": "Educador/a, auxiliar técnico/a educativo/a y mediador/a intercultural",
-      "en": "Educator, educational assistant and intercultural mediator",
-      "fr": "Éducateur·rice, auxiliaire technique éducatif·ve et médiateur·rice interculturel·le",
-      "ar": "مربٍّ/ة، مساعد/ة تقني/ة تربوي/ة ووسيط/ة بين الثقافات",
-      "pt": "Educador/a, auxiliar técnico/a educativo/a e mediador/a intercultural"
-    },
-    "empresa": "Fundación SAMU",
-    "ubicacion": "Sur de Gran Canaria",
-    "jornada": {
-      "es": "Incorporación inmediata",
-      "en": "Immediate start",
-      "fr": "Prise de poste immédiate",
-      "ar": "بدء فوري",
-      "pt": "Início imediato"
-    },
-    "fecha": {
-      "es": "Compartida antes (consultado 07/11/2026)",
-      "en": "Shared earlier (checked 11/07/2026)",
-      "fr": "Partagée précédemment (vérifiée le 07/11/2026)",
-      "ar": "تمت مشاركتها سابقًا (تم التحقق في 07/11/2026)",
-      "pt": "Partilhada anteriormente (verificado em 07/11/2026)"
-    },
-    "requisitos": {
-      "es": "Para mediación: hablar árabe, pular (fula), wolof o mandinga. Se valora carné de conducir y vehículo propio. Contacto: Rachid, por WhatsApp o teléfono.",
-      "en": "For mediation: speak Arabic, Pular (Fula), Wolof or Mandinka. Driving licence and own vehicle valued. Contact: Rachid, by WhatsApp or phone.",
-      "fr": "Pour la médiation : parler arabe, peul (pular), wolof ou mandingue. Permis de conduire et véhicule appréciés. Contact : Rachid, par WhatsApp ou téléphone.",
-      "ar": "للوساطة: إتقان العربية أو البولار (الفولانية) أو الولوف أو الماندينكا. تُقدَّر رخصة القيادة والسيارة الخاصة. التواصل: رشيد، عبر واتساب أو الهاتف.",
-      "pt": "Para mediação: falar árabe, pular (fula), wolof ou mandinga. Valoriza-se carta de condução e veículo próprio. Contacto: Rachid, por WhatsApp ou telefone."
-    },
-    "enlace": "https://wa.me/34613192028"
-  },
-  {
-    "area": "tercer-sector",
-    "categoria": {
-      "es": "Tercer Sector",
-      "en": "Third Sector",
-      "fr": "Secteur associatif",
-      "ar": "القطاع الثالث",
-      "pt": "Terceiro Setor"
-    },
-    "puesto": {
-      "es": "Educadores/as sociales y auxiliares técnicos/as educativos/as",
-      "en": "Social educators and educational assistants",
-      "fr": "Éducateur·rice·s spécialisé·e·s et auxiliaires techniques éducatif·ve·s",
-      "ar": "مربّون/ات اجتماعيون/ات ومساعدون/ات تقنيون/ات تربويون/ات",
-      "pt": "Educadores/as sociais e auxiliares técnicos/as educativos/as"
-    },
-    "empresa": "Fundación SAMU",
-    "ubicacion": "Las Palmas de Gran Canaria",
-    "jornada": {
-      "es": "Incorporación inmediata",
-      "en": "Immediate start",
-      "fr": "Prise de poste immédiate",
-      "ar": "بدء فوري",
-      "pt": "Início imediato"
-    },
-    "fecha": {
-      "es": "Compartida antes (consultado 07/11/2026)",
-      "en": "Shared earlier (checked 11/07/2026)",
-      "fr": "Partagée précédemment (vérifiée le 07/11/2026)",
-      "ar": "تمت مشاركتها سابقًا (تم التحقق في 07/11/2026)",
-      "pt": "Partilhada anteriormente (verificado em 07/11/2026)"
-    },
-    "requisitos": {
-      "es": "Escribe a direccionterapeuticocanarias@samu.es para enviar tu CV y preguntar los requisitos.",
-      "en": "Write to direccionterapeuticocanarias@samu.es to send your CV and ask about the requirements.",
-      "fr": "Écris à direccionterapeuticocanarias@samu.es pour envoyer ton CV et demander les conditions.",
-      "ar": "راسل direccionterapeuticocanarias@samu.es لإرسال سيرتك الذاتية والسؤال عن المتطلبات.",
-      "pt": "Escreva para direccionterapeuticocanarias@samu.es para enviar o CV e perguntar os requisitos."
-    },
-    "enlace": "mailto:direccionterapeuticocanarias@samu.es"
-  },
-  {
-    "area": "sociosanitario",
-    "categoria": {
-      "es": "Sociosanitario",
-      "en": "Health & Social Care",
-      "fr": "Socio-sanitaire",
-      "ar": "الرعاية الصحية والاجتماعية",
-      "pt": "Sociossanitário"
-    },
-    "puesto": {
-      "es": "Terapeuta ocupacional",
-      "en": "Occupational therapist",
-      "fr": "Ergothérapeute",
-      "ar": "أخصائي/ة علاج وظيفي",
-      "pt": "Terapeuta ocupacional"
-    },
-    "empresa": "Centro Sociosanitario El Pino (Grupo ICOT)",
-    "ubicacion": "Gran Canaria",
-    "jornada": {
-      "es": "Jornada completa, contrato indefinido",
-      "en": "Full time, permanent contract",
-      "fr": "Temps plein, CDI",
-      "ar": "دوام كامل، عقد دائم",
-      "pt": "Tempo inteiro, contrato sem termo"
-    },
-    "fecha": {
-      "es": "Compartida antes (consultado 07/11/2026)",
-      "en": "Shared earlier (checked 11/07/2026)",
-      "fr": "Partagée précédemment (vérifiée le 07/11/2026)",
-      "ar": "تمت مشاركتها سابقًا (تم التحقق في 07/11/2026)",
-      "pt": "Partilhada anteriormente (verificado em 07/11/2026)"
-    },
-    "requisitos": {
-      "es": "Titulación en Terapia Ocupacional. También puedes enviar el CV a rrhh@grupoicot.es.",
-      "en": "Degree in Occupational Therapy. You can also send your CV to rrhh@grupoicot.es.",
-      "fr": "Diplôme d’ergothérapie. Tu peux aussi envoyer ton CV à rrhh@grupoicot.es.",
-      "ar": "شهادة في العلاج الوظيفي. يمكنك أيضًا إرسال سيرتك الذاتية إلى rrhh@grupoicot.es.",
-      "pt": "Licenciatura em Terapia Ocupacional. Também pode enviar o CV para rrhh@grupoicot.es."
-    },
-    "enlace": "https://lnkd.in/dZq9vc7K"
-  },
-  {
-    "area": "sociosanitario",
-    "categoria": {
-      "es": "Sociosanitario",
-      "en": "Health & Social Care",
-      "fr": "Socio-sanitaire",
-      "ar": "الرعاية الصحية والاجتماعية",
-      "pt": "Sociossanitário"
-    },
-    "puesto": {
-      "es": "Auxiliares de enfermería",
-      "en": "Nursing assistants",
-      "fr": "Aides-soignant·e·s",
-      "ar": "مساعدون/ات تمريض",
-      "pt": "Auxiliares de enfermagem"
-    },
-    "empresa": "Grupo ICOT (centro de Taliarte)",
-    "ubicacion": "Taliarte (Telde)",
-    "jornada": {
-      "es": "Ver oferta",
-      "en": "See offer",
-      "fr": "Voir l'offre",
-      "ar": "انظر العرض",
-      "pt": "Ver oferta"
-    },
-    "fecha": {
-      "es": "Compartida antes (consultado 07/11/2026)",
-      "en": "Shared earlier (checked 11/07/2026)",
-      "fr": "Partagée précédemment (vérifiée le 07/11/2026)",
-      "ar": "تمت مشاركتها سابقًا (تم التحقق في 07/11/2026)",
-      "pt": "Partilhada anteriormente (verificado em 07/11/2026)"
-    },
-    "requisitos": {
-      "es": "Escribe a coordinacionasistencial.taliarte@grupoicot.es para enviar tu CV y preguntar los requisitos.",
-      "en": "Write to coordinacionasistencial.taliarte@grupoicot.es to send your CV and ask about the requirements.",
-      "fr": "Écris à coordinacionasistencial.taliarte@grupoicot.es pour envoyer ton CV et demander les conditions.",
-      "ar": "راسل coordinacionasistencial.taliarte@grupoicot.es لإرسال سيرتك الذاتية والسؤال عن المتطلبات.",
-      "pt": "Escreva para coordinacionasistencial.taliarte@grupoicot.es para enviar o CV e perguntar os requisitos."
-    },
-    "enlace": "mailto:coordinacionasistencial.taliarte@grupoicot.es"
-  },
-  {
-    "area": "sociosanitario",
-    "categoria": {
-      "es": "Sociosanitario",
-      "en": "Health & Social Care",
-      "fr": "Socio-sanitaire",
-      "ar": "الرعاية الصحية والاجتماعية",
-      "pt": "Sociossanitário"
-    },
-    "puesto": {
-      "es": "Auxiliar de ayuda a domicilio",
-      "en": "Home care assistant",
-      "fr": "Aide à domicile",
-      "ar": "مساعد/ة رعاية منزلية",
-      "pt": "Auxiliar de apoio domiciliário"
-    },
-    "empresa": "Caminando a tu lado",
-    "ubicacion": "Gran Canaria (urge en Las Palmas de G.C., Telde, Valsequillo, San Mateo y Santa Brígida)",
-    "jornada": {
-      "es": "Condiciones según convenio",
-      "en": "Conditions under the collective agreement",
-      "fr": "Conditions selon la convention collective",
-      "ar": "الشروط حسب الاتفاقية الجماعية",
-      "pt": "Condições segundo a convenção coletiva"
-    },
-    "fecha": {
-      "es": "Compartida antes (consultado 07/11/2026)",
-      "en": "Shared earlier (checked 11/07/2026)",
-      "fr": "Partagée précédemment (vérifiée le 07/11/2026)",
-      "ar": "تمت مشاركتها سابقًا (تم التحقق في 07/11/2026)",
-      "pt": "Partilhada anteriormente (verificado em 07/11/2026)"
-    },
-    "requisitos": {
-      "es": "Carné de conducir. Se valora coche propio y experiencia con personas mayores o dependientes. En el asunto del correo, indica tu municipio de residencia.",
-      "en": "Driving licence. Own car and experience with older or dependent people valued. In the email subject, write the town where you live.",
-      "fr": "Permis de conduire. Voiture personnelle et expérience auprès de personnes âgées ou dépendantes appréciées. Dans l’objet du mail, indique ta commune de résidence.",
-      "ar": "رخصة القيادة. تُقدَّر السيارة الخاصة والخبرة مع كبار السن أو الأشخاص المعالين. اكتب في موضوع البريد البلدية التي تسكن فيها.",
-      "pt": "Carta de condução. Valoriza-se carro próprio e experiência com idosos ou pessoas dependentes. No assunto do e-mail, indique o município onde reside."
-    },
-    "enlace": "mailto:rrhh@caminandoatulado.es?subject=Municipio%20de%20residencia"
-  },
-  {
-    "area": "sociosanitario",
-    "categoria": {
-      "es": "Sociosanitario",
-      "en": "Health & Social Care",
-      "fr": "Socio-sanitaire",
-      "ar": "الرعاية الصحية والاجتماعية",
-      "pt": "Sociossanitário"
-    },
-    "puesto": {
-      "es": "Auxiliares de ayuda a domicilio",
-      "en": "Home care assistants",
-      "fr": "Aides à domicile",
-      "ar": "مساعدون/ات رعاية منزلية",
-      "pt": "Auxiliares de apoio domiciliário"
-    },
-    "empresa": "Asistia Canarias",
-    "ubicacion": "Gran Canaria",
-    "jornada": {
-      "es": "Ver oferta",
-      "en": "See offer",
-      "fr": "Voir l'offre",
-      "ar": "انظر العرض",
-      "pt": "Ver oferta"
-    },
-    "fecha": {
-      "es": "Compartida antes (consultado 07/11/2026)",
-      "en": "Shared earlier (checked 11/07/2026)",
-      "fr": "Partagée précédemment (vérifiée le 07/11/2026)",
-      "ar": "تمت مشاركتها سابقًا (تم التحقق في 07/11/2026)",
-      "pt": "Partilhada anteriormente (verificado em 07/11/2026)"
-    },
-    "requisitos": {
-      "es": "Se valora experiencia previa.",
-      "en": "Previous experience valued.",
-      "fr": "Expérience appréciée.",
-      "ar": "تُقدَّر الخبرة السابقة.",
-      "pt": "Valoriza-se experiência anterior."
-    },
-    "enlace": "mailto:rrhh@asistiacanarias.com"
-  },
-  {
-    "area": "sociosanitario",
-    "categoria": {
-      "es": "Cuidado de Personas",
-      "en": "Personal Care",
-      "fr": "Aide à la personne",
-      "ar": "رعاية الأشخاص",
-      "pt": "Cuidado de Pessoas"
-    },
-    "puesto": {
-      "es": "Asistente personal",
-      "en": "Personal assistant (care)",
-      "fr": "Assistant·e de vie",
-      "ar": "مساعد/ة شخصي/ة",
-      "pt": "Assistente pessoal"
-    },
-    "empresa": "Particular",
-    "ubicacion": "Maspalomas, frente al Holiday World (San Bartolomé de Tirajana)",
-    "jornada": {
-      "es": "Mañanas de 12:00 a 14:00 y noches de 21:00 a 22:00",
-      "en": "Mornings 12:00–14:00 and evenings 21:00–22:00",
-      "fr": "Le matin de 12 h à 14 h et le soir de 21 h à 22 h",
-      "ar": "صباحًا من 12:00 إلى 14:00 ومساءً من 21:00 إلى 22:00",
-      "pt": "Manhãs das 12:00 às 14:00 e noites das 21:00 às 22:00"
-    },
-    "fecha": {
-      "es": "Compartida antes (consultado 07/11/2026)",
-      "en": "Shared earlier (checked 11/07/2026)",
-      "fr": "Partagée précédemment (vérifiée le 07/11/2026)",
-      "ar": "تمت مشاركتها سابقًا (تم التحقق في 07/11/2026)",
-      "pt": "Partilhada anteriormente (verificado em 07/11/2026)"
-    },
-    "requisitos": {
-      "es": "Ayuda para levantarse, aseo y acostarse. Fuerza física imprescindible para hacer las transferencias con seguridad. Contacto: Mónica, llamada o WhatsApp. ⚠️ Oferta de un particular, no verificada por Ubuntu Canarias. Ubuntu Canarias no se hace responsable. Antes de aceptar, confirma por escrito contrato, salario, horario y descansos. No entregues documentos originales ni pagues nada.",
-      "en": "Help getting up, washing and going to bed. Physical strength essential for safe transfers. Contact: Mónica, call or WhatsApp. ⚠️ Offer from a private individual, not verified by Ubuntu Canarias. Ubuntu Canarias is not responsible. Before accepting, confirm the contract, pay, hours and rest periods in writing. Do not hand over original documents or pay anything.",
-      "fr": "Aide au lever, à la toilette et au coucher. Force physique indispensable pour les transferts en sécurité. Contact : Mónica, appel ou WhatsApp. ⚠️ Offre d’un particulier, non vérifiée par Ubuntu Canarias. Ubuntu Canarias décline toute responsabilité. Avant d’accepter, confirme par écrit le contrat, le salaire, les horaires et les repos. Ne remets pas de documents originaux et ne paie rien.",
-      "ar": "المساعدة على النهوض والاستحمام والنوم. القوة البدنية ضرورية للنقل الآمن. التواصل: مونيكا، اتصال أو واتساب. ⚠️ عرض من شخص خاص، لم تتحقق منه Ubuntu Canarias. Ubuntu Canarias غير مسؤولة. قبل القبول، تأكد كتابيًا من العقد والأجر والتوقيت وأوقات الراحة. لا تسلّم وثائق أصلية ولا تدفع أي مبلغ.",
-      "pt": "Ajuda para levantar, higiene e deitar. Força física imprescindível para transferências seguras. Contacto: Mónica, chamada ou WhatsApp. ⚠️ Oferta de um particular, não verificada pela Ubuntu Canarias. A Ubuntu Canarias não se responsabiliza. Antes de aceitar, confirme por escrito contrato, salário, horário e descansos. Não entregue documentos originais nem pague nada."
-    },
-    "enlace": "https://wa.me/34606587577"
-  },
-  {
-    "area": "tercer-sector",
-    "categoria": {
-      "es": "Tercer Sector",
-      "en": "Third Sector",
-      "fr": "Secteur associatif",
-      "ar": "القطاع الثالث",
-      "pt": "Terceiro Setor"
-    },
-    "puesto": {
-      "es": "Auxiliar técnico/a educativo/a",
-      "en": "Educational assistant",
-      "fr": "Auxiliaire technique éducatif·ve",
-      "ar": "مساعد/ة تقني/ة تربوي/ة",
-      "pt": "Auxiliar técnico/a educativo/a"
-    },
-    "empresa": "Asociación Engloba",
-    "ubicacion": "Telde",
-    "jornada": {
-      "es": "Contrato indefinido",
-      "en": "Permanent contract",
-      "fr": "CDI",
-      "ar": "عقد دائم",
-      "pt": "Contrato sem termo"
-    },
-    "fecha": {
-      "es": "Compartida antes (consultado 07/11/2026)",
-      "en": "Shared earlier (checked 11/07/2026)",
-      "fr": "Partagée précédemment (vérifiée le 07/11/2026)",
-      "ar": "تمت مشاركتها سابقًا (تم التحقق في 07/11/2026)",
-      "pt": "Partilhada anteriormente (verificado em 07/11/2026)"
-    },
-    "requisitos": {
-      "es": "Consulta los requisitos en el enlace.",
-      "en": "Check the requirements at the link.",
-      "fr": "Consultez les exigences sur le lien.",
-      "ar": "راجع الشروط في الرابط.",
-      "pt": "Consulte os requisitos no link."
-    },
-    "enlace": "https://www.canvaqr.com/RGW4pujnmu"
-  },
-  {
-    "area": "almacen",
-    "categoria": {
-      "es": "Transporte y Conducción",
-      "en": "Transport & Driving",
-      "fr": "Transport et conduite",
-      "ar": "النقل والسياقة",
-      "pt": "Transporte e Condução"
-    },
-    "puesto": {
-      "es": "Repartidor/a de muebles y electrodomésticos",
-      "en": "Furniture and appliance delivery worker",
-      "fr": "Livreur·se de meubles et d’électroménager",
-      "ar": "عامل/ة توصيل أثاث وأجهزة منزلية",
-      "pt": "Distribuidor/a de móveis e eletrodomésticos"
-    },
-    "empresa": "A&A Express",
-    "ubicacion": "Las Palmas de Gran Canaria",
-    "jornada": {
-      "es": "Incorporación inmediata",
-      "en": "Immediate start",
-      "fr": "Prise de poste immédiate",
-      "ar": "بدء فوري",
-      "pt": "Início imediato"
-    },
-    "fecha": {
-      "es": "Compartida antes (consultado 07/11/2026)",
-      "en": "Shared earlier (checked 11/07/2026)",
-      "fr": "Partagée précédemment (vérifiée le 07/11/2026)",
-      "ar": "تمت مشاركتها سابقًا (تم التحقق في 07/11/2026)",
-      "pt": "Partilhada anteriormente (verificado em 07/11/2026)"
-    },
-    "requisitos": {
-      "es": "Reparto, carga y subida de mercancía. Trabajo físico y en equipo. También por correo: aaexpressgc@gmail.com.",
-      "en": "Delivery, loading and carrying goods. Physical teamwork. Also by email: aaexpressgc@gmail.com.",
-      "fr": "Livraison, chargement et montée de marchandises. Travail physique en équipe. Aussi par e-mail : aaexpressgc@gmail.com.",
-      "ar": "التوصيل والتحميل وحمل البضائع. عمل بدني وجماعي. أيضًا عبر البريد: aaexpressgc@gmail.com.",
-      "pt": "Entregas, carga e transporte de mercadoria. Trabalho físico e em equipa. Também por e-mail: aaexpressgc@gmail.com."
-    },
-    "enlace": "https://wa.me/34622327958"
-  },
-  {
-    "area": "otros",
-    "categoria": {
-      "es": "Estética y Peluquería",
-      "en": "Beauty & Hairdressing",
-      "fr": "Esthétique et coiffure",
-      "ar": "التجميل والحلاقة",
-      "pt": "Estética e Cabeleireiro"
-    },
-    "puesto": {
-      "es": "Manicurista",
-      "en": "Manicurist",
-      "fr": "Prothésiste ongulaire",
-      "ar": "أخصائي/ة عناية بالأظافر",
-      "pt": "Manicure"
-    },
-    "empresa": "",
-    "ubicacion": "Playa del Inglés (San Bartolomé de Tirajana)",
-    "jornada": {
-      "es": "Sueldo fijo más comisiones",
-      "en": "Fixed salary plus commission",
-      "fr": "Salaire fixe plus commissions",
-      "ar": "راتب ثابت مع عمولات",
-      "pt": "Salário fixo mais comissões"
-    },
-    "fecha": {
-      "es": "Compartida antes (consultado 07/11/2026)",
-      "en": "Shared earlier (checked 11/07/2026)",
-      "fr": "Partagée précédemment (vérifiée le 07/11/2026)",
-      "ar": "تمت مشاركتها سابقًا (تم التحقق في 07/11/2026)",
-      "pt": "Partilhada anteriormente (verificado em 07/11/2026)"
-    },
-    "requisitos": {
-      "es": "Teléfono: 634 025 128. ⚠️ Oferta no verificada por Ubuntu Canarias: no consta el nombre de la empresa. Ubuntu Canarias no se hace responsable. Antes de aceptar, confirma por escrito quién contrata, el contrato, el salario y el horario. No entregues documentos originales ni pagues nada.",
-      "en": "Phone: 634 025 128. ⚠️ Offer not verified by Ubuntu Canarias: the company name is not given. Ubuntu Canarias is not responsible. Before accepting, confirm in writing who is hiring, the contract, pay and hours. Do not hand over original documents or pay anything.",
-      "fr": "Téléphone : 634 025 128. ⚠️ Offre non vérifiée par Ubuntu Canarias : le nom de l’entreprise n’est pas indiqué. Ubuntu Canarias décline toute responsabilité. Avant d’accepter, confirme par écrit qui embauche, le contrat, le salaire et les horaires. Ne remets pas de documents originaux et ne paie rien.",
-      "ar": "الهاتف: 634 025 128. ⚠️ عرض لم تتحقق منه Ubuntu Canarias: اسم الشركة غير مذكور. Ubuntu Canarias غير مسؤولة. قبل القبول، تأكد كتابيًا من الجهة المشغّلة والعقد والأجر والتوقيت. لا تسلّم وثائق أصلية ولا تدفع أي مبلغ.",
-      "pt": "Telefone: 634 025 128. ⚠️ Oferta não verificada pela Ubuntu Canarias: não consta o nome da empresa. A Ubuntu Canarias não se responsabiliza. Antes de aceitar, confirme por escrito quem contrata, o contrato, o salário e o horário. Não entregue documentos originais nem pague nada."
-    },
-    "enlace": "mailto:elisraffa0506@gmail.com"
-  },
-  {
-    "area": "construccion",
-    "categoria": {
-      "es": "Construcción y Mantenimiento",
-      "en": "Construction & Maintenance",
-      "fr": "Construction et maintenance",
-      "ar": "البناء والصيانة",
-      "pt": "Construção e Manutenção"
-    },
-    "puesto": {
-      "es": "Operario/a de mantenimiento de vehículos industriales",
-      "en": "Industrial vehicle maintenance worker",
-      "fr": "Agent·e de maintenance de véhicules industriels",
-      "ar": "عامل/ة صيانة المركبات الصناعية",
-      "pt": "Operário/a de manutenção de veículos industriais"
-    },
-    "empresa": "",
-    "ubicacion": "Gran Canaria",
-    "jornada": {
-      "es": "Incorporación inmediata",
-      "en": "Immediate start",
-      "fr": "Prise de poste immédiate",
-      "ar": "بدء فوري",
-      "pt": "Início imediato"
-    },
-    "fecha": {
-      "es": "Compartida antes (consultado 07/11/2026)",
-      "en": "Shared earlier (checked 11/07/2026)",
-      "fr": "Partagée précédemment (vérifiée le 07/11/2026)",
-      "ar": "تمت مشاركتها سابقًا (تم التحقق في 07/11/2026)",
-      "pt": "Partilhada anteriormente (verificado em 07/11/2026)"
-    },
-    "requisitos": {
-      "es": "Mantenimiento básico y preventivo, apoyo en reparaciones, limpieza de herramientas y control del material. Se valoran conocimientos de mecánica y carné de conducir. ⚠️ Oferta no verificada por Ubuntu Canarias: no consta el nombre de la empresa. Ubuntu Canarias no se hace responsable. Antes de aceptar, confirma por escrito quién contrata, el contrato, el salario y el horario. No entregues documentos originales ni pagues nada.",
-      "en": "Basic and preventive maintenance, help with repairs, cleaning tools and keeping track of materials. Mechanical knowledge and driving licence valued. ⚠️ Offer not verified by Ubuntu Canarias: the company name is not given. Ubuntu Canarias is not responsible. Before accepting, confirm in writing who is hiring, the contract, pay and hours. Do not hand over original documents or pay anything.",
-      "fr": "Maintenance de base et préventive, aide aux réparations, nettoyage des outils et gestion du matériel. Connaissances en mécanique et permis appréciés. ⚠️ Offre non vérifiée par Ubuntu Canarias : le nom de l’entreprise n’est pas indiqué. Ubuntu Canarias décline toute responsabilité. Avant d’accepter, confirme par écrit qui embauche, le contrat, le salaire et les horaires. Ne remets pas de documents originaux et ne paie rien.",
-      "ar": "صيانة أساسية ووقائية، المساعدة في الإصلاحات، تنظيف الأدوات وتنظيم المعدات. تُقدَّر المعرفة بالميكانيك ورخصة القيادة. ⚠️ عرض لم تتحقق منه Ubuntu Canarias: اسم الشركة غير مذكور. Ubuntu Canarias غير مسؤولة. قبل القبول، تأكد كتابيًا من الجهة المشغّلة والعقد والأجر والتوقيت. لا تسلّم وثائق أصلية ولا تدفع أي مبلغ.",
-      "pt": "Manutenção básica e preventiva, apoio em reparações, limpeza de ferramentas e controlo do material. Valorizam-se conhecimentos de mecânica e carta de condução. ⚠️ Oferta não verificada pela Ubuntu Canarias: não consta o nome da empresa. A Ubuntu Canarias não se responsabiliza. Antes de aceitar, confirme por escrito quem contrata, o contrato, o salário e o horário. Não entregue documentos originais nem pague nada."
-    },
-    "enlace": "https://wa.me/34670899399"
-  },
-  {
-    "area": "limpieza",
-    "categoria": {
-      "es": "Limpieza y Mantenimiento",
-      "en": "Cleaning & Maintenance",
-      "fr": "Nettoyage et entretien",
-      "ar": "التنظيف والصيانة",
-      "pt": "Limpeza e Manutenção"
-    },
-    "puesto": {
-      "es": "Personal de limpieza",
-      "en": "Cleaner",
-      "fr": "Agent·e d’entretien",
-      "ar": "عامل/ة تنظيف",
-      "pt": "Pessoal de limpeza"
-    },
-    "empresa": "Bilcan",
-    "ubicacion": "Melenara (Telde)",
-    "jornada": {
-      "es": "12 h semanales, turno de mañana (incluye fines de semana y festivos)",
-      "en": "12 h/week, morning shift (includes weekends and public holidays)",
-      "fr": "12 h/semaine, le matin (week-ends et jours fériés compris)",
-      "ar": "12 ساعة أسبوعيًا، صباحًا (تشمل عطل نهاية الأسبوع والأعياد)",
-      "pt": "12 h semanais, turno da manhã (inclui fins de semana e feriados)"
-    },
-    "fecha": {
-      "es": "Compartida antes (consultado 07/11/2026)",
-      "en": "Shared earlier (checked 11/07/2026)",
-      "fr": "Partagée précédemment (vérifiée le 07/11/2026)",
-      "ar": "تمت مشاركتها سابقًا (تم التحقق في 07/11/2026)",
-      "pt": "Partilhada anteriormente (verificado em 07/11/2026)"
-    },
-    "requisitos": {
-      "es": "Posibilidad de ampliar horas. Se valora vehículo propio, no imprescindible.",
-      "en": "Hours may increase. Own vehicle valued but not essential.",
-      "fr": "Possibilité d’augmenter les heures. Véhicule apprécié, non indispensable.",
-      "ar": "إمكانية زيادة الساعات. تُقدَّر السيارة الخاصة دون أن تكون ضرورية.",
-      "pt": "Possibilidade de aumentar as horas. Valoriza-se veículo próprio, não imprescindível."
-    },
-    "enlace": "tel:+34683102575"
-  },
-  {
-    "area": "construccion",
-    "categoria": {
-      "es": "Construcción y Oficios",
-      "en": "Construction & Trades",
-      "fr": "Construction et métiers",
-      "ar": "البناء والحرف",
-      "pt": "Construção e Ofícios"
-    },
-    "puesto": {
-      "es": "Albañil",
-      "en": "Bricklayer",
-      "fr": "Maçon·ne",
-      "ar": "بنّاء/ة",
-      "pt": "Pedreiro/a"
-    },
-    "empresa": "",
-    "ubicacion": "Gáldar",
-    "jornada": {
-      "es": "Incorporación urgente",
-      "en": "Urgent start",
-      "fr": "Prise de poste urgente",
-      "ar": "بدء عاجل",
-      "pt": "Início urgente"
-    },
-    "fecha": {
-      "es": "Compartida antes (consultado 07/11/2026)",
-      "en": "Shared earlier (checked 11/07/2026)",
-      "fr": "Partagée précédemment (vérifiée le 07/11/2026)",
-      "ar": "تمت مشاركتها سابقًا (تم التحقق في 07/11/2026)",
-      "pt": "Partilhada anteriormente (verificado em 07/11/2026)"
-    },
-    "requisitos": {
-      "es": "Experiencia en albañilería. ⚠️ Oferta no verificada por Ubuntu Canarias: no consta el nombre de la empresa. Ubuntu Canarias no se hace responsable. Antes de aceptar, confirma por escrito quién contrata, el contrato, el salario y el horario. No entregues documentos originales ni pagues nada.",
-      "en": "Bricklaying experience. ⚠️ Offer not verified by Ubuntu Canarias: the company name is not given. Ubuntu Canarias is not responsible. Before accepting, confirm in writing who is hiring, the contract, pay and hours. Do not hand over original documents or pay anything.",
-      "fr": "Expérience en maçonnerie. ⚠️ Offre non vérifiée par Ubuntu Canarias : le nom de l’entreprise n’est pas indiqué. Ubuntu Canarias décline toute responsabilité. Avant d’accepter, confirme par écrit qui embauche, le contrat, le salaire et les horaires. Ne remets pas de documents originaux et ne paie rien.",
-      "ar": "خبرة في أعمال البناء. ⚠️ عرض لم تتحقق منه Ubuntu Canarias: اسم الشركة غير مذكور. Ubuntu Canarias غير مسؤولة. قبل القبول، تأكد كتابيًا من الجهة المشغّلة والعقد والأجر والتوقيت. لا تسلّم وثائق أصلية ولا تدفع أي مبلغ.",
-      "pt": "Experiência em alvenaria. ⚠️ Oferta não verificada pela Ubuntu Canarias: não consta o nome da empresa. A Ubuntu Canarias não se responsabiliza. Antes de aceitar, confirme por escrito quem contrata, o contrato, o salário e o horário. Não entregue documentos originais nem pague nada."
-    },
-    "enlace": "tel:+34600737492"
-  },
-  {
-    "area": "comercio",
-    "categoria": {
-      "es": "Comercio y Ventas",
-      "en": "Retail & Sales",
-      "fr": "Commerce et vente",
-      "ar": "التجارة والمبيعات",
-      "pt": "Comércio e Vendas"
-    },
-    "puesto": {
-      "es": "Cajero/a-reponedor/a (25 h) · Ref. 761412",
-      "en": "Cashier-shelf stocker (25 h) · Ref. 761412",
-      "fr": "Caissier·ère-employé·e de rayon (25 h) · Réf. 761412",
-      "ar": "أمين/ة صندوق ومرتّب/ة رفوف (25 ساعة) · المرجع 761412",
-      "pt": "Operador/a de caixa-repositor/a (25 h) · Ref. 761412"
-    },
-    "empresa": "Lidl",
-    "ubicacion": "Telde (Melenara, C/ Ignacio Ellacuría Beascoechea, 3)",
-    "jornada": {
-      "es": "Temporal, 25 h semanales, turnos rotativos. 18.800–21.000 € brutos/año",
-      "en": "Temporary, 25 h/week, rotating shifts. €18,800–21,000 gross/year",
-      "fr": "Temporaire, 25 h/semaine, horaires tournants. 18 800–21 000 € bruts/an",
-      "ar": "مؤقت، 25 ساعة أسبوعيًا، بالتناوب. 18.800–21.000 يورو إجمالي سنويًا",
-      "pt": "Temporário, 25 h semanais, turnos rotativos. 18.800–21.000 € brutos/ano"
-    },
-    "fecha": {
-      "es": "Compartida antes (consultado 07/11/2026)",
-      "en": "Shared earlier (checked 11/07/2026)",
-      "fr": "Partagée précédemment (vérifiée le 07/11/2026)",
-      "ar": "تمت مشاركتها سابقًا (تم التحقق في 07/11/2026)",
-      "pt": "Partilhada anteriormente (verificado em 07/11/2026)"
-    },
-    "requisitos": {
-      "es": "Busca la oferta en el portal de Lidl por su número de referencia.",
-      "en": "Search for the offer on the Lidl portal by its reference number.",
-      "fr": "Cherche l’offre sur le portail de Lidl avec son numéro de référence.",
-      "ar": "ابحث عن العرض في بوابة Lidl برقمه المرجعي.",
-      "pt": "Procure a oferta no portal do Lidl pelo número de referência."
-    },
-    "enlace": "https://empleo.lidl.es/buscar-empleo"
-  },
-  {
-    "area": "comercio",
-    "categoria": {
-      "es": "Comercio y Ventas",
-      "en": "Retail & Sales",
-      "fr": "Commerce et vente",
-      "ar": "التجارة والمبيعات",
-      "pt": "Comércio e Vendas"
-    },
-    "puesto": {
-      "es": "Cajero/a-reponedor/a (25 h) · Ref. 761418",
-      "en": "Cashier-shelf stocker (25 h) · Ref. 761418",
-      "fr": "Caissier·ère-employé·e de rayon (25 h) · Réf. 761418",
-      "ar": "أمين/ة صندوق ومرتّب/ة رفوف (25 ساعة) · المرجع 761418",
-      "pt": "Operador/a de caixa-repositor/a (25 h) · Ref. 761418"
-    },
-    "empresa": "Lidl",
-    "ubicacion": "Telde (Arnao, Av. Farmacéutica Pino López)",
-    "jornada": {
-      "es": "Temporal, 25 h semanales, turnos rotativos. 18.800–21.000 € brutos/año",
-      "en": "Temporary, 25 h/week, rotating shifts. €18,800–21,000 gross/year",
-      "fr": "Temporaire, 25 h/semaine, horaires tournants. 18 800–21 000 € bruts/an",
-      "ar": "مؤقت، 25 ساعة أسبوعيًا، بالتناوب. 18.800–21.000 يورو إجمالي سنويًا",
-      "pt": "Temporário, 25 h semanais, turnos rotativos. 18.800–21.000 € brutos/ano"
-    },
-    "fecha": {
-      "es": "Compartida antes (consultado 07/11/2026)",
-      "en": "Shared earlier (checked 11/07/2026)",
-      "fr": "Partagée précédemment (vérifiée le 07/11/2026)",
-      "ar": "تمت مشاركتها سابقًا (تم التحقق في 07/11/2026)",
-      "pt": "Partilhada anteriormente (verificado em 07/11/2026)"
-    },
-    "requisitos": {
-      "es": "Busca la oferta en el portal de Lidl por su número de referencia.",
-      "en": "Search for the offer on the Lidl portal by its reference number.",
-      "fr": "Cherche l’offre sur le portail de Lidl avec son numéro de référence.",
-      "ar": "ابحث عن العرض في بوابة Lidl برقمه المرجعي.",
-      "pt": "Procure a oferta no portal do Lidl pelo número de referência."
-    },
-    "enlace": "https://empleo.lidl.es/buscar-empleo"
-  },
-  {
-    "area": "comercio",
-    "categoria": {
-      "es": "Comercio y Ventas",
-      "en": "Retail & Sales",
-      "fr": "Commerce et vente",
-      "ar": "التجارة والمبيعات",
-      "pt": "Comércio e Vendas"
-    },
-    "puesto": {
-      "es": "Cajero/a-reponedor/a (25 h) · Ref. 761408",
-      "en": "Cashier-shelf stocker (25 h) · Ref. 761408",
-      "fr": "Caissier·ère-employé·e de rayon (25 h) · Réf. 761408",
-      "ar": "أمين/ة صندوق ومرتّب/ة رفوف (25 ساعة) · المرجع 761408",
-      "pt": "Operador/a de caixa-repositor/a (25 h) · Ref. 761408"
-    },
-    "empresa": "Lidl",
-    "ubicacion": "Telde (Av. Víctor Jara)",
-    "jornada": {
-      "es": "Temporal, 25 h semanales, turnos rotativos. 18.800–21.000 € brutos/año",
-      "en": "Temporary, 25 h/week, rotating shifts. €18,800–21,000 gross/year",
-      "fr": "Temporaire, 25 h/semaine, horaires tournants. 18 800–21 000 € bruts/an",
-      "ar": "مؤقت، 25 ساعة أسبوعيًا، بالتناوب. 18.800–21.000 يورو إجمالي سنويًا",
-      "pt": "Temporário, 25 h semanais, turnos rotativos. 18.800–21.000 € brutos/ano"
-    },
-    "fecha": {
-      "es": "Compartida antes (consultado 07/11/2026)",
-      "en": "Shared earlier (checked 11/07/2026)",
-      "fr": "Partagée précédemment (vérifiée le 07/11/2026)",
-      "ar": "تمت مشاركتها سابقًا (تم التحقق في 07/11/2026)",
-      "pt": "Partilhada anteriormente (verificado em 07/11/2026)"
-    },
-    "requisitos": {
-      "es": "Busca la oferta en el portal de Lidl por su número de referencia.",
-      "en": "Search for the offer on the Lidl portal by its reference number.",
-      "fr": "Cherche l’offre sur le portail de Lidl avec son numéro de référence.",
-      "ar": "ابحث عن العرض في بوابة Lidl برقمه المرجعي.",
-      "pt": "Procure a oferta no portal do Lidl pelo número de referência."
-    },
-    "enlace": "https://empleo.lidl.es/buscar-empleo"
-  },
-  {
-    "area": "hosteleria",
-    "categoria": {
-      "es": "Turismo y Hostelería",
-      "en": "Tourism & Hospitality",
-      "fr": "Tourisme et hôtellerie",
-      "ar": "السياحة والضيافة",
-      "pt": "Turismo e Hotelaria"
-    },
-    "puesto": {
-      "es": "Camarero/a de pisos (3 vacantes)",
-      "en": "Room attendant (3 vacancies)",
-      "fr": "Femme/valet de chambre (3 postes)",
-      "ar": "عامل/ة غرف (3 وظائف)",
-      "pt": "Empregado/a de quartos (3 vagas)"
-    },
-    "empresa": "Grupo Satocan · Salobre Hotel",
-    "ubicacion": "Salobre (San Bartolomé de Tirajana)",
-    "jornada": {
-      "es": "Temporal, 40 h, de 8:00 a 16:00. 2.040 € brutos/mes",
-      "en": "Temporary, 40 h, 8:00–16:00. €2,040 gross/month",
-      "fr": "Temporaire, 40 h, de 8 h à 16 h. 2 040 € bruts/mois",
-      "ar": "مؤقت، 40 ساعة، من 8:00 إلى 16:00. 2.040 يورو إجمالي شهريًا",
-      "pt": "Temporário, 40 h, das 8:00 às 16:00. 2.040 € brutos/mês"
-    },
-    "fecha": {
-      "es": "Compartida antes (consultado 07/11/2026)",
-      "en": "Shared earlier (checked 11/07/2026)",
-      "fr": "Partagée précédemment (vérifiée le 07/11/2026)",
-      "ar": "تمت مشاركتها سابقًا (تم التحقق في 07/11/2026)",
-      "pt": "Partilhada anteriormente (verificado em 07/11/2026)"
-    },
-    "requisitos": {
-      "es": "Experiencia en hoteles de categoría similar.",
-      "en": "Experience in hotels of a similar category.",
-      "fr": "Expérience dans des hôtels de catégorie similaire.",
-      "ar": "خبرة في فنادق من فئة مماثلة.",
-      "pt": "Experiência em hotéis de categoria semelhante."
-    },
-    "enlace": "https://gruposatocan.es/busqueda-ofertas?div=Turismo"
-  },
-  {
-    "area": "otros",
-    "categoria": {
-      "es": "Deporte y Ocio",
-      "en": "Sport & Leisure",
-      "fr": "Sport et loisirs",
-      "ar": "الرياضة والترفيه",
-      "pt": "Desporto e Lazer"
-    },
-    "puesto": {
-      "es": "Vigilantes de seguridad",
-      "en": "Security guards",
-      "fr": "Agent·e·s de sécurité",
-      "ar": "حراس/حارسات أمن",
-      "pt": "Vigilantes de segurança"
-    },
-    "empresa": "LX Seguridad",
-    "ubicacion": "Telde",
-    "jornada": {
-      "es": "Ver oferta",
-      "en": "See offer",
-      "fr": "Voir l'offre",
-      "ar": "انظر العرض",
-      "pt": "Ver oferta"
-    },
-    "fecha": {
-      "es": "Compartida antes (consultado 07/11/2026)",
-      "en": "Shared earlier (checked 11/07/2026)",
-      "fr": "Partagée précédemment (vérifiée le 07/11/2026)",
-      "ar": "تمت مشاركتها سابقًا (تم التحقق في 07/11/2026)",
-      "pt": "Partilhada anteriormente (verificado em 07/11/2026)"
-    },
-    "requisitos": {
-      "es": "Habilitación de vigilante de seguridad. Otro teléfono: 619 110 763. Confirma que el puesto sigue abierto.",
-      "en": "Security guard licence. Other phone: 619 110 763. Check that the job is still open.",
-      "fr": "Habilitation d’agent de sécurité. Autre téléphone : 619 110 763. Vérifie que le poste est toujours ouvert.",
-      "ar": "ترخيص حارس أمن. هاتف آخر: 619 110 763. تأكد أن الوظيفة ما زالت متاحة.",
-      "pt": "Habilitação de vigilante de segurança. Outro telefone: 619 110 763. Confirme que a vaga continua aberta."
-    },
-    "enlace": "tel:+34657439143"
-  },
-  {
-    "area": "hosteleria",
-    "categoria": {
-      "es": "Hostelería y Restauración",
-      "en": "Hospitality & Catering",
-      "fr": "Hôtellerie et restauration",
-      "ar": "الضيافة والمطاعم",
-      "pt": "Hotelaria e Restauração"
-    },
-    "puesto": {
-      "es": "Cocinero/a",
-      "en": "Cook",
-      "fr": "Cuisinier·ère",
-      "ar": "طباخ/ة",
-      "pt": "Cozinheiro/a"
-    },
-    "empresa": "UDON Asian Food",
-    "ubicacion": "Las Palmas de Gran Canaria (zona Mesa y López)",
-    "jornada": {
-      "es": "40 h, turnos rotativos, dos días libres. Incorporación inmediata",
-      "en": "40 h, rotating shifts, two days off. Immediate start",
-      "fr": "40 h, horaires tournants, deux jours de repos. Prise de poste immédiate",
-      "ar": "40 ساعة، بالتناوب، يوما راحة. بدء فوري",
-      "pt": "40 h, turnos rotativos, duas folgas. Início imediato"
-    },
-    "fecha": {
-      "es": "Compartida antes (consultado 07/11/2026)",
-      "en": "Shared earlier (checked 11/07/2026)",
-      "fr": "Partagée précédemment (vérifiée le 07/11/2026)",
-      "ar": "تمت مشاركتها سابقًا (تم التحقق في 07/11/2026)",
-      "pt": "Partilhada anteriormente (verificado em 07/11/2026)"
-    },
-    "requisitos": {
-      "es": "Experiencia previa en cocina.",
-      "en": "Previous kitchen experience.",
-      "fr": "Expérience en cuisine.",
-      "ar": "خبرة سابقة في المطبخ.",
-      "pt": "Experiência anterior em cozinha."
-    },
-    "enlace": "tel:+34604254290"
-  },
-  {
-    "area": "limpieza",
-    "categoria": {
-      "es": "Limpieza y Mantenimiento",
-      "en": "Cleaning & Maintenance",
-      "fr": "Nettoyage et entretien",
-      "ar": "التنظيف والصيانة",
-      "pt": "Limpeza e Manutenção"
-    },
-    "puesto": {
-      "es": "Personal de limpieza (campaña de Navidad)",
-      "en": "Cleaner (Christmas campaign)",
-      "fr": "Agent·e d’entretien (période de Noël)",
-      "ar": "عامل/ة تنظيف (موسم عيد الميلاد)",
-      "pt": "Pessoal de limpeza (campanha de Natal)"
-    },
-    "empresa": "",
-    "ubicacion": "Santa María de Guía",
-    "jornada": {
-      "es": "Temporal de 15 días, parcial, de lunes a sábado por la mañana",
-      "en": "15-day temporary contract, part time, Monday to Saturday mornings",
-      "fr": "CDD de 15 jours, temps partiel, du lundi au samedi le matin",
-      "ar": "عقد مؤقت لمدة 15 يومًا، دوام جزئي، من الاثنين إلى السبت صباحًا",
-      "pt": "Temporário de 15 dias, parcial, de segunda a sábado de manhã"
-    },
-    "fecha": {
-      "es": "Compartida antes (consultado 07/11/2026)",
-      "en": "Shared earlier (checked 11/07/2026)",
-      "fr": "Partagée précédemment (vérifiée le 07/11/2026)",
-      "ar": "تمت مشاركتها سابقًا (تم التحقق في 07/11/2026)",
-      "pt": "Partilhada anteriormente (verificado em 07/11/2026)"
-    },
-    "requisitos": {
-      "es": "Limpieza de dependencias oficiales. Experiencia en limpieza. ⚠️ Oferta no verificada por Ubuntu Canarias: no consta el nombre de la empresa. Ubuntu Canarias no se hace responsable. Antes de aceptar, confirma por escrito quién contrata, el contrato, el salario y el horario. No entregues documentos originales ni pagues nada.",
-      "en": "Cleaning official buildings. Cleaning experience. ⚠️ Offer not verified by Ubuntu Canarias: the company name is not given. Ubuntu Canarias is not responsible. Before accepting, confirm in writing who is hiring, the contract, pay and hours. Do not hand over original documents or pay anything.",
-      "fr": "Nettoyage de locaux officiels. Expérience en nettoyage. ⚠️ Offre non vérifiée par Ubuntu Canarias : le nom de l’entreprise n’est pas indiqué. Ubuntu Canarias décline toute responsabilité. Avant d’accepter, confirme par écrit qui embauche, le contrat, le salaire et les horaires. Ne remets pas de documents originaux et ne paie rien.",
-      "ar": "تنظيف مقرات رسمية. خبرة في التنظيف. ⚠️ عرض لم تتحقق منه Ubuntu Canarias: اسم الشركة غير مذكور. Ubuntu Canarias غير مسؤولة. قبل القبول، تأكد كتابيًا من الجهة المشغّلة والعقد والأجر والتوقيت. لا تسلّم وثائق أصلية ولا تدفع أي مبلغ.",
-      "pt": "Limpeza de instalações oficiais. Experiência em limpeza. ⚠️ Oferta não verificada pela Ubuntu Canarias: não consta o nome da empresa. A Ubuntu Canarias não se responsabiliza. Antes de aceitar, confirme por escrito quem contrata, o contrato, o salário e o horário. Não entregue documentos originais nem pague nada."
-    },
-    "enlace": "https://bit.ly/4sGF4Qy"
-  },
-  {
-    "area": "hosteleria",
-    "categoria": {
-      "es": "Hostelería y Restauración",
-      "en": "Hospitality & Catering",
-      "fr": "Hôtellerie et restauration",
-      "ar": "الضيافة والمطاعم",
-      "pt": "Hotelaria e Restauração"
-    },
-    "puesto": {
-      "es": "Freganchín / ayudante de cocina",
-      "en": "Dishwasher / kitchen assistant",
-      "fr": "Plongeur·se / aide de cuisine",
-      "ar": "غاسل/ة صحون / مساعد/ة مطبخ",
-      "pt": "Copeiro/a / ajudante de cozinha"
-    },
-    "empresa": "Henry Restaurante",
-    "ubicacion": "Cruce de Arinaga (Agüimes), Av. Ansite, 89",
-    "jornada": {
-      "es": "Ver oferta",
-      "en": "See offer",
-      "fr": "Voir l'offre",
-      "ar": "انظر العرض",
-      "pt": "Ver oferta"
-    },
-    "fecha": {
-      "es": "Compartida antes (consultado 07/11/2026)",
-      "en": "Shared earlier (checked 11/07/2026)",
-      "fr": "Partagée précédemment (vérifiée le 07/11/2026)",
-      "ar": "تمت مشاركتها سابقًا (تم التحقق في 07/11/2026)",
-      "pt": "Partilhada anteriormente (verificado em 07/11/2026)"
-    },
-    "requisitos": {
-      "es": "Entrega el CV en el restaurante en horario de apertura. Se valora experiencia.",
-      "en": "Hand in your CV at the restaurant during opening hours. Experience valued.",
-      "fr": "Dépose ton CV au restaurant pendant les heures d’ouverture. Expérience appréciée.",
-      "ar": "سلّم سيرتك الذاتية في المطعم خلال ساعات العمل. تُقدَّر الخبرة.",
-      "pt": "Entregue o CV no restaurante no horário de abertura. Valoriza-se experiência."
-    },
-    "enlace": "https://henryrestaurante.es/"
-  },
-  {
-    "area": "hosteleria",
-    "categoria": {
-      "es": "Hostelería y Restauración",
-      "en": "Hospitality & Catering",
-      "fr": "Hôtellerie et restauration",
-      "ar": "الضيافة والمطاعم",
-      "pt": "Hotelaria e Restauração"
-    },
-    "puesto": {
-      "es": "Ayudante de camarero/a",
-      "en": "Assistant waiter",
-      "fr": "Commis de salle",
-      "ar": "مساعد/ة نادل",
-      "pt": "Ajudante de empregado/a de mesa"
-    },
-    "empresa": "Allende Gastrobar",
-    "ubicacion": "Las Palmas de Gran Canaria",
-    "jornada": {
-      "es": "20 o 30 h, contrato indefinido. Incorporación urgente",
-      "en": "20 or 30 h, permanent contract. Urgent start",
-      "fr": "20 ou 30 h, CDI. Prise de poste urgente",
-      "ar": "20 أو 30 ساعة، عقد دائم. بدء عاجل",
-      "pt": "20 ou 30 h, contrato sem termo. Início urgente"
-    },
-    "fecha": {
-      "es": "Compartida antes (consultado 07/11/2026)",
-      "en": "Shared earlier (checked 11/07/2026)",
-      "fr": "Partagée précédemment (vérifiée le 07/11/2026)",
-      "ar": "تمت مشاركتها سابقًا (تم التحقق في 07/11/2026)",
-      "pt": "Partilhada anteriormente (verificado em 07/11/2026)"
-    },
-    "requisitos": {
-      "es": "Experiencia y disponibilidad horaria.",
-      "en": "Experience and flexible availability.",
-      "fr": "Expérience et disponibilité horaire.",
-      "ar": "خبرة ومرونة في التوقيت.",
-      "pt": "Experiência e disponibilidade de horário."
-    },
-    "enlace": "mailto:rrhh@allendegastropro.com"
-  },
-  {
-    "area": "hosteleria",
-    "categoria": {
-      "es": "Turismo y Hostelería",
-      "en": "Tourism & Hospitality",
-      "fr": "Tourisme et hôtellerie",
-      "ar": "السياحة والضيافة",
-      "pt": "Turismo e Hotelaria"
-    },
-    "puesto": {
-      "es": "Masajista",
-      "en": "Massage therapist",
-      "fr": "Masseur·se",
-      "ar": "مدلّك/ة",
-      "pt": "Massagista"
-    },
-    "empresa": "Hotel Faro Maspalomas",
-    "ubicacion": "Maspalomas (San Bartolomé de Tirajana)",
-    "jornada": {
-      "es": "20 h: viernes de 14:00 a 18:00 y fines de semana de 10:00 a 18:00. 750 € netos/mes",
-      "en": "20 h: Fridays 14:00–18:00 and weekends 10:00–18:00. €750 net/month",
-      "fr": "20 h : vendredi de 14 h à 18 h et week-end de 10 h à 18 h. 750 € nets/mois",
-      "ar": "20 ساعة: الجمعة من 14:00 إلى 18:00 ونهاية الأسبوع من 10:00 إلى 18:00. 750 يورو صافٍ شهريًا",
-      "pt": "20 h: sexta das 14:00 às 18:00 e fins de semana das 10:00 às 18:00. 750 € líquidos/mês"
-    },
-    "fecha": {
-      "es": "Compartida antes (consultado 07/11/2026)",
-      "en": "Shared earlier (checked 11/07/2026)",
-      "fr": "Partagée précédemment (vérifiée le 07/11/2026)",
-      "ar": "تمت مشاركتها سابقًا (تم التحقق في 07/11/2026)",
-      "pt": "Partilhada anteriormente (verificado em 07/11/2026)"
-    },
-    "requisitos": {
-      "es": "Experiencia en masajes e inglés medio. Contacto: Diego o Pedro.",
-      "en": "Massage experience and intermediate English. Contact: Diego or Pedro.",
-      "fr": "Expérience en massage et anglais intermédiaire. Contact : Diego ou Pedro.",
-      "ar": "خبرة في التدليك ولغة إنجليزية متوسطة. التواصل: دييغو أو بيدرو.",
-      "pt": "Experiência em massagens e inglês intermédio. Contacto: Diego ou Pedro."
-    },
-    "enlace": "tel:+34682504579"
-  },
-  {
-    "area": "hosteleria",
-    "categoria": {
-      "es": "Hostelería y Restauración",
-      "en": "Hospitality & Catering",
-      "fr": "Hôtellerie et restauration",
-      "ar": "الضيافة والمطاعم",
-      "pt": "Hotelaria e Restauração"
-    },
-    "puesto": {
-      "es": "Cocinero/a y ayudante de cocina",
-      "en": "Cook and kitchen assistant",
-      "fr": "Cuisinier·ère et aide de cuisine",
-      "ar": "طباخ/ة ومساعد/ة مطبخ",
-      "pt": "Cozinheiro/a e ajudante de cozinha"
-    },
-    "empresa": "Anfi del Mar",
-    "ubicacion": "Anfi del Mar (Mogán)",
-    "jornada": {
-      "es": "Ver oferta",
-      "en": "See offer",
-      "fr": "Voir l'offre",
-      "ar": "انظر العرض",
-      "pt": "Ver oferta"
-    },
-    "fecha": {
-      "es": "Compartida antes (consultado 07/11/2026)",
-      "en": "Shared earlier (checked 11/07/2026)",
-      "fr": "Partagée précédemment (vérifiée le 07/11/2026)",
-      "ar": "تمت مشاركتها سابقًا (تم التحقق في 07/11/2026)",
-      "pt": "Partilhada anteriormente (verificado em 07/11/2026)"
-    },
-    "requisitos": {
-      "es": "Permiso de trabajo en vigor.",
-      "en": "Valid work permit.",
-      "fr": "Permis de travail en cours de validité.",
-      "ar": "تصريح عمل ساري المفعول.",
-      "pt": "Autorização de trabalho válida."
-    },
-    "enlace": "https://wa.me/34691357893"
-  },
-  {
-    "area": "hosteleria",
-    "categoria": {
-      "es": "Hostelería y Restauración",
-      "en": "Hospitality & Catering",
-      "fr": "Hôtellerie et restauration",
-      "ar": "الضيافة والمطاعم",
-      "pt": "Hotelaria e Restauração"
-    },
-    "puesto": {
-      "es": "Personal de sala, cocinero/a y ayudante de cocina",
-      "en": "Front-of-house staff, cook and kitchen assistant",
-      "fr": "Personnel de salle, cuisinier·ère et aide de cuisine",
-      "ar": "عمال/عاملات الصالة، طباخ/ة ومساعد/ة مطبخ",
-      "pt": "Pessoal de sala, cozinheiro/a e ajudante de cozinha"
-    },
-    "empresa": "La Cocina de Hande",
-    "ubicacion": "Gran Canaria",
-    "jornada": {
-      "es": "Ver oferta",
-      "en": "See offer",
-      "fr": "Voir l'offre",
-      "ar": "انظر العرض",
-      "pt": "Ver oferta"
-    },
-    "fecha": {
-      "es": "Compartida antes (consultado 07/11/2026)",
-      "en": "Shared earlier (checked 11/07/2026)",
-      "fr": "Partagée précédemment (vérifiée le 07/11/2026)",
-      "ar": "تمت مشاركتها سابقًا (تم التحقق في 07/11/2026)",
-      "pt": "Partilhada anteriormente (verificado em 07/11/2026)"
-    },
-    "requisitos": {
-      "es": "Se valoran experiencia, buena actitud y movilidad.",
-      "en": "Experience, good attitude and mobility valued.",
-      "fr": "Expérience, bonne attitude et mobilité appréciées.",
-      "ar": "تُقدَّر الخبرة وحسن السلوك والقدرة على التنقل.",
-      "pt": "Valorizam-se experiência, boa atitude e mobilidade."
-    },
-    "enlace": "https://wa.me/34630923237"
-  },
-  {
-    "area": "hosteleria",
-    "categoria": {
-      "es": "Hostelería y Restauración",
-      "en": "Hospitality & Catering",
-      "fr": "Hôtellerie et restauration",
-      "ar": "الضيافة والمطاعم",
-      "pt": "Hotelaria e Restauração"
-    },
-    "puesto": {
-      "es": "Freganchín",
-      "en": "Dishwasher",
-      "fr": "Plongeur·se",
-      "ar": "غاسل/ة صحون",
-      "pt": "Copeiro/a"
-    },
-    "empresa": "",
-    "ubicacion": "Gran Canaria",
-    "jornada": {
-      "es": "Ver oferta",
-      "en": "See offer",
-      "fr": "Voir l'offre",
-      "ar": "انظر العرض",
-      "pt": "Ver oferta"
-    },
-    "fecha": {
-      "es": "Compartida antes (consultado 07/11/2026)",
-      "en": "Shared earlier (checked 11/07/2026)",
-      "fr": "Partagée précédemment (vérifiée le 07/11/2026)",
-      "ar": "تمت مشاركتها سابقًا (تم التحقق في 07/11/2026)",
-      "pt": "Partilhada anteriormente (verificado em 07/11/2026)"
-    },
-    "requisitos": {
-      "es": "Consulta los requisitos en el enlace. ⚠️ Oferta no verificada por Ubuntu Canarias: no consta el nombre de la empresa. Ubuntu Canarias no se hace responsable. Antes de aceptar, confirma por escrito quién contrata, el contrato, el salario y el horario. No entregues documentos originales ni pagues nada.",
-      "en": "Check the requirements at the link. ⚠️ Offer not verified by Ubuntu Canarias: the company name is not given. Ubuntu Canarias is not responsible. Before accepting, confirm in writing who is hiring, the contract, pay and hours. Do not hand over original documents or pay anything.",
-      "fr": "Consultez les exigences sur le lien. ⚠️ Offre non vérifiée par Ubuntu Canarias : le nom de l’entreprise n’est pas indiqué. Ubuntu Canarias décline toute responsabilité. Avant d’accepter, confirme par écrit qui embauche, le contrat, le salaire et les horaires. Ne remets pas de documents originaux et ne paie rien.",
-      "ar": "راجع الشروط في الرابط. ⚠️ عرض لم تتحقق منه Ubuntu Canarias: اسم الشركة غير مذكور. Ubuntu Canarias غير مسؤولة. قبل القبول، تأكد كتابيًا من الجهة المشغّلة والعقد والأجر والتوقيت. لا تسلّم وثائق أصلية ولا تدفع أي مبلغ.",
-      "pt": "Consulte os requisitos no link. ⚠️ Oferta não verificada pela Ubuntu Canarias: não consta o nome da empresa. A Ubuntu Canarias não se responsabiliza. Antes de aceitar, confirme por escrito quem contrata, o contrato, o salário e o horário. Não entregue documentos originais nem pague nada."
-    },
-    "enlace": "https://www.milanuncios.com/cocineros-y-camareros/freganchin-624143531.htm"
-  },
-  {
-    "area": "hosteleria",
-    "categoria": {
-      "es": "Turismo y Hostelería",
-      "en": "Tourism & Hospitality",
-      "fr": "Tourisme et hôtellerie",
-      "ar": "السياحة والضيافة",
-      "pt": "Turismo e Hotelaria"
-    },
-    "puesto": {
-      "es": "Recepcionista de spa",
-      "en": "Spa receptionist",
-      "fr": "Réceptionniste de spa",
-      "ar": "موظف/ة استقبال في سبا",
-      "pt": "Rececionista de spa"
-    },
-    "empresa": "",
-    "ubicacion": "Maspalomas (San Bartolomé de Tirajana)",
-    "jornada": {
-      "es": "Ver oferta",
-      "en": "See offer",
-      "fr": "Voir l'offre",
-      "ar": "انظر العرض",
-      "pt": "Ver oferta"
-    },
-    "fecha": {
-      "es": "Compartida antes (consultado 07/11/2026)",
-      "en": "Shared earlier (checked 11/07/2026)",
-      "fr": "Partagée précédemment (vérifiée le 07/11/2026)",
-      "ar": "تمت مشاركتها سابقًا (تم التحقق في 07/11/2026)",
-      "pt": "Partilhada anteriormente (verificado em 07/11/2026)"
-    },
-    "requisitos": {
-      "es": "Consulta los requisitos en el enlace. ⚠️ Oferta no verificada por Ubuntu Canarias: no consta el nombre de la empresa. Ubuntu Canarias no se hace responsable. Antes de aceptar, confirma por escrito quién contrata, el contrato, el salario y el horario. No entregues documentos originales ni pagues nada.",
-      "en": "Check the requirements at the link. ⚠️ Offer not verified by Ubuntu Canarias: the company name is not given. Ubuntu Canarias is not responsible. Before accepting, confirm in writing who is hiring, the contract, pay and hours. Do not hand over original documents or pay anything.",
-      "fr": "Consultez les exigences sur le lien. ⚠️ Offre non vérifiée par Ubuntu Canarias : le nom de l’entreprise n’est pas indiqué. Ubuntu Canarias décline toute responsabilité. Avant d’accepter, confirme par écrit qui embauche, le contrat, le salaire et les horaires. Ne remets pas de documents originaux et ne paie rien.",
-      "ar": "راجع الشروط في الرابط. ⚠️ عرض لم تتحقق منه Ubuntu Canarias: اسم الشركة غير مذكور. Ubuntu Canarias غير مسؤولة. قبل القبول، تأكد كتابيًا من الجهة المشغّلة والعقد والأجر والتوقيت. لا تسلّم وثائق أصلية ولا تدفع أي مبلغ.",
-      "pt": "Consulte os requisitos no link. ⚠️ Oferta não verificada pela Ubuntu Canarias: não consta o nome da empresa. A Ubuntu Canarias não se responsabiliza. Antes de aceitar, confirme por escrito quem contrata, o contrato, o salário e o horário. Não entregue documentos originais nem pague nada."
-    },
-    "enlace": "https://www.infojobs.net/maspalomas/recepcionista-spa/of-i76a6d765c5480d86eccada43bf5b36"
-  },
-  {
-    "area": "hosteleria",
-    "categoria": {
-      "es": "Turismo y Hostelería",
-      "en": "Tourism & Hospitality",
-      "fr": "Tourisme et hôtellerie",
-      "ar": "السياحة والضيافة",
-      "pt": "Turismo e Hotelaria"
-    },
-    "puesto": {
-      "es": "Lencero/a (hotel de 4 estrellas)",
-      "en": "Linen room attendant (4-star hotel)",
-      "fr": "Lingère/linger (hôtel 4 étoiles)",
-      "ar": "عامل/ة بياضات (فندق 4 نجوم)",
-      "pt": "Rouparia (hotel de 4 estrelas)"
-    },
-    "empresa": "",
-    "ubicacion": "San Bartolomé de Tirajana",
-    "jornada": {
-      "es": "Turno de tarde",
-      "en": "Afternoon shift",
-      "fr": "Poste d’après-midi",
-      "ar": "دوام مسائي",
-      "pt": "Turno da tarde"
-    },
-    "fecha": {
-      "es": "Compartida antes (consultado 07/11/2026)",
-      "en": "Shared earlier (checked 11/07/2026)",
-      "fr": "Partagée précédemment (vérifiée le 07/11/2026)",
-      "ar": "تمت مشاركتها سابقًا (تم التحقق في 07/11/2026)",
-      "pt": "Partilhada anteriormente (verificado em 07/11/2026)"
-    },
-    "requisitos": {
-      "es": "Consulta los requisitos en el enlace. ⚠️ Oferta no verificada por Ubuntu Canarias: no consta el nombre de la empresa. Ubuntu Canarias no se hace responsable. Antes de aceptar, confirma por escrito quién contrata, el contrato, el salario y el horario. No entregues documentos originales ni pagues nada.",
-      "en": "Check the requirements at the link. ⚠️ Offer not verified by Ubuntu Canarias: the company name is not given. Ubuntu Canarias is not responsible. Before accepting, confirm in writing who is hiring, the contract, pay and hours. Do not hand over original documents or pay anything.",
-      "fr": "Consultez les exigences sur le lien. ⚠️ Offre non vérifiée par Ubuntu Canarias : le nom de l’entreprise n’est pas indiqué. Ubuntu Canarias décline toute responsabilité. Avant d’accepter, confirme par écrit qui embauche, le contrat, le salaire et les horaires. Ne remets pas de documents originaux et ne paie rien.",
-      "ar": "راجع الشروط في الرابط. ⚠️ عرض لم تتحقق منه Ubuntu Canarias: اسم الشركة غير مذكور. Ubuntu Canarias غير مسؤولة. قبل القبول، تأكد كتابيًا من الجهة المشغّلة والعقد والأجر والتوقيت. لا تسلّم وثائق أصلية ولا تدفع أي مبلغ.",
-      "pt": "Consulte os requisitos no link. ⚠️ Oferta não verificada pela Ubuntu Canarias: não consta o nome da empresa. A Ubuntu Canarias não se responsabiliza. Antes de aceitar, confirme por escrito quem contrata, o contrato, o salário e o horário. Não entregue documentos originais nem pague nada."
-    },
-    "enlace": "https://www.infojobs.net/san-bartolome-de-tirajana/lencero-turno-tarde-hotel-4%2A/of-i0f5628f8534edfa8ae911160067e8b"
-  },
-  {
-    "area": "hosteleria",
-    "categoria": {
-      "es": "Hostelería y Restauración",
-      "en": "Hospitality & Catering",
-      "fr": "Hôtellerie et restauration",
-      "ar": "الضيافة والمطاعم",
-      "pt": "Hotelaria e Restauração"
-    },
-    "puesto": {
-      "es": "Personal para heladería",
-      "en": "Ice-cream shop staff",
-      "fr": "Personnel pour glacier",
-      "ar": "عمال/عاملات محل مثلجات",
-      "pt": "Pessoal para gelataria"
-    },
-    "empresa": "Chelado, Maestros Heladeros",
-    "ubicacion": "Sur de Gran Canaria",
-    "jornada": {
-      "es": "Ver oferta",
-      "en": "See offer",
-      "fr": "Voir l'offre",
-      "ar": "انظر العرض",
-      "pt": "Ver oferta"
-    },
-    "fecha": {
-      "es": "Compartida antes (consultado 07/11/2026)",
-      "en": "Shared earlier (checked 11/07/2026)",
-      "fr": "Partagée précédemment (vérifiée le 07/11/2026)",
-      "ar": "تمت مشاركتها سابقًا (تم التحقق في 07/11/2026)",
-      "pt": "Partilhada anteriormente (verificado em 07/11/2026)"
-    },
-    "requisitos": {
-      "es": "Envía el CV por WhatsApp.",
-      "en": "Send your CV by WhatsApp.",
-      "fr": "Envoie ton CV par WhatsApp.",
-      "ar": "أرسل سيرتك الذاتية عبر واتساب.",
-      "pt": "Envie o CV por WhatsApp."
-    },
-    "enlace": "https://wa.me/34634526488"
-  },
-  {
-    "area": "limpieza",
-    "categoria": {
-      "es": "Limpieza y Mantenimiento",
-      "en": "Cleaning & Maintenance",
-      "fr": "Nettoyage et entretien",
-      "ar": "التنظيف والصيانة",
-      "pt": "Limpeza e Manutenção"
-    },
-    "puesto": {
-      "es": "Personal de limpieza",
-      "en": "Cleaner",
-      "fr": "Agent·e d’entretien",
-      "ar": "عامل/ة تنظيف",
-      "pt": "Pessoal de limpeza"
-    },
-    "empresa": "Plus Ultra Servicios Integrales",
-    "ubicacion": "Las Palmas de Gran Canaria y polígono de Arinaga",
-    "jornada": {
-      "es": "Horario de mañana. Incorporación inmediata",
-      "en": "Morning hours. Immediate start",
-      "fr": "Le matin. Prise de poste immédiate",
-      "ar": "دوام صباحي. بدء فوري",
-      "pt": "Horário da manhã. Início imediato"
-    },
-    "fecha": {
-      "es": "Compartida antes (consultado 07/11/2026)",
-      "en": "Shared earlier (checked 11/07/2026)",
-      "fr": "Partagée précédemment (vérifiée le 07/11/2026)",
-      "ar": "تمت مشاركتها سابقًا (تم التحقق في 07/11/2026)",
-      "pt": "Partilhada anteriormente (verificado em 07/11/2026)"
-    },
-    "requisitos": {
-      "es": "Limpieza de edificios, zonas comunes y oficinas.",
-      "en": "Cleaning buildings, common areas and offices.",
-      "fr": "Nettoyage d’immeubles, de parties communes et de bureaux.",
-      "ar": "تنظيف المباني والمساحات المشتركة والمكاتب.",
-      "pt": "Limpeza de edifícios, zonas comuns e escritórios."
-    },
-    "enlace": "mailto:rrhh@plusultracanarias.es"
-  },
-  {
-    "area": "limpieza",
-    "categoria": {
-      "es": "Limpieza y Mantenimiento",
-      "en": "Cleaning & Maintenance",
-      "fr": "Nettoyage et entretien",
-      "ar": "التنظيف والصيانة",
-      "pt": "Limpeza e Manutenção"
-    },
-    "puesto": {
-      "es": "Personal de limpieza",
-      "en": "Cleaner",
-      "fr": "Agent·e d’entretien",
-      "ar": "عامل/ة تنظيف",
-      "pt": "Pessoal de limpeza"
-    },
-    "empresa": "Limpia Islas",
-    "ubicacion": "Las Palmas de Gran Canaria, Telde y Arucas",
-    "jornada": {
-      "es": "Contrato indefinido a tiempo parcial",
-      "en": "Permanent part-time contract",
-      "fr": "CDI à temps partiel",
-      "ar": "عقد دائم بدوام جزئي",
-      "pt": "Contrato sem termo a tempo parcial"
-    },
-    "fecha": {
-      "es": "Compartida antes (consultado 07/11/2026)",
-      "en": "Shared earlier (checked 11/07/2026)",
-      "fr": "Partagée précédemment (vérifiée le 07/11/2026)",
-      "ar": "تمت مشاركتها سابقًا (تم التحقق في 07/11/2026)",
-      "pt": "Partilhada anteriormente (verificado em 07/11/2026)"
-    },
-    "requisitos": {
-      "es": "Limpieza de viviendas, comunidades y oficinas. Se valoran experiencia, organización y disponibilidad.",
-      "en": "Cleaning homes, residential buildings and offices. Experience, organisation and availability valued.",
-      "fr": "Nettoyage de logements, copropriétés et bureaux. Expérience, organisation et disponibilité appréciées.",
-      "ar": "تنظيف المنازل والعمارات والمكاتب. تُقدَّر الخبرة والتنظيم والتفرغ.",
-      "pt": "Limpeza de habitações, condomínios e escritórios. Valorizam-se experiência, organização e disponibilidade."
-    },
-    "enlace": "mailto:direccion@limpiaislas.com"
-  },
-  {
-    "area": "limpieza",
-    "categoria": {
-      "es": "Limpieza y Mantenimiento",
-      "en": "Cleaning & Maintenance",
-      "fr": "Nettoyage et entretien",
-      "ar": "التنظيف والصيانة",
-      "pt": "Limpeza e Manutenção"
-    },
-    "puesto": {
-      "es": "Personal de limpieza de villas vacacionales",
-      "en": "Holiday villa cleaner",
-      "fr": "Agent·e d’entretien de villas de vacances",
-      "ar": "عامل/ة تنظيف فيلات سياحية",
-      "pt": "Pessoal de limpeza de moradias de férias"
-    },
-    "empresa": "",
-    "ubicacion": "Gran Canaria",
-    "jornada": {
-      "es": "Ver oferta",
-      "en": "See offer",
-      "fr": "Voir l'offre",
-      "ar": "انظر العرض",
-      "pt": "Ver oferta"
-    },
-    "fecha": {
-      "es": "Compartida antes (consultado 07/11/2026)",
-      "en": "Shared earlier (checked 11/07/2026)",
-      "fr": "Partagée précédemment (vérifiée le 07/11/2026)",
-      "ar": "تمت مشاركتها سابقًا (تم التحقق في 07/11/2026)",
-      "pt": "Partilhada anteriormente (verificado em 07/11/2026)"
-    },
-    "requisitos": {
-      "es": "Experiencia en limpieza, vehículo propio y permiso de trabajo en vigor. ⚠️ Oferta no verificada por Ubuntu Canarias: no consta el nombre de la empresa. Ubuntu Canarias no se hace responsable. Antes de aceptar, confirma por escrito quién contrata, el contrato, el salario y el horario. No entregues documentos originales ni pagues nada.",
-      "en": "Cleaning experience, own vehicle and valid work permit. ⚠️ Offer not verified by Ubuntu Canarias: the company name is not given. Ubuntu Canarias is not responsible. Before accepting, confirm in writing who is hiring, the contract, pay and hours. Do not hand over original documents or pay anything.",
-      "fr": "Expérience en nettoyage, véhicule personnel et permis de travail valide. ⚠️ Offre non vérifiée par Ubuntu Canarias : le nom de l’entreprise n’est pas indiqué. Ubuntu Canarias décline toute responsabilité. Avant d’accepter, confirme par écrit qui embauche, le contrat, le salaire et les horaires. Ne remets pas de documents originaux et ne paie rien.",
-      "ar": "خبرة في التنظيف، سيارة خاصة وتصريح عمل ساري. ⚠️ عرض لم تتحقق منه Ubuntu Canarias: اسم الشركة غير مذكور. Ubuntu Canarias غير مسؤولة. قبل القبول، تأكد كتابيًا من الجهة المشغّلة والعقد والأجر والتوقيت. لا تسلّم وثائق أصلية ولا تدفع أي مبلغ.",
-      "pt": "Experiência em limpeza, veículo próprio e autorização de trabalho válida. ⚠️ Oferta não verificada pela Ubuntu Canarias: não consta o nome da empresa. A Ubuntu Canarias não se responsabiliza. Antes de aceitar, confirme por escrito quem contrata, o contrato, o salário e o horário. Não entregue documentos originais nem pague nada."
-    },
-    "enlace": "tel:+34641374951"
-  },
-  {
-    "area": "construccion",
-    "categoria": {
-      "es": "Construcción y Mantenimiento",
-      "en": "Construction & Maintenance",
-      "fr": "Construction et maintenance",
-      "ar": "البناء والصيانة",
-      "pt": "Construção e Manutenção"
-    },
-    "puesto": {
-      "es": "Oficial/a de mantenimiento polivalente",
-      "en": "General maintenance technician",
-      "fr": "Agent·e de maintenance polyvalent·e",
-      "ar": "فني/ة صيانة متعدد/ة المهام",
-      "pt": "Oficial de manutenção polivalente"
-    },
-    "empresa": "Clece",
-    "ubicacion": "Las Palmas de Gran Canaria (centro hospitalario)",
-    "jornada": {
-      "es": "Temporal de 2 semanas, completa: 7:00–15:00 o 15:00–23:00, de lunes a domingo",
-      "en": "2-week temporary, full time: 7:00–15:00 or 15:00–23:00, Monday to Sunday",
-      "fr": "CDD de 2 semaines, temps plein : 7 h–15 h ou 15 h–23 h, du lundi au dimanche",
-      "ar": "مؤقت لمدة أسبوعين، دوام كامل: 7:00–15:00 أو 15:00–23:00، من الاثنين إلى الأحد",
-      "pt": "Temporário de 2 semanas, tempo inteiro: 7:00–15:00 ou 15:00–23:00, de segunda a domingo"
-    },
-    "fecha": {
-      "es": "Compartida antes (consultado 07/11/2026)",
-      "en": "Shared earlier (checked 11/07/2026)",
-      "fr": "Partagée précédemment (vérifiée le 07/11/2026)",
-      "ar": "تمت مشاركتها سابقًا (تم التحقق في 07/11/2026)",
-      "pt": "Partilhada anteriormente (verificado em 07/11/2026)"
-    },
-    "requisitos": {
-      "es": "Formación o experiencia en albañilería o fontanería. Se valora TPM/TPC y prevención de riesgos.",
-      "en": "Training or experience in bricklaying or plumbing. TPM/TPC and health and safety training valued.",
-      "fr": "Formation ou expérience en maçonnerie ou plomberie. TPM/TPC et prévention des risques appréciés.",
-      "ar": "تكوين أو خبرة في البناء أو السباكة. تُقدَّر شهادة TPM/TPC والوقاية من المخاطر.",
-      "pt": "Formação ou experiência em alvenaria ou canalização. Valoriza-se TPM/TPC e prevenção de riscos."
-    },
-    "enlace": "https://bit.ly/4ePYKM5"
-  },
-  {
-    "area": "construccion",
-    "categoria": {
-      "es": "Construcción y Oficios",
-      "en": "Construction & Trades",
-      "fr": "Construction et métiers",
-      "ar": "البناء والحرف",
-      "pt": "Construção e Ofícios"
-    },
-    "puesto": {
-      "es": "Pintores/as",
-      "en": "Painters",
-      "fr": "Peintres",
-      "ar": "دهّانون/ات",
-      "pt": "Pintores/as"
-    },
-    "empresa": "",
-    "ubicacion": "Gran Canaria",
-    "jornada": {
-      "es": "Ver oferta",
-      "en": "See offer",
-      "fr": "Voir l'offre",
-      "ar": "انظر العرض",
-      "pt": "Ver oferta"
-    },
-    "fecha": {
-      "es": "Compartida antes (consultado 07/11/2026)",
-      "en": "Shared earlier (checked 11/07/2026)",
-      "fr": "Partagée précédemment (vérifiée le 07/11/2026)",
-      "ar": "تمت مشاركتها سابقًا (تم التحقق في 07/11/2026)",
-      "pt": "Partilhada anteriormente (verificado em 07/11/2026)"
-    },
-    "requisitos": {
-      "es": "Consulta los requisitos en el enlace. ⚠️ Oferta no verificada por Ubuntu Canarias: no consta el nombre de la empresa. Ubuntu Canarias no se hace responsable. Antes de aceptar, confirma por escrito quién contrata, el contrato, el salario y el horario. No entregues documentos originales ni pagues nada.",
-      "en": "Check the requirements at the link. ⚠️ Offer not verified by Ubuntu Canarias: the company name is not given. Ubuntu Canarias is not responsible. Before accepting, confirm in writing who is hiring, the contract, pay and hours. Do not hand over original documents or pay anything.",
-      "fr": "Consultez les exigences sur le lien. ⚠️ Offre non vérifiée par Ubuntu Canarias : le nom de l’entreprise n’est pas indiqué. Ubuntu Canarias décline toute responsabilité. Avant d’accepter, confirme par écrit qui embauche, le contrat, le salaire et les horaires. Ne remets pas de documents originaux et ne paie rien.",
-      "ar": "راجع الشروط في الرابط. ⚠️ عرض لم تتحقق منه Ubuntu Canarias: اسم الشركة غير مذكور. Ubuntu Canarias غير مسؤولة. قبل القبول، تأكد كتابيًا من الجهة المشغّلة والعقد والأجر والتوقيت. لا تسلّم وثائق أصلية ولا تدفع أي مبلغ.",
-      "pt": "Consulte os requisitos no link. ⚠️ Oferta não verificada pela Ubuntu Canarias: não consta o nome da empresa. A Ubuntu Canarias não se responsabiliza. Antes de aceitar, confirme por escrito quem contrata, o contrato, o salário e o horário. Não entregue documentos originais nem pague nada."
-    },
-    "enlace": "https://www.milanuncios.com/construccion/pintores-624114795.htm"
-  },
-  {
-    "area": "comercio",
-    "categoria": {
-      "es": "Comercio y Ventas",
-      "en": "Retail & Sales",
-      "fr": "Commerce et vente",
-      "ar": "التجارة والمبيعات",
-      "pt": "Comércio e Vendas"
-    },
-    "puesto": {
-      "es": "Cajero/a de supermercado",
-      "en": "Supermarket cashier",
-      "fr": "Caissier·ère de supermarché",
-      "ar": "أمين/ة صندوق في سوبرماركت",
-      "pt": "Operador/a de caixa de supermercado"
-    },
-    "empresa": "Casa Joaquín",
-    "ubicacion": "Gran Canaria",
-    "jornada": {
-      "es": "Ver oferta",
-      "en": "See offer",
-      "fr": "Voir l'offre",
-      "ar": "انظر العرض",
-      "pt": "Ver oferta"
-    },
-    "fecha": {
-      "es": "Compartida antes (consultado 07/11/2026)",
-      "en": "Shared earlier (checked 11/07/2026)",
-      "fr": "Partagée précédemment (vérifiée le 07/11/2026)",
-      "ar": "تمت مشاركتها سابقًا (تم التحقق في 07/11/2026)",
-      "pt": "Partilhada anteriormente (verificado em 07/11/2026)"
-    },
-    "requisitos": {
-      "es": "Consulta los requisitos en el enlace.",
-      "en": "Check the requirements at the link.",
-      "fr": "Consultez les exigences sur le lien.",
-      "ar": "راجع الشروط في الرابط.",
-      "pt": "Consulte os requisitos no link."
-    },
-    "enlace": "https://www.milanuncios.com/turismo/cajer-para-supermercado-casa-joaquin-624145288.htm"
-  },
-  {
-    "area": "comercio",
-    "categoria": {
-      "es": "Comercio y Ventas",
-      "en": "Retail & Sales",
-      "fr": "Commerce et vente",
-      "ar": "التجارة والمبيعات",
-      "pt": "Comércio e Vendas"
-    },
-    "puesto": {
-      "es": "Recepción, atención al público y redes sociales",
-      "en": "Reception, customer service and social media",
-      "fr": "Accueil, service client et réseaux sociaux",
-      "ar": "الاستقبال وخدمة العملاء ووسائل التواصل",
-      "pt": "Receção, atendimento ao público e redes sociais"
-    },
-    "empresa": "Limón Loco Activity Park",
-    "ubicacion": "Las Palmas de Gran Canaria",
-    "jornada": {
-      "es": "Salario base más complemento por las redes sociales",
-      "en": "Base salary plus a supplement for social media",
-      "fr": "Salaire de base plus complément pour les réseaux sociaux",
-      "ar": "راتب أساسي مع مكافأة على وسائل التواصل",
-      "pt": "Salário base mais complemento pelas redes sociais"
-    },
-    "fecha": {
-      "es": "Compartida antes (consultado 07/11/2026)",
-      "en": "Shared earlier (checked 11/07/2026)",
-      "fr": "Partagée précédemment (vérifiée le 07/11/2026)",
-      "ar": "تمت مشاركتها سابقًا (تم التحقق في 07/11/2026)",
-      "pt": "Partilhada anteriormente (verificado em 07/11/2026)"
-    },
-    "requisitos": {
-      "es": "Atención a familias, entradas, cumpleaños y actividades, y vídeos para redes. Asunto: «Recepción + Redes · Las Palmas».",
-      "en": "Welcoming families, tickets, birthday parties and activities, and videos for social media. Subject: «Recepción + Redes · Las Palmas».",
-      "fr": "Accueil des familles, billets, anniversaires et activités, et vidéos pour les réseaux. Objet : « Recepción + Redes · Las Palmas ».",
-      "ar": "استقبال العائلات والتذاكر وأعياد الميلاد والأنشطة، وإعداد فيديوهات للتواصل. الموضوع: «Recepción + Redes · Las Palmas».",
-      "pt": "Atendimento a famílias, bilhetes, aniversários e atividades, e vídeos para redes. Assunto: «Recepción + Redes · Las Palmas»."
-    },
-    "enlace": "mailto:l.pablo@limon-loco.es?subject=Recepci%C3%B3n%20%2B%20Redes%20%C2%B7%20Las%20Palmas"
-  },
-  {
-    "area": "comercio",
-    "categoria": {
-      "es": "Comercio y Ventas",
-      "en": "Retail & Sales",
-      "fr": "Commerce et vente",
-      "ar": "التجارة والمبيعات",
-      "pt": "Comércio e Vendas"
-    },
-    "puesto": {
-      "es": "Comercial",
-      "en": "Sales representative",
-      "fr": "Commercial·e",
-      "ar": "مندوب/ة مبيعات",
-      "pt": "Comercial"
-    },
-    "empresa": "",
-    "ubicacion": "Maspalomas (San Bartolomé de Tirajana)",
-    "jornada": {
-      "es": "Salario fijo más comisiones",
-      "en": "Fixed salary plus commission",
-      "fr": "Salaire fixe plus commissions",
-      "ar": "راتب ثابت مع عمولات",
-      "pt": "Salário fixo mais comissões"
-    },
-    "fecha": {
-      "es": "Compartida antes (consultado 07/11/2026)",
-      "en": "Shared earlier (checked 11/07/2026)",
-      "fr": "Partagée précédemment (vérifiée le 07/11/2026)",
-      "ar": "تمت مشاركتها سابقًا (تم التحقق في 07/11/2026)",
-      "pt": "Partilhada anteriormente (verificado em 07/11/2026)"
-    },
-    "requisitos": {
-      "es": "Consulta los requisitos en el enlace. ⚠️ Oferta no verificada por Ubuntu Canarias: no consta el nombre de la empresa. Ubuntu Canarias no se hace responsable. Antes de aceptar, confirma por escrito quién contrata, el contrato, el salario y el horario. No entregues documentos originales ni pagues nada.",
-      "en": "Check the requirements at the link. ⚠️ Offer not verified by Ubuntu Canarias: the company name is not given. Ubuntu Canarias is not responsible. Before accepting, confirm in writing who is hiring, the contract, pay and hours. Do not hand over original documents or pay anything.",
-      "fr": "Consultez les exigences sur le lien. ⚠️ Offre non vérifiée par Ubuntu Canarias : le nom de l’entreprise n’est pas indiqué. Ubuntu Canarias décline toute responsabilité. Avant d’accepter, confirme par écrit qui embauche, le contrat, le salaire et les horaires. Ne remets pas de documents originaux et ne paie rien.",
-      "ar": "راجع الشروط في الرابط. ⚠️ عرض لم تتحقق منه Ubuntu Canarias: اسم الشركة غير مذكور. Ubuntu Canarias غير مسؤولة. قبل القبول، تأكد كتابيًا من الجهة المشغّلة والعقد والأجر والتوقيت. لا تسلّم وثائق أصلية ولا تدفع أي مبلغ.",
-      "pt": "Consulte os requisitos no link. ⚠️ Oferta não verificada pela Ubuntu Canarias: não consta o nome da empresa. A Ubuntu Canarias não se responsabiliza. Antes de aceitar, confirme por escrito quem contrata, o contrato, o salário e o horário. Não entregue documentos originais nem pague nada."
-    },
-    "enlace": "https://www.infojobs.net/las-palmas/comercial-maspalomas-con-salario-fijo-comisiones/of-ifc567a9ead42de90df182af721326b"
-  },
-  {
-    "area": "formacion",
-    "categoria": {
-      "es": "Educación/Formación",
-      "en": "Education/Training",
-      "fr": "Éducation/Formation",
-      "ar": "التعليم/التدريب",
-      "pt": "Educação/Formação"
-    },
-    "puesto": {
-      "es": "Docente de prevención de riesgos laborales (curso de operador/a de camión grúa)",
-      "en": "Health and safety trainer (truck crane operator course)",
-      "fr": "Formateur·rice en prévention des risques (cours d’opérateur de camion-grue)",
-      "ar": "مدرّب/ة في الوقاية من المخاطر المهنية (دورة مشغّل شاحنة رافعة)",
-      "pt": "Formador/a de prevenção de riscos laborais (curso de operador/a de camião grua)"
-    },
-    "empresa": "New Line Formación",
-    "ubicacion": "Las Palmas de Gran Canaria",
-    "jornada": {
-      "es": "Curso de 6 horas, de mañana",
-      "en": "6-hour course, mornings",
-      "fr": "Cours de 6 heures, le matin",
-      "ar": "دورة من 6 ساعات، صباحًا",
-      "pt": "Curso de 6 horas, de manhã"
-    },
-    "fecha": {
-      "es": "Compartida antes (consultado 07/11/2026)",
-      "en": "Shared earlier (checked 11/07/2026)",
-      "fr": "Partagée précédemment (vérifiée le 07/11/2026)",
-      "ar": "تمت مشاركتها سابقًا (تم التحقق في 07/11/2026)",
-      "pt": "Partilhada anteriormente (verificado em 07/11/2026)"
-    },
-    "requisitos": {
-      "es": "Teléfono: 686 143 103.",
-      "en": "Phone: 686 143 103.",
-      "fr": "Téléphone : 686 143 103.",
-      "ar": "الهاتف: 686 143 103.",
-      "pt": "Telefone: 686 143 103."
-    },
-    "enlace": "mailto:rrss@newlineformacion.com"
-  },
-  {
-    "area": "formacion",
-    "categoria": {
-      "es": "Educación/Formación",
-      "en": "Education/Training",
-      "fr": "Éducation/Formation",
-      "ar": "التعليم/التدريب",
-      "pt": "Educação/Formação"
-    },
-    "puesto": {
-      "es": "Docente de TCP (tripulante de cabina)",
-      "en": "Cabin crew (TCP) trainer",
-      "fr": "Formateur·rice PNC (personnel navigant)",
-      "ar": "مدرّب/ة طاقم الضيافة الجوية (TCP)",
-      "pt": "Formador/a de TCP (tripulante de cabine)"
-    },
-    "empresa": "Liceo 2000",
-    "ubicacion": "Gran Canaria",
-    "jornada": {
-      "es": "Ver oferta",
-      "en": "See offer",
-      "fr": "Voir l'offre",
-      "ar": "انظر العرض",
-      "pt": "Ver oferta"
-    },
-    "fecha": {
-      "es": "Compartida antes (consultado 07/11/2026)",
-      "en": "Shared earlier (checked 11/07/2026)",
-      "fr": "Partagée précédemment (vérifiée le 07/11/2026)",
-      "ar": "تمت مشاركتها سابقًا (تم التحقق في 07/11/2026)",
-      "pt": "Partilhada anteriormente (verificado em 07/11/2026)"
-    },
-    "requisitos": {
-      "es": "Licencia de TCP y formación docente (CAP o equivalente). Asunto: «DOCENTE TCP». Más en liceo2000.es/empleo-30/",
-      "en": "Cabin crew licence and teacher training (CAP or equivalent). Subject: «DOCENTE TCP». More at liceo2000.es/empleo-30/",
-      "fr": "Licence PNC et formation pédagogique (CAP ou équivalent). Objet : « DOCENTE TCP ». Plus sur liceo2000.es/empleo-30/",
-      "ar": "رخصة TCP وتكوين بيداغوجي (CAP أو ما يعادله). الموضوع: «DOCENTE TCP». المزيد في liceo2000.es/empleo-30/",
-      "pt": "Licença de TCP e formação pedagógica (CAP ou equivalente). Assunto: «DOCENTE TCP». Mais em liceo2000.es/empleo-30/"
-    },
-    "enlace": "mailto:info@escuelageneraldezafatas.com?subject=DOCENTE%20TCP"
-  },
-  {
-    "area": "sociosanitario",
-    "categoria": {
-      "es": "Cuidado de Personas",
-      "en": "Personal Care",
-      "fr": "Aide à la personne",
-      "ar": "رعاية الأشخاص",
-      "pt": "Cuidado de Pessoas"
-    },
-    "puesto": {
-      "es": "Cuidador/a interno/a de persona mayor en silla de ruedas",
-      "en": "Live-in carer for an older wheelchair user",
-      "fr": "Aide à domicile logé·e pour personne âgée en fauteuil roulant",
-      "ar": "مقدّم/ة رعاية مقيم/ة لشخص مسن على كرسي متحرك",
-      "pt": "Cuidador/a interno/a de pessoa idosa em cadeira de rodas"
-    },
-    "empresa": "Particular",
-    "ubicacion": "Las Palmas de Gran Canaria",
-    "jornada": {
-      "es": "Interno/a. No indica salario ni horario",
-      "en": "Live-in. Pay and hours not stated",
-      "fr": "Logé·e. Salaire et horaires non indiqués",
-      "ar": "مقيم/ة. الأجر والتوقيت غير مذكورين",
-      "pt": "Interno/a. Não indica salário nem horário"
-    },
-    "fecha": {
-      "es": "Compartida antes (consultado 07/11/2026)",
-      "en": "Shared earlier (checked 11/07/2026)",
-      "fr": "Partagée précédemment (vérifiée le 07/11/2026)",
-      "ar": "تمت مشاركتها سابقًا (تم التحقق في 07/11/2026)",
-      "pt": "Partilhada anteriormente (verificado em 07/11/2026)"
-    },
-    "requisitos": {
-      "es": "Vivienda independiente dentro de la casa. Saber cocinar y buen trato. Hay un segundo anuncio igual en Milanuncios: es el mismo puesto. ⚠️ Oferta de un particular, no verificada por Ubuntu Canarias. Ubuntu Canarias no se hace responsable. Antes de aceptar, confirma por escrito contrato, salario, horario y descansos. No entregues documentos originales ni pagues nada.",
-      "en": "Separate living space inside the house. Cooking skills and a kind manner. A second, identical ad on Milanuncios is the same job. ⚠️ Offer from a private individual, not verified by Ubuntu Canarias. Ubuntu Canarias is not responsible. Before accepting, confirm the contract, pay, hours and rest periods in writing. Do not hand over original documents or pay anything.",
-      "fr": "Logement indépendant dans la maison. Savoir cuisiner et bon contact. Une deuxième annonce identique sur Milanuncios concerne le même poste. ⚠️ Offre d’un particulier, non vérifiée par Ubuntu Canarias. Ubuntu Canarias décline toute responsabilité. Avant d’accepter, confirme par écrit le contrat, le salaire, les horaires et les repos. Ne remets pas de documents originaux et ne paie rien.",
-      "ar": "سكن مستقل داخل المنزل. إتقان الطبخ وحسن التعامل. يوجد إعلان ثانٍ مطابق في Milanuncios لنفس الوظيفة. ⚠️ عرض من شخص خاص، لم تتحقق منه Ubuntu Canarias. Ubuntu Canarias غير مسؤولة. قبل القبول، تأكد كتابيًا من العقد والأجر والتوقيت وأوقات الراحة. لا تسلّم وثائق أصلية ولا تدفع أي مبلغ.",
-      "pt": "Habitação independente dentro da casa. Saber cozinhar e bom trato. Há um segundo anúncio igual no Milanuncios: é a mesma vaga. ⚠️ Oferta de um particular, não verificada pela Ubuntu Canarias. A Ubuntu Canarias não se responsabiliza. Antes de aceitar, confirme por escrito contrato, salário, horário e descansos. Não entregue documentos originais nem pague nada."
-    },
-    "enlace": "https://www.milanuncios.com/servicio-domestico/cuidador-a-las-palmas-gc-622606898.htm"
-  },
-  {
-    "area": "sociosanitario",
-    "categoria": {
-      "es": "Cuidado de Personas",
-      "en": "Personal Care",
-      "fr": "Aide à la personne",
-      "ar": "رعاية الأشخاص",
-      "pt": "Cuidado de Pessoas"
-    },
-    "puesto": {
-      "es": "Cuidador/a interno/a de persona mayor dependiente",
-      "en": "Live-in carer for a dependent older person",
-      "fr": "Aide à domicile logé·e pour personne âgée dépendante",
-      "ar": "مقدّم/ة رعاية مقيم/ة لشخص مسن معال",
-      "pt": "Cuidador/a interno/a de pessoa idosa dependente"
-    },
-    "empresa": "Particular",
-    "ubicacion": "Escaleritas (Las Palmas de Gran Canaria)",
-    "jornada": {
-      "es": "Interno/a, dos días libres a la semana",
-      "en": "Live-in, two days off a week",
-      "fr": "Logé·e, deux jours de repos par semaine",
-      "ar": "مقيم/ة، يوما راحة أسبوعيًا",
-      "pt": "Interno/a, duas folgas por semana"
-    },
-    "fecha": {
-      "es": "Compartida antes (consultado 07/11/2026)",
-      "en": "Shared earlier (checked 11/07/2026)",
-      "fr": "Partagée précédemment (vérifiée le 07/11/2026)",
-      "ar": "تمت مشاركتها سابقًا (تم التحقق في 07/11/2026)",
-      "pt": "Partilhada anteriormente (verificado em 07/11/2026)"
-    },
-    "requisitos": {
-      "es": "Permiso de trabajo imprescindible. ⚠️ Oferta de un particular, no verificada por Ubuntu Canarias. Ubuntu Canarias no se hace responsable. Antes de aceptar, confirma por escrito contrato, salario, horario y descansos. No entregues documentos originales ni pagues nada.",
-      "en": "Work permit essential. ⚠️ Offer from a private individual, not verified by Ubuntu Canarias. Ubuntu Canarias is not responsible. Before accepting, confirm the contract, pay, hours and rest periods in writing. Do not hand over original documents or pay anything.",
-      "fr": "Permis de travail indispensable. ⚠️ Offre d’un particulier, non vérifiée par Ubuntu Canarias. Ubuntu Canarias décline toute responsabilité. Avant d’accepter, confirme par écrit le contrat, le salaire, les horaires et les repos. Ne remets pas de documents originaux et ne paie rien.",
-      "ar": "تصريح العمل ضروري. ⚠️ عرض من شخص خاص، لم تتحقق منه Ubuntu Canarias. Ubuntu Canarias غير مسؤولة. قبل القبول، تأكد كتابيًا من العقد والأجر والتوقيت وأوقات الراحة. لا تسلّم وثائق أصلية ولا تدفع أي مبلغ.",
-      "pt": "Autorização de trabalho imprescindível. ⚠️ Oferta de um particular, não verificada pela Ubuntu Canarias. A Ubuntu Canarias não se responsabiliza. Antes de aceitar, confirme por escrito contrato, salário, horário e descansos. Não entregue documentos originais nem pague nada."
-    },
-    "enlace": "https://www.milanuncios.com/servicio-domestico/cuidadora-interna-en-las-palmas-620240322.htm"
-  },
-  {
-    "area": "almacen",
-    "categoria": {
-      "es": "Logística y Almacén",
-      "en": "Logistics & Warehouse",
-      "fr": "Logistique et entrepôt",
-      "ar": "اللوجستيات والمستودعات",
-      "pt": "Logística e Armazém"
-    },
-    "puesto": {
-      "es": "Mozo/a de almacén con carretilla y reparto",
-      "en": "Warehouse operative with forklift and delivery",
-      "fr": "Magasinier·ère cariste et livreur·se",
-      "ar": "عامل/ة مستودع برافعة وتوصيل",
-      "pt": "Operador/a de armazém com empilhador e distribuição"
-    },
-    "empresa": "Aeródromo de la Mancha",
-    "ubicacion": "Telde",
-    "jornada": {
-      "es": "Indefinido, completa, turnos rotativos de lunes a domingo. 17.100 € brutos/año",
-      "en": "Permanent, full time, rotating shifts Monday to Sunday. €17,100 gross/year",
-      "fr": "CDI, temps plein, horaires tournants du lundi au dimanche. 17 100 € bruts/an",
-      "ar": "عقد دائم، دوام كامل، بالتناوب من الاثنين إلى الأحد. 17.100 يورو إجمالي سنويًا",
-      "pt": "Sem termo, tempo inteiro, turnos rotativos de segunda a domingo. 17.100 € brutos/ano"
-    },
-    "fecha": {
-      "es": "Compartida antes (consultado 07/11/2026)",
-      "en": "Shared earlier (checked 11/07/2026)",
-      "fr": "Partagée précédemment (vérifiée le 07/11/2026)",
-      "ar": "تمت مشاركتها سابقًا (تم التحقق في 07/11/2026)",
-      "pt": "Partilhada anteriormente (verificado em 07/11/2026)"
-    },
-    "requisitos": {
-      "es": "2 años de experiencia, grado medio, carné de conducir y de carretillero. Se valora FP en Logística.",
-      "en": "2 years’ experience, intermediate vocational qualification, driving and forklift licences. Logistics training valued.",
-      "fr": "2 ans d’expérience, diplôme professionnel de niveau moyen, permis de conduire et CACES. Formation en logistique appréciée.",
-      "ar": "خبرة سنتين، شهادة تكوين مهني متوسط، رخصة قيادة ورخصة رافعة. يُقدَّر تكوين في اللوجستيك.",
-      "pt": "2 anos de experiência, curso profissional de nível médio, carta de condução e de empilhador. Valoriza-se formação em Logística."
-    },
-    "enlace": "https://www.infojobs.net/telde/mozo-almacen-con-carretilla-reparto/of-i349cb0cf58401f988e5c7fee6b9b6c"
-  },
-  {
-    "area": "comercio",
-    "categoria": {
-      "es": "Comercio y Ventas",
-      "en": "Retail & Sales",
-      "fr": "Commerce et vente",
-      "ar": "التجارة والمبيعات",
-      "pt": "Comércio e Vendas"
-    },
-    "puesto": {
-      "es": "Dependiente/a de supermercado",
-      "en": "Supermarket shop assistant",
-      "fr": "Vendeur·se en supermarché",
-      "ar": "بائع/ة في سوبرماركت",
-      "pt": "Empregado/a de supermercado"
-    },
-    "empresa": "Saavedra Sánchez Josefa",
-    "ubicacion": "Mogán",
-    "jornada": {
-      "es": "Indefinido, 37,5 h, dos días libres. 1.500 €/mes (confirmar si es neto o bruto)",
-      "en": "Permanent, 37.5 h, two days off. €1,500/month (check if net or gross)",
-      "fr": "CDI, 37,5 h, deux jours de repos. 1 500 €/mois (vérifier net ou brut)",
-      "ar": "عقد دائم، 37.5 ساعة، يوما راحة. 1.500 يورو شهريًا (تأكد إن كان صافيًا أو إجماليًا)",
-      "pt": "Sem termo, 37,5 h, duas folgas. 1.500 €/mês (confirmar se é líquido ou bruto)"
-    },
-    "fecha": {
-      "es": "Compartida antes (consultado 07/11/2026)",
-      "en": "Shared earlier (checked 11/07/2026)",
-      "fr": "Partagée précédemment (vérifiée le 07/11/2026)",
-      "ar": "تمت مشاركتها سابقًا (تم التحقق في 07/11/2026)",
-      "pt": "Partilhada anteriormente (verificado em 07/11/2026)"
-    },
-    "requisitos": {
-      "es": "3 años de experiencia y ESO. Caja, reposición y atención al cliente.",
-      "en": "3 years’ experience and secondary education. Till, restocking and customer service.",
-      "fr": "3 ans d’expérience et niveau collège. Caisse, réassort et service client.",
-      "ar": "خبرة 3 سنوات وشهادة التعليم الإعدادي. الصندوق والترتيب وخدمة العملاء.",
-      "pt": "3 anos de experiência e 9.º ano. Caixa, reposição e atendimento ao cliente."
-    },
-    "enlace": "https://www.infojobs.net/mogan/dependiente-supermercado/of-i75a48aecf047868b8d3e0e7a120eb7"
-  },
-  {
-    "area": "comercio",
-    "categoria": {
-      "es": "Comercio y Ventas",
-      "en": "Retail & Sales",
-      "fr": "Commerce et vente",
-      "ar": "التجارة والمبيعات",
-      "pt": "Comércio e Vendas"
-    },
-    "puesto": {
-      "es": "Dependiente/a (sales assistant)",
-      "en": "Sales assistant",
-      "fr": "Vendeur·se",
-      "ar": "بائع/ة",
-      "pt": "Assistente de vendas"
-    },
-    "empresa": "Bimba y Lola",
-    "ubicacion": "Las Palmas de Gran Canaria",
-    "jornada": {
-      "es": "Jornada parcial",
-      "en": "Part time",
-      "fr": "Temps partiel",
-      "ar": "دوام جزئي",
-      "pt": "Tempo parcial"
-    },
-    "fecha": {
-      "es": "Compartida antes (consultado 07/11/2026)",
-      "en": "Shared earlier (checked 11/07/2026)",
-      "fr": "Partagée précédemment (vérifiée le 07/11/2026)",
-      "ar": "تمت مشاركتها سابقًا (تم التحقق في 07/11/2026)",
-      "pt": "Partilhada anteriormente (verificado em 07/11/2026)"
-    },
-    "requisitos": {
-      "es": "Experiencia en atención al cliente y ventas.",
-      "en": "Customer service and sales experience.",
-      "fr": "Expérience en service client et vente.",
-      "ar": "خبرة في خدمة العملاء والمبيعات.",
-      "pt": "Experiência em atendimento ao cliente e vendas."
-    },
-    "enlace": "https://es.linkedin.com/jobs/view/sales-assistant-las-palmas-at-bimba-y-lola-4483940444"
-  },
-  {
-    "area": "comercio",
-    "categoria": {
-      "es": "Comercio y Ventas",
-      "en": "Retail & Sales",
-      "fr": "Commerce et vente",
-      "ar": "التجارة والمبيعات",
-      "pt": "Comércio e Vendas"
-    },
-    "puesto": {
-      "es": "Vendedor/a (20 o 30 h)",
-      "en": "Sales assistant (20 or 30 h)",
-      "fr": "Vendeur·se (20 ou 30 h)",
-      "ar": "بائع/ة (20 أو 30 ساعة)",
-      "pt": "Vendedor/a (20 ou 30 h)"
-    },
-    "empresa": "Sabor a España",
-    "ubicacion": "Las Palmas de Gran Canaria",
-    "jornada": {
-      "es": "20 h: 712,25 € brutos/mes · 30 h: 1.068,38 € brutos/mes. Turnos rotativos",
-      "en": "20 h: €712.25 gross/month · 30 h: €1,068.38 gross/month. Rotating shifts",
-      "fr": "20 h : 712,25 € bruts/mois · 30 h : 1 068,38 € bruts/mois. Horaires tournants",
-      "ar": "20 ساعة: 712.25 يورو إجمالي شهريًا · 30 ساعة: 1.068.38 يورو. بالتناوب",
-      "pt": "20 h: 712,25 € brutos/mês · 30 h: 1.068,38 € brutos/mês. Turnos rotativos"
-    },
-    "fecha": {
-      "es": "Compartida antes (consultado 07/11/2026)",
-      "en": "Shared earlier (checked 11/07/2026)",
-      "fr": "Partagée précédemment (vérifiée le 07/11/2026)",
-      "ar": "تمت مشاركتها سابقًا (تم التحقق في 07/11/2026)",
-      "pt": "Partilhada anteriormente (verificado em 07/11/2026)"
-    },
-    "requisitos": {
-      "es": "No hace falta experiencia. Fines de semana y temporada alta, dos días libres, incentivos por objetivos.",
-      "en": "No experience needed. Weekends and high season, two days off, performance bonuses.",
-      "fr": "Sans expérience. Week-ends et haute saison, deux jours de repos, primes sur objectifs.",
-      "ar": "لا تُشترط الخبرة. العمل في نهايات الأسبوع والموسم السياحي، يوما راحة، حوافز حسب الأهداف.",
-      "pt": "Não é preciso experiência. Fins de semana e época alta, duas folgas, incentivos por objetivos."
-    },
-    "enlace": "https://empleo.sabor-espana.com/jobs/8654916-vendedor-a-a-20-y-30h-las-palmas-de-gran-canaria"
-  },
-  {
-    "area": "comercio",
-    "categoria": {
-      "es": "Comercio y Ventas",
-      "en": "Retail & Sales",
-      "fr": "Commerce et vente",
-      "ar": "التجارة والمبيعات",
-      "pt": "Comércio e Vendas"
-    },
-    "puesto": {
-      "es": "Técnico/a de producto",
-      "en": "Product specialist",
-      "fr": "Technicien·ne produit",
-      "ar": "تقني/ة منتجات",
-      "pt": "Técnico/a de produto"
-    },
-    "empresa": "The Mint Company",
-    "ubicacion": "San Bartolomé de Tirajana",
-    "jornada": {
-      "es": "Ver oferta",
-      "en": "See offer",
-      "fr": "Voir l'offre",
-      "ar": "انظر العرض",
-      "pt": "Ver oferta"
-    },
-    "fecha": {
-      "es": "Compartida antes (consultado 07/11/2026)",
-      "en": "Shared earlier (checked 11/07/2026)",
-      "fr": "Partagée précédemment (vérifiée le 07/11/2026)",
-      "ar": "تمت مشاركتها سابقًا (تم التحقق في 07/11/2026)",
-      "pt": "Partilhada anteriormente (verificado em 07/11/2026)"
-    },
-    "requisitos": {
-      "es": "Consulta los requisitos en el enlace.",
-      "en": "Check the requirements at the link.",
-      "fr": "Consultez les exigences sur le lien.",
-      "ar": "راجع الشروط في الرابط.",
-      "pt": "Consulte os requisitos no link."
-    },
-    "enlace": "https://jobportal-front-es.pro.antevenio.com/oferta-empleo/tecnicoa-de-producto---san-bartolome-de-tirajana-192423941"
-  },
-  {
-    "area": "construccion",
-    "categoria": {
-      "es": "Construcción y Oficios",
-      "en": "Construction & Trades",
-      "fr": "Construction et métiers",
-      "ar": "البناء والحرف",
-      "pt": "Construção e Ofícios"
-    },
-    "puesto": {
-      "es": "Maquinista de excavadora (2 puestos)",
-      "en": "Excavator operator (2 positions)",
-      "fr": "Conducteur·rice de pelleteuse (2 postes)",
-      "ar": "سائق/ة حفارة (وظيفتان)",
-      "pt": "Operador/a de escavadora (2 vagas)"
-    },
-    "empresa": "",
-    "ubicacion": "Las Palmas de Gran Canaria",
-    "jornada": {
-      "es": "Jornada completa, incorporación inmediata. Hasta 30.000 € brutos/año",
-      "en": "Full time, immediate start. Up to €30,000 gross/year",
-      "fr": "Temps plein, prise de poste immédiate. Jusqu’à 30 000 € bruts/an",
-      "ar": "دوام كامل، بدء فوري. حتى 30.000 يورو إجمالي سنويًا",
-      "pt": "Tempo inteiro, início imediato. Até 30.000 € brutos/ano"
-    },
-    "fecha": {
-      "es": "Compartida antes (consultado 07/11/2026)",
-      "en": "Shared earlier (checked 11/07/2026)",
-      "fr": "Partagée précédemment (vérifiée le 07/11/2026)",
-      "ar": "تمت مشاركتها سابقًا (تم التحقق في 07/11/2026)",
-      "pt": "Partilhada anteriormente (verificado em 07/11/2026)"
-    },
-    "requisitos": {
-      "es": "2 años de experiencia con excavadoras de 8 a 16 toneladas. Formación específica y prevención de riesgos en vigor. ⚠️ Oferta no verificada por Ubuntu Canarias: no consta el nombre de la empresa. Ubuntu Canarias no se hace responsable. Antes de aceptar, confirma por escrito quién contrata, el contrato, el salario y el horario. No entregues documentos originales ni pagues nada.",
-      "en": "2 years’ experience with 8–16 tonne excavators. Specific training and valid health and safety training. ⚠️ Offer not verified by Ubuntu Canarias: the company name is not given. Ubuntu Canarias is not responsible. Before accepting, confirm in writing who is hiring, the contract, pay and hours. Do not hand over original documents or pay anything.",
-      "fr": "2 ans d’expérience sur pelleteuses de 8 à 16 tonnes. Formation spécifique et prévention des risques à jour. ⚠️ Offre non vérifiée par Ubuntu Canarias : le nom de l’entreprise n’est pas indiqué. Ubuntu Canarias décline toute responsabilité. Avant d’accepter, confirme par écrit qui embauche, le contrat, le salaire et les horaires. Ne remets pas de documents originaux et ne paie rien.",
-      "ar": "خبرة سنتين في حفارات من 8 إلى 16 طنًا. تكوين خاص وشهادة وقاية من المخاطر سارية. ⚠️ عرض لم تتحقق منه Ubuntu Canarias: اسم الشركة غير مذكور. Ubuntu Canarias غير مسؤولة. قبل القبول، تأكد كتابيًا من الجهة المشغّلة والعقد والأجر والتوقيت. لا تسلّم وثائق أصلية ولا تدفع أي مبلغ.",
-      "pt": "2 anos de experiência com escavadoras de 8 a 16 toneladas. Formação específica e prevenção de riscos em dia. ⚠️ Oferta não verificada pela Ubuntu Canarias: não consta o nome da empresa. A Ubuntu Canarias não se responsabiliza. Antes de aceitar, confirme por escrito quem contrata, o contrato, o salário e o horário. Não entregue documentos originais nem pague nada."
-    },
-    "enlace": "https://workeo.es/oferta/maquinista-de-excavadora-en-las-palmas-de-gran-canaria/"
-  },
-  {
-    "area": "hosteleria",
-    "categoria": {
-      "es": "Turismo y Hostelería",
-      "en": "Tourism & Hospitality",
-      "fr": "Tourisme et hôtellerie",
-      "ar": "السياحة والضيافة",
-      "pt": "Turismo e Hotelaria"
-    },
-    "puesto": {
-      "es": "Recepcionista de hotel",
-      "en": "Hotel receptionist",
-      "fr": "Réceptionniste d’hôtel",
-      "ar": "موظف/ة استقبال في فندق",
-      "pt": "Rececionista de hotel"
-    },
-    "empresa": "Grupo Satocan · Marina Bayview",
-    "ubicacion": "Puerto Rico (Mogán)",
-    "jornada": {
-      "es": "Ver oferta",
-      "en": "See offer",
-      "fr": "Voir l'offre",
-      "ar": "انظر العرض",
-      "pt": "Ver oferta"
-    },
-    "fecha": {
-      "es": "Compartida antes (consultado 07/11/2026)",
-      "en": "Shared earlier (checked 11/07/2026)",
-      "fr": "Partagée précédemment (vérifiée le 07/11/2026)",
-      "ar": "تمت مشاركتها سابقًا (تم التحقق في 07/11/2026)",
-      "pt": "Partilhada anteriormente (verificado em 07/11/2026)"
-    },
-    "requisitos": {
-      "es": "Consulta los requisitos en el enlace.",
-      "en": "Check the requirements at the link.",
-      "fr": "Consultez les exigences sur le lien.",
-      "ar": "راجع الشروط في الرابط.",
-      "pt": "Consulte os requisitos no link."
-    },
-    "enlace": "https://www.jobijoba.es/oferta-empleo/69/c7b628e8664d0d3253f86aea236ab0fc"
-  },
-  {
-    "area": "hosteleria",
-    "categoria": {
-      "es": "Hostelería y Restauración",
-      "en": "Hospitality & Catering",
-      "fr": "Hôtellerie et restauration",
-      "ar": "الضيافة والمطاعم",
-      "pt": "Hotelaria e Restauração"
-    },
-    "puesto": {
-      "es": "Personal de equipo (restaurante Playa del Inglés II)",
-      "en": "Crew member (Playa del Inglés II restaurant)",
-      "fr": "Équipier·ère (restaurant Playa del Inglés II)",
-      "ar": "عضو/ة فريق (مطعم Playa del Inglés II)",
-      "pt": "Membro de equipa (restaurante Playa del Inglés II)"
-    },
-    "empresa": "McDonald's",
-    "ubicacion": "Playa del Inglés (San Bartolomé de Tirajana)",
-    "jornada": {
-      "es": "Ver oferta",
-      "en": "See offer",
-      "fr": "Voir l'offre",
-      "ar": "انظر العرض",
-      "pt": "Ver oferta"
-    },
-    "fecha": {
-      "es": "Compartida antes (consultado 07/11/2026)",
-      "en": "Shared earlier (checked 11/07/2026)",
-      "fr": "Partagée précédemment (vérifiée le 07/11/2026)",
-      "ar": "تمت مشاركتها سابقًا (تم التحقق في 07/11/2026)",
-      "pt": "Partilhada anteriormente (verificado em 07/11/2026)"
-    },
-    "requisitos": {
-      "es": "Consulta los requisitos en el enlace.",
-      "en": "Check the requirements at the link.",
-      "fr": "Consultez les exigences sur le lien.",
-      "ar": "راجع الشروط في الرابط.",
-      "pt": "Consulte os requisitos no link."
-    },
-    "enlace": "https://mcdonalds.talentclue.com/es/node/95974172/445"
-  },
-  {
-    "area": "hosteleria",
-    "categoria": {
-      "es": "Hostelería y Restauración",
-      "en": "Hospitality & Catering",
-      "fr": "Hôtellerie et restauration",
-      "ar": "الضيافة والمطاعم",
-      "pt": "Hotelaria e Restauração"
-    },
-    "puesto": {
-      "es": "Personal de equipo (restaurante El Muelle)",
-      "en": "Crew member (El Muelle restaurant)",
-      "fr": "Équipier·ère (restaurant El Muelle)",
-      "ar": "عضو/ة فريق (مطعم El Muelle)",
-      "pt": "Membro de equipa (restaurante El Muelle)"
-    },
-    "empresa": "McDonald's",
-    "ubicacion": "Las Palmas de Gran Canaria (El Muelle)",
-    "jornada": {
-      "es": "Ver oferta",
-      "en": "See offer",
-      "fr": "Voir l'offre",
-      "ar": "انظر العرض",
-      "pt": "Ver oferta"
-    },
-    "fecha": {
-      "es": "Compartida antes (consultado 07/11/2026)",
-      "en": "Shared earlier (checked 11/07/2026)",
-      "fr": "Partagée précédemment (vérifiée le 07/11/2026)",
-      "ar": "تمت مشاركتها سابقًا (تم التحقق في 07/11/2026)",
-      "pt": "Partilhada anteriormente (verificado em 07/11/2026)"
-    },
-    "requisitos": {
-      "es": "Consulta los requisitos en el enlace.",
-      "en": "Check the requirements at the link.",
-      "fr": "Consultez les exigences sur le lien.",
-      "ar": "راجع الشروط في الرابط.",
-      "pt": "Consulte os requisitos no link."
-    },
-    "enlace": "https://mcdonalds.talentclue.com/es/node/96114474/4590"
-  },
-  {
-    "area": "hosteleria",
-    "categoria": {
-      "es": "Hostelería y Restauración",
-      "en": "Hospitality & Catering",
-      "fr": "Hôtellerie et restauration",
-      "ar": "الضيافة والمطاعم",
-      "pt": "Hotelaria e Restauração"
-    },
-    "puesto": {
-      "es": "Camarero/a (personas con discapacidad)",
-      "en": "Waiter/waitress (for people with disabilities)",
-      "fr": "Serveur·se (personnes en situation de handicap)",
-      "ar": "نادل/ة (للأشخاص ذوي الإعاقة)",
-      "pt": "Empregado/a de mesa (pessoas com deficiência)"
-    },
-    "empresa": "",
-    "ubicacion": "San Bartolomé de Tirajana",
-    "jornada": {
-      "es": "Indefinido, completa. 2.041,56 €/mes",
-      "en": "Permanent, full time. €2,041.56/month",
-      "fr": "CDI, temps plein. 2 041,56 €/mois",
-      "ar": "عقد دائم، دوام كامل. 2.041.56 يورو شهريًا",
-      "pt": "Sem termo, tempo inteiro. 2.041,56 €/mês"
-    },
-    "fecha": {
-      "es": "Compartida antes (consultado 07/11/2026)",
-      "en": "Shared earlier (checked 11/07/2026)",
-      "fr": "Partagée précédemment (vérifiée le 07/11/2026)",
-      "ar": "تمت مشاركتها سابقًا (تم التحقق في 07/11/2026)",
-      "pt": "Partilhada anteriormente (verificado em 07/11/2026)"
-    },
-    "requisitos": {
-      "es": "Consulta los requisitos en el enlace. ⚠️ Oferta no verificada por Ubuntu Canarias: no consta el nombre de la empresa. Ubuntu Canarias no se hace responsable. Antes de aceptar, confirma por escrito quién contrata, el contrato, el salario y el horario. No entregues documentos originales ni pagues nada.",
-      "en": "Check the requirements at the link. ⚠️ Offer not verified by Ubuntu Canarias: the company name is not given. Ubuntu Canarias is not responsible. Before accepting, confirm in writing who is hiring, the contract, pay and hours. Do not hand over original documents or pay anything.",
-      "fr": "Consultez les exigences sur le lien. ⚠️ Offre non vérifiée par Ubuntu Canarias : le nom de l’entreprise n’est pas indiqué. Ubuntu Canarias décline toute responsabilité. Avant d’accepter, confirme par écrit qui embauche, le contrat, le salaire et les horaires. Ne remets pas de documents originaux et ne paie rien.",
-      "ar": "راجع الشروط في الرابط. ⚠️ عرض لم تتحقق منه Ubuntu Canarias: اسم الشركة غير مذكور. Ubuntu Canarias غير مسؤولة. قبل القبول، تأكد كتابيًا من الجهة المشغّلة والعقد والأجر والتوقيت. لا تسلّم وثائق أصلية ولا تدفع أي مبلغ.",
-      "pt": "Consulte os requisitos no link. ⚠️ Oferta não verificada pela Ubuntu Canarias: não consta o nome da empresa. A Ubuntu Canarias não se responsabiliza. Antes de aceitar, confirme por escrito quem contrata, o contrato, o salário e o horário. Não entregue documentos originais nem pague nada."
-    },
-    "enlace": "https://workeo.es/oferta/camarero-a-para-personas-con-discapacidad-en-san-bartolome-de-tirajana-gran-canaria/"
-  },
-  {
-    "area": "formacion",
-    "categoria": {
-      "es": "Educación/Formación",
-      "en": "Education/Training",
-      "fr": "Éducation/Formation",
-      "ar": "التعليم/التدريب",
-      "pt": "Educação/Formação"
-    },
-    "puesto": {
-      "es": "Monitor/a de educación y tiempo libre",
-      "en": "Education and leisure instructor",
-      "fr": "Animateur·rice éducation et loisirs",
-      "ar": "منشّط/ة تربوي/ة وأنشطة ترفيهية",
-      "pt": "Monitor/a de educação e tempos livres"
-    },
-    "empresa": "",
-    "ubicacion": "Santa Brígida",
-    "jornada": {
-      "es": "Jornada completa",
-      "en": "Full time",
-      "fr": "Temps plein",
-      "ar": "دوام كامل",
-      "pt": "Tempo inteiro"
-    },
-    "fecha": {
-      "es": "Compartida antes (consultado 07/11/2026)",
-      "en": "Shared earlier (checked 11/07/2026)",
-      "fr": "Partagée précédemment (vérifiée le 07/11/2026)",
-      "ar": "تمت مشاركتها سابقًا (تم التحقق في 07/11/2026)",
-      "pt": "Partilhada anteriormente (verificado em 07/11/2026)"
-    },
-    "requisitos": {
-      "es": "Formación universitaria, según la oferta. ⚠️ Oferta no verificada por Ubuntu Canarias: no consta el nombre de la empresa. Ubuntu Canarias no se hace responsable. Antes de aceptar, confirma por escrito quién contrata, el contrato, el salario y el horario. No entregues documentos originales ni pagues nada.",
-      "en": "University degree, according to the ad. ⚠️ Offer not verified by Ubuntu Canarias: the company name is not given. Ubuntu Canarias is not responsible. Before accepting, confirm in writing who is hiring, the contract, pay and hours. Do not hand over original documents or pay anything.",
-      "fr": "Diplôme universitaire, selon l’annonce. ⚠️ Offre non vérifiée par Ubuntu Canarias : le nom de l’entreprise n’est pas indiqué. Ubuntu Canarias décline toute responsabilité. Avant d’accepter, confirme par écrit qui embauche, le contrat, le salaire et les horaires. Ne remets pas de documents originaux et ne paie rien.",
-      "ar": "شهادة جامعية، حسب الإعلان. ⚠️ عرض لم تتحقق منه Ubuntu Canarias: اسم الشركة غير مذكور. Ubuntu Canarias غير مسؤولة. قبل القبول، تأكد كتابيًا من الجهة المشغّلة والعقد والأجر والتوقيت. لا تسلّم وثائق أصلية ولا تدفع أي مبلغ.",
-      "pt": "Formação universitária, segundo a oferta. ⚠️ Oferta não verificada pela Ubuntu Canarias: não consta o nome da empresa. A Ubuntu Canarias não se responsabiliza. Antes de aceitar, confirme por escrito quem contrata, o contrato, o salário e o horário. Não entregue documentos originais nem pague nada."
-    },
-    "enlace": "https://workeo.es/oferta/monitor-a-de-educacion-y-tiempo-libre-en-santa-brigida-las-palmas/"
-  },
-  {
-    "area": "tercer-sector",
-    "categoria": {
-      "es": "Tercer Sector",
-      "en": "Third Sector",
-      "fr": "Secteur associatif",
-      "ar": "القطاع الثالث",
-      "pt": "Terceiro Setor"
-    },
-    "puesto": {
-      "es": "Educador/a social",
-      "en": "Social educator",
-      "fr": "Éducateur·rice spécialisé·e",
-      "ar": "مربٍّ/ة اجتماعي/ة",
-      "pt": "Educador/a social"
-    },
-    "empresa": "",
-    "ubicacion": "Santa Brígida",
-    "jornada": {
-      "es": "Completa, contrato de duración determinada",
-      "en": "Full time, fixed-term contract",
-      "fr": "Temps plein, CDD",
-      "ar": "دوام كامل، عقد محدد المدة",
-      "pt": "Tempo inteiro, contrato a termo"
-    },
-    "fecha": {
-      "es": "Compartida antes (consultado 07/11/2026)",
-      "en": "Shared earlier (checked 11/07/2026)",
-      "fr": "Partagée précédemment (vérifiée le 07/11/2026)",
-      "ar": "تمت مشاركتها سابقًا (تم التحقق في 07/11/2026)",
-      "pt": "Partilhada anteriormente (verificado em 07/11/2026)"
-    },
-    "requisitos": {
-      "es": "Titulación universitaria, según la oferta. ⚠️ Oferta no verificada por Ubuntu Canarias: no consta el nombre de la empresa. Ubuntu Canarias no se hace responsable. Antes de aceptar, confirma por escrito quién contrata, el contrato, el salario y el horario. No entregues documentos originales ni pagues nada.",
-      "en": "University degree, according to the ad. ⚠️ Offer not verified by Ubuntu Canarias: the company name is not given. Ubuntu Canarias is not responsible. Before accepting, confirm in writing who is hiring, the contract, pay and hours. Do not hand over original documents or pay anything.",
-      "fr": "Diplôme universitaire, selon l’annonce. ⚠️ Offre non vérifiée par Ubuntu Canarias : le nom de l’entreprise n’est pas indiqué. Ubuntu Canarias décline toute responsabilité. Avant d’accepter, confirme par écrit qui embauche, le contrat, le salaire et les horaires. Ne remets pas de documents originaux et ne paie rien.",
-      "ar": "شهادة جامعية، حسب الإعلان. ⚠️ عرض لم تتحقق منه Ubuntu Canarias: اسم الشركة غير مذكور. Ubuntu Canarias غير مسؤولة. قبل القبول، تأكد كتابيًا من الجهة المشغّلة والعقد والأجر والتوقيت. لا تسلّم وثائق أصلية ولا تدفع أي مبلغ.",
-      "pt": "Formação universitária, segundo a oferta. ⚠️ Oferta não verificada pela Ubuntu Canarias: não consta o nome da empresa. A Ubuntu Canarias não se responsabiliza. Antes de aceitar, confirme por escrito quem contrata, o contrato, o salário e o horário. Não entregue documentos originais nem pague nada."
-    },
-    "enlace": "https://workeo.es/oferta/educador-a-social-en-santa-brigida-las-palmas/"
-  },
-  {
-    "area": "sociosanitario",
-    "categoria": {
-      "es": "Sociosanitario",
-      "en": "Health & Social Care",
-      "fr": "Socio-sanitaire",
-      "ar": "الرعاية الصحية والاجتماعية",
-      "pt": "Sociossanitário"
-    },
-    "puesto": {
-      "es": "Auxiliar de ayuda a domicilio",
-      "en": "Home care assistant",
-      "fr": "Aide à domicile",
-      "ar": "مساعد/ة رعاية منزلية",
-      "pt": "Auxiliar de apoio domiciliário"
-    },
-    "empresa": "Asidma",
-    "ubicacion": "San Bartolomé de Tirajana",
-    "jornada": {
-      "es": "Contrato temporal. Incorporación lo antes posible",
-      "en": "Temporary contract. Start as soon as possible",
-      "fr": "CDD. Prise de poste dès que possible",
-      "ar": "عقد مؤقت. البدء في أقرب وقت",
-      "pt": "Contrato temporário. Início o mais breve possível"
-    },
-    "fecha": {
-      "es": "Compartida antes (consultado 07/11/2026)",
-      "en": "Shared earlier (checked 11/07/2026)",
-      "fr": "Partagée précédemment (vérifiée le 07/11/2026)",
-      "ar": "تمت مشاركتها سابقًا (تم التحقق في 07/11/2026)",
-      "pt": "Partilhada anteriormente (verificado em 07/11/2026)"
-    },
-    "requisitos": {
-      "es": "Sin experiencia. TCAE, TAPSD o certificado de atención sociosanitaria, carné y vehículo propio.",
-      "en": "No experience needed. TCAE, TAPSD or social care certificate, licence and own vehicle.",
-      "fr": "Sans expérience. TCAE, TAPSD ou certificat d’aide sociosanitaire, permis et véhicule.",
-      "ar": "لا تُشترط الخبرة. شهادة TCAE أو TAPSD أو شهادة الرعاية الاجتماعية الصحية، رخصة وسيارة خاصة.",
-      "pt": "Sem experiência. TCAE, TAPSD ou certificado de apoio sociossanitário, carta e veículo próprio."
-    },
-    "enlace": "https://join.com/companies/asidma/16896636-auxiliar-de-ayuda-a-domicilio-san-bartolome-de-tirajana"
-  },
-  {
-    "area": "almacen",
-    "categoria": {
-      "es": "Transporte y Conducción",
-      "en": "Transport & Driving",
-      "fr": "Transport et conduite",
-      "ar": "النقل والسياقة",
-      "pt": "Transporte e Condução"
-    },
-    "puesto": {
-      "es": "Repartidor/a (6 vacantes)",
-      "en": "Delivery driver (6 vacancies)",
-      "fr": "Livreur·se (6 postes)",
-      "ar": "عامل/ة توصيل (6 وظائف)",
-      "pt": "Distribuidor/a (6 vagas)"
-    },
-    "empresa": "Randstad",
-    "ubicacion": "Las Palmas de Gran Canaria",
-    "jornada": {
-      "es": "Temporal, parcial. 11,96 € brutos/hora",
-      "en": "Temporary, part time. €11.96 gross/hour",
-      "fr": "Temporaire, temps partiel. 11,96 € bruts/heure",
-      "ar": "مؤقت، دوام جزئي. 11.96 يورو إجمالي للساعة",
-      "pt": "Temporário, parcial. 11,96 € brutos/hora"
-    },
-    "fecha": {
-      "es": "Compartida antes (consultado 07/11/2026)",
-      "en": "Shared earlier (checked 11/07/2026)",
-      "fr": "Partagée précédemment (vérifiée le 07/11/2026)",
-      "ar": "تمت مشاركتها سابقًا (تم التحقق في 07/11/2026)",
-      "pt": "Partilhada anteriormente (verificado em 07/11/2026)"
-    },
-    "requisitos": {
-      "es": "Carné con al menos 1 año de antigüedad y 8 puntos. Disponibilidad para guardias.",
-      "en": "Licence held for at least 1 year with 8 points. Availability for on-call shifts.",
-      "fr": "Permis depuis au moins 1 an avec 8 points. Disponibilité pour astreintes.",
-      "ar": "رخصة قيادة منذ سنة على الأقل و8 نقاط. الاستعداد للمناوبات.",
-      "pt": "Carta com pelo menos 1 ano e 8 pontos. Disponibilidade para piquetes."
-    },
-    "enlace": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/repartidor-o-repartidora-palmas-gran-canarias-3020566/"
-  },
-  {
-    "area": "hosteleria",
-    "categoria": {
-      "es": "Hostelería y Restauración",
-      "en": "Hospitality & Catering",
-      "fr": "Hôtellerie et restauration",
-      "ar": "الضيافة والمطاعم",
-      "pt": "Hotelaria e Restauração"
-    },
-    "puesto": {
-      "es": "Ayudante de cocina (15 vacantes)",
-      "en": "Kitchen assistant (15 vacancies)",
-      "fr": "Aide de cuisine (15 postes)",
-      "ar": "مساعد/ة مطبخ (15 وظيفة)",
-      "pt": "Ajudante de cozinha (15 vagas)"
-    },
-    "empresa": "Randstad",
-    "ubicacion": "San Bartolomé de Tirajana",
-    "jornada": {
-      "es": "Fijo-discontinuo, completa. 11–13 € brutos/hora, pago quincenal",
-      "en": "Seasonal permanent, full time. €11–13 gross/hour, paid fortnightly",
-      "fr": "CDI saisonnier, temps plein. 11–13 € bruts/heure, payés tous les 15 jours",
-      "ar": "عقد دائم متقطع، دوام كامل. 11–13 يورو إجمالي للساعة، الدفع كل أسبوعين",
-      "pt": "Fixo-descontínuo, tempo inteiro. 11–13 € brutos/hora, pagamento quinzenal"
-    },
-    "fecha": {
-      "es": "Compartida antes (consultado 07/11/2026)",
-      "en": "Shared earlier (checked 11/07/2026)",
-      "fr": "Partagée précédemment (vérifiée le 07/11/2026)",
-      "ar": "تمت مشاركتها سابقًا (تم التحقق في 07/11/2026)",
-      "pt": "Partilhada anteriormente (verificado em 07/11/2026)"
-    },
-    "requisitos": {
-      "es": "Más de 6 meses de experiencia, carné de manipulador/a de alimentos y forma de llegar al sur.",
-      "en": "Over 6 months’ experience, food handler certificate and a way to get to the south.",
-      "fr": "Plus de 6 mois d’expérience, certificat de manipulation des aliments et moyen de se rendre dans le sud.",
-      "ar": "خبرة تزيد عن 6 أشهر، شهادة تداول الأغذية ووسيلة للوصول إلى الجنوب.",
-      "pt": "Mais de 6 meses de experiência, cartão de manipulador/a de alimentos e forma de chegar ao sul."
-    },
-    "enlace": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/ayudante-cocina-3020856/"
-  },
-  {
-    "area": "administracion",
-    "categoria": {
-      "es": "Administración/Oficinas",
-      "en": "Administration/Office",
-      "fr": "Administration/Bureau",
-      "ar": "الإدارة/المكاتب",
-      "pt": "Administração/Escritórios"
-    },
-    "puesto": {
-      "es": "Atención al cliente en banca (5 vacantes)",
-      "en": "Bank customer service (5 vacancies)",
-      "fr": "Service client en banque (5 postes)",
-      "ar": "خدمة العملاء في بنك (5 وظائف)",
-      "pt": "Atendimento ao cliente em banca (5 vagas)"
-    },
-    "empresa": "Randstad",
-    "ubicacion": "Las Palmas de Gran Canaria",
-    "jornada": {
-      "es": "Temporal por sustituciones, de lunes a viernes de 8:00 a 15:00",
-      "en": "Temporary cover, Monday to Friday 8:00–15:00",
-      "fr": "Remplacements, du lundi au vendredi de 8 h à 15 h",
-      "ar": "مؤقت للتعويض، من الاثنين إلى الجمعة من 8:00 إلى 15:00",
-      "pt": "Temporário para substituições, de segunda a sexta das 8:00 às 15:00"
-    },
-    "fecha": {
-      "es": "Compartida antes (consultado 07/11/2026)",
-      "en": "Shared earlier (checked 11/07/2026)",
-      "fr": "Partagée précédemment (vérifiée le 07/11/2026)",
-      "ar": "تمت مشاركتها سابقًا (تم التحقق في 07/11/2026)",
-      "pt": "Partilhada anteriormente (verificado em 07/11/2026)"
-    },
-    "requisitos": {
-      "es": "Formación superior o universitaria de rama administrativa y experiencia en banca. Salario entre 12 y 16,60 €/hora: confírmalo con Randstad.",
-      "en": "Higher or university education in administration and banking experience. Pay €12–16.60/hour: confirm with Randstad.",
-      "fr": "Formation supérieure en administration et expérience bancaire. Salaire entre 12 et 16,60 €/heure : à confirmer avec Randstad.",
-      "ar": "تكوين عالٍ أو جامعي في الإدارة وخبرة في البنوك. الأجر بين 12 و16.60 يورو للساعة: تأكد منه مع Randstad.",
-      "pt": "Formação superior ou universitária na área administrativa e experiência em banca. Salário entre 12 e 16,60 €/hora: confirme com a Randstad."
-    },
-    "enlace": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/atencion-al-cliente-banca-palmas-3020284/"
-  },
-  {
-    "area": "otros",
-    "categoria": {
-      "es": "Alimentación y Producción",
-      "en": "Food & Production",
-      "fr": "Agroalimentaire et production",
-      "ar": "الأغذية والإنتاج",
-      "pt": "Alimentação e Produção"
-    },
-    "puesto": {
-      "es": "Carnicero/a (2 vacantes)",
-      "en": "Butcher (2 vacancies)",
-      "fr": "Boucher·ère (2 postes)",
-      "ar": "جزّار/ة (وظيفتان)",
-      "pt": "Talhante (2 vagas)"
-    },
-    "empresa": "Randstad",
-    "ubicacion": "Telde",
-    "jornada": {
-      "es": "Temporal, completa. 9,36–10 € brutos/hora",
-      "en": "Temporary, full time. €9.36–10 gross/hour",
-      "fr": "Temporaire, temps plein. 9,36–10 € bruts/heure",
-      "ar": "مؤقت، دوام كامل. 9.36–10 يورو إجمالي للساعة",
-      "pt": "Temporário, tempo inteiro. 9,36–10 € brutos/hora"
-    },
-    "fecha": {
-      "es": "Compartida antes (consultado 07/11/2026)",
-      "en": "Shared earlier (checked 11/07/2026)",
-      "fr": "Partagée précédemment (vérifiée le 07/11/2026)",
-      "ar": "تمت مشاركتها سابقًا (تم التحقق في 07/11/2026)",
-      "pt": "Partilhada anteriormente (verificado em 07/11/2026)"
-    },
-    "requisitos": {
-      "es": "1 año de experiencia en deshuesado, corte y limpieza de carne.",
-      "en": "1 year’s experience boning, cutting and cleaning meat.",
-      "fr": "1 an d’expérience en désossage, découpe et parage de la viande.",
-      "ar": "خبرة سنة في نزع العظم وتقطيع وتنظيف اللحوم.",
-      "pt": "1 ano de experiência em desossar, cortar e limpar carne."
-    },
-    "enlace": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/carnicero-a-3020197/"
-  },
-  {
-    "area": "comercio",
-    "categoria": {
-      "es": "Comercio y Ventas",
-      "en": "Retail & Sales",
-      "fr": "Commerce et vente",
-      "ar": "التجارة والمبيعات",
-      "pt": "Comércio e Vendas"
-    },
-    "puesto": {
-      "es": "Promotor/a de perfumería y cosmética (Navidad y Reyes)",
-      "en": "Perfume and cosmetics promoter (Christmas season)",
-      "fr": "Animateur·rice parfumerie et cosmétique (Noël)",
-      "ar": "مروّج/ة عطور ومستحضرات تجميل (موسم الأعياد)",
-      "pt": "Promotor/a de perfumaria e cosmética (Natal e Reis)"
-    },
-    "empresa": "Randstad",
-    "ubicacion": "Las Palmas de Gran Canaria",
-    "jornada": {
-      "es": "Fijo-discontinuo, completa o parcial. 9,47–10,91 € brutos/hora",
-      "en": "Seasonal permanent, full or part time. €9.47–10.91 gross/hour",
-      "fr": "CDI saisonnier, temps plein ou partiel. 9,47–10,91 € bruts/heure",
-      "ar": "عقد دائم متقطع، كامل أو جزئي. 9.47–10.91 يورو إجمالي للساعة",
-      "pt": "Fixo-descontínuo, inteiro ou parcial. 9,47–10,91 € brutos/hora"
-    },
-    "fecha": {
-      "es": "Compartida antes (consultado 07/11/2026)",
-      "en": "Shared earlier (checked 11/07/2026)",
-      "fr": "Partagée précédemment (vérifiée le 07/11/2026)",
-      "ar": "تمت مشاركتها سابقًا (تم التحقق في 07/11/2026)",
-      "pt": "Partilhada anteriormente (verificado em 07/11/2026)"
-    },
-    "requisitos": {
-      "es": "Experiencia en perfumería y cosmética. Se valora formación en estética y maquillaje.",
-      "en": "Perfume and cosmetics experience. Beauty and make-up training valued.",
-      "fr": "Expérience en parfumerie et cosmétique. Formation en esthétique et maquillage appréciée.",
-      "ar": "خبرة في العطور ومستحضرات التجميل. يُقدَّر تكوين في التجميل والمكياج.",
-      "pt": "Experiência em perfumaria e cosmética. Valoriza-se formação em estética e maquilhagem."
-    },
-    "enlace": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/promotor-o-promotora-perfumer-a-cosm-tica-navidad-y-reyes-las-palmas/"
-  },
-  {
-    "area": "comercio",
-    "categoria": {
-      "es": "Comercio y Ventas",
-      "en": "Retail & Sales",
-      "fr": "Commerce et vente",
-      "ar": "التجارة والمبيعات",
-      "pt": "Comércio e Vendas"
-    },
-    "puesto": {
-      "es": "Dependiente/a de moda (campaña de Navidad)",
-      "en": "Fashion shop assistant (Christmas campaign)",
-      "fr": "Vendeur·se mode (période de Noël)",
-      "ar": "بائع/ة ملابس (موسم الأعياد)",
-      "pt": "Vendedor/a de moda (campanha de Natal)"
-    },
-    "empresa": "Randstad",
-    "ubicacion": "Las Palmas de Gran Canaria",
-    "jornada": {
-      "es": "Parcial o completa. 9,47–10,92 €/hora",
-      "en": "Part or full time. €9.47–10.92/hour",
-      "fr": "Temps partiel ou plein. 9,47–10,92 €/heure",
-      "ar": "جزئي أو كامل. 9.47–10.92 يورو للساعة",
-      "pt": "Parcial ou inteiro. 9,47–10,92 €/hora"
-    },
-    "fecha": {
-      "es": "Compartida antes (consultado 07/11/2026)",
-      "en": "Shared earlier (checked 11/07/2026)",
-      "fr": "Partagée précédemment (vérifiée le 07/11/2026)",
-      "ar": "تمت مشاركتها سابقًا (تم التحقق في 07/11/2026)",
-      "pt": "Partilhada anteriormente (verificado em 07/11/2026)"
-    },
-    "requisitos": {
-      "es": "ESO y disponibilidad para turnos rotativos, tardes, fines de semana y festivos. Se valora experiencia en moda.",
-      "en": "Secondary education and availability for rotating shifts, evenings, weekends and holidays. Fashion retail experience valued.",
-      "fr": "Niveau collège et disponibilité pour horaires tournants, soirs, week-ends et jours fériés. Expérience en mode appréciée.",
-      "ar": "شهادة التعليم الإعدادي والاستعداد للعمل بالتناوب ومساءً ونهاية الأسبوع والأعياد. تُقدَّر الخبرة في الأزياء.",
-      "pt": "9.º ano e disponibilidade para turnos rotativos, tardes, fins de semana e feriados. Valoriza-se experiência em moda."
-    },
-    "enlace": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/dependiente-o-dependienta-moda-navidad-y-reyes-palmas-3019443/"
-  },
-  {
-    "area": "hosteleria",
-    "categoria": {
-      "es": "Hostelería y Restauración",
-      "en": "Hospitality & Catering",
-      "fr": "Hôtellerie et restauration",
-      "ar": "الضيافة والمطاعم",
-      "pt": "Hotelaria e Restauração"
-    },
-    "puesto": {
-      "es": "Cocinero/a y ayudante de cocina",
-      "en": "Cook and kitchen assistant",
-      "fr": "Cuisinier·ère et aide de cuisine",
-      "ar": "طباخ/ة ومساعد/ة مطبخ",
-      "pt": "Cozinheiro/a e ajudante de cozinha"
-    },
-    "empresa": "",
-    "ubicacion": "Agüimes",
-    "jornada": {
-      "es": "Ver oferta",
-      "en": "See offer",
-      "fr": "Voir l'offre",
-      "ar": "انظر العرض",
-      "pt": "Ver oferta"
-    },
-    "fecha": {
-      "es": "Compartida antes (consultado 07/11/2026)",
-      "en": "Shared earlier (checked 11/07/2026)",
-      "fr": "Partagée précédemment (vérifiée le 07/11/2026)",
-      "ar": "تمت مشاركتها سابقًا (تم التحقق في 07/11/2026)",
-      "pt": "Partilhada anteriormente (verificado em 07/11/2026)"
-    },
-    "requisitos": {
-      "es": "Escribe a lacempleo@gmail.com para enviar tu CV y preguntar los requisitos. ⚠️ Oferta no verificada por Ubuntu Canarias: no consta el nombre de la empresa. Ubuntu Canarias no se hace responsable. Antes de aceptar, confirma por escrito quién contrata, el contrato, el salario y el horario. No entregues documentos originales ni pagues nada.",
-      "en": "Write to lacempleo@gmail.com to send your CV and ask about the requirements. ⚠️ Offer not verified by Ubuntu Canarias: the company name is not given. Ubuntu Canarias is not responsible. Before accepting, confirm in writing who is hiring, the contract, pay and hours. Do not hand over original documents or pay anything.",
-      "fr": "Écris à lacempleo@gmail.com pour envoyer ton CV et demander les conditions. ⚠️ Offre non vérifiée par Ubuntu Canarias : le nom de l’entreprise n’est pas indiqué. Ubuntu Canarias décline toute responsabilité. Avant d’accepter, confirme par écrit qui embauche, le contrat, le salaire et les horaires. Ne remets pas de documents originaux et ne paie rien.",
-      "ar": "راسل lacempleo@gmail.com لإرسال سيرتك الذاتية والسؤال عن المتطلبات. ⚠️ عرض لم تتحقق منه Ubuntu Canarias: اسم الشركة غير مذكور. Ubuntu Canarias غير مسؤولة. قبل القبول، تأكد كتابيًا من الجهة المشغّلة والعقد والأجر والتوقيت. لا تسلّم وثائق أصلية ولا تدفع أي مبلغ.",
-      "pt": "Escreva para lacempleo@gmail.com para enviar o CV e perguntar os requisitos. ⚠️ Oferta não verificada pela Ubuntu Canarias: não consta o nome da empresa. A Ubuntu Canarias não se responsabiliza. Antes de aceitar, confirme por escrito quem contrata, o contrato, o salário e o horário. Não entregue documentos originais nem pague nada."
-    },
-    "enlace": "mailto:lacempleo@gmail.com"
-  },
-  {
-    "area": "otros",
-    "categoria": {
-      "es": "Alimentación y Producción",
-      "en": "Food & Production",
-      "fr": "Agroalimentaire et production",
-      "ar": "الأغذية والإنتاج",
-      "pt": "Alimentação e Produção"
-    },
-    "puesto": {
-      "es": "Operario/a de producción y envasado alimentario",
-      "en": "Food production and packing operative",
-      "fr": "Opérateur·rice de production et conditionnement alimentaire",
-      "ar": "عامل/ة إنتاج وتعبئة أغذية",
-      "pt": "Operador/a de produção e embalagem alimentar"
-    },
-    "empresa": "Randstad",
-    "ubicacion": "Las Palmas de Gran Canaria",
-    "jornada": {
-      "es": "Completa, de lunes a sábado de 5:00 a 13:00. 17.094 € brutos/año",
-      "en": "Full time, Monday to Saturday 5:00–13:00. €17,094 gross/year",
-      "fr": "Temps plein, du lundi au samedi de 5 h à 13 h. 17 094 € bruts/an",
-      "ar": "دوام كامل، من الاثنين إلى السبت من 5:00 إلى 13:00. 17.094 يورو إجمالي سنويًا",
-      "pt": "Tempo inteiro, de segunda a sábado das 5:00 às 13:00. 17.094 € brutos/ano"
-    },
-    "fecha": {
-      "es": "Compartida antes (consultado 07/11/2026)",
-      "en": "Shared earlier (checked 11/07/2026)",
-      "fr": "Partagée précédemment (vérifiée le 07/11/2026)",
-      "ar": "تمت مشاركتها سابقًا (تم التحقق في 07/11/2026)",
-      "pt": "Partilhada anteriormente (verificado em 07/11/2026)"
-    },
-    "requisitos": {
-      "es": "Carné de manipulador/a de alimentos en vigor y destreza manual. Se valora experiencia en líneas de envasado.",
-      "en": "Valid food handler certificate and manual dexterity. Packing line experience valued.",
-      "fr": "Certificat de manipulation des aliments valide et dextérité. Expérience en ligne de conditionnement appréciée.",
-      "ar": "شهادة تداول الأغذية سارية ومهارة يدوية. تُقدَّر الخبرة في خطوط التعبئة.",
-      "pt": "Cartão de manipulador/a de alimentos válido e destreza manual. Valoriza-se experiência em linhas de embalagem."
-    },
-    "enlace": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/operario-a-de-producci-n-y-envasado-alimentario-3019527/"
-  },
-  {
-    "area": "almacen",
-    "categoria": {
-      "es": "Logística y Almacén",
-      "en": "Logistics & Warehouse",
-      "fr": "Logistique et entrepôt",
-      "ar": "اللوجستيات والمستودعات",
-      "pt": "Logística e Armazém"
-    },
-    "puesto": {
-      "es": "Mozo/a de almacén y carretillero/a",
-      "en": "Warehouse operative and forklift driver",
-      "fr": "Magasinier·ère et cariste",
-      "ar": "عامل/ة مستودع وسائق/ة رافعة",
-      "pt": "Operador/a de armazém e empilhador"
-    },
-    "empresa": "Randstad",
-    "ubicacion": "Las Palmas de Gran Canaria",
-    "jornada": {
-      "es": "Completa. 17.094 € brutos/año",
-      "en": "Full time. €17,094 gross/year",
-      "fr": "Temps plein. 17 094 € bruts/an",
-      "ar": "دوام كامل. 17.094 يورو إجمالي سنويًا",
-      "pt": "Tempo inteiro. 17.094 € brutos/ano"
-    },
-    "fecha": {
-      "es": "Compartida antes (consultado 07/11/2026)",
-      "en": "Shared earlier (checked 11/07/2026)",
-      "fr": "Partagée précédemment (vérifiée le 07/11/2026)",
-      "ar": "تمت مشاركتها سابقًا (تم التحقق في 07/11/2026)",
-      "pt": "Partilhada anteriormente (verificado em 07/11/2026)"
-    },
-    "requisitos": {
-      "es": "Formación y experiencia en almacén, carné de carretilla. Preparación de pedidos con PDA.",
-      "en": "Warehouse training and experience, forklift licence. Order picking with a handheld scanner (PDA).",
-      "fr": "Formation et expérience en entrepôt, CACES. Préparation de commandes avec PDA.",
-      "ar": "تكوين وخبرة في المستودعات، رخصة رافعة. تحضير الطلبيات بجهاز PDA.",
-      "pt": "Formação e experiência em armazém, carta de empilhador. Preparação de encomendas com PDA."
-    },
-    "enlace": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/mozo-a-almacen-y-carretillero-a-3018881/"
-  },
-  {
-    "area": "otros",
-    "categoria": {
-      "es": "Alimentación y Producción",
-      "en": "Food & Production",
-      "fr": "Agroalimentaire et production",
-      "ar": "الأغذية والإنتاج",
-      "pt": "Alimentação e Produção"
-    },
-    "puesto": {
-      "es": "Operario/a de cocción de pulpo y langostino",
-      "en": "Octopus and prawn cooking operative",
-      "fr": "Opérateur·rice de cuisson (poulpe et crevettes)",
-      "ar": "عامل/ة طهي الأخطبوط والجمبري",
-      "pt": "Operador/a de cozedura de polvo e lagostim"
-    },
-    "empresa": "Randstad",
-    "ubicacion": "Las Palmas de Gran Canaria",
-    "jornada": {
-      "es": "Completa, turnos rotativos de mañana y tarde. 17.094 € brutos/año",
-      "en": "Full time, rotating morning and afternoon shifts. €17,094 gross/year",
-      "fr": "Temps plein, horaires tournants matin et après-midi. 17 094 € bruts/an",
-      "ar": "دوام كامل، بالتناوب صباحًا ومساءً. 17.094 يورو إجمالي سنويًا",
-      "pt": "Tempo inteiro, turnos rotativos de manhã e tarde. 17.094 € brutos/ano"
-    },
-    "fecha": {
-      "es": "Compartida antes (consultado 07/11/2026)",
-      "en": "Shared earlier (checked 11/07/2026)",
-      "fr": "Partagée précédemment (vérifiée le 07/11/2026)",
-      "ar": "تمت مشاركتها سابقًا (تم التحقق في 07/11/2026)",
-      "pt": "Partilhada anteriormente (verificado em 07/11/2026)"
-    },
-    "requisitos": {
-      "es": "Carné de manipulador/a de alimentos y capacidad para trabajar en ambientes húmedos y con cambios de temperatura.",
-      "en": "Food handler certificate and able to work in damp conditions with temperature changes.",
-      "fr": "Certificat de manipulation des aliments et capacité à travailler en milieu humide avec changements de température.",
-      "ar": "شهادة تداول الأغذية والقدرة على العمل في بيئة رطبة مع تغيّر الحرارة.",
-      "pt": "Cartão de manipulador/a de alimentos e capacidade para trabalhar em ambientes húmidos e com mudanças de temperatura."
-    },
-    "enlace": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/operario-a-de-cocci-n-pulpo-y-langostino-3019528/"
-  },
-  {
-    "area": "almacen",
-    "categoria": {
-      "es": "Transporte y Conducción",
-      "en": "Transport & Driving",
-      "fr": "Transport et conduite",
-      "ar": "النقل والسياقة",
-      "pt": "Transporte e Condução"
-    },
-    "puesto": {
-      "es": "Conductor/a de autobús o minibús",
-      "en": "Bus or minibus driver",
-      "fr": "Conducteur·rice de bus ou minibus",
-      "ar": "سائق/ة حافلة أو حافلة صغيرة",
-      "pt": "Motorista de autocarro ou minibus"
-    },
-    "empresa": "Arpebus",
-    "ubicacion": "Gran Canaria",
-    "jornada": {
-      "es": "Incorporación inmediata",
-      "en": "Immediate start",
-      "fr": "Prise de poste immédiate",
-      "ar": "بدء فوري",
-      "pt": "Início imediato"
-    },
-    "fecha": {
-      "es": "Compartida antes (consultado 07/11/2026)",
-      "en": "Shared earlier (checked 11/07/2026)",
-      "fr": "Partagée précédemment (vérifiée le 07/11/2026)",
-      "ar": "تمت مشاركتها سابقًا (تم التحقق في 07/11/2026)",
-      "pt": "Partilhada anteriormente (verificado em 07/11/2026)"
-    },
-    "requisitos": {
-      "es": "Teléfono: 617 086 928.",
-      "en": "Phone: 617 086 928.",
-      "fr": "Téléphone : 617 086 928.",
-      "ar": "الهاتف: 617 086 928.",
-      "pt": "Telefone: 617 086 928."
-    },
-    "enlace": "mailto:rrhh@arpebus.com"
-  },
-  {
-    "area": "almacen",
-    "categoria": {
-      "es": "Transporte y Conducción",
-      "en": "Transport & Driving",
-      "fr": "Transport et conduite",
-      "ar": "النقل والسياقة",
-      "pt": "Transporte e Condução"
-    },
-    "puesto": {
-      "es": "Repartidor/a con vehículo propio",
-      "en": "Delivery driver with own vehicle",
-      "fr": "Livreur·se avec véhicule personnel",
-      "ar": "عامل/ة توصيل بسيارة خاصة",
-      "pt": "Distribuidor/a com veículo próprio"
-    },
-    "empresa": "Food Express",
-    "ubicacion": "Telde",
-    "jornada": {
-      "es": "Ver oferta",
-      "en": "See offer",
-      "fr": "Voir l'offre",
-      "ar": "انظر العرض",
-      "pt": "Ver oferta"
-    },
-    "fecha": {
-      "es": "Compartida antes (consultado 07/11/2026)",
-      "en": "Shared earlier (checked 11/07/2026)",
-      "fr": "Partagée précédemment (vérifiée le 07/11/2026)",
-      "ar": "تمت مشاركتها سابقًا (تم التحقق في 07/11/2026)",
-      "pt": "Partilhada anteriormente (verificado em 07/11/2026)"
-    },
-    "requisitos": {
-      "es": "Vehículo propio.",
-      "en": "Own vehicle.",
-      "fr": "Véhicule personnel.",
-      "ar": "سيارة خاصة.",
-      "pt": "Veículo próprio."
-    },
-    "enlace": "tel:+34668575096"
-  },
-  {
-    "area": "limpieza",
-    "categoria": {
-      "es": "Limpieza y Mantenimiento",
-      "en": "Cleaning & Maintenance",
-      "fr": "Nettoyage et entretien",
-      "ar": "التنظيف والصيانة",
-      "pt": "Limpeza e Manutenção"
-    },
-    "puesto": {
-      "es": "Personal de limpieza",
-      "en": "Cleaner",
-      "fr": "Agent·e d’entretien",
-      "ar": "عامل/ة تنظيف",
-      "pt": "Pessoal de limpeza"
-    },
-    "empresa": "Limpiezas Maye",
-    "ubicacion": "Las Palmas de Gran Canaria",
-    "jornada": {
-      "es": "26 h semanales, con posibilidad de ampliar",
-      "en": "26 h/week, hours may increase",
-      "fr": "26 h/semaine, avec possibilité d’augmenter",
-      "ar": "26 ساعة أسبوعيًا، مع إمكانية الزيادة",
-      "pt": "26 h semanais, com possibilidade de aumentar"
-    },
-    "fecha": {
-      "es": "Compartida antes (consultado 07/11/2026)",
-      "en": "Shared earlier (checked 11/07/2026)",
-      "fr": "Partagée précédemment (vérifiée le 07/11/2026)",
-      "ar": "تمت مشاركتها سابقًا (تم التحقق في 07/11/2026)",
-      "pt": "Partilhada anteriormente (verificado em 07/11/2026)"
-    },
-    "requisitos": {
-      "es": "Escribe a limpiezasmayelaspalmas@gmail.com para enviar tu CV y preguntar los requisitos.",
-      "en": "Write to limpiezasmayelaspalmas@gmail.com to send your CV and ask about the requirements.",
-      "fr": "Écris à limpiezasmayelaspalmas@gmail.com pour envoyer ton CV et demander les conditions.",
-      "ar": "راسل limpiezasmayelaspalmas@gmail.com لإرسال سيرتك الذاتية والسؤال عن المتطلبات.",
-      "pt": "Escreva para limpiezasmayelaspalmas@gmail.com para enviar o CV e perguntar os requisitos."
-    },
-    "enlace": "mailto:limpiezasmayelaspalmas@gmail.com"
-  },
-  {
-    "area": "sociosanitario",
-    "categoria": {
-      "es": "Cuidado de Personas",
-      "en": "Personal Care",
-      "fr": "Aide à la personne",
-      "ar": "رعاية الأشخاص",
-      "pt": "Cuidado de Pessoas"
-    },
-    "puesto": {
-      "es": "Asistente doméstica",
-      "en": "Domestic assistant",
-      "fr": "Aide ménagère",
-      "ar": "مساعد/ة منزلي/ة",
-      "pt": "Assistente doméstica"
-    },
-    "empresa": "Particular",
-    "ubicacion": "Las Palmas de Gran Canaria (zona Mesa y López)",
-    "jornada": {
-      "es": "De lunes a viernes, de 10:00 a 15:00",
-      "en": "Monday to Friday, 10:00–15:00",
-      "fr": "Du lundi au vendredi, de 10 h à 15 h",
-      "ar": "من الاثنين إلى الجمعة، من 10:00 إلى 15:00",
-      "pt": "De segunda a sexta, das 10:00 às 15:00"
-    },
-    "fecha": {
-      "es": "Compartida antes (consultado 07/11/2026)",
-      "en": "Shared earlier (checked 11/07/2026)",
-      "fr": "Partagée précédemment (vérifiée le 07/11/2026)",
-      "ar": "تمت مشاركتها سابقًا (تم التحقق في 07/11/2026)",
-      "pt": "Partilhada anteriormente (verificado em 07/11/2026)"
-    },
-    "requisitos": {
-      "es": "Llama o escribe al 617 448 549 para preguntar los requisitos. ⚠️ Oferta de un particular, no verificada por Ubuntu Canarias. Ubuntu Canarias no se hace responsable. Antes de aceptar, confirma por escrito contrato, salario, horario y descansos. No entregues documentos originales ni pagues nada.",
-      "en": "Call or message 617 448 549 to ask about the requirements. ⚠️ Offer from a private individual, not verified by Ubuntu Canarias. Ubuntu Canarias is not responsible. Before accepting, confirm the contract, pay, hours and rest periods in writing. Do not hand over original documents or pay anything.",
-      "fr": "Appelle ou écris au 617 448 549 pour demander les conditions. ⚠️ Offre d’un particulier, non vérifiée par Ubuntu Canarias. Ubuntu Canarias décline toute responsabilité. Avant d’accepter, confirme par écrit le contrat, le salaire, les horaires et les repos. Ne remets pas de documents originaux et ne paie rien.",
-      "ar": "اتصل أو راسل الرقم 617 448 549 للسؤال عن المتطلبات. ⚠️ عرض من شخص خاص، لم تتحقق منه Ubuntu Canarias. Ubuntu Canarias غير مسؤولة. قبل القبول، تأكد كتابيًا من العقد والأجر والتوقيت وأوقات الراحة. لا تسلّم وثائق أصلية ولا تدفع أي مبلغ.",
-      "pt": "Ligue ou escreva para o 617 448 549 para perguntar os requisitos. ⚠️ Oferta de um particular, não verificada pela Ubuntu Canarias. A Ubuntu Canarias não se responsabiliza. Antes de aceitar, confirme por escrito contrato, salário, horário e descansos. Não entregue documentos originais nem pague nada."
-    },
-    "enlace": "tel:+34617448549"
-  },
-  {
-    "area": "otros",
-    "categoria": {
-      "es": "Jardinería y Mantenimiento",
-      "en": "Gardening & Maintenance",
-      "fr": "Jardinage et entretien",
-      "ar": "البستنة والصيانة",
-      "pt": "Jardinagem e Manutenção"
-    },
-    "puesto": {
-      "es": "Trabajador/a agrícola (plantación de plátanos)",
-      "en": "Farm worker (banana plantation)",
-      "fr": "Ouvrier·ère agricole (bananeraie)",
-      "ar": "عامل/ة زراعي/ة (مزرعة موز)",
-      "pt": "Trabalhador/a agrícola (plantação de banana)"
-    },
-    "empresa": "Hacienda La Rekompensa",
-    "ubicacion": "Arucas",
-    "jornada": {
-      "es": "Jornada completa. Salario por encima de convenio con experiencia acreditada",
-      "en": "Full time. Pay above the collective agreement with proven experience",
-      "fr": "Temps plein. Salaire au-dessus de la convention avec expérience prouvée",
-      "ar": "دوام كامل. أجر أعلى من الاتفاقية الجماعية مع خبرة مثبتة",
-      "pt": "Tempo inteiro. Salário acima da convenção com experiência comprovada"
-    },
-    "fecha": {
-      "es": "Compartida antes (consultado 07/11/2026)",
-      "en": "Shared earlier (checked 11/07/2026)",
-      "fr": "Partagée précédemment (vérifiée le 07/11/2026)",
-      "ar": "تمت مشاركتها سابقًا (تم التحقق في 07/11/2026)",
-      "pt": "Partilhada anteriormente (verificado em 07/11/2026)"
-    },
-    "requisitos": {
-      "es": "2 años de experiencia en trabajos agrícolas. Teléfono: 610 130 700.",
-      "en": "2 years’ farm experience. Phone: 610 130 700.",
-      "fr": "2 ans d’expérience agricole. Téléphone : 610 130 700.",
-      "ar": "خبرة سنتين في الأعمال الزراعية. الهاتف: 610 130 700.",
-      "pt": "2 anos de experiência agrícola. Telefone: 610 130 700."
-    },
-    "enlace": "mailto:rrhh@rkhotels.es"
-  },
-  {
-    "area": "tercer-sector",
-    "categoria": {
-      "es": "Tercer Sector",
-      "en": "Third Sector",
-      "fr": "Secteur associatif",
-      "ar": "القطاع الثالث",
-      "pt": "Terceiro Setor"
-    },
-    "puesto": {
-      "es": "Educador/a (sustituciones de vacaciones)",
-      "en": "Educator (holiday cover)",
-      "fr": "Éducateur·rice (remplacements de congés)",
-      "ar": "مربٍّ/ة (تعويض العطل)",
-      "pt": "Educador/a (substituições de férias)"
-    },
-    "empresa": "Asociación Nuevo Futuro",
-    "ubicacion": "Las Palmas de Gran Canaria (La Paterna)",
-    "jornada": {
-      "es": "Temporal hasta final de año",
-      "en": "Temporary until the end of the year",
-      "fr": "Temporaire jusqu’à la fin de l’année",
-      "ar": "مؤقت حتى نهاية السنة",
-      "pt": "Temporário até ao fim do ano"
-    },
-    "fecha": {
-      "es": "Compartida antes (consultado 07/11/2026)",
-      "en": "Shared earlier (checked 11/07/2026)",
-      "fr": "Partagée précédemment (vérifiée le 07/11/2026)",
-      "ar": "تمت مشاركتها سابقًا (تم التحقق في 07/11/2026)",
-      "pt": "Partilhada anteriormente (verificado em 07/11/2026)"
-    },
-    "requisitos": {
-      "es": "Escribe a direccionpaterna@nuevofuturolp.org para enviar tu CV y preguntar los requisitos.",
-      "en": "Write to direccionpaterna@nuevofuturolp.org to send your CV and ask about the requirements.",
-      "fr": "Écris à direccionpaterna@nuevofuturolp.org pour envoyer ton CV et demander les conditions.",
-      "ar": "راسل direccionpaterna@nuevofuturolp.org لإرسال سيرتك الذاتية والسؤال عن المتطلبات.",
-      "pt": "Escreva para direccionpaterna@nuevofuturolp.org para enviar o CV e perguntar os requisitos."
-    },
-    "enlace": "mailto:direccionpaterna@nuevofuturolp.org"
   }
 ];
