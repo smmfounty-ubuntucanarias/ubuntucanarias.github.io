@@ -452,9 +452,8 @@
       "instagramNota": "تم نسخ الرابط وفتحنا إنستغرام لك: فقط الصقه في قصتك أو منشورك."
     },
     "filtroTodo": "الكل",
-    "filtroTramites": "الإجراءات والحقوق",
-    "filtroSalud": "الصحة",
-    "filtroViviendaEmpleo": "السكن والعمل",
+    "filtroTramites": "الأجانب والحقوق",
+    "filtroSalud": "الصحة والموارد الاجتماعية",
     "filtroContexto": "التوعية",
     "noticiaFiestas": {
       "etiqueta": "أخبار",
@@ -479,7 +478,10 @@
       "fecha": "2 أغسطس 2026",
       "boton": "تابع القراءة",
       "instagramNota": "تم نسخ الرابط وفتحنا إنستغرام: ما عليك سوى لصقه في قصتك أو منشورك."
-    }
+    },
+    "filtroEmpleo": "العمل",
+    "filtroFormacion": "التكوين واللغات",
+    "filtroVivienda": "السكن والمساعدات"
   },
   "noticiaPacto": {
     "etiqueta": "أخبار",

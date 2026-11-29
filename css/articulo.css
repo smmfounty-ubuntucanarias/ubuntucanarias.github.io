@@ -106,3 +106,17 @@
 .carrusel__diapo img{max-height:75vh;width:auto;max-width:min(100%,440px)}
 .carrusel__puntos{margin:12px 0 4px}
 @media(min-width:700px){.carrusel__escenario{padding:0 8px}}
+
+/* Botones de descarga de guías en PDF (arriba del artículo) */
+.descarga-guia{margin:20px 0 22px;padding:18px 20px;border:2px solid var(--turquesa);border-radius:var(--radio-m);background:#fff;box-shadow:0 6px 18px #0d2c4f14}
+.descarga-guia__titulo{margin:0 0 12px;font-weight:800;color:var(--azul);font-size:17px}
+.descarga-guia__titulo small{font-weight:600;color:var(--texto-suave);font-size:14px}
+.descarga-guia__botones{display:flex;flex-wrap:wrap;gap:10px}
+.descarga-guia__boton{display:inline-flex;align-items:center;gap:8px;padding:9px 14px;border-radius:999px;background:var(--turquesa);color:#fff;font-weight:700;font-size:14.5px;text-decoration:none;transition:transform .15s,background .15s,box-shadow .15s}
+.descarga-guia__boton img{width:22px;height:15px;border-radius:2px;object-fit:cover;box-shadow:0 0 0 1px #ffffff80}
+.descarga-guia__boton svg{width:16px;height:16px}
+.descarga-guia__boton:hover,.descarga-guia__boton:focus-visible{background:var(--azul);transform:translateY(-2px);box-shadow:0 6px 14px #0d2c4f33}
+.descarga-guia__boton:focus-visible{outline:3px solid var(--amarillo);outline-offset:2px}
+@media(max-width:480px){.descarga-guia__boton{flex:1 1 calc(50% - 10px);justify-content:center}}
+.descarga-guia a.descarga-guia__boton,.descarga-guia a.descarga-guia__boton span,.descarga-guia a.descarga-guia__boton:hover{color:#fff!important;text-decoration:none!important}
+.descarga-guia p.descarga-guia__titulo{color:var(--azul)}

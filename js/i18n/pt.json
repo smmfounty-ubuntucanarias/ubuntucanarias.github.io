@@ -477,9 +477,8 @@
       "instagramNota": "Ligação copiada e abrimos o Instagram: basta colá-la na sua história ou publicação."
     },
     "filtroTodo": "Tudo",
-    "filtroTramites": "Trâmites e direitos",
-    "filtroSalud": "Saúde",
-    "filtroViviendaEmpleo": "Habitação e emprego",
+    "filtroTramites": "Imigração e direitos",
+    "filtroSalud": "Saúde e recursos sociais",
     "filtroContexto": "Sensibilização",
     "noticiaFiestas": {
       "etiqueta": "Notícias",
@@ -504,7 +503,10 @@
       "fecha": "2 de agosto de 2026",
       "boton": "Continuar a ler",
       "instagramNota": "Ligação copiada e abrimos o Instagram: basta colá-la na sua história ou publicação."
-    }
+    },
+    "filtroEmpleo": "Emprego",
+    "filtroFormacion": "Formação e idiomas",
+    "filtroVivienda": "Habitação e apoios"
   },
   "noticiaPacto": {
     "etiqueta": "Notícias",

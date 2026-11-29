@@ -237,3 +237,20 @@ html[dir=rtl] .semanal-hero__eyebrow:before{margin-left:8px;margin-right:0}
   .semanal-canal__texto{min-width:0}
   .semanal-canal__boton{justify-content:center;white-space:normal}
 }
+
+/* Botón redondo del canal de todas las islas (página de ofertas) */
+.semanal-canal-pill{display:inline-flex;align-items:center;gap:12px;margin-top:18px;padding:8px 18px 8px 8px;border-radius:999px;background:#fff;border:2px solid #25D366;color:#0f5132;text-decoration:none;box-shadow:0 6px 18px rgba(37,211,102,.18);transition:transform .15s,box-shadow .15s,background .15s;max-width:100%}
+.semanal-canal-pill:hover,.semanal-canal-pill:focus-visible{transform:translateY(-2px);box-shadow:0 10px 24px rgba(37,211,102,.28);background:#f3fdf6}
+.semanal-canal-pill:focus-visible{outline:3px solid #138C8C;outline-offset:3px}
+.semanal-canal-pill__icono{flex:none;width:44px;height:44px;border-radius:50%;background:#25D366;color:#fff;display:grid;place-items:center;position:relative}
+.semanal-canal-pill__icono svg{width:24px;height:24px}
+.semanal-canal-pill__icono::after{content:"";position:absolute;inset:-4px;border-radius:50%;border:2px solid #25D366;opacity:.5;animation:canalPulso 2.2s ease-out infinite}
+@keyframes canalPulso{0%{transform:scale(.9);opacity:.6}100%{transform:scale(1.35);opacity:0}}
+@media (prefers-reduced-motion:reduce){.semanal-canal-pill__icono::after{animation:none}}
+.semanal-canal-pill__texto{display:flex;flex-direction:column;line-height:1.25;min-width:0}
+.semanal-canal-pill__texto strong{font-size:1rem;font-weight:700;color:#123B69}
+.semanal-canal-pill__texto small{font-size:.85rem;color:#128C4A;font-weight:600}
+.semanal-canal-pill__flecha{flex:none;width:30px;height:30px;border-radius:50%;background:#e8f8ee;color:#128C4A;display:grid;place-items:center}
+.semanal-canal-pill__flecha svg{width:16px;height:16px}
+[dir="rtl"] .semanal-canal-pill{padding:8px 8px 8px 18px}
+[dir="rtl"] .semanal-canal-pill__flecha svg{transform:scaleX(-1)}

@@ -19,7 +19,7 @@
 <link href="../css/style.css?v=20261024t" rel="stylesheet"/>
 <link href="../css/responsive.css?v=20260726a" rel="stylesheet"/>
 <link href="../css/compass.css?v=20260727a" rel="stylesheet"/>
-<link href="../css/recursos.css?v=20260726a" rel="stylesheet"/>
+<link href="../css/recursos.css?v=20261129a" rel="stylesheet"/>
 <link href="../css/formacion.css?v=20261001l" rel="stylesheet"/>
 </head>
 <body>
@@ -76,9 +76,11 @@
 <div class="contenedor">
 <div class="blog-filtros" role="group" aria-label="Filter resources">
 <button aria-pressed="true" class="blog-filtros__boton" data-filtro="todo" data-i18n="recursos.filtroTodo" type="button">All</button>
-<button aria-pressed="false" class="blog-filtros__boton blog-filtros__boton--tramites" data-filtro="tramites" data-i18n="recursos.filtroTramites" type="button">Paperwork & rights</button>
-<button aria-pressed="false" class="blog-filtros__boton blog-filtros__boton--salud" data-filtro="salud" data-i18n="recursos.filtroSalud" type="button">Health</button>
-<button aria-pressed="false" class="blog-filtros__boton blog-filtros__boton--vivienda" data-filtro="vivienda-empleo" data-i18n="recursos.filtroViviendaEmpleo" type="button">Housing & employment</button>
+<button aria-pressed="false" class="blog-filtros__boton blog-filtros__boton--tramites" data-filtro="tramites" data-i18n="recursos.filtroTramites" type="button">Immigration & rights</button>
+<button aria-pressed="false" class="blog-filtros__boton blog-filtros__boton--empleo" data-filtro="empleo" data-i18n="recursos.filtroEmpleo" type="button">Employment</button>
+<button aria-pressed="false" class="blog-filtros__boton blog-filtros__boton--idiomas" data-filtro="formacion" data-i18n="recursos.filtroFormacion" type="button">Training & languages</button>
+<button aria-pressed="false" class="blog-filtros__boton blog-filtros__boton--vivienda" data-filtro="vivienda" data-i18n="recursos.filtroVivienda" type="button">Housing & support</button>
+<button aria-pressed="false" class="blog-filtros__boton blog-filtros__boton--salud" data-filtro="salud" data-i18n="recursos.filtroSalud" type="button">Health & social services</button>
 <button aria-pressed="false" class="blog-filtros__boton blog-filtros__boton--contexto" data-filtro="contexto" data-i18n="recursos.filtroContexto" type="button">Awareness</button>
 <a class="blog-filtros__boton blog-filtros__boton--formacion" href="formacion-gratuita.html">Free training →</a>
 </div>
@@ -228,7 +230,7 @@
 </div>
 </div>
 </article>
-<article class="tarjeta-articulo" data-categoria="vivienda-empleo" id="recurso-guia-empleo-gran-canaria">
+<article class="tarjeta-articulo" data-categoria="empleo" id="recurso-guia-empleo-gran-canaria">
 <div class="tarjeta-articulo__cabecera"><span class="tarjeta-articulo__icono tarjeta-articulo__icono--vivienda-empleo" aria-hidden="true"></span><span class="etiqueta etiqueta--vivienda-empleo">Resource</span></div>
 <h2>Ubuntu Guide: where to look for work in Gran Canaria</h2>
 <p>Ubuntu Canarias guide with more than 200 links for finding work in Gran Canaria: job sites, apps, the Canary Islands Employment Service, town councils, public sector jobs, hotels and island companies, temp agencies, jobs for people with disabilities, organisations that give guidance and how to spot fake job offers.</p>
@@ -245,7 +247,7 @@
 <a aria-label="Share on LinkedIn" class="compartir-mini__boton compartir-mini__boton--linkedin" data-compartir="linkedin" href="#" rel="noopener noreferrer" target="_blank"><svg fill="currentColor" height="14" viewbox="0 0 24 24" width="14"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.1c.5-.9 1.8-1.9 3.7-1.9 4 0 4.7 2.6 4.7 6v6.2h-4v-5.5c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9v5.6H9z"></path></svg></a><a aria-label="Share on WhatsApp" class="compartir-mini__boton compartir-mini__boton--whatsapp" data-compartir="whatsapp" href="#" rel="noopener noreferrer" target="_blank"><svg fill="currentColor" height="14" viewbox="0 0 24 24" width="14"><path d="M12.04 2c-5.46 0-9.9 4.44-9.9 9.9 0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.78 1.22h.01c5.46 0 9.9-4.44 9.9-9.9 0-2.64-1.03-5.13-2.9-7-1.87-1.87-4.35-2.9-6.99-2.9zm0 18.12a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.36c0-4.53 3.68-8.21 8.21-8.21a8.16 8.16 0 0 1 5.8 2.4 8.16 8.16 0 0 1 2.41 5.8c0 4.53-3.68 8.21-8.2 8.21zm4.5-6.15c-.25-.12-1.46-.72-1.68-.8-.23-.08-.4-.12-.56.13-.17.25-.65.8-.79.96-.15.17-.29.19-.53.06-.25-.12-1.04-.38-1.98-1.22-.73-.65-1.23-1.45-1.37-1.7-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.44.12-.14.16-.24.25-.4.08-.17.04-.31-.02-.44-.06-.12-.56-1.35-.77-1.85-.2-.48-.41-.42-.56-.42h-.48c-.16 0-.43.06-.66.31-.22.25-.86.85-.86 2.08 0 1.22.89 2.4 1.01 2.57.12.17 1.76 2.68 4.25 3.75.59.26 1.06.41 1.42.52.6.19 1.14.16 1.57.1.48-.07 1.46-.6 1.67-1.16.2-.58.2-1.07.14-1.17-.06-.11-.23-.17-.48-.29z"></path></svg></a>
 </div>
 </article>
-<article class="tarjeta-articulo" data-categoria="vivienda-empleo" id="recurso-presentar-experiencia-profesional">
+<article class="tarjeta-articulo" data-categoria="empleo" id="recurso-presentar-experiencia-profesional">
 <div class="tarjeta-articulo__cabecera"><span class="tarjeta-articulo__icono tarjeta-articulo__icono--vivienda-empleo" aria-hidden="true"></span><span class="etiqueta etiqueta--vivienda-empleo">Resource</span></div>
 <h2>How to present your professional experience when looking for work in Spain</h2>
 <p>How to identify your skills, explain your background in a few sentences, handle language and interviews, and where to ask for guidance when looking for work in Spain. Includes a downloadable infographic.</p>
@@ -262,7 +264,7 @@
 <a aria-label="Share on LinkedIn" class="compartir-mini__boton compartir-mini__boton--linkedin" data-compartir="linkedin" href="#" rel="noopener noreferrer" target="_blank"><svg fill="currentColor" height="14" viewbox="0 0 24 24" width="14"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.1c.5-.9 1.8-1.9 3.7-1.9 4 0 4.7 2.6 4.7 6v6.2h-4v-5.5c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9v5.6H9z"></path></svg></a><a aria-label="Share on WhatsApp" class="compartir-mini__boton compartir-mini__boton--whatsapp" data-compartir="whatsapp" href="#" rel="noopener noreferrer" target="_blank"><svg fill="currentColor" height="14" viewbox="0 0 24 24" width="14"><path d="M12.04 2c-5.46 0-9.9 4.44-9.9 9.9 0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.78 1.22h.01c5.46 0 9.9-4.44 9.9-9.9 0-2.64-1.03-5.13-2.9-7-1.87-1.87-4.35-2.9-6.99-2.9zm0 18.12a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.36c0-4.53 3.68-8.21 8.21-8.21a8.16 8.16 0 0 1 5.8 2.4 8.16 8.16 0 0 1 2.41 5.8c0 4.53-3.68 8.21-8.2 8.21zm4.5-6.15c-.25-.12-1.46-.72-1.68-.8-.23-.08-.4-.12-.56.13-.17.25-.65.8-.79.96-.15.17-.29.19-.53.06-.25-.12-1.04-.38-1.98-1.22-.73-.65-1.23-1.45-1.37-1.7-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.44.12-.14.16-.24.25-.4.08-.17.04-.31-.02-.44-.06-.12-.56-1.35-.77-1.85-.2-.48-.41-.42-.56-.42h-.48c-.16 0-.43.06-.66.31-.22.25-.86.85-.86 2.08 0 1.22.89 2.4 1.01 2.57.12.17 1.76 2.68 4.25 3.75.59.26 1.06.41 1.42.52.6.19 1.14.16 1.57.1.48-.07 1.46-.6 1.67-1.16.2-.58.2-1.07.14-1.17-.06-.11-.23-.17-.48-.29z"></path></svg></a>
 </div>
 </article>
-<article class="tarjeta-articulo" data-categoria="vivienda-empleo" id="recurso-buscar-trabajo-otras-dificultades">
+<article class="tarjeta-articulo" data-categoria="empleo" id="recurso-buscar-trabajo-otras-dificultades">
 <div class="tarjeta-articulo__cabecera"><span class="tarjeta-articulo__icono tarjeta-articulo__icono--vivienda-empleo" aria-hidden="true"></span><span class="etiqueta etiqueta--vivienda-empleo">Resource</span></div>
 <h2>Looking for work in Gran Canaria when you are also facing other difficulties</h2>
 <p>Resources in Gran Canaria for job seekers facing other difficulties too: guidance, irregular status, social support, digital training, libraries and transport.</p>
@@ -339,7 +341,7 @@
 <a aria-label="Share on LinkedIn" class="compartir-mini__boton compartir-mini__boton--linkedin" data-compartir="linkedin" href="#" rel="noopener noreferrer" target="_blank"><svg fill="currentColor" height="14" viewbox="0 0 24 24" width="14"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.1c.5-.9 1.8-1.9 3.7-1.9 4 0 4.7 2.6 4.7 6v6.2h-4v-5.5c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9v5.6H9z"></path></svg></a><a aria-label="Share via WhatsApp" class="compartir-mini__boton compartir-mini__boton--whatsapp" data-compartir="whatsapp" href="#" rel="noopener noreferrer" target="_blank"><svg fill="currentColor" height="14" viewbox="0 0 24 24" width="14"><path d="M12.04 2c-5.46 0-9.9 4.44-9.9 9.9 0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.78 1.22h.01c5.46 0 9.9-4.44 9.9-9.9 0-2.64-1.03-5.13-2.9-7-1.87-1.87-4.35-2.9-6.99-2.9zm0 18.12a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.36c0-4.53 3.68-8.21 8.21-8.21a8.16 8.16 0 0 1 5.8 2.4 8.16 8.16 0 0 1 2.41 5.8c0 4.53-3.68 8.21-8.2 8.21zm4.5-6.15c-.25-.12-1.46-.72-1.68-.8-.23-.08-.4-.12-.56.13-.17.25-.65.8-.79.96-.15.17-.29.19-.53.06-.25-.12-1.04-.38-1.98-1.22-.73-.65-1.23-1.45-1.37-1.7-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.44.12-.14.16-.24.25-.4.08-.17.04-.31-.02-.44-.06-.12-.56-1.35-.77-1.85-.2-.48-.41-.42-.56-.42h-.48c-.16 0-.43.06-.66.31-.22.25-.86.85-.86 2.08 0 1.22.89 2.4 1.01 2.57.12.17 1.76 2.68 4.25 3.75.59.26 1.06.41 1.42.52.6.19 1.14.16 1.57.1.48-.07 1.46-.6 1.67-1.16.2-.58.2-1.07.14-1.17-.06-.11-.23-.17-.48-.29z"></path></svg></a>
 </div>
 </article>
-<article class="tarjeta-articulo tarjeta-articulo--foto" data-categoria="vivienda-empleo" id="santander-open-academy-cursos-gratuitos">
+<article class="tarjeta-articulo tarjeta-articulo--foto" data-categoria="formacion" id="santander-open-academy-cursos-gratuitos">
 <div class="tarjeta-articulo__media">
 <picture>
 <source srcset="../img/thumbs/recurso-santander-open-academy-thumb.webp?v=20261017a" type="image/webp"/>
@@ -397,7 +399,7 @@
 <a aria-label="Share on LinkedIn" class="compartir-mini__boton compartir-mini__boton--linkedin" data-compartir="linkedin" href="#" rel="noopener noreferrer" target="_blank"><svg fill="currentColor" height="14" viewbox="0 0 24 24" width="14"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.1c.5-.9 1.8-1.9 3.7-1.9 4 0 4.7 2.6 4.7 6v6.2h-4v-5.5c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9v5.6H9z"></path></svg></a><a aria-label="Share via WhatsApp" class="compartir-mini__boton compartir-mini__boton--whatsapp" data-compartir="whatsapp" href="#" rel="noopener noreferrer" target="_blank"><svg fill="currentColor" height="14" viewbox="0 0 24 24" width="14"><path d="M12.04 2c-5.46 0-9.9 4.44-9.9 9.9 0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.78 1.22h.01c5.46 0 9.9-4.44 9.9-9.9 0-2.64-1.03-5.13-2.9-7-1.87-1.87-4.35-2.9-6.99-2.9zm0 18.12a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.36c0-4.53 3.68-8.21 8.21-8.21a8.16 8.16 0 0 1 5.8 2.4 8.16 8.16 0 0 1 2.41 5.8c0 4.53-3.68 8.21-8.2 8.21zm4.5-6.15c-.25-.12-1.46-.72-1.68-.8-.23-.08-.4-.12-.56.13-.17.25-.65.8-.79.96-.15.17-.29.19-.53.06-.25-.12-1.04-.38-1.98-1.22-.73-.65-1.23-1.45-1.37-1.7-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.44.12-.14.16-.24.25-.4.08-.17.04-.31-.02-.44-.06-.12-.56-1.35-.77-1.85-.2-.48-.41-.42-.56-.42h-.48c-.16 0-.43.06-.66.31-.22.25-.86.85-.86 2.08 0 1.22.89 2.4 1.01 2.57.12.17 1.76 2.68 4.25 3.75.59.26 1.06.41 1.42.52.6.19 1.14.16 1.57.1.48-.07 1.46-.6 1.67-1.16.2-.58.2-1.07.14-1.17-.06-.11-.23-.17-.48-.29z"></path></svg></a>
 </div>
 </article>
-<article class="tarjeta-articulo tarjeta-articulo--foto" data-categoria="vivienda-empleo" id="practica-espanol-gratis-google">
+<article class="tarjeta-articulo tarjeta-articulo--foto" data-categoria="formacion" id="practica-espanol-gratis-google">
 <div class="tarjeta-articulo__media">
 <picture>
 <source srcset="../img/thumbs/recurso-practica-espanol-google-thumb.webp?v=20261007v" type="image/webp"/>
@@ -423,7 +425,7 @@
 </div>
 </div>
 </article>
-<article class="tarjeta-articulo tarjeta-articulo--foto" data-categoria="vivienda-empleo" id="organiza-tu-busqueda-de-empleo">
+<article class="tarjeta-articulo tarjeta-articulo--foto" data-categoria="empleo" id="organiza-tu-busqueda-de-empleo">
 <div class="tarjeta-articulo__media">
 <picture>
 <source srcset="../img/thumbs/recurso-organiza-busqueda-empleo-thumb.webp?v=20261007p" type="image/webp"/>
@@ -449,7 +451,7 @@
 </div>
 </div>
 </article>
-<article class="tarjeta-articulo tarjeta-articulo--foto" data-categoria="vivienda-empleo" id="canal-alquiler-whatsapp">
+<article class="tarjeta-articulo tarjeta-articulo--foto" data-categoria="vivienda" id="canal-alquiler-whatsapp">
 <div class="tarjeta-articulo__media">
 <picture>
 <source srcset="../img/thumbs/canal-alquiler-whatsapp-thumb.webp?v=20261006a" type="image/webp"/>
@@ -475,7 +477,7 @@
 </div>
 </div>
 </article>
-<article class="tarjeta-articulo tarjeta-articulo--foto" data-categoria="vivienda-empleo" id="alquiler-asequible-canarias">
+<article class="tarjeta-articulo tarjeta-articulo--foto" data-categoria="vivienda" id="alquiler-asequible-canarias">
 <div class="tarjeta-articulo__media">
 <picture>
 <source srcset="../img/thumbs/recurso-alquiler-asequible-canarias-thumb.webp?v=20261006a" type="image/webp"/>
@@ -501,7 +503,7 @@
 </div>
 </div>
 </article>
-<article class="tarjeta-articulo tarjeta-articulo--foto" data-categoria="vivienda-empleo" id="buscar-trabajo-servicio-canario-empleo">
+<article class="tarjeta-articulo tarjeta-articulo--foto" data-categoria="empleo" id="buscar-trabajo-servicio-canario-empleo">
 <div class="tarjeta-articulo__media">
 <picture>
 <source srcset="../img/thumbs/recurso-buscar-trabajo-sce-thumb.webp?v=20261006a" type="image/webp"/>
@@ -527,7 +529,7 @@
 </div>
 </div>
 </article>
-<article class="tarjeta-articulo tarjeta-articulo--foto" data-categoria="tramites" id="entidades-ayuda-gran-canaria">
+<article class="tarjeta-articulo tarjeta-articulo--foto" data-categoria="salud" id="entidades-ayuda-gran-canaria">
 <div class="tarjeta-articulo__media">
 <picture>
 <source srcset="../img/thumbs/recurso-entidades-ayuda-thumb.webp?v=20261108b" type="image/webp"/>
@@ -553,7 +555,7 @@
 </div>
 </div>
 </article>
-<article class="tarjeta-articulo tarjeta-articulo--foto" data-categoria="vivienda-empleo" id="empleo-tercer-sector-gran-canaria">
+<article class="tarjeta-articulo tarjeta-articulo--foto" data-categoria="empleo" id="empleo-tercer-sector-gran-canaria">
 <div class="tarjeta-articulo__media">
 <picture>
 <source srcset="../img/thumbs/recurso-empleo-tercer-sector-thumb.webp?v=20261108b" type="image/webp"/>
@@ -579,7 +581,7 @@
 </div>
 </div>
 </article>
-<article class="tarjeta-articulo tarjeta-articulo--foto" data-categoria="vivienda-empleo" id="logistica-mujeres-gran-canaria">
+<article class="tarjeta-articulo tarjeta-articulo--foto" data-categoria="empleo" id="logistica-mujeres-gran-canaria">
 <div class="tarjeta-articulo__media">
 <picture>
 <source srcset="../img/thumbs/recurso-logistica-mujeres-thumb.webp?v=20261107d" type="image/webp"/>
@@ -605,7 +607,7 @@
 </div>
 </div>
 </article>
-<article class="tarjeta-articulo tarjeta-articulo--foto" data-categoria="vivienda-empleo" id="empleo-supermercados-gran-canaria">
+<article class="tarjeta-articulo tarjeta-articulo--foto" data-categoria="empleo" id="empleo-supermercados-gran-canaria">
 <div class="tarjeta-articulo__media">
 <picture>
 <source srcset="../img/thumbs/recurso-empleo-supermercados-thumb.webp?v=20261006a" type="image/webp"/>
@@ -631,7 +633,7 @@
 </div>
 </div>
 </article>
-<article class="tarjeta-articulo tarjeta-articulo--foto" data-categoria="tramites" id="bono-social-electrico">
+<article class="tarjeta-articulo tarjeta-articulo--foto" data-categoria="vivienda" id="bono-social-electrico">
 <div class="tarjeta-articulo__media">
 <picture>
 <source srcset="../img/thumbs/recurso-bono-social-electrico-thumb.webp?v=20261006a" type="image/webp"/>
@@ -674,7 +676,7 @@
 <a aria-label="Share on LinkedIn" class="compartir-mini__boton compartir-mini__boton--linkedin" data-compartir="linkedin" href="#" rel="noopener noreferrer" target="_blank"><svg fill="currentColor" height="14" viewbox="0 0 24 24" width="14"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.1c.5-.9 1.8-1.9 3.7-1.9 4 0 4.7 2.6 4.7 6v6.2h-4v-5.5c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9v5.6H9z"></path></svg></a><a aria-label="Share on WhatsApp" class="compartir-mini__boton compartir-mini__boton--whatsapp" data-compartir="whatsapp" href="#" rel="noopener noreferrer" target="_blank"><svg fill="currentColor" height="14" viewbox="0 0 24 24" width="14"><path d="M12.04 2c-5.46 0-9.9 4.44-9.9 9.9 0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.78 1.22h.01c5.46 0 9.9-4.44 9.9-9.9 0-2.64-1.03-5.13-2.9-7-1.87-1.87-4.35-2.9-6.99-2.9zm0 18.12a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.36c0-4.53 3.68-8.21 8.21-8.21a8.16 8.16 0 0 1 5.8 2.4 8.16 8.16 0 0 1 2.41 5.8c0 4.53-3.68 8.21-8.2 8.21zm4.5-6.15c-.25-.12-1.46-.72-1.68-.8-.23-.08-.4-.12-.56.13-.17.25-.65.8-.79.96-.15.17-.29.19-.53.06-.25-.12-1.04-.38-1.98-1.22-.73-.65-1.23-1.45-1.37-1.7-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.44.12-.14.16-.24.25-.4.08-.17.04-.31-.02-.44-.06-.12-.56-1.35-.77-1.85-.2-.48-.41-.42-.56-.42h-.48c-.16 0-.43.06-.66.31-.22.25-.86.85-.86 2.08 0 1.22.89 2.4 1.01 2.57.12.17 1.76 2.68 4.25 3.75.59.26 1.06.41 1.42.52.6.19 1.14.16 1.57.1.48-.07 1.46-.6 1.67-1.16.2-.58.2-1.07.14-1.17-.06-.11-.23-.17-.48-.29z"></path></svg></a>
 </div>
 </article>
-<article class="tarjeta-articulo" data-categoria="vivienda-empleo" id="recurso-empleo-municipal">
+<article class="tarjeta-articulo" data-categoria="empleo" id="recurso-empleo-municipal">
 <div class="tarjeta-articulo__cabecera"><span class="tarjeta-articulo__icono tarjeta-articulo__icono--vivienda-empleo" aria-hidden="true"></span><span class="etiqueta etiqueta--vivienda-empleo">Resource</span></div>
 <h2>Municipal resources for finding work in Gran Canaria</h2>
 <p>Employment portals, job boards and career guidance services from the councils of San Bartolomé de Tirajana, Mogán, Las Palmas de Gran Canaria, Telde, Ingenio and Gáldar, with the requirements for each.</p>
@@ -792,7 +794,7 @@
 <a class="tarjeta-articulo__enlace" href="contacto.html"><span data-i18n="recursos.mantenteAlTanto">Stay tuned</span> <svg fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
 </div>
 </article>
-<article class="tarjeta-articulo" data-categoria="vivienda-empleo" id="vivienda-empleo-gran-canaria">
+<article class="tarjeta-articulo" data-categoria="contexto" id="vivienda-empleo-gran-canaria">
 <div class="tarjeta-articulo__cabecera"><span class="tarjeta-articulo__icono tarjeta-articulo__icono--vivienda-empleo" aria-hidden="true"></span><span class="etiqueta etiqueta--vivienda-empleo" data-i18n="recursos.viviendaEmpleo.etiqueta">Resource</span></div>
 <h2 data-i18n="recursos.viviendaEmpleo.titulo">Housing, employment and social exclusion in Gran Canaria</h2>
 <p data-i18n="recursos.viviendaEmpleo.texto">A territorial analysis by Soraya Mohamedi Mohamed, psychology graduate specialising in migration, immigration law and socio-labour insertion, with up-to-date data on housing, employment, poverty and social resources in Gran Canaria. A document designed to support social intervention and socio-labour guidance with rigorous evidence about the territory.</p>

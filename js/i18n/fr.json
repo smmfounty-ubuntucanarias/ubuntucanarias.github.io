@@ -452,9 +452,8 @@
       "instagramNota": "Lien copié et Instagram vient de s'ouvrir : il ne vous reste plus qu'à le coller dans votre story ou publication."
     },
     "filtroTodo": "Tout",
-    "filtroTramites": "Démarches et droits",
-    "filtroSalud": "Santé",
-    "filtroViviendaEmpleo": "Logement et emploi",
+    "filtroTramites": "Étrangers et droits",
+    "filtroSalud": "Santé et ressources sociales",
     "filtroContexto": "Sensibilisation",
     "noticiaFiestas": {
       "etiqueta": "Actualités",
@@ -479,7 +478,10 @@
       "fecha": "2 août 2026",
       "boton": "Continuer la lecture",
       "instagramNota": "Lien copié et Instagram vient de s'ouvrir : il ne vous reste plus qu'à le coller dans votre story ou votre publication."
-    }
+    },
+    "filtroEmpleo": "Emploi",
+    "filtroFormacion": "Formation et langues",
+    "filtroVivienda": "Logement et aides"
   },
   "noticiaPacto": {
     "etiqueta": "Actualités",

@@ -452,9 +452,8 @@
       "instagramNota": "Link copied and we've opened Instagram: just paste it into your story or post."
     },
     "filtroTodo": "All",
-    "filtroTramites": "Paperwork & rights",
-    "filtroSalud": "Health",
-    "filtroViviendaEmpleo": "Housing & employment",
+    "filtroTramites": "Immigration & rights",
+    "filtroSalud": "Health & social services",
     "filtroContexto": "Awareness",
     "noticiaFiestas": {
       "etiqueta": "News",
@@ -479,7 +478,10 @@
       "fecha": "August 2, 2026",
       "boton": "Keep reading",
       "instagramNota": "Link copied and we've opened Instagram: just paste it into your story or post."
-    }
+    },
+    "filtroEmpleo": "Employment",
+    "filtroFormacion": "Training & languages",
+    "filtroVivienda": "Housing & support"
   },
   "noticiaPacto": {
     "etiqueta": "News",
