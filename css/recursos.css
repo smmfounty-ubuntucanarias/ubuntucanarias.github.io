@@ -84,4 +84,3 @@ html[dir=rtl] .tarjeta-articulo__formato--tiempo{gap:8px}
   #rejilla-articulos .tarjeta-articulo--foto .tarjeta-articulo__cuerpo{padding:16px 18px 18px}
 }
 .blog-filtros__boton--empleo[aria-pressed=true]{background:#128C4A;border-color:#128C4A;color:#fff}
-.blog-filtros__boton--idiomas[aria-pressed=true]{background:#7A4FB5;border-color:#7A4FB5;color:#fff}

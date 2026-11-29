@@ -480,7 +480,6 @@
       "instagramNota": "تم نسخ الرابط وفتحنا إنستغرام: ما عليك سوى لصقه في قصتك أو منشورك."
     },
     "filtroEmpleo": "العمل",
-    "filtroFormacion": "التكوين واللغات",
     "filtroVivienda": "السكن والمساعدات"
   },
   "noticiaPacto": {
@@ -781,7 +780,10 @@
     "metaTitle": "منشورات — أوبونتو كناريا",
     "metaDescription": "مدونة وأخبار أوبونتو كناريا: مقالات حول الهجرة والإدماج، وأخبار القطاع في جزر الكناري.",
     "tituloBlog": "أحدث مقالات المدونة",
-    "tituloNoticias": "أحدث الأخبار"
+    "tituloNoticias": "أحدث الأخبار",
+    "filtroOrientacion": "التوجيه المهني",
+    "filtroExtranjeria": "الأجانب والإجراءات",
+    "filtroReflexiones": "تأملات"
   },
   "ofertasEmpleo": {
     "meta": {

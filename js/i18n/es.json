@@ -505,7 +505,6 @@
       "instagramNota": "Enlace copiado y hemos abierto Instagram: solo tienes que pegarlo en tu historia o publicación."
     },
     "filtroEmpleo": "Empleo",
-    "filtroFormacion": "Formación e idiomas",
     "filtroVivienda": "Vivienda y ayudas"
   },
   "noticiaPacto": {
@@ -806,7 +805,10 @@
     "metaTitle": "Publicaciones — Ubuntu Canarias",
     "metaDescription": "Blog y noticias de Ubuntu Canarias: artículos sobre migración e integración, y actualidad del sector en Canarias.",
     "tituloBlog": "Últimas entradas del blog",
-    "tituloNoticias": "Últimas noticias"
+    "tituloNoticias": "Últimas noticias",
+    "filtroOrientacion": "Orientación laboral",
+    "filtroExtranjeria": "Extranjería y trámites",
+    "filtroReflexiones": "Reflexiones"
   },
   "ofertasEmpleo": {
     "meta": {

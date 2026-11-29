@@ -23,7 +23,7 @@
 <link href="../css/recursos.css?v=20260726a" rel="stylesheet"/>
 <link href="../css/contacto.css?v=20260726a" rel="stylesheet"/>
 <link href="../css/newsletter.css?v=20260726a" rel="stylesheet"/>
-<link href="../css/publicaciones.css?v=20260804b" rel="stylesheet"/>
+<link href="../css/publicaciones.css?v=20261129a" rel="stylesheet"/>
 <link href="../css/formacion.css?v=20261001h" rel="stylesheet"/>
 </head>
 <body>
@@ -65,7 +65,9 @@
 <span class="pub-filtros__etiqueta">تصفية حسب</span>
 <div class="blog-filtros" role="group" aria-label="Filtrar publicaciones">
 <button aria-pressed="true" class="blog-filtros__boton" data-filtro="todo" data-i18n="publicaciones.filtroTodo" type="button">الكل</button>
-<button aria-pressed="false" class="blog-filtros__boton blog-filtros__boton--blog" data-filtro="blog" data-i18n="publicaciones.filtroBlog" type="button">المدونة</button>
+<button aria-pressed="false" class="blog-filtros__boton blog-filtros__boton--orientacion" data-filtro="blog" data-tema="orientacion" data-i18n="publicaciones.filtroOrientacion" type="button">التوجيه المهني</button>
+<button aria-pressed="false" class="blog-filtros__boton blog-filtros__boton--extranjeria" data-filtro="blog" data-tema="extranjeria" data-i18n="publicaciones.filtroExtranjeria" type="button">الأجانب والإجراءات</button>
+<button aria-pressed="false" class="blog-filtros__boton blog-filtros__boton--reflexion" data-filtro="blog" data-tema="reflexion" data-i18n="publicaciones.filtroReflexiones" type="button">تأملات</button>
 <button aria-pressed="false" class="blog-filtros__boton blog-filtros__boton--noticia" data-filtro="noticia" data-i18n="publicaciones.filtroNoticias" type="button">أخبار</button>
 <a class="blog-filtros__boton blog-filtros__boton--formacion" href="formacion-gratuita.html">تدريب مجاني →</a>
 </div>
@@ -90,7 +92,7 @@
 <h2 class="pub-seccion__titulo" data-i18n="publicaciones.tituloBlog"><i aria-hidden="true"></i>أحدث مقالات المدونة</h2>
 </div>
 
-<article class="pub-destacado" data-categoria="blog">
+<article class="pub-destacado" data-categoria="blog" data-tema="extranjeria">
 <div class="pub-destacado__imagen">
 <picture>
 <source srcset="../img/thumbs/blog-certificado-digital-destacado-thumb.webp?v=20261004c" type="image/webp"/>
@@ -114,7 +116,7 @@
 </article>
 
 <div class="pub-grid">
-<article class="tarjeta-articulo tarjeta-articulo--con-foto" data-categoria="blog">
+<article class="tarjeta-articulo tarjeta-articulo--con-foto" data-categoria="blog" data-tema="reflexion">
 <div class="tarjeta-articulo__miniatura">
 <picture>
 <source srcset="../img/thumbs/blog-ya-no-vivo-esperando-el-rechazo-thumb.webp?v=20261116a" type="image/webp"/>
@@ -137,7 +139,7 @@
 </div>
 </div>
 </article>
-<article class="tarjeta-articulo tarjeta-articulo--con-foto" data-categoria="blog">
+<article class="tarjeta-articulo tarjeta-articulo--con-foto" data-categoria="blog" data-tema="reflexion">
 <div class="tarjeta-articulo__miniatura">
 <picture>
 <source srcset="../img/thumbs/blog-racismo-cotidiano-thumb.webp?v=20261105a" type="image/webp"/>
@@ -160,7 +162,7 @@
 </div>
 </div>
 </article>
-<article class="tarjeta-articulo tarjeta-articulo--con-foto" data-categoria="blog">
+<article class="tarjeta-articulo tarjeta-articulo--con-foto" data-categoria="blog" data-tema="reflexion">
 <div class="tarjeta-articulo__miniatura">
 <picture>
 <source srcset="../img/thumbs/blog-empleo-e-integracion-thumb.webp?v=20261102a" type="image/webp"/>
@@ -183,7 +185,7 @@
 </div>
 </div>
 </article>
-<article class="tarjeta-articulo tarjeta-articulo--con-foto" data-categoria="blog">
+<article class="tarjeta-articulo tarjeta-articulo--con-foto" data-categoria="blog" data-tema="reflexion">
 <div class="tarjeta-articulo__miniatura">
 <picture>
 <source srcset="../img/thumbs/blog-cuanto-cuesta-una-vida-thumb.webp?v=20261102a" type="image/webp"/>
@@ -206,7 +208,7 @@
 </div>
 </div>
 </article>
-<article class="tarjeta-articulo tarjeta-articulo--con-foto" data-categoria="blog">
+<article class="tarjeta-articulo tarjeta-articulo--con-foto" data-categoria="blog" data-tema="orientacion">
 <div class="tarjeta-articulo__miniatura">
 <picture>
 <source srcset="../img/thumbs/blog-habitos-encontrar-trabajo-thumb.webp?v=20261102a" type="image/webp"/>
@@ -229,7 +231,7 @@
 </div>
 </div>
 </article>
-<article class="tarjeta-articulo tarjeta-articulo--con-foto" data-categoria="blog">
+<article class="tarjeta-articulo tarjeta-articulo--con-foto" data-categoria="blog" data-tema="orientacion">
 <div class="tarjeta-articulo__miniatura">
 <picture>
 <source srcset="../img/thumbs/blog-migrar-no-es-empezar-de-cero-thumb.webp?v=20261025b" type="image/webp"/>
@@ -252,7 +254,7 @@
 </div>
 </div>
 </article>
-<article class="tarjeta-articulo tarjeta-articulo--con-foto" data-categoria="blog">
+<article class="tarjeta-articulo tarjeta-articulo--con-foto" data-categoria="blog" data-tema="reflexion">
 <div class="tarjeta-articulo__miniatura">
 <picture>
 <source srcset="../img/thumbs/blog-doble-conciencia-racismo-thumb.webp?v=20261025a" type="image/webp"/>
@@ -275,7 +277,7 @@
 </div>
 </div>
 </article>
-<article class="tarjeta-articulo tarjeta-articulo--con-foto" data-categoria="blog">
+<article class="tarjeta-articulo tarjeta-articulo--con-foto" data-categoria="blog" data-tema="reflexion">
 <div class="tarjeta-articulo__miniatura">
 <picture>
 <source srcset="../img/thumbs/blog-aceptados-tolerados-rechazados-thumb.webp?v=20261018x" type="image/webp"/>
@@ -298,7 +300,7 @@
 </div>
 </div>
 </article>
-<article class="tarjeta-articulo tarjeta-articulo--con-foto" data-categoria="blog">
+<article class="tarjeta-articulo tarjeta-articulo--con-foto" data-categoria="blog" data-tema="orientacion">
 <div class="tarjeta-articulo__miniatura">
 <picture>
 <source srcset="../img/thumbs/blog-empresa-buena-candidata-thumb.webp?v=20261018y" type="image/webp"/>
@@ -321,7 +323,7 @@
 </div>
 </div>
 </article>
-<article class="tarjeta-articulo tarjeta-articulo--con-foto" data-categoria="blog">
+<article class="tarjeta-articulo tarjeta-articulo--con-foto" data-categoria="blog" data-tema="orientacion">
 <div class="tarjeta-articulo__miniatura">
 <picture>
 <source srcset="../img/thumbs/blog-futuro-en-los-puertos-thumb.webp?v=20261018p" type="image/webp"/>
@@ -344,7 +346,7 @@
 </div>
 </div>
 </article>
-<article class="tarjeta-articulo tarjeta-articulo--con-foto" data-categoria="blog">
+<article class="tarjeta-articulo tarjeta-articulo--con-foto" data-categoria="blog" data-tema="extranjeria">
 <div class="tarjeta-articulo__miniatura">
 <picture>
 <source srcset="../img/thumbs/blog-regularizacion-y-ahora-que-thumb.webp?v=20261025r" type="image/webp"/>
@@ -367,7 +369,7 @@
 </div>
 </div>
 </article>
-<article class="tarjeta-articulo tarjeta-articulo--con-foto" data-categoria="blog">
+<article class="tarjeta-articulo tarjeta-articulo--con-foto" data-categoria="blog" data-tema="extranjeria">
 <div class="tarjeta-articulo__miniatura">
 <picture>
 <source srcset="../img/thumbs/blog-abogado-gratuito-thumb.webp" type="image/webp"/>
@@ -390,7 +392,7 @@
 </div>
 </div>
 </article>
-<article class="tarjeta-articulo tarjeta-articulo--con-foto" data-categoria="blog">
+<article class="tarjeta-articulo tarjeta-articulo--con-foto" data-categoria="blog" data-tema="reflexion">
 <div class="tarjeta-articulo__miniatura">
 <picture>
 <source srcset="../img/thumbs/blog-por-que-ubuntu-thumb.webp?v=20261008g" type="image/webp"/>
@@ -413,7 +415,7 @@
 </div>
 </div>
 </article>
-<article class="tarjeta-articulo tarjeta-articulo--con-foto" data-categoria="blog">
+<article class="tarjeta-articulo tarjeta-articulo--con-foto" data-categoria="blog" data-tema="extranjeria">
 <div class="tarjeta-articulo__miniatura">
 <picture>
 <source srcset="../img/thumbs/blog-renovar-residencia-thumb.webp?v=20261011r" type="image/webp"/>
@@ -436,7 +438,7 @@
 </div>
 </div>
 </article>
-<article class="tarjeta-articulo tarjeta-articulo--con-foto" data-categoria="blog">
+<article class="tarjeta-articulo tarjeta-articulo--con-foto" data-categoria="blog" data-tema="orientacion">
 <div class="tarjeta-articulo__miniatura">
 <picture>
 <source srcset="../img/thumbs/blog-acreditacion-competencias-thumb.webp?v=20261007w" type="image/webp"/>
@@ -459,7 +461,7 @@
 </div>
 </div>
 </article>
-<article class="tarjeta-articulo tarjeta-articulo--con-foto" data-categoria="blog">
+<article class="tarjeta-articulo tarjeta-articulo--con-foto" data-categoria="blog" data-tema="orientacion">
 <div class="tarjeta-articulo__miniatura">
 <picture>
 <source srcset="../img/thumbs/blog-trabajar-sin-alta-thumb.webp?v=20261006d" type="image/webp"/>
@@ -482,7 +484,7 @@
 </div>
 </div>
 </article>
-<article class="tarjeta-articulo tarjeta-articulo--con-foto" data-categoria="blog">
+<article class="tarjeta-articulo tarjeta-articulo--con-foto" data-categoria="blog" data-tema="orientacion">
 <div class="tarjeta-articulo__miniatura">
 <picture>
 <source srcset="../img/thumbs/blog-lo-que-no-aparece-cv-thumb.webp?v=20261006a" type="image/webp"/>
@@ -505,7 +507,7 @@
 </div>
 </div>
 </article>
-<article class="tarjeta-articulo tarjeta-articulo--con-foto" data-categoria="blog">
+<article class="tarjeta-articulo tarjeta-articulo--con-foto" data-categoria="blog" data-tema="orientacion">
 <div class="tarjeta-articulo__miniatura">
 <picture>
 <source srcset="../img/thumbs/blog-orientar-jovenes-migrantes-thumb.webp?v=20261006b" type="image/webp"/>
@@ -528,7 +530,7 @@
 </div>
 </div>
 </article>
-<article class="tarjeta-articulo tarjeta-articulo--con-foto" data-categoria="blog">
+<article class="tarjeta-articulo tarjeta-articulo--con-foto" data-categoria="blog" data-tema="extranjeria">
 <div class="tarjeta-articulo__miniatura">
 <picture>
 <source srcset="../img/thumbs/blog-nacionalidad-hero-thumb.webp?v=20261004a" type="image/webp"/>
@@ -551,7 +553,7 @@
 </div>
 </div>
 </article>
-<article class="tarjeta-articulo tarjeta-articulo--con-foto" data-categoria="blog">
+<article class="tarjeta-articulo tarjeta-articulo--con-foto" data-categoria="blog" data-tema="orientacion">
 <div class="tarjeta-articulo__miniatura">
 <picture>
 <source srcset="../img/thumbs/blog-guia-infojobs-hero-thumb.webp?v=20260930a" type="image/webp"/>
@@ -574,7 +576,7 @@
 </div>
 </div>
 </article>
-<article class="tarjeta-articulo tarjeta-articulo--con-foto" data-categoria="blog">
+<article class="tarjeta-articulo tarjeta-articulo--con-foto" data-categoria="blog" data-tema="orientacion">
 <div class="tarjeta-articulo__miniatura">
 <picture>
 <source srcset="../img/thumbs/blog-guia-glassdoor-hero-thumb.webp?v=20260930a" type="image/webp"/>
@@ -597,7 +599,7 @@
 </div>
 </div>
 </article>
-<article class="tarjeta-articulo tarjeta-articulo--con-foto" data-categoria="blog">
+<article class="tarjeta-articulo tarjeta-articulo--con-foto" data-categoria="blog" data-tema="orientacion">
 <div class="tarjeta-articulo__miniatura">
 <picture>
 <source srcset="../img/thumbs/blog-guia-linkedin-hero-thumb.webp?v=20260930a" type="image/webp"/>
@@ -620,7 +622,7 @@
 </div>
 </div>
 </article>
-<article class="tarjeta-articulo tarjeta-articulo--con-foto" data-categoria="blog">
+<article class="tarjeta-articulo tarjeta-articulo--con-foto" data-categoria="blog" data-tema="orientacion">
 <div class="tarjeta-articulo__miniatura">
 <picture>
 <source srcset="../img/thumbs/blog-antes-de-aceptar-trabajo-hero-thumb.webp?v=20260927d" type="image/webp"/>
@@ -643,7 +645,7 @@
 </div>
 </div>
 </article>
-<article class="tarjeta-articulo tarjeta-articulo--con-foto" data-categoria="blog">
+<article class="tarjeta-articulo tarjeta-articulo--con-foto" data-categoria="blog" data-tema="orientacion">
 <div class="tarjeta-articulo__miniatura">
 <picture>
 <source srcset="../img/thumbs/blog-homologacion-titulos-hero-thumb.webp?v=20260922a" type="image/webp"/>
@@ -665,7 +667,7 @@
 </div>
 </div>
 </article>
-<article class="tarjeta-articulo tarjeta-articulo--con-foto" data-categoria="blog">
+<article class="tarjeta-articulo tarjeta-articulo--con-foto" data-categoria="blog" data-tema="orientacion">
 <div class="tarjeta-articulo__miniatura">
 <picture>
 <source srcset="../img/thumbs/blog-cv-sistemas-ats-hero-thumb.webp?v=20260927a" type="image/webp"/>
@@ -688,7 +690,7 @@
 </div>
 </div>
 </article>
-<article class="tarjeta-articulo tarjeta-articulo--con-foto" data-categoria="blog">
+<article class="tarjeta-articulo tarjeta-articulo--con-foto" data-categoria="blog" data-tema="orientacion">
 <div class="tarjeta-articulo__miniatura">
 <picture>
 <source srcset="../img/thumbs/blog-como-hacer-cv-hero-thumb.webp" type="image/webp"/>
@@ -711,7 +713,7 @@
 </div>
 </div>
 </article>
-<article class="tarjeta-articulo tarjeta-articulo--con-foto" data-categoria="blog">
+<article class="tarjeta-articulo tarjeta-articulo--con-foto" data-categoria="blog" data-tema="orientacion">
 <div class="tarjeta-articulo__miniatura">
 <picture>
 <source srcset="../img/thumbs/blog-entrevista-trabajo-hero-thumb.webp?v=20260901a" type="image/webp"/>
@@ -734,7 +736,7 @@
 </div>
 </div>
 </article>
-<article class="tarjeta-articulo tarjeta-articulo--con-foto" data-categoria="blog">
+<article class="tarjeta-articulo tarjeta-articulo--con-foto" data-categoria="blog" data-tema="extranjeria">
 <div class="tarjeta-articulo__miniatura">
 <picture>
 <source srcset="../img/thumbs/blog-empadronamiento-hero-thumb.webp?v=20260901a" type="image/webp"/>
@@ -757,7 +759,7 @@
 </div>
 </div>
 </article>
-<article class="tarjeta-articulo tarjeta-articulo--con-foto" data-categoria="blog">
+<article class="tarjeta-articulo tarjeta-articulo--con-foto" data-categoria="blog" data-tema="reflexion">
 <div class="tarjeta-articulo__miniatura">
 <picture>
 <source srcset="../img/thumbs/blog-identidad-migrante-hero-thumb.webp?v=20260731b" type="image/webp"/>
@@ -780,7 +782,7 @@
 </div>
 </div>
 </article>
-<article class="tarjeta-articulo tarjeta-articulo--con-foto" data-categoria="blog">
+<article class="tarjeta-articulo tarjeta-articulo--con-foto" data-categoria="blog" data-tema="reflexion">
 <div class="tarjeta-articulo__miniatura">
 <picture>
 <source srcset="../img/thumbs/blog-biculturalidad-hero-thumb.webp" type="image/webp"/>
@@ -803,7 +805,7 @@
 </div>
 </div>
 </article>
-<article class="tarjeta-articulo tarjeta-articulo--con-foto" data-categoria="blog">
+<article class="tarjeta-articulo tarjeta-articulo--con-foto" data-categoria="blog" data-tema="reflexion">
 <div class="tarjeta-articulo__miniatura">
 <picture>
 <source srcset="../img/thumbs/blog-mar-muro-hero-thumb.webp?v=20260731a" type="image/webp"/>
@@ -826,7 +828,7 @@
 </div>
 </div>
 </article>
-<article class="tarjeta-articulo tarjeta-articulo--con-foto" data-categoria="blog">
+<article class="tarjeta-articulo tarjeta-articulo--con-foto" data-categoria="blog" data-tema="reflexion">
 <div class="tarjeta-articulo__miniatura">
 <picture>
 <source srcset="../img/thumbs/blog-culpa-migratoria-hero-thumb.webp?v=20260726c" type="image/webp"/>
@@ -849,7 +851,7 @@
 </div>
 </div>
 </article>
-<article class="tarjeta-articulo tarjeta-articulo--con-foto" data-categoria="blog">
+<article class="tarjeta-articulo tarjeta-articulo--con-foto" data-categoria="blog" data-tema="reflexion">
 <div class="tarjeta-articulo__miniatura">
 <picture>
 <source srcset="../img/thumbs/blog-duelo-migratorio-hero-thumb.webp?v=20260726c" type="image/webp"/>
@@ -872,7 +874,7 @@
 </div>
 </div>
 </article>
-<article class="tarjeta-articulo tarjeta-articulo--con-foto" data-categoria="blog">
+<article class="tarjeta-articulo tarjeta-articulo--con-foto" data-categoria="blog" data-tema="orientacion">
 <div class="tarjeta-articulo__miniatura">
 <picture>
 <source srcset="../img/thumbs/blog-primera-cita-orientacion-thumb.webp?v=20260801a" type="image/webp"/>
@@ -895,7 +897,7 @@
 </div>
 </div>
 </article>
-<article class="tarjeta-articulo tarjeta-articulo--con-foto" data-categoria="blog">
+<article class="tarjeta-articulo tarjeta-articulo--con-foto" data-categoria="blog" data-tema="orientacion">
 <div class="tarjeta-articulo__miniatura">
 <picture>
 <source srcset="../img/thumbs/que-hacemos-acompanamiento-thumb.webp?v=20260726c" type="image/webp"/>
@@ -1321,20 +1323,29 @@
   var botones = document.querySelectorAll('.blog-filtros__boton');
   var contenidoBloques = document.querySelectorAll('[data-bloque]:not(.pagina-hero-simple)');
   var heroBloques = document.querySelectorAll('.pagina-hero-simple[data-bloque]');
-  botones.forEach(function (boton) {
-    boton.addEventListener('click', function () {
-      botones.forEach(function (b) { b.setAttribute('aria-pressed', 'false'); });
-      boton.setAttribute('aria-pressed', 'true');
-      var filtro = boton.getAttribute('data-filtro');
-      contenidoBloques.forEach(function (bloque) {
-        bloque.hidden = !(filtro === 'todo' || bloque.getAttribute('data-bloque') === filtro);
-      });
-      heroBloques.forEach(function (bloque) {
-        var esElBloqueBlog = bloque.getAttribute('data-bloque') === 'blog';
-        bloque.hidden = filtro === 'todo' ? !esElBloqueBlog : bloque.getAttribute('data-bloque') !== filtro;
-      });
+  var tarjetasBlog = document.querySelectorAll('[data-bloque="blog"] [data-tema]');
+  function aplicar(boton) {
+    botones.forEach(function (b) { b.setAttribute('aria-pressed', 'false'); });
+    boton.setAttribute('aria-pressed', 'true');
+    var filtro = boton.getAttribute('data-filtro');
+    var tema = boton.getAttribute('data-tema');
+    contenidoBloques.forEach(function (bloque) {
+      bloque.hidden = !(filtro === 'todo' || bloque.getAttribute('data-bloque') === filtro);
     });
+    heroBloques.forEach(function (bloque) {
+      var esElBloqueBlog = bloque.getAttribute('data-bloque') === 'blog';
+      bloque.hidden = filtro === 'todo' ? !esElBloqueBlog : bloque.getAttribute('data-bloque') !== filtro;
+    });
+    tarjetasBlog.forEach(function (t) { t.hidden = !!tema && t.getAttribute('data-tema') !== tema; });
+  }
+  botones.forEach(function (boton) {
+    boton.addEventListener('click', function () { aplicar(boton); });
   });
+  var pedido = new URLSearchParams(location.search).get('tema');
+  if (pedido) {
+    var b = document.querySelector('.blog-filtros__boton[data-tema="' + pedido + '"]');
+    if (b) { aplicar(b); var r = document.getElementById('rejilla-blog'); if (r) setTimeout(function () { r.scrollIntoView({ block: 'start' }); }, 150); }
+  }
 })();
 </script>
 <script>

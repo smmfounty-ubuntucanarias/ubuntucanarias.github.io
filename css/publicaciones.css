@@ -134,3 +134,7 @@ html[dir=rtl] .pub-masthead__imagen:before{left:auto;right:-20px}
   .boletin-banner__acciones{flex-direction:column;align-items:flex-start;gap:10px}
 }
 html[dir=rtl] .boletin-banner__contenido{text-align:right;direction:rtl}
+.pub-filtros .blog-filtros__boton--orientacion[aria-pressed=true]{background:#128C4A;border-color:#128C4A}
+.pub-filtros .blog-filtros__boton--extranjeria[aria-pressed=true]{background:var(--azul-oscuro);border-color:var(--azul-oscuro)}
+.pub-filtros .blog-filtros__boton--reflexion[aria-pressed=true]{background:var(--amarillo);border-color:var(--amarillo);color:var(--azul-oscuro)}
+[data-tema][hidden]{display:none!important}

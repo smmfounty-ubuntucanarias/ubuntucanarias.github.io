@@ -480,7 +480,6 @@
       "instagramNota": "Lien copié et Instagram vient de s'ouvrir : il ne vous reste plus qu'à le coller dans votre story ou votre publication."
     },
     "filtroEmpleo": "Emploi",
-    "filtroFormacion": "Formation et langues",
     "filtroVivienda": "Logement et aides"
   },
   "noticiaPacto": {
@@ -781,7 +780,10 @@
     "metaTitle": "Publications — Ubuntu Canarias",
     "metaDescription": "Blog et actualités d'Ubuntu Canarias : articles sur la migration et l'intégration, et actualité du secteur aux Canaries.",
     "tituloBlog": "Derniers articles du blog",
-    "tituloNoticias": "Dernières actualités"
+    "tituloNoticias": "Dernières actualités",
+    "filtroOrientacion": "Orientation professionnelle",
+    "filtroExtranjeria": "Étrangers et démarches",
+    "filtroReflexiones": "Réflexions"
   },
   "ofertasEmpleo": {
     "meta": {
