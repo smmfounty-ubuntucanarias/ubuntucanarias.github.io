@@ -4,3 +4,11 @@
 .contenedor-legal a.boton{text-decoration:none}
 .contenedor-legal a.boton-primario{color:var(--blanco)}
 .contenedor-legal .compartir-mini__boton--linkedin{color:var(--blanco)}
+
+/* Tabla de convenios (Transparencia) */
+.tabla-convenios__marco{overflow-x:auto;margin:16px 0}
+.tabla-convenios{width:100%;border-collapse:collapse;font-size:14.5px;background:#fff;border:1px solid var(--borde);border-radius:12px;overflow:hidden}
+.tabla-convenios th{background:var(--turquesa-suave);color:var(--azul);text-align:start;font-weight:700;padding:10px 12px;font-size:13px;text-transform:uppercase;letter-spacing:.04em}
+.tabla-convenios td{padding:10px 12px;border-top:1px solid var(--borde);vertical-align:top;line-height:1.45}
+.tabla-convenios td:nth-child(4){white-space:nowrap}
+@media(max-width:640px){.tabla-convenios thead{display:none}.tabla-convenios,.tabla-convenios tbody,.tabla-convenios tr,.tabla-convenios td{display:block;width:100%}.tabla-convenios tr{border-top:1px solid var(--borde);padding:8px 0}.tabla-convenios td{border:0;padding:4px 12px}.tabla-convenios td::before{content:attr(data-label);display:block;font-size:11.5px;font-weight:700;text-transform:uppercase;color:var(--texto-suave)}.tabla-convenios td:nth-child(4){white-space:normal}}

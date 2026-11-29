@@ -120,3 +120,20 @@ html[dir=rtl] .avatares-equipo img:first-child{margin-right:0}
 .guia-subtitulos__cuerpo img{width:100%;display:block}
 @media(max-width:640px){.guia-subtitulos--abierta{max-height:min(620px,78vh)}}
 @media(prefers-reduced-motion:reduce){.guia-subtitulos,.video-facade__ayuda{transition:none}}
+
+/* Trabajamos en red */
+.seccion-red{padding:64px 0}
+.seccion-red__intro{max-width:720px;margin:12px auto 0;color:var(--texto-suave);font-size:16px;line-height:1.6}
+.red-entidades{list-style:none;margin:32px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}
+.red-entidad{display:block;border-top:4px solid var(--turquesa);background:var(--blanco);border:1px solid var(--borde);border-radius:var(--radio-m);padding:18px;box-shadow:var(--sombra-s)}
+.red-entidad strong{display:block;color:var(--azul);font-size:16px;margin-bottom:4px}
+.red-entidad p{margin:0;font-size:14px;line-height:1.5;color:var(--texto-suave)}
+.seccion-red__compass{text-align:center;margin:24px 0 0;color:var(--azul);font-weight:600}
+.seccion-red__empresas{text-align:center;margin:24px auto 0;max-width:720px;color:var(--texto);font-size:15.5px;line-height:1.6}
+.seccion-red__empresas+.seccion-red__compass{margin-top:10px}
+.seccion-red__ver{text-align:center;margin:14px 0 0}
+.seccion-red__ver a{color:var(--turquesa);font-weight:700;text-decoration:none}
+.seccion-red__ver a:hover{text-decoration:underline}
+.seccion-red__cta{margin:32px auto 0;max-width:900px;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;background:var(--turquesa-suave);border-radius:var(--radio-m);padding:24px 28px}
+.seccion-red__cta h3{margin:0 0 6px;color:var(--azul);font-size:19px}
+.seccion-red__cta p{margin:0;color:var(--texto);font-size:15px;line-height:1.55;max-width:560px}
