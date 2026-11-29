@@ -137,3 +137,4 @@ html[dir=rtl] .avatares-equipo img:first-child{margin-right:0}
 .seccion-red__cta{margin:32px auto 0;max-width:900px;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;background:var(--turquesa-suave);border-radius:var(--radio-m);padding:24px 28px}
 .seccion-red__cta h3{margin:0 0 6px;color:var(--azul);font-size:19px}
 .seccion-red__cta p{margin:0;color:var(--texto);font-size:15px;line-height:1.55;max-width:560px}
+.seccion-red{border-top:1px solid var(--borde);border-bottom:1px solid var(--borde)}
