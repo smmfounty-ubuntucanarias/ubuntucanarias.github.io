@@ -205,6 +205,3696 @@ const OFERTAS_SEMANA = [
     "enlace": "https://gloriapalaceth.nivimu.net/ofertas"
   },
   {
+    "area": "construccion",
+    "categoria": {
+      "es": "Construcción y Mantenimiento",
+      "en": "Construction & Maintenance",
+      "fr": "Construction et maintenance",
+      "ar": "البناء والصيانة",
+      "pt": "Construção e Manutenção"
+    },
+    "puesto": {
+      "es": "Ingeniero/a mecánico/a o industrial (vehículos industriales)",
+      "en": "Mechanical or industrial engineer (commercial vehicles)",
+      "fr": "Ingénieur·e mécanique ou industriel·le (véhicules industriels)",
+      "ar": "مهندس/ة ميكانيكي/ة أو صناعي/ة (مركبات صناعية)",
+      "pt": "Engenheiro/a mecânico/a ou industrial (veículos industriais)"
+    },
+    "empresa": "Jetselling",
+    "ubicacion": "Agüimes",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 30/11/2026)",
+      "en": "Shared this week (checked 11/30/2026)",
+      "fr": "Partagée cette semaine (vérifié le 30/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 30/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 30/11/2026)"
+    },
+    "requisitos": {
+      "es": "Interés por la mecánica y la coordinación de equipos. Se valora experiencia en automoción o mantenimiento, aunque también estudian perfiles con menos trayectoria. Carné B.",
+      "en": "Interest in mechanics and team coordination. Experience in automotive or maintenance is a plus, but they also consider less experienced profiles. Driving licence B.",
+      "fr": "Intérêt pour la mécanique et la coordination d’équipes. L’expérience en automobile ou maintenance est un plus, mais les profils moins expérimentés sont aussi étudiés. Permis B.",
+      "ar": "الاهتمام بالميكانيك وتنسيق الفرق. تُقدَّر الخبرة في السيارات أو الصيانة، مع دراسة ملفات أقل خبرة أيضًا. رخصة قيادة B.",
+      "pt": "Interesse por mecânica e coordenação de equipas. Valoriza-se experiência em automóvel ou manutenção, mas também consideram perfis com menos percurso. Carta B."
+    },
+    "enlace": "https://www.infojobs.net/aguimes/ingeniero-mecanico-o-industrial-vehiculos-industriales/of-id2dc25750241baa97a2327c3b3e8f2"
+  },
+  {
+    "area": "hosteleria",
+    "categoria": {
+      "es": "Hostelería y Restauración",
+      "en": "Hospitality & Catering",
+      "fr": "Hôtellerie et restauration",
+      "ar": "الضيافة والمطاعم",
+      "pt": "Hotelaria e Restauração"
+    },
+    "puesto": {
+      "es": "Camarero/a de barra",
+      "en": "Bar staff",
+      "fr": "Serveur·se au comptoir",
+      "ar": "نادل/ة بار",
+      "pt": "Empregado/a de balcão"
+    },
+    "empresa": "Cafetería Yazmina",
+    "ubicacion": "Telde",
+    "jornada": {
+      "es": "Lunes a viernes de 7:00 a 15:00 y sábados de 7:00 a 12:00.",
+      "en": "Monday to Friday 7:00–15:00 and Saturdays 7:00–12:00.",
+      "fr": "Du lundi au vendredi de 7h à 15h et le samedi de 7h à 12h.",
+      "ar": "من الاثنين إلى الجمعة من 7:00 إلى 15:00 والسبت من 7:00 إلى 12:00.",
+      "pt": "Segunda a sexta das 7:00 às 15:00 e sábados das 7:00 às 12:00."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 30/11/2026)",
+      "en": "Shared this week (checked 11/30/2026)",
+      "fr": "Partagée cette semaine (vérifié le 30/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 30/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 30/11/2026)"
+    },
+    "requisitos": {
+      "es": "Trabajo a ritmo alto, orientación al cliente y trabajo en equipo.",
+      "en": "Fast-paced work, customer focus and teamwork.",
+      "fr": "Rythme soutenu, sens du client et travail en équipe.",
+      "ar": "عمل بوتيرة سريعة، توجّه نحو الزبائن وعمل جماعي.",
+      "pt": "Ritmo de trabalho elevado, orientação para o cliente e trabalho em equipa."
+    },
+    "enlace": "https://www.infojobs.net/telde/camarero-barra/of-i859e236ad34ca0b98b31b77db90349"
+  },
+  {
+    "area": "construccion",
+    "categoria": {
+      "es": "Construcción y Mantenimiento",
+      "en": "Construction & Maintenance",
+      "fr": "Construction et maintenance",
+      "ar": "البناء والصيانة",
+      "pt": "Construção e Manutenção"
+    },
+    "puesto": {
+      "es": "Jefe/a de obra",
+      "en": "Site manager",
+      "fr": "Chef·fe de chantier",
+      "ar": "رئيس/ة ورشة بناء",
+      "pt": "Chefe de obra"
+    },
+    "empresa": "Obras de Construcción e Instalaciones (OCISA)",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 30/11/2026)",
+      "en": "Shared this week (checked 11/30/2026)",
+      "fr": "Partagée cette semaine (vérifié le 30/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 30/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 30/11/2026)"
+    },
+    "requisitos": {
+      "es": "Titulación en Arquitectura Técnica, Ingeniería de Obras Públicas o de Caminos. Experiencia en gestión de obras de edificación u obra civil. Se valora experiencia con REMO.",
+      "en": "Degree in Technical Architecture or Civil/Public Works Engineering. Experience managing building or civil works. Experience with REMO is a plus.",
+      "fr": "Diplôme d’architecte technique ou d’ingénieur en travaux publics/génie civil. Expérience en gestion de chantiers de bâtiment ou de génie civil. REMO est un plus.",
+      "ar": "شهادة في الهندسة المعمارية التقنية أو هندسة الأشغال العامة. خبرة في إدارة مشاريع البناء أو الأشغال المدنية. تُقدَّر الخبرة في برنامج REMO.",
+      "pt": "Formação em Arquitetura Técnica ou Engenharia Civil/Obras Públicas. Experiência na gestão de obras de edificação ou obra civil. Valoriza-se experiência com REMO."
+    },
+    "enlace": "https://www.infojobs.net/las-palmas-de-gran-canaria/jefe-obra/of-iee9d0457054f22a9a40dbacfd2a48e"
+  },
+  {
+    "area": "administracion",
+    "categoria": {
+      "es": "Administración/Oficinas",
+      "en": "Administration/Office",
+      "fr": "Administration/Bureau",
+      "ar": "الإدارة/المكاتب",
+      "pt": "Administração/Escritórios"
+    },
+    "puesto": {
+      "es": "Técnico/a administrativo/a",
+      "en": "Administrative officer",
+      "fr": "Technicien·ne administratif·ve",
+      "ar": "تقني/ة إداري/ة",
+      "pt": "Técnico/a administrativo/a"
+    },
+    "empresa": "Applus+ Energy & Industry",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 30/11/2026)",
+      "en": "Shared this week (checked 11/30/2026)",
+      "fr": "Partagée cette semaine (vérifié le 30/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 30/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 30/11/2026)"
+    },
+    "requisitos": {
+      "es": "Formación relacionada con el puesto y experiencia previa en tareas similares.",
+      "en": "Relevant training and previous experience in similar tasks.",
+      "fr": "Formation liée au poste et expérience dans des tâches similaires.",
+      "ar": "تكوين مرتبط بالوظيفة وخبرة سابقة في مهام مشابهة.",
+      "pt": "Formação relacionada com a função e experiência prévia em tarefas semelhantes."
+    },
+    "enlace": "https://www.infojobs.net/las-palmas-de-gran-canaria/tecnico-administrativo/of-ie3afa462ef41bfb1109601e1ff5661"
+  },
+  {
+    "area": "comercio",
+    "categoria": {
+      "es": "Comercio y Ventas",
+      "en": "Retail & Sales",
+      "fr": "Commerce et vente",
+      "ar": "التجارة والمبيعات",
+      "pt": "Comércio e Vendas"
+    },
+    "puesto": {
+      "es": "Encargado/a de sección",
+      "en": "Section supervisor",
+      "fr": "Responsable de rayon",
+      "ar": "مسؤول/ة قسم",
+      "pt": "Encarregado/a de secção"
+    },
+    "empresa": "Obramat (Almacén Jinámar)",
+    "ubicacion": "Jinámar (Las Palmas de Gran Canaria)",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 30/11/2026)",
+      "en": "Shared this week (checked 11/30/2026)",
+      "fr": "Partagée cette semaine (vérifié le 30/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 30/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 30/11/2026)"
+    },
+    "requisitos": {
+      "es": "3 años de experiencia como encargado/a en gran distribución o retail, coordinando equipos. Carné de conducir y vehículo propio.",
+      "en": "3 years’ experience as a supervisor in large retail, leading teams. Driving licence and own vehicle.",
+      "fr": "3 ans d’expérience comme responsable en grande distribution ou retail, en coordonnant des équipes. Permis et véhicule personnel.",
+      "ar": "خبرة 3 سنوات كمسؤول/ة في التوزيع الكبير أو البيع بالتجزئة مع تنسيق الفرق. رخصة قيادة وسيارة خاصة.",
+      "pt": "3 anos de experiência como encarregado/a em grande distribuição ou retalho, a coordenar equipas. Carta de condução e viatura própria."
+    },
+    "enlace": "https://www.infojobs.net/las-palmas-de-gran-canaria/almacen-jinamar_encargado-seccion-evolutivo/of-i043b8e72dd4c699a83f73e6cef3e6a"
+  },
+  {
+    "area": "administracion",
+    "categoria": {
+      "es": "Administración/Oficinas",
+      "en": "Administration/Office",
+      "fr": "Administration/Bureau",
+      "ar": "الإدارة/المكاتب",
+      "pt": "Administração/Escritórios"
+    },
+    "puesto": {
+      "es": "Administrativo/a contable",
+      "en": "Accounting clerk",
+      "fr": "Employé·e administratif·ve comptable",
+      "ar": "موظف/ة إداري/ة في المحاسبة",
+      "pt": "Administrativo/a de contabilidade"
+    },
+    "empresa": "Empresa de transporte",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 30/11/2026)",
+      "en": "Shared this week (checked 11/30/2026)",
+      "fr": "Partagée cette semaine (vérifié le 30/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 30/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 30/11/2026)"
+    },
+    "requisitos": {
+      "es": "Grado Superior en Administración y Finanzas. Experiencia en caja, arqueos, cobros y pagos, conciliaciones bancarias y ERP.",
+      "en": "Higher VET in Administration and Finance. Experience with cash handling, payments, bank reconciliations and ERP.",
+      "fr": "BTS Administration et finances. Expérience en caisse, encaissements et paiements, rapprochements bancaires et ERP.",
+      "ar": "شهادة تقني عالٍ في الإدارة والمالية. خبرة في الصندوق والتحصيل والدفع والمطابقات البنكية وبرامج ERP.",
+      "pt": "Curso Superior de Administração e Finanças. Experiência em caixa, cobranças e pagamentos, reconciliações bancárias e ERP."
+    },
+    "enlace": "https://www.infojobs.net/las-palmas-de-gran-canaria/administrativo-contable/of-icd2041e60242298c3369d50c7da4d2"
+  },
+  {
+    "area": "administracion",
+    "categoria": {
+      "es": "Administración/Oficinas",
+      "en": "Administration/Office",
+      "fr": "Administration/Bureau",
+      "ar": "الإدارة/المكاتب",
+      "pt": "Administração/Escritórios"
+    },
+    "puesto": {
+      "es": "Administrativo/a de aduanas",
+      "en": "Customs clerk",
+      "fr": "Employé·e administratif·ve en douane",
+      "ar": "موظف/ة إداري/ة في الجمارك",
+      "pt": "Administrativo/a aduaneiro/a"
+    },
+    "empresa": "Empresa de transporte",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 30/11/2026)",
+      "en": "Shared this week (checked 11/30/2026)",
+      "fr": "Partagée cette semaine (vérifié le 30/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 30/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 30/11/2026)"
+    },
+    "requisitos": {
+      "es": "Grado Superior en Comercio Internacional o Transporte y Logística. 2 años de experiencia en agencia de aduanas o transitaria, elaboración de DUAs e Incoterms.",
+      "en": "Higher VET in International Trade or Transport and Logistics. 2 years’ experience in a customs or freight agency, customs declarations (DUA) and Incoterms.",
+      "fr": "BTS Commerce international ou Transport et logistique. 2 ans d’expérience en agence en douane ou transitaire, déclarations en douane (DUA) et Incoterms.",
+      "ar": "شهادة تقني عالٍ في التجارة الدولية أو النقل واللوجستيك. خبرة سنتين في وكالة جمركية أو شحن، وإعداد التصاريح الجمركية (DUA) وIncoterms.",
+      "pt": "Curso Superior de Comércio Internacional ou Transportes e Logística. 2 anos de experiência em despachante ou transitário, declarações aduaneiras (DUA) e Incoterms."
+    },
+    "enlace": "https://www.infojobs.net/las-palmas-de-gran-canaria/administrativo/of-i40400ae612413aa2c273a5e8f24958"
+  },
+  {
+    "area": "administracion",
+    "categoria": {
+      "es": "Administración/Oficinas",
+      "en": "Administration/Office",
+      "fr": "Administration/Bureau",
+      "ar": "الإدارة/المكاتب",
+      "pt": "Administração/Escritórios"
+    },
+    "puesto": {
+      "es": "Administrativo/a (prestaciones)",
+      "en": "Administrative assistant (benefits)",
+      "fr": "Employé·e administratif·ve (prestations)",
+      "ar": "موظف/ة إداري/ة (الإعانات)",
+      "pt": "Administrativo/a (prestações)"
+    },
+    "empresa": "MC Mutual",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 30/11/2026)",
+      "en": "Shared this week (checked 11/30/2026)",
+      "fr": "Partagée cette semaine (vérifié le 30/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 30/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 30/11/2026)"
+    },
+    "requisitos": {
+      "es": "CFGS Administrativo, Grado en Relaciones Laborales o similar. Experiencia en tareas administrativas y atención al público. Se valora experiencia en asesorías, gestorías o mutuas.",
+      "en": "Higher VET in Administration, Labour Relations degree or similar. Experience in admin and customer service. Experience in advisory firms or mutual insurers is a plus.",
+      "fr": "BTS administratif, licence en relations du travail ou similaire. Expérience administrative et d’accueil du public. Cabinets de conseil ou mutuelles : un plus.",
+      "ar": "شهادة تقني عالٍ في الإدارة أو العلاقات المهنية أو ما شابه. خبرة في المهام الإدارية واستقبال الجمهور. تُقدَّر الخبرة في مكاتب الاستشارات أو التعاضديات.",
+      "pt": "CFGS Administrativo, licenciatura em Relações Laborais ou semelhante. Experiência administrativa e de atendimento ao público. Valoriza-se experiência em gabinetes ou mútuas."
+    },
+    "enlace": "https://www.infojobs.net/las-palmas-de-gran-canaria/administrativo-las-palmas/of-i24c5daef1547f5b3951860ba41a705"
+  },
+  {
+    "area": "comercio",
+    "categoria": {
+      "es": "Comercio y Ventas",
+      "en": "Retail & Sales",
+      "fr": "Commerce et vente",
+      "ar": "التجارة والمبيعات",
+      "pt": "Comércio e Vendas"
+    },
+    "puesto": {
+      "es": "Promotor/a comercial (hostelería y café)",
+      "en": "Sales representative (hospitality and coffee)",
+      "fr": "Promoteur·rice commercial·e (CHR et café)",
+      "ar": "مندوب/ة مبيعات (المقاهي والضيافة)",
+      "pt": "Promotor/a comercial (hotelaria e café)"
+    },
+    "empresa": "Templo Food Services",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 30/11/2026)",
+      "en": "Shared this week (checked 11/30/2026)",
+      "fr": "Partagée cette semaine (vérifié le 30/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 30/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 30/11/2026)"
+    },
+    "requisitos": {
+      "es": "2 años de experiencia en ventas a bares y cafeterías. Se valora conocer el sector del café. Formación en manipulación de alimentos.",
+      "en": "2 years’ experience selling to bars and cafés. Knowledge of the coffee sector is a plus. Food handling training.",
+      "fr": "2 ans d’expérience en vente aux bars et cafés. La connaissance du café est un plus. Formation en hygiène alimentaire.",
+      "ar": "خبرة سنتين في البيع للحانات والمقاهي. تُقدَّر معرفة قطاع القهوة. تكوين في التعامل مع الأغذية.",
+      "pt": "2 anos de experiência em vendas a bares e cafetarias. Valoriza-se conhecer o setor do café. Formação em manipulação de alimentos."
+    },
+    "enlace": "https://www.infojobs.net/las-palmas-de-gran-canaria/promotor-comercial/of-i6c5c374f584fc29b5dc269308cea27"
+  },
+  {
+    "area": "comercio",
+    "categoria": {
+      "es": "Comercio y Ventas",
+      "en": "Retail & Sales",
+      "fr": "Commerce et vente",
+      "ar": "التجارة والمبيعات",
+      "pt": "Comércio e Vendas"
+    },
+    "puesto": {
+      "es": "Personal de supermercado",
+      "en": "Supermarket staff",
+      "fr": "Personnel de supermarché",
+      "ar": "عمال/عاملات سوبرماركت",
+      "pt": "Pessoal de supermercado"
+    },
+    "empresa": "Mercadona",
+    "ubicacion": "Mogán",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 30/11/2026)",
+      "en": "Shared this week (checked 11/30/2026)",
+      "fr": "Partagée cette semaine (vérifié le 30/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 30/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 30/11/2026)"
+    },
+    "requisitos": {
+      "es": "Gusto por atender a la clientela y por trabajar en un entorno dinámico.",
+      "en": "Enjoy serving customers and working in a dynamic environment.",
+      "fr": "Goût du contact client et d’un environnement dynamique.",
+      "ar": "حب خدمة الزبائن والعمل في بيئة نشيطة.",
+      "pt": "Gosto por atender clientes e trabalhar num ambiente dinâmico."
+    },
+    "enlace": "https://www.infojobs.net/mogan/personal-supermercado-mogan/of-if17df53b654f0ab4fba297965f3045"
+  },
+  {
+    "area": "construccion",
+    "categoria": {
+      "es": "Construcción y Mantenimiento",
+      "en": "Construction & Maintenance",
+      "fr": "Construction et maintenance",
+      "ar": "البناء والصيانة",
+      "pt": "Construção e Manutenção"
+    },
+    "puesto": {
+      "es": "Frigorista",
+      "en": "Refrigeration technician",
+      "fr": "Frigoriste",
+      "ar": "تقني/ة تبريد",
+      "pt": "Técnico/a de frio"
+    },
+    "empresa": "Servatur",
+    "ubicacion": "Puerto Rico y Playa del Inglés",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 30/11/2026)",
+      "en": "Shared this week (checked 11/30/2026)",
+      "fr": "Partagée cette semaine (vérifié le 30/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 30/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 30/11/2026)"
+    },
+    "requisitos": {
+      "es": "Titulación de técnico/a en instalaciones frigoríficas y climatización. Un año de experiencia. Se valora conocer maquinaria de cocina.",
+      "en": "Technician qualification in refrigeration and air conditioning. One year’s experience. Knowledge of kitchen equipment is a plus.",
+      "fr": "Diplôme de technicien·ne en froid et climatisation. Un an d’expérience. Connaissance du matériel de cuisine appréciée.",
+      "ar": "شهادة تقني/ة في التبريد والتكييف. خبرة سنة. تُقدَّر معرفة معدات المطبخ.",
+      "pt": "Curso de técnico/a de instalações de frio e climatização. Um ano de experiência. Valoriza-se conhecer equipamento de cozinha."
+    },
+    "enlace": "https://www.infojobs.net/puerto-rico/frigorista-gran-canaria/of-ia132a25b06429ea44fc305db677009"
+  },
+  {
+    "area": "administracion",
+    "categoria": {
+      "es": "Administración/Oficinas",
+      "en": "Administration/Office",
+      "fr": "Administration/Bureau",
+      "ar": "الإدارة/المكاتب",
+      "pt": "Administração/Escritórios"
+    },
+    "puesto": {
+      "es": "Delegado/a de base",
+      "en": "Branch manager",
+      "fr": "Responsable d’agence",
+      "ar": "مدير/ة فرع",
+      "pt": "Delegado/a de base"
+    },
+    "empresa": "Loxam",
+    "ubicacion": "Agüimes",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 30/11/2026)",
+      "en": "Shared this week (checked 11/30/2026)",
+      "fr": "Partagée cette semaine (vérifié le 30/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 30/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 30/11/2026)"
+    },
+    "requisitos": {
+      "es": "Ciclo medio o superior en gestión administrativa o similar. Experiencia coordinando equipos en maquinaria, construcción o industria, y conocimientos de gestión económica.",
+      "en": "Intermediate or higher VET in administration or similar. Experience leading teams in machinery, construction or industry, and financial management skills.",
+      "fr": "CAP/BTS en gestion administrative ou similaire. Expérience d’encadrement dans le matériel, le BTP ou l’industrie, et notions de gestion financière.",
+      "ar": "شهادة تقني متوسط أو عالٍ في التسيير الإداري أو ما شابه. خبرة في قيادة فرق في الآلات أو البناء أو الصناعة ومعرفة بالتسيير المالي.",
+      "pt": "Curso médio ou superior em gestão administrativa ou semelhante. Experiência a coordenar equipas em maquinaria, construção ou indústria e conhecimentos de gestão financeira."
+    },
+    "enlace": "https://www.infojobs.net/aguimes/delegado-base-las-palmas/of-i2943ac352b449795896320cc39e18a"
+  },
+  {
+    "area": "almacen",
+    "categoria": {
+      "es": "Transporte y Conducción",
+      "en": "Transport & Driving",
+      "fr": "Transport et conduite",
+      "ar": "النقل والسياقة",
+      "pt": "Transporte e Condução"
+    },
+    "puesto": {
+      "es": "Operario/a de almacén",
+      "en": "Warehouse operative",
+      "fr": "Agent·e de magasin",
+      "ar": "عامل/ة مستودع",
+      "pt": "Operador/a de armazém"
+    },
+    "empresa": "Torres Canarias Vinos y Destilados",
+    "ubicacion": "Agüimes",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 30/11/2026)",
+      "en": "Shared this week (checked 11/30/2026)",
+      "fr": "Partagée cette semaine (vérifié le 30/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 30/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 30/11/2026)"
+    },
+    "requisitos": {
+      "es": "Un año de experiencia como mozo/a de almacén. Carné de carretillero vigente.",
+      "en": "One year’s experience as a warehouse worker. Valid forklift licence.",
+      "fr": "Un an d’expérience comme magasinier·e. Permis cariste en cours de validité.",
+      "ar": "خبرة سنة كعامل/ة مستودع. رخصة رافعة شوكية سارية.",
+      "pt": "Um ano de experiência como operador/a de armazém. Carta de empilhador válida."
+    },
+    "enlace": "https://www.infojobs.net/aguimes/operario-almacen/of-ifac48318064a5aab745d1945e49a1b"
+  },
+  {
+    "area": "almacen",
+    "categoria": {
+      "es": "Transporte y Conducción",
+      "en": "Transport & Driving",
+      "fr": "Transport et conduite",
+      "ar": "النقل والسياقة",
+      "pt": "Transporte e Condução"
+    },
+    "puesto": {
+      "es": "Coordinador/a logístico/a de almacén",
+      "en": "Warehouse logistics coordinator",
+      "fr": "Coordinateur·rice logistique d’entrepôt",
+      "ar": "منسق/ة لوجستيك المستودع",
+      "pt": "Coordenador/a logístico/a de armazém"
+    },
+    "empresa": "Torres Canarias Vinos y Destilados",
+    "ubicacion": "Agüimes",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 30/11/2026)",
+      "en": "Shared this week (checked 11/30/2026)",
+      "fr": "Partagée cette semaine (vérifié le 30/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 30/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 30/11/2026)"
+    },
+    "requisitos": {
+      "es": "3 años de experiencia como responsable o coordinador/a de almacén. SAP avanzado, carné de carretillero y gestión de equipos.",
+      "en": "3 years’ experience as warehouse manager or coordinator. Advanced SAP, forklift licence and team management.",
+      "fr": "3 ans d’expérience comme responsable ou coordinateur·rice d’entrepôt. SAP avancé, permis cariste et gestion d’équipe.",
+      "ar": "خبرة 3 سنوات كمسؤول/ة أو منسق/ة مستودع. إتقان SAP، رخصة رافعة شوكية وتسيير الفرق.",
+      "pt": "3 anos de experiência como responsável ou coordenador/a de armazém. SAP avançado, carta de empilhador e gestão de equipas."
+    },
+    "enlace": "https://www.infojobs.net/aguimes/coordinador-logistico-almacen-gran-canaria/of-i75c251b3b24378af842a1e572fae99"
+  },
+  {
+    "area": "hosteleria",
+    "categoria": {
+      "es": "Hostelería y Restauración",
+      "en": "Hospitality & Catering",
+      "fr": "Hôtellerie et restauration",
+      "ar": "الضيافة والمطاعم",
+      "pt": "Hotelaria e Restauração"
+    },
+    "puesto": {
+      "es": "Cocinero/a",
+      "en": "Cook",
+      "fr": "Cuisinier·ère",
+      "ar": "طباخ/ة",
+      "pt": "Cozinheiro/a"
+    },
+    "empresa": "Calderones Tours",
+    "ubicacion": "San Bartolomé de Tirajana",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 30/11/2026)",
+      "en": "Shared this week (checked 11/30/2026)",
+      "fr": "Partagée cette semaine (vérifié le 30/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 30/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 30/11/2026)"
+    },
+    "requisitos": {
+      "es": "Experiencia como cocinero/a, mejor en hoteles o restaurantes. Cocina tradicional y buffet.",
+      "en": "Experience as a cook, ideally in hotels or restaurants. Traditional cooking and buffet.",
+      "fr": "Expérience comme cuisinier·ère, idéalement en hôtel ou restaurant. Cuisine traditionnelle et buffet.",
+      "ar": "خبرة كطباخ/ة، ويفضَّل في الفنادق أو المطاعم. الطبخ التقليدي والبوفيه.",
+      "pt": "Experiência como cozinheiro/a, de preferência em hotéis ou restaurantes. Cozinha tradicional e buffet."
+    },
+    "enlace": "https://www.infojobs.net/san-bartolome-de-tirajana/cocinero/of-i107b66499745609abaad2e3e07007b"
+  },
+  {
+    "area": "almacen",
+    "categoria": {
+      "es": "Transporte y Conducción",
+      "en": "Transport & Driving",
+      "fr": "Transport et conduite",
+      "ar": "النقل والسياقة",
+      "pt": "Transporte e Condução"
+    },
+    "puesto": {
+      "es": "Operario/a de auxilio en carretera",
+      "en": "Roadside assistance operative",
+      "fr": "Agent·e de dépannage routier",
+      "ar": "عامل/ة مساعدة على الطريق",
+      "pt": "Operador/a de assistência em viagem"
+    },
+    "empresa": "Grúas Serafín",
+    "ubicacion": "Agüimes",
+    "jornada": {
+      "es": "Turnos rotativos.",
+      "en": "Rotating shifts.",
+      "fr": "Horaires tournants.",
+      "ar": "مناوبات متناوبة.",
+      "pt": "Turnos rotativos."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 30/11/2026)",
+      "en": "Shared this week (checked 11/30/2026)",
+      "fr": "Partagée cette semaine (vérifié le 30/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 30/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 30/11/2026)"
+    },
+    "requisitos": {
+      "es": "Carné B en vigor. Ganas de aprender. Se valora experiencia en automoción o transporte, pero no es imprescindible.",
+      "en": "Valid driving licence B. Willingness to learn. Experience in automotive or transport is a plus but not essential.",
+      "fr": "Permis B valide. Envie d’apprendre. L’expérience en automobile ou transport est un plus, sans être obligatoire.",
+      "ar": "رخصة B سارية. رغبة في التعلّم. تُقدَّر الخبرة في السيارات أو النقل لكنها ليست ضرورية.",
+      "pt": "Carta B válida. Vontade de aprender. Valoriza-se experiência em automóvel ou transportes, mas não é obrigatória."
+    },
+    "enlace": "https://www.infojobs.net/aguimes/operario-auxilio-carretera/of-i615d15d44e4a2098af0f7732224eb3"
+  },
+  {
+    "area": "almacen",
+    "categoria": {
+      "es": "Transporte y Conducción",
+      "en": "Transport & Driving",
+      "fr": "Transport et conduite",
+      "ar": "النقل والسياقة",
+      "pt": "Transporte e Condução"
+    },
+    "puesto": {
+      "es": "Operario/a de fábrica",
+      "en": "Factory operative",
+      "fr": "Opérateur·rice d’usine",
+      "ar": "عامل/ة مصنع",
+      "pt": "Operador/a fabril"
+    },
+    "empresa": "Florette",
+    "ubicacion": "Ingenio",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 30/11/2026)",
+      "en": "Shared this week (checked 11/30/2026)",
+      "fr": "Partagée cette semaine (vérifié le 30/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 30/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 30/11/2026)"
+    },
+    "requisitos": {
+      "es": "Carné de manipulador/a de alimentos. Polivalencia para trabajar en distintas áreas de la fábrica. Se valora experiencia en fabricación.",
+      "en": "Food handler certificate. Flexibility to work in different areas of the factory. Manufacturing experience is a plus.",
+      "fr": "Certificat d’hygiène alimentaire. Polyvalence dans différents secteurs de l’usine. Expérience en production appréciée.",
+      "ar": "شهادة التعامل مع الأغذية. مرونة للعمل في أقسام مختلفة من المصنع. تُقدَّر الخبرة في التصنيع.",
+      "pt": "Certificado de manipulador/a de alimentos. Polivalência para trabalhar em várias áreas da fábrica. Valoriza-se experiência em produção."
+    },
+    "enlace": "https://www.infojobs.net/ingenio/operario-fabrica/of-i77c24947fc458884f6866dea17dd2f"
+  },
+  {
+    "area": "construccion",
+    "categoria": {
+      "es": "Construcción y Mantenimiento",
+      "en": "Construction & Maintenance",
+      "fr": "Construction et maintenance",
+      "ar": "البناء والصيانة",
+      "pt": "Construção e Manutenção"
+    },
+    "puesto": {
+      "es": "Ayudante de mantenimiento",
+      "en": "Maintenance assistant",
+      "fr": "Aide d’entretien",
+      "ar": "مساعد/ة صيانة",
+      "pt": "Ajudante de manutenção"
+    },
+    "empresa": "Temporing",
+    "ubicacion": "Arguineguín (Mogán)",
+    "jornada": {
+      "es": "Jornada completa, turnos rotativos incluidos fines de semana.",
+      "en": "Full time, rotating shifts including weekends.",
+      "fr": "Temps plein, horaires tournants y compris le week-end.",
+      "ar": "دوام كامل، مناوبات متناوبة تشمل عطل نهاية الأسبوع.",
+      "pt": "Tempo inteiro, turnos rotativos incluindo fins de semana."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 30/11/2026)",
+      "en": "Shared this week (checked 11/30/2026)",
+      "fr": "Partagée cette semaine (vérifié le 30/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 30/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 30/11/2026)"
+    },
+    "requisitos": {
+      "es": "Experiencia en mantenimiento y conocimientos básicos de electricidad, fontanería, climatización y pintura. Transporte propio.",
+      "en": "Maintenance experience and basic electrical, plumbing, air-conditioning and painting skills. Own transport.",
+      "fr": "Expérience en maintenance et bases en électricité, plomberie, climatisation et peinture. Moyen de transport.",
+      "ar": "خبرة في الصيانة ومعارف أساسية في الكهرباء والسباكة والتكييف والطلاء. وسيلة نقل خاصة.",
+      "pt": "Experiência em manutenção e noções de eletricidade, canalização, climatização e pintura. Transporte próprio."
+    },
+    "enlace": "https://www.infojobs.net/arguineguin/ayudante-mantenimiento-zona-sur-gran-canaria/of-i087b689b5a418ba574d57b8ed7c414"
+  },
+  {
+    "area": "construccion",
+    "categoria": {
+      "es": "Construcción y Mantenimiento",
+      "en": "Construction & Maintenance",
+      "fr": "Construction et maintenance",
+      "ar": "البناء والصيانة",
+      "pt": "Construção e Manutenção"
+    },
+    "puesto": {
+      "es": "Mantenimiento polivalente (electricidad, albañilería y pintura)",
+      "en": "General maintenance (electrical, masonry and painting)",
+      "fr": "Maintenance polyvalente (électricité, maçonnerie et peinture)",
+      "ar": "صيانة متعددة (كهرباء، بناء وطلاء)",
+      "pt": "Manutenção polivalente (eletricidade, alvenaria e pintura)"
+    },
+    "empresa": "Poema del Mar",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 30/11/2026)",
+      "en": "Shared this week (checked 11/30/2026)",
+      "fr": "Partagée cette semaine (vérifié le 30/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 30/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 30/11/2026)"
+    },
+    "requisitos": {
+      "es": "Ciclo medio/superior o certificado de profesionalidad en electricidad, albañilería o similar. 3 años de experiencia en mantenimiento general.",
+      "en": "Intermediate/higher VET or professional certificate in electrical work, masonry or similar. 3 years’ general maintenance experience.",
+      "fr": "CAP/BTS ou certificat professionnel en électricité, maçonnerie ou similaire. 3 ans d’expérience en maintenance générale.",
+      "ar": "شهادة تقني متوسط/عالٍ أو شهادة مهنية في الكهرباء أو البناء أو ما شابه. خبرة 3 سنوات في الصيانة العامة.",
+      "pt": "Curso médio/superior ou certificado profissional em eletricidade, alvenaria ou semelhante. 3 anos de experiência em manutenção geral."
+    },
+    "enlace": "https://www.infojobs.net/las-palmas-de-gran-canaria/mantenimiento-polivalente-electricidad-albanileria-pintura/of-i661e204d0c46379d50d3bea61079de"
+  },
+  {
+    "area": "construccion",
+    "categoria": {
+      "es": "Construcción y Mantenimiento",
+      "en": "Construction & Maintenance",
+      "fr": "Construction et maintenance",
+      "ar": "البناء والصيانة",
+      "pt": "Construção e Manutenção"
+    },
+    "puesto": {
+      "es": "Pintor/a y/o chapista de coches",
+      "en": "Car painter and/or panel beater",
+      "fr": "Peintre et/ou carrossier·ère automobile",
+      "ar": "دهّان/ة و/أو سمكري/ة سيارات",
+      "pt": "Pintor/a e/ou bate-chapas de automóveis"
+    },
+    "empresa": "Ocasión Plus",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 30/11/2026)",
+      "en": "Shared this week (checked 11/30/2026)",
+      "fr": "Partagée cette semaine (vérifié le 30/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 30/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 30/11/2026)"
+    },
+    "requisitos": {
+      "es": "Al menos 2 años de experiencia como pintor/a de coches.",
+      "en": "At least 2 years’ experience as a car painter.",
+      "fr": "Au moins 2 ans d’expérience comme peintre automobile.",
+      "ar": "خبرة سنتين على الأقل كدهّان/ة سيارات.",
+      "pt": "Pelo menos 2 anos de experiência como pintor/a de automóveis."
+    },
+    "enlace": "https://www.infojobs.net/las-palmas-de-gran-canaria/pintor-chapista-coches-las-palmas-gran-canaria/of-i97ae794f904382b0fc419a3be54a4c"
+  },
+  {
+    "area": "comercio",
+    "categoria": {
+      "es": "Comercio y Ventas",
+      "en": "Retail & Sales",
+      "fr": "Commerce et vente",
+      "ar": "التجارة والمبيعات",
+      "pt": "Comércio e Vendas"
+    },
+    "puesto": {
+      "es": "Promotor/a comercial (campaña)",
+      "en": "Promoter (campaign)",
+      "fr": "Promoteur·rice des ventes (campagne)",
+      "ar": "مروّج/ة تجاري/ة (حملة)",
+      "pt": "Promotor/a comercial (campanha)"
+    },
+    "empresa": "New Line Events",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 30/11/2026)",
+      "en": "Shared this week (checked 11/30/2026)",
+      "fr": "Partagée cette semaine (vérifié le 30/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 30/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 30/11/2026)"
+    },
+    "requisitos": {
+      "es": "Experiencia en promociones. Coche propio imprescindible y disponibilidad total durante la campaña.",
+      "en": "Experience in promotions. Own car essential and full availability during the campaign.",
+      "fr": "Expérience en promotion. Voiture personnelle indispensable et disponibilité totale pendant la campagne.",
+      "ar": "خبرة في الترويج. سيارة خاصة ضرورية وتفرّغ كامل خلال الحملة.",
+      "pt": "Experiência em promoções. Carro próprio imprescindível e disponibilidade total durante a campanha."
+    },
+    "enlace": "https://www.infojobs.net/las-palmas-de-gran-canaria/promotor-comercial-las-palmas-gran-canaria/of-i3e79fd17b34824b5aa69f30da164d9"
+  },
+  {
+    "area": "hosteleria",
+    "categoria": {
+      "es": "Hostelería y Restauración",
+      "en": "Hospitality & Catering",
+      "fr": "Hôtellerie et restauration",
+      "ar": "الضيافة والمطاعم",
+      "pt": "Hotelaria e Restauração"
+    },
+    "puesto": {
+      "es": "Cocinero/a de colectividades",
+      "en": "Catering cook",
+      "fr": "Cuisinier·ère en restauration collective",
+      "ar": "طباخ/ة مطاعم جماعية",
+      "pt": "Cozinheiro/a de coletividades"
+    },
+    "empresa": "Compass Group",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "35 horas semanales. Incorporación inmediata.",
+      "en": "35 hours a week. Immediate start.",
+      "fr": "35 heures par semaine. Prise de poste immédiate.",
+      "ar": "35 ساعة أسبوعيًا. التحاق فوري.",
+      "pt": "35 horas semanais. Início imediato."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 30/11/2026)",
+      "en": "Shared this week (checked 11/30/2026)",
+      "fr": "Partagée cette semaine (vérifié le 30/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 30/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 30/11/2026)"
+    },
+    "requisitos": {
+      "es": "Experiencia en colectividades. Vehículo propio. Vivir en Las Palmas de Gran Canaria o alrededores.",
+      "en": "Experience in catering. Own vehicle. Living in or near Las Palmas de Gran Canaria.",
+      "fr": "Expérience en restauration collective. Véhicule personnel. Habiter à Las Palmas de Gran Canaria ou aux alentours.",
+      "ar": "خبرة في المطاعم الجماعية. سيارة خاصة. السكن في Las Palmas de Gran Canaria أو بالقرب منها.",
+      "pt": "Experiência em coletividades. Viatura própria. Residir em Las Palmas de Gran Canaria ou arredores."
+    },
+    "enlace": "https://www.infojobs.net/las-palmas-de-gran-canaria/cocinero-colectividades-las-palmas-gran-canaria-35h-s/of-ia79cf4181948949b34028329f3577f"
+  },
+  {
+    "area": "almacen",
+    "categoria": {
+      "es": "Transporte y Conducción",
+      "en": "Transport & Driving",
+      "fr": "Transport et conduite",
+      "ar": "النقل والسياقة",
+      "pt": "Transporte e Condução"
+    },
+    "puesto": {
+      "es": "Repartidor/a",
+      "en": "Delivery driver",
+      "fr": "Livreur·se",
+      "ar": "موزّع/ة",
+      "pt": "Distribuidor/a"
+    },
+    "empresa": "Supermercados Mogán",
+    "ubicacion": "Mogán",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 30/11/2026)",
+      "en": "Shared this week (checked 11/30/2026)",
+      "fr": "Partagée cette semaine (vérifié le 30/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 30/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 30/11/2026)"
+    },
+    "requisitos": {
+      "es": "Reparto y recogida de mercancía cumpliendo las normas de seguridad alimentaria.",
+      "en": "Delivering and collecting goods following food safety rules.",
+      "fr": "Livraison et collecte de marchandises dans le respect des règles d’hygiène alimentaire.",
+      "ar": "توصيل البضائع واستلامها مع احترام قواعد سلامة الأغذية.",
+      "pt": "Entrega e recolha de mercadoria cumprindo as normas de segurança alimentar."
+    },
+    "enlace": "https://www.infojobs.net/mogan/repartidor/of-i86b84a1dd7421a956bfecb0e0aae53"
+  },
+  {
+    "area": "construccion",
+    "categoria": {
+      "es": "Construcción y Mantenimiento",
+      "en": "Construction & Maintenance",
+      "fr": "Construction et maintenance",
+      "ar": "البناء والصيانة",
+      "pt": "Construção e Manutenção"
+    },
+    "puesto": {
+      "es": "Recurso preventivo (PRL)",
+      "en": "Health and safety officer on site",
+      "fr": "Préventeur·rice sur chantier (PRL)",
+      "ar": "مسؤول/ة الوقاية من المخاطر المهنية",
+      "pt": "Recurso preventivo (segurança no trabalho)"
+    },
+    "empresa": "AFJ Health & Safety",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 30/11/2026)",
+      "en": "Shared this week (checked 11/30/2026)",
+      "fr": "Partagée cette semaine (vérifié le 30/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 30/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 30/11/2026)"
+    },
+    "requisitos": {
+      "es": "Curso de 60 horas, FP o máster en PRL. Carné de conducir, vehículo propio y disponibilidad inmediata.",
+      "en": "60-hour course, VET or master’s in occupational safety. Driving licence, own vehicle and immediate availability.",
+      "fr": "Formation de 60 h, BTS ou master en prévention. Permis, véhicule et disponibilité immédiate.",
+      "ar": "دورة 60 ساعة أو تكوين مهني أو ماستر في الوقاية من المخاطر المهنية. رخصة قيادة وسيارة خاصة وتوفر فوري.",
+      "pt": "Curso de 60 horas, curso profissional ou mestrado em segurança no trabalho. Carta, viatura própria e disponibilidade imediata."
+    },
+    "enlace": "https://www.infojobs.net/las-palmas-de-gran-canaria/recurso-preventivo-rp/of-icc62ad35284c0b946f6d288d7bb08c"
+  },
+  {
+    "area": "construccion",
+    "categoria": {
+      "es": "Construcción y Mantenimiento",
+      "en": "Construction & Maintenance",
+      "fr": "Construction et maintenance",
+      "ar": "البناء والصيانة",
+      "pt": "Construção e Manutenção"
+    },
+    "puesto": {
+      "es": "Soldador/a (oficial de 3.ª)",
+      "en": "Welder (grade 3)",
+      "fr": "Soudeur·se (ouvrier·ère qualifié·e niveau 3)",
+      "ar": "لحّام/ة (عامل/ة مؤهل/ة من الدرجة 3)",
+      "pt": "Soldador/a (oficial de 3.ª)"
+    },
+    "empresa": "Boluda Corporación Marítima",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "Lunes a viernes de 8:00 a 17:00, con una hora para comer.",
+      "en": "Monday to Friday 8:00–17:00 with a one-hour lunch break.",
+      "fr": "Du lundi au vendredi de 8h à 17h, avec une heure de pause déjeuner.",
+      "ar": "من الاثنين إلى الجمعة من 8:00 إلى 17:00 مع ساعة للغداء.",
+      "pt": "Segunda a sexta das 8:00 às 17:00, com uma hora para almoço."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 30/11/2026)",
+      "en": "Shared this week (checked 11/30/2026)",
+      "fr": "Partagée cette semaine (vérifié le 30/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 30/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 30/11/2026)"
+    },
+    "requisitos": {
+      "es": "2 a 5 años de experiencia en soldadura y corte. Se valora carretilla, plataforma elevadora y tarjeta profesional del metal.",
+      "en": "2 to 5 years’ welding and cutting experience. Forklift, aerial platform and metal sector card are a plus.",
+      "fr": "2 à 5 ans d’expérience en soudure et découpe. Cariste, nacelle et carte professionnelle du métal appréciés.",
+      "ar": "خبرة من سنتين إلى 5 سنوات في اللحام والقطع. تُقدَّر رخصة الرافعة والمنصة والبطاقة المهنية لقطاع المعادن.",
+      "pt": "2 a 5 anos de experiência em soldadura e corte. Valoriza-se empilhador, plataforma elevatória e cartão profissional do metal."
+    },
+    "enlace": "https://www.infojobs.net/las-palmas-de-gran-canaria/soldador-oficial-3/of-i73edd7fda14da6bf297108d5070933"
+  },
+  {
+    "area": "administracion",
+    "categoria": {
+      "es": "Administración/Oficinas",
+      "en": "Administration/Office",
+      "fr": "Administration/Bureau",
+      "ar": "الإدارة/المكاتب",
+      "pt": "Administração/Escritórios"
+    },
+    "puesto": {
+      "es": "Desarrollador/a full stack",
+      "en": "Full stack developer",
+      "fr": "Développeur·se full stack",
+      "ar": "مطوّر/ة full stack",
+      "pt": "Programador/a full stack"
+    },
+    "empresa": "Bitbox",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 30/11/2026)",
+      "en": "Shared this week (checked 11/30/2026)",
+      "fr": "Partagée cette semaine (vérifié le 30/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 30/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 30/11/2026)"
+    },
+    "requisitos": {
+      "es": "Conocimientos de Spring Boot, Nest.js, React, Next.js y Java/JEE. Se valora PostgreSQL, JIRA y Git.",
+      "en": "Spring Boot, Nest.js, React, Next.js and Java/JEE. PostgreSQL, JIRA and Git are a plus.",
+      "fr": "Spring Boot, Nest.js, React, Next.js et Java/JEE. PostgreSQL, JIRA et Git appréciés.",
+      "ar": "معرفة Spring Boot وNest.js وReact وNext.js وJava/JEE. تُقدَّر معرفة PostgreSQL وJIRA وGit.",
+      "pt": "Spring Boot, Nest.js, React, Next.js e Java/JEE. Valoriza-se PostgreSQL, JIRA e Git."
+    },
+    "enlace": "https://www.infojobs.net/las-palmas-de-gran-canaria/full-stack-developer/of-i6d1afee6894a318fa19ae67b008bc7"
+  },
+  {
+    "area": "comercio",
+    "categoria": {
+      "es": "Comercio y Ventas",
+      "en": "Retail & Sales",
+      "fr": "Commerce et vente",
+      "ar": "التجارة والمبيعات",
+      "pt": "Comércio e Vendas"
+    },
+    "puesto": {
+      "es": "Comercial de ventas (IKEA Family)",
+      "en": "Sales representative (IKEA Family)",
+      "fr": "Commercial·e (IKEA Family)",
+      "ar": "مندوب/ة مبيعات (IKEA Family)",
+      "pt": "Comercial de vendas (IKEA Family)"
+    },
+    "empresa": "IKEA Family",
+    "ubicacion": "Telde",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 30/11/2026)",
+      "en": "Shared this week (checked 11/30/2026)",
+      "fr": "Partagée cette semaine (vérifié le 30/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 30/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 30/11/2026)"
+    },
+    "requisitos": {
+      "es": "Promocionar y vender productos a la clientela y alcanzar los objetivos marcados.",
+      "en": "Promote and sell products to customers and meet targets.",
+      "fr": "Promouvoir et vendre les produits et atteindre les objectifs fixés.",
+      "ar": "الترويج للمنتجات وبيعها للزبائن وتحقيق الأهداف المحددة.",
+      "pt": "Promover e vender produtos aos clientes e cumprir objetivos."
+    },
+    "enlace": "https://www.infojobs.net/telde/comercial-ventas-ikea-family/of-i688db02e224f529d3d64a21fbce564"
+  },
+  {
+    "area": "comercio",
+    "categoria": {
+      "es": "Comercio y Ventas",
+      "en": "Retail & Sales",
+      "fr": "Commerce et vente",
+      "ar": "التجارة والمبيعات",
+      "pt": "Comércio e Vendas"
+    },
+    "puesto": {
+      "es": "Dependiente/a en el aeropuerto (sustitución)",
+      "en": "Shop assistant at the airport (cover)",
+      "fr": "Vendeur·se à l’aéroport (remplacement)",
+      "ar": "بائع/ة في المطار (تعويض)",
+      "pt": "Empregado/a de loja no aeroporto (substituição)"
+    },
+    "empresa": "Lagardère Travel Retail",
+    "ubicacion": "Aeropuerto de Gran Canaria (Telde)",
+    "jornada": {
+      "es": "Sustitución de 2 meses, 40 horas semanales.",
+      "en": "2-month cover, 40 hours a week.",
+      "fr": "Remplacement de 2 mois, 40 h par semaine.",
+      "ar": "تعويض لمدة شهرين، 40 ساعة أسبوعيًا.",
+      "pt": "Substituição de 2 meses, 40 horas semanais."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 30/11/2026)",
+      "en": "Shared this week (checked 11/30/2026)",
+      "fr": "Partagée cette semaine (vérifié le 30/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 30/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 30/11/2026)"
+    },
+    "requisitos": {
+      "es": "Experiencia en atención al cliente o venta. Inglés básico. Vehículo propio imprescindible para cubrir los turnos.",
+      "en": "Customer service or sales experience. Basic English. Own vehicle essential to cover shifts.",
+      "fr": "Expérience en accueil client ou vente. Anglais de base. Véhicule indispensable pour assurer les horaires.",
+      "ar": "خبرة في خدمة الزبائن أو البيع. إنجليزية أساسية. سيارة خاصة ضرورية لتغطية المناوبات.",
+      "pt": "Experiência em atendimento ou vendas. Inglês básico. Viatura própria imprescindível para os turnos."
+    },
+    "enlace": "https://www.infojobs.net/las-palmas-de-gran-canaria/dependiente-2-meses-40h-sustitucion-aeropuerto/of-ibb60d58fd645b3a4d4b6eb59688972"
+  },
+  {
+    "area": "construccion",
+    "categoria": {
+      "es": "Construcción y Mantenimiento",
+      "en": "Construction & Maintenance",
+      "fr": "Construction et maintenance",
+      "ar": "البناء والصيانة",
+      "pt": "Construção e Manutenção"
+    },
+    "puesto": {
+      "es": "Electromecánico/a de maquinaria pesada",
+      "en": "Heavy machinery electromechanic",
+      "fr": "Électromécanicien·ne d’engins lourds",
+      "ar": "كهروميكانيكي/ة آليات ثقيلة",
+      "pt": "Eletromecânico/a de maquinaria pesada"
+    },
+    "empresa": "Finanzauto (Caterpillar)",
+    "ubicacion": "Telde",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 30/11/2026)",
+      "en": "Shared this week (checked 11/30/2026)",
+      "fr": "Partagée cette semaine (vérifié le 30/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 30/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 30/11/2026)"
+    },
+    "requisitos": {
+      "es": "Grado Superior o FP II en electromecánica o automoción. Carné de conducir y disponibilidad para viajar.",
+      "en": "Higher VET in electromechanics or automotive. Driving licence and availability to travel.",
+      "fr": "BTS en électromécanique ou automobile. Permis et disponibilité pour voyager.",
+      "ar": "شهادة تقني عالٍ في الكهروميكانيك أو السيارات. رخصة قيادة واستعداد للسفر.",
+      "pt": "Curso superior em eletromecânica ou automóvel. Carta de condução e disponibilidade para viajar."
+    },
+    "enlace": "https://www.infojobs.net/telde/electromecanico-maquinaria-pesada/of-i9b7d05dc1b47639aa248ae029dd2a4"
+  },
+  {
+    "area": "construccion",
+    "categoria": {
+      "es": "Construcción y Mantenimiento",
+      "en": "Construction & Maintenance",
+      "fr": "Construction et maintenance",
+      "ar": "البناء والصيانة",
+      "pt": "Construção e Manutenção"
+    },
+    "puesto": {
+      "es": "Controller de obras",
+      "en": "Construction controller",
+      "fr": "Contrôleur·se de gestion de chantiers",
+      "ar": "مراقب/ة تسيير الأشغال",
+      "pt": "Controller de obras"
+    },
+    "empresa": "Grupo Pérez Moreno",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 30/11/2026)",
+      "en": "Shared this week (checked 11/30/2026)",
+      "fr": "Partagée cette semaine (vérifié le 30/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 30/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 30/11/2026)"
+    },
+    "requisitos": {
+      "es": "5 años de experiencia en gestión y control de obras (jefe/a de obra o producción). Control de costes y cierres mensuales. Se valora Sigrid.",
+      "en": "5 years’ experience in construction management and control (site or production manager). Cost control and monthly closings. Sigrid is a plus.",
+      "fr": "5 ans d’expérience en gestion et contrôle de chantiers. Contrôle des coûts et clôtures mensuelles. Sigrid apprécié.",
+      "ar": "خبرة 5 سنوات في تسيير ومراقبة الأشغال. مراقبة التكاليف والإغلاقات الشهرية. تُقدَّر معرفة Sigrid.",
+      "pt": "5 anos de experiência em gestão e controlo de obras. Controlo de custos e fechos mensais. Valoriza-se Sigrid."
+    },
+    "enlace": "https://www.infojobs.net/las-palmas-de-gran-canaria/controller-obras/of-i5bfcd4e26843b381e8fc53b85dda58"
+  },
+  {
+    "area": "tercer-sector",
+    "categoria": {
+      "es": "Tercer Sector",
+      "en": "Third Sector",
+      "fr": "Secteur associatif",
+      "ar": "القطاع الثالث",
+      "pt": "Terceiro Setor"
+    },
+    "puesto": {
+      "es": "Técnico/a de recursos humanos",
+      "en": "HR officer",
+      "fr": "Chargé·e de ressources humaines",
+      "ar": "تقني/ة الموارد البشرية",
+      "pt": "Técnico/a de recursos humanos"
+    },
+    "empresa": "Cruz Roja Española",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 30/11/2026)",
+      "en": "Shared this week (checked 11/30/2026)",
+      "fr": "Partagée cette semaine (vérifié le 30/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 30/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 30/11/2026)"
+    },
+    "requisitos": {
+      "es": "Titulación universitaria en RR. HH., Relaciones Laborales, Psicología, Derecho Laboral o ADE. Un año de experiencia en contratos, nóminas y selección.",
+      "en": "University degree in HR, Labour Relations, Psychology, Labour Law or Business. One year’s experience in contracts, payroll and recruitment.",
+      "fr": "Diplôme universitaire en RH, relations du travail, psychologie, droit du travail ou gestion. Un an d’expérience en contrats, paie et recrutement.",
+      "ar": "شهادة جامعية في الموارد البشرية أو العلاقات المهنية أو علم النفس أو قانون الشغل أو إدارة الأعمال. خبرة سنة في العقود والأجور والتوظيف.",
+      "pt": "Licenciatura em RH, Relações Laborais, Psicologia, Direito do Trabalho ou Gestão. Um ano de experiência em contratos, salários e recrutamento."
+    },
+    "enlace": "https://www.infojobs.net/las-palmas-de-gran-canaria/tecnico-recursos-humanos-laborales-gran-canaria-recursos-humanos/of-i8fbb71ee70484780e302b1c6bd0071"
+  },
+  {
+    "area": "hosteleria",
+    "categoria": {
+      "es": "Hostelería y Restauración",
+      "en": "Hospitality & Catering",
+      "fr": "Hôtellerie et restauration",
+      "ar": "الضيافة والمطاعم",
+      "pt": "Hotelaria e Restauração"
+    },
+    "puesto": {
+      "es": "Camarero/a de pisos (turno de tarde)",
+      "en": "Room attendant (afternoon shift)",
+      "fr": "Femme/valet de chambre (équipe d’après-midi)",
+      "ar": "عامل/ة تنظيف غرف (مناوبة مسائية)",
+      "pt": "Empregado/a de andares (turno da tarde)"
+    },
+    "empresa": "Seaside Hotels",
+    "ubicacion": "Maspalomas (San Bartolomé de Tirajana)",
+    "jornada": {
+      "es": "Turno de tarde. Incorporación inmediata.",
+      "en": "Afternoon shift. Immediate start.",
+      "fr": "Équipe d’après-midi. Prise de poste immédiate.",
+      "ar": "مناوبة مسائية. التحاق فوري.",
+      "pt": "Turno da tarde. Início imediato."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 30/11/2026)",
+      "en": "Shared this week (checked 11/30/2026)",
+      "fr": "Partagée cette semaine (vérifié le 30/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 30/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 30/11/2026)"
+    },
+    "requisitos": {
+      "es": "Experiencia como camarero/a de pisos en hoteles de 4 o 5 estrellas.",
+      "en": "Experience as a room attendant in 4 or 5-star hotels.",
+      "fr": "Expérience en hôtel 4 ou 5 étoiles.",
+      "ar": "خبرة في تنظيف الغرف في فنادق 4 أو 5 نجوم.",
+      "pt": "Experiência como empregado/a de andares em hotéis de 4 ou 5 estrelas."
+    },
+    "enlace": "https://www.infojobs.net/maspalomas/camarero-pisos/of-i9ae766509e4bcbb9587ef2bfe6cee9"
+  },
+  {
+    "area": "almacen",
+    "categoria": {
+      "es": "Transporte y Conducción",
+      "en": "Transport & Driving",
+      "fr": "Transport et conduite",
+      "ar": "النقل والسياقة",
+      "pt": "Transporte e Condução"
+    },
+    "puesto": {
+      "es": "Operario/a de logística",
+      "en": "Logistics operative",
+      "fr": "Agent·e logistique",
+      "ar": "عامل/ة لوجستيك",
+      "pt": "Operador/a de logística"
+    },
+    "empresa": "Digi",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 30/11/2026)",
+      "en": "Shared this week (checked 11/30/2026)",
+      "fr": "Partagée cette semaine (vérifié le 30/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 30/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 30/11/2026)"
+    },
+    "requisitos": {
+      "es": "Experiencia en recepción de mercancías, inventarios y carga y descarga con transpaleta y carretilla.",
+      "en": "Experience receiving goods, stock control and loading with pallet truck and forklift.",
+      "fr": "Expérience en réception de marchandises, inventaires et chargement avec transpalette et chariot.",
+      "ar": "خبرة في استلام البضائع والجرد والتحميل والتفريغ بالرافعة اليدوية والشوكية.",
+      "pt": "Experiência na receção de mercadoria, inventários e cargas com porta-paletes e empilhador."
+    },
+    "enlace": "https://www.infojobs.net/las-palmas-de-gran-canaria/operario-logistica/of-i7a31463a15427ea64b2e12d6c2630c"
+  },
+  {
+    "area": "almacen",
+    "categoria": {
+      "es": "Transporte y Conducción",
+      "en": "Transport & Driving",
+      "fr": "Transport et conduite",
+      "ar": "النقل والسياقة",
+      "pt": "Transporte e Condução"
+    },
+    "puesto": {
+      "es": "Operario/a de producción (con formación de maquinista)",
+      "en": "Production operative (with machine operator training)",
+      "fr": "Opérateur·rice de production (avec formation de conducteur·rice de machine)",
+      "ar": "عامل/ة إنتاج (مع تكوين في تشغيل الآلات)",
+      "pt": "Operador/a de produção (com formação de maquinista)"
+    },
+    "empresa": "Eurofirms",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "Turnos rotativos de mañana y tarde.",
+      "en": "Rotating morning and afternoon shifts.",
+      "fr": "Horaires tournants matin et après-midi.",
+      "ar": "مناوبات متناوبة صباحية ومسائية.",
+      "pt": "Turnos rotativos de manhã e tarde."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 30/11/2026)",
+      "en": "Shared this week (checked 11/30/2026)",
+      "fr": "Partagée cette semaine (vérifié le 30/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 30/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 30/11/2026)"
+    },
+    "requisitos": {
+      "es": "Se valora un año de experiencia industrial, pero también aceptan personas sin experiencia con ganas de aprender un oficio.",
+      "en": "One year of industrial experience is a plus, but they also accept people without experience who want to learn a trade.",
+      "fr": "Un an d’expérience industrielle est un plus, mais les débutant·es motivé·es sont acceptés.",
+      "ar": "تُقدَّر خبرة سنة في الصناعة، لكنهم يقبلون أيضًا أشخاصًا بدون خبرة يرغبون في تعلّم مهنة.",
+      "pt": "Valoriza-se um ano de experiência industrial, mas também aceitam pessoas sem experiência com vontade de aprender um ofício."
+    },
+    "enlace": "https://www.infojobs.net/las-palmas-de-gran-canaria/operario-produccion-plan-formacion-maquinista/of-ia344de8b724eed955b9a7674ca071b"
+  },
+  {
+    "area": "administracion",
+    "categoria": {
+      "es": "Administración/Oficinas",
+      "en": "Administration/Office",
+      "fr": "Administration/Bureau",
+      "ar": "الإدارة/المكاتب",
+      "pt": "Administração/Escritórios"
+    },
+    "puesto": {
+      "es": "Contable",
+      "en": "Accountant",
+      "fr": "Comptable",
+      "ar": "محاسب/ة",
+      "pt": "Contabilista"
+    },
+    "empresa": "Premium Drinks",
+    "ubicacion": "Arinaga (Agüimes)",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 30/11/2026)",
+      "en": "Shared this week (checked 11/30/2026)",
+      "fr": "Partagée cette semaine (vérifié le 30/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 30/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 30/11/2026)"
+    },
+    "requisitos": {
+      "es": "5 años de experiencia en contabilidad en el sector de distribución. Fiscalidad canaria, Excel avanzado y ERP.",
+      "en": "5 years’ accounting experience in distribution. Canary Islands taxation, advanced Excel and ERP.",
+      "fr": "5 ans d’expérience en comptabilité dans la distribution. Fiscalité canarienne, Excel avancé et ERP.",
+      "ar": "خبرة 5 سنوات في المحاسبة بقطاع التوزيع. الضرائب الكنارية وExcel متقدم وERP.",
+      "pt": "5 anos de experiência em contabilidade na distribuição. Fiscalidade canária, Excel avançado e ERP."
+    },
+    "enlace": "https://www.infojobs.net/aguimes/contable-arinaga-gran-canaria/of-i35b36cae474339bdb9520fdf8f35d9"
+  },
+  {
+    "area": "comercio",
+    "categoria": {
+      "es": "Comercio y Ventas",
+      "en": "Retail & Sales",
+      "fr": "Commerce et vente",
+      "ar": "التجارة والمبيعات",
+      "pt": "Comércio e Vendas"
+    },
+    "puesto": {
+      "es": "Promotor/a de electrónica, imagen y sonido",
+      "en": "Electronics and audio-visual promoter",
+      "fr": "Promoteur·rice électronique, image et son",
+      "ar": "مروّج/ة للإلكترونيات والصوت والصورة",
+      "pt": "Promotor/a de eletrónica, imagem e som"
+    },
+    "empresa": "Staffpremium",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "Contrato indefinido, 23 horas semanales.",
+      "en": "Permanent contract, 23 hours a week.",
+      "fr": "CDI, 23 heures par semaine.",
+      "ar": "عقد دائم، 23 ساعة أسبوعيًا.",
+      "pt": "Contrato sem termo, 23 horas semanais."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 30/11/2026)",
+      "en": "Shared this week (checked 11/30/2026)",
+      "fr": "Partagée cette semaine (vérifié le 30/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 30/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 30/11/2026)"
+    },
+    "requisitos": {
+      "es": "Experiencia en asesoramiento y venta de electrónica. Se valora formación en audiovisuales.",
+      "en": "Experience advising and selling electronics. Audio-visual training is a plus.",
+      "fr": "Expérience en conseil et vente d’électronique. Formation audiovisuelle appréciée.",
+      "ar": "خبرة في تقديم المشورة وبيع الإلكترونيات. يُقدَّر التكوين في السمعي البصري.",
+      "pt": "Experiência em aconselhamento e venda de eletrónica. Valoriza-se formação em audiovisuais."
+    },
+    "enlace": "https://www.infojobs.net/las-palmas-de-gran-canaria/promotor-electronica-imagen-sonido-23h-s-contrato-indefinido/of-i8fe5dfd6e1486abe3570bf28dc1c99"
+  },
+  {
+    "area": "comercio",
+    "categoria": {
+      "es": "Comercio y Ventas",
+      "en": "Retail & Sales",
+      "fr": "Commerce et vente",
+      "ar": "التجارة والمبيعات",
+      "pt": "Comércio e Vendas"
+    },
+    "puesto": {
+      "es": "Vendedor/a (con o sin experiencia)",
+      "en": "Sales assistant (with or without experience)",
+      "fr": "Vendeur·se (avec ou sans expérience)",
+      "ar": "بائع/ة (بخبرة أو بدونها)",
+      "pt": "Vendedor/a (com ou sem experiência)"
+    },
+    "empresa": "Soloptical (C.C. Los Alisios)",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "Fijo discontinuo del 1 de diciembre al 31 de enero. Jornada completa.",
+      "en": "Seasonal permanent contract from 1 December to 31 January. Full time.",
+      "fr": "Contrat fixe discontinu du 1er décembre au 31 janvier. Temps plein.",
+      "ar": "عقد دائم متقطع من 1 ديسمبر إلى 31 يناير. دوام كامل.",
+      "pt": "Contrato fixo descontínuo de 1 de dezembro a 31 de janeiro. Tempo inteiro."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 30/11/2026)",
+      "en": "Shared this week (checked 11/30/2026)",
+      "fr": "Partagée cette semaine (vérifié le 30/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 30/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 30/11/2026)"
+    },
+    "requisitos": {
+      "es": "ESO. No piden experiencia.",
+      "en": "Secondary education (ESO). No experience required.",
+      "fr": "Niveau ESO (collège). Sans expérience.",
+      "ar": "التعليم الثانوي الإلزامي (ESO). لا تُشترط خبرة.",
+      "pt": "Escolaridade obrigatória (ESO). Não pedem experiência."
+    },
+    "enlace": "https://www.infojobs.net/las-palmas-de-gran-canaria/vendedor-con-sin-experiencia-soloptical-alisios-contrato-fijo-discontinuo-desde-1-diciembre-hasta-31-enero-jornada-completa/of-i02ad378c204eb48ac6345b5833395c"
+  },
+  {
+    "area": "comercio",
+    "categoria": {
+      "es": "Comercio y Ventas",
+      "en": "Retail & Sales",
+      "fr": "Commerce et vente",
+      "ar": "التجارة والمبيعات",
+      "pt": "Comércio e Vendas"
+    },
+    "puesto": {
+      "es": "Sales assistant (25 h)",
+      "en": "Sales assistant (25 h)",
+      "fr": "Vendeur·se (25 h)",
+      "ar": "مساعد/ة مبيعات (25 ساعة)",
+      "pt": "Assistente de vendas (25 h)"
+    },
+    "empresa": "Hawkers",
+    "ubicacion": "C.C. Las Terrazas (Telde)",
+    "jornada": {
+      "es": "Temporal, 25 horas semanales.",
+      "en": "Temporary, 25 hours a week.",
+      "fr": "CDD, 25 heures par semaine.",
+      "ar": "عقد مؤقت، 25 ساعة أسبوعيًا.",
+      "pt": "Temporário, 25 horas semanais."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 30/11/2026)",
+      "en": "Shared this week (checked 11/30/2026)",
+      "fr": "Partagée cette semaine (vérifié le 30/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 30/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 30/11/2026)"
+    },
+    "requisitos": {
+      "es": "Bachillerato y al menos un año de experiencia.",
+      "en": "Upper secondary education and at least one year’s experience.",
+      "fr": "Baccalauréat et au moins un an d’expérience.",
+      "ar": "شهادة البكالوريا وخبرة سنة على الأقل.",
+      "pt": "Ensino secundário e pelo menos um ano de experiência."
+    },
+    "enlace": "https://www.infojobs.net/las-palmas-de-gran-canaria/sales-assistant-25h-cc-las-terrazas-las-palmas-temporal/of-i6100f7c8dd41df98ff63d02a784085"
+  },
+  {
+    "area": "limpieza",
+    "categoria": {
+      "es": "Limpieza y Mantenimiento",
+      "en": "Cleaning & Maintenance",
+      "fr": "Nettoyage et entretien",
+      "ar": "التنظيف والصيانة",
+      "pt": "Limpeza e Manutenção"
+    },
+    "puesto": {
+      "es": "Auxiliar de limpieza",
+      "en": "Cleaning assistant",
+      "fr": "Agent·e de nettoyage",
+      "ar": "عامل/ة نظافة",
+      "pt": "Auxiliar de limpeza"
+    },
+    "empresa": "Eurofirms",
+    "ubicacion": "Telde",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 30/11/2026)",
+      "en": "Shared this week (checked 11/30/2026)",
+      "fr": "Partagée cette semaine (vérifié le 30/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 30/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 30/11/2026)"
+    },
+    "requisitos": {
+      "es": "No piden estudios. Al menos un año de experiencia.",
+      "en": "No formal education required. At least one year’s experience.",
+      "fr": "Aucun diplôme requis. Au moins un an d’expérience.",
+      "ar": "لا تُشترط شهادة. خبرة سنة على الأقل.",
+      "pt": "Não pedem estudos. Pelo menos um ano de experiência."
+    },
+    "enlace": "https://www.infojobs.net/telde/auxiliar-limpieza/of-id308ba50494b5cb5f17ec226853eaa"
+  },
+  {
+    "area": "construccion",
+    "categoria": {
+      "es": "Construcción y Mantenimiento",
+      "en": "Construction & Maintenance",
+      "fr": "Construction et maintenance",
+      "ar": "البناء والصيانة",
+      "pt": "Construção e Manutenção"
+    },
+    "puesto": {
+      "es": "Técnico/a de mantenimiento de aeronaves (B1.1)",
+      "en": "Aircraft maintenance technician (B1.1)",
+      "fr": "Technicien·ne de maintenance aéronautique (B1.1)",
+      "ar": "تقني/ة صيانة طائرات (B1.1)",
+      "pt": "Técnico/a de manutenção de aeronaves (B1.1)"
+    },
+    "empresa": "Avincis",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 30/11/2026)",
+      "en": "Shared this week (checked 11/30/2026)",
+      "fr": "Partagée cette semaine (vérifié le 30/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 30/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 30/11/2026)"
+    },
+    "requisitos": {
+      "es": "Licencia de técnico/a de mantenimiento aeronáutico B1.1 o estar a punto de obtenerla.",
+      "en": "B1.1 aircraft maintenance licence or about to obtain it.",
+      "fr": "Licence de technicien·ne de maintenance aéronautique B1.1 ou en voie d’obtention.",
+      "ar": "رخصة تقني صيانة الطائرات B1.1 أو على وشك الحصول عليها.",
+      "pt": "Licença de técnico/a de manutenção aeronáutica B1.1 ou prestes a obtê-la."
+    },
+    "enlace": "https://www.infojobs.net/las-palmas-de-gran-canaria/tma-b1.1/of-i0db843522c4b3e90fb8a716047c5e2"
+  },
+  {
+    "area": "comercio",
+    "categoria": {
+      "es": "Comercio y Ventas",
+      "en": "Retail & Sales",
+      "fr": "Commerce et vente",
+      "ar": "التجارة والمبيعات",
+      "pt": "Comércio e Vendas"
+    },
+    "puesto": {
+      "es": "Dependiente/a (30 h)",
+      "en": "Shop assistant (30 h)",
+      "fr": "Vendeur·se (30 h)",
+      "ar": "بائع/ة (30 ساعة)",
+      "pt": "Empregado/a de loja (30 h)"
+    },
+    "empresa": "Activa Canarias",
+    "ubicacion": "Mogán",
+    "jornada": {
+      "es": "30 horas semanales.",
+      "en": "30 hours a week.",
+      "fr": "30 heures par semaine.",
+      "ar": "30 ساعة أسبوعيًا.",
+      "pt": "30 horas semanais."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 30/11/2026)",
+      "en": "Shared this week (checked 11/30/2026)",
+      "fr": "Partagée cette semaine (vérifié le 30/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 30/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 30/11/2026)"
+    },
+    "requisitos": {
+      "es": "Un año de experiencia en retail o atención al cliente. Se valoran mucho otros idiomas.",
+      "en": "One year’s experience in retail or customer service. Other languages are highly valued.",
+      "fr": "Un an d’expérience en commerce ou accueil client. Les langues étrangères sont très appréciées.",
+      "ar": "خبرة سنة في البيع بالتجزئة أو خدمة الزبائن. تُقدَّر اللغات الأخرى كثيرًا.",
+      "pt": "Um ano de experiência em retalho ou atendimento. Valorizam-se muito outras línguas."
+    },
+    "enlace": "https://www.infojobs.net/san-bartolome-de-tirajana/dependiente-30h-mogan/of-i2c5886462b4a9e87338e20eca47055"
+  },
+  {
+    "area": "almacen",
+    "categoria": {
+      "es": "Transporte y Conducción",
+      "en": "Transport & Driving",
+      "fr": "Transport et conduite",
+      "ar": "النقل والسياقة",
+      "pt": "Transporte e Condução"
+    },
+    "puesto": {
+      "es": "Conductor/a de tráiler (C+E)",
+      "en": "Articulated lorry driver (C+E)",
+      "fr": "Chauffeur·se poids lourd (C+E)",
+      "ar": "سائق/ة شاحنة بمقطورة (C+E)",
+      "pt": "Motorista de camião TIR (C+E)"
+    },
+    "empresa": "Maresa Logística",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 30/11/2026)",
+      "en": "Shared this week (checked 11/30/2026)",
+      "fr": "Partagée cette semaine (vérifié le 30/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 30/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 30/11/2026)"
+    },
+    "requisitos": {
+      "es": "Carné C+E y CAP en vigor, tarjeta de tacógrafo y experiencia como conductor/a de tráiler.",
+      "en": "Valid C+E licence and CPC, tachograph card and experience driving articulated lorries.",
+      "fr": "Permis C+E et FIMO/FCO valides, carte conducteur et expérience en semi-remorque.",
+      "ar": "رخصة C+E وشهادة CAP ساريتان، بطاقة جهاز التاكوغراف وخبرة في سياقة الشاحنات بمقطورة.",
+      "pt": "Carta C+E e CAM válidos, cartão de tacógrafo e experiência a conduzir camiões TIR."
+    },
+    "enlace": "https://www.infojobs.net/las-palmas-de-gran-canaria/conductor-trailer-c/of-i0bc8a73d034cb0b5ace5e9f54d053e"
+  },
+  {
+    "area": "comercio",
+    "categoria": {
+      "es": "Comercio y Ventas",
+      "en": "Retail & Sales",
+      "fr": "Commerce et vente",
+      "ar": "التجارة والمبيعات",
+      "pt": "Comércio e Vendas"
+    },
+    "puesto": {
+      "es": "Vigilante de seguridad con especialidad RX",
+      "en": "Security guard with X-ray specialism",
+      "fr": "Agent·e de sécurité spécialité rayons X",
+      "ar": "حارس/ة أمن بتخصص الأشعة السينية",
+      "pt": "Vigilante de segurança com especialidade RX"
+    },
+    "empresa": "Prosegur",
+    "ubicacion": "Telde",
+    "jornada": {
+      "es": "Turnos rotativos.",
+      "en": "Rotating shifts.",
+      "fr": "Horaires tournants.",
+      "ar": "مناوبات متناوبة.",
+      "pt": "Turnos rotativos."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 30/11/2026)",
+      "en": "Shared this week (checked 11/30/2026)",
+      "fr": "Partagée cette semaine (vérifié le 30/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 30/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 30/11/2026)"
+    },
+    "requisitos": {
+      "es": "TIP de vigilante de seguridad y especialidad RX en vigor.",
+      "en": "Valid security guard licence (TIP) and X-ray specialism.",
+      "fr": "Carte professionnelle d’agent de sécurité (TIP) et spécialité rayons X valides.",
+      "ar": "بطاقة حارس أمن (TIP) وتخصص الأشعة السينية ساريان.",
+      "pt": "Cartão profissional de vigilante (TIP) e especialidade RX válidos."
+    },
+    "enlace": "https://www.infojobs.net/telde/vigilante-seguridad-con-especialidad-rx-telde/of-i6b2b836c8d4174842b853549ebad2d"
+  },
+  {
+    "area": "sociosanitario",
+    "categoria": {
+      "es": "Sociosanitario",
+      "en": "Health & Social Care",
+      "fr": "Socio-sanitaire",
+      "ar": "الرعاية الصحية والاجتماعية",
+      "pt": "Sociossanitário"
+    },
+    "puesto": {
+      "es": "Auxiliar clínico/a (medicina estética)",
+      "en": "Clinical assistant (aesthetic medicine)",
+      "fr": "Aide-soignant·e en clinique (médecine esthétique)",
+      "ar": "مساعد/ة سريري/ة (طب التجميل)",
+      "pt": "Auxiliar clínico/a (medicina estética)"
+    },
+    "empresa": "Clínica Egos",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 30/11/2026)",
+      "en": "Shared this week (checked 11/30/2026)",
+      "fr": "Partagée cette semaine (vérifié le 30/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 30/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 30/11/2026)"
+    },
+    "requisitos": {
+      "es": "Técnico/a en Cuidados Auxiliares de Enfermería (TCAE) o similar. Se valora experiencia en medicina estética o dermatología.",
+      "en": "Nursing assistant qualification (TCAE) or similar. Experience in aesthetic medicine or dermatology is a plus.",
+      "fr": "Diplôme d’aide-soignant·e (TCAE) ou similaire. Expérience en médecine esthétique ou dermatologie appréciée.",
+      "ar": "شهادة مساعد/ة تمريض (TCAE) أو ما شابه. تُقدَّر الخبرة في طب التجميل أو الأمراض الجلدية.",
+      "pt": "Curso de Técnico/a Auxiliar de Enfermagem (TCAE) ou semelhante. Valoriza-se experiência em medicina estética ou dermatologia."
+    },
+    "enlace": "https://www.infojobs.net/las-palmas-de-gran-canaria/auxiliar-clinico-egos/of-ie8fe1f5499486b857fbc88ac2a12dc"
+  },
+  {
+    "area": "comercio",
+    "categoria": {
+      "es": "Comercio y Ventas",
+      "en": "Retail & Sales",
+      "fr": "Commerce et vente",
+      "ar": "التجارة والمبيعات",
+      "pt": "Comércio e Vendas"
+    },
+    "puesto": {
+      "es": "Agente comercial (inmobiliaria)",
+      "en": "Sales agent (real estate)",
+      "fr": "Agent·e commercial·e (immobilier)",
+      "ar": "وكيل/ة تجاري/ة (عقارات)",
+      "pt": "Agente comercial (imobiliária)"
+    },
+    "empresa": "Kiron",
+    "ubicacion": "Telde",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 30/11/2026)",
+      "en": "Shared this week (checked 11/30/2026)",
+      "fr": "Partagée cette semaine (vérifié le 30/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 30/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 30/11/2026)"
+    },
+    "requisitos": {
+      "es": "Carné de conducir y vehículo propio imprescindibles.",
+      "en": "Driving licence and own vehicle essential.",
+      "fr": "Permis et véhicule personnel indispensables.",
+      "ar": "رخصة قيادة وسيارة خاصة ضروريتان.",
+      "pt": "Carta de condução e viatura própria imprescindíveis."
+    },
+    "enlace": "https://www.infojobs.net/telde/agente-comercial/of-i161069332d4d1aab3f37acd47af809"
+  },
+  {
+    "area": "comercio",
+    "categoria": {
+      "es": "Comercio y Ventas",
+      "en": "Retail & Sales",
+      "fr": "Commerce et vente",
+      "ar": "التجارة والمبيعات",
+      "pt": "Comércio e Vendas"
+    },
+    "puesto": {
+      "es": "Agente comercial (inmobiliaria)",
+      "en": "Sales agent (real estate)",
+      "fr": "Agent·e commercial·e (immobilier)",
+      "ar": "وكيل/ة تجاري/ة (عقارات)",
+      "pt": "Agente comercial (imobiliária)"
+    },
+    "empresa": "Kiron",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 30/11/2026)",
+      "en": "Shared this week (checked 11/30/2026)",
+      "fr": "Partagée cette semaine (vérifié le 30/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 30/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 30/11/2026)"
+    },
+    "requisitos": {
+      "es": "Carné de conducir y vehículo propio imprescindibles.",
+      "en": "Driving licence and own vehicle essential.",
+      "fr": "Permis et véhicule personnel indispensables.",
+      "ar": "رخصة قيادة وسيارة خاصة ضروريتان.",
+      "pt": "Carta de condução e viatura própria imprescindíveis."
+    },
+    "enlace": "https://www.infojobs.net/las-palmas-de-gran-canaria/agente-comercial/of-i15d7b0119747bf81bae90bed268480"
+  },
+  {
+    "area": "comercio",
+    "categoria": {
+      "es": "Comercio y Ventas",
+      "en": "Retail & Sales",
+      "fr": "Commerce et vente",
+      "ar": "التجارة والمبيعات",
+      "pt": "Comércio e Vendas"
+    },
+    "puesto": {
+      "es": "Dependiente/a de joyería (campaña de Navidad, 20 h)",
+      "en": "Jewellery shop assistant (Christmas, 20 h)",
+      "fr": "Vendeur·se en bijouterie (Noël, 20 h)",
+      "ar": "بائع/ة مجوهرات (حملة عيد الميلاد، 20 ساعة)",
+      "pt": "Empregado/a de joalharia (Natal, 20 h)"
+    },
+    "empresa": "Luxenter (El Corte Inglés Siete Palmas)",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "Campaña de Navidad, 20 horas semanales, turnos rotativos.",
+      "en": "Christmas campaign, 20 hours a week, rotating shifts.",
+      "fr": "Campagne de Noël, 20 h par semaine, horaires tournants.",
+      "ar": "حملة عيد الميلاد، 20 ساعة أسبوعيًا، مناوبات متناوبة.",
+      "pt": "Campanha de Natal, 20 horas semanais, turnos rotativos."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 30/11/2026)",
+      "en": "Shared this week (checked 11/30/2026)",
+      "fr": "Partagée cette semaine (vérifié le 30/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 30/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 30/11/2026)"
+    },
+    "requisitos": {
+      "es": "Incorporación inmediata.",
+      "en": "Immediate start.",
+      "fr": "Prise de poste immédiate.",
+      "ar": "التحاق فوري.",
+      "pt": "Início imediato."
+    },
+    "enlace": "https://www.infojobs.net/las-palmas-de-gran-canaria/dependiente-joyeria-campana-navidad-eci-siete-palmas-20h/of-ie4d59487a34647a3845147462ddf10"
+  },
+  {
+    "area": "comercio",
+    "categoria": {
+      "es": "Comercio y Ventas",
+      "en": "Retail & Sales",
+      "fr": "Commerce et vente",
+      "ar": "التجارة والمبيعات",
+      "pt": "Comércio e Vendas"
+    },
+    "puesto": {
+      "es": "Dependiente/a (Stradivarius, 24 h)",
+      "en": "Shop assistant (Stradivarius, 24 h)",
+      "fr": "Vendeur·se (Stradivarius, 24 h)",
+      "ar": "بائع/ة (Stradivarius، 24 ساعة)",
+      "pt": "Empregado/a de loja (Stradivarius, 24 h)"
+    },
+    "empresa": "Grupo Nº 1 (Stradivarius C.C. El Tablero)",
+    "ubicacion": "San Bartolomé de Tirajana",
+    "jornada": {
+      "es": "Contrato de sustitución, 24 horas semanales.",
+      "en": "Cover contract, 24 hours a week.",
+      "fr": "Contrat de remplacement, 24 h par semaine.",
+      "ar": "عقد تعويض، 24 ساعة أسبوعيًا.",
+      "pt": "Contrato de substituição, 24 horas semanais."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 30/11/2026)",
+      "en": "Shared this week (checked 11/30/2026)",
+      "fr": "Partagée cette semaine (vérifié le 30/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 30/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 30/11/2026)"
+    },
+    "requisitos": {
+      "es": "Interés por la moda, trato cercano con la clientela, trabajo en equipo y flexibilidad horaria.",
+      "en": "Interest in fashion, friendly customer service, teamwork and flexible hours.",
+      "fr": "Intérêt pour la mode, sens du contact, travail en équipe et flexibilité horaire.",
+      "ar": "الاهتمام بالموضة، حسن التعامل مع الزبائن، العمل الجماعي ومرونة في الساعات.",
+      "pt": "Interesse por moda, trato próximo com clientes, trabalho em equipa e flexibilidade de horário."
+    },
+    "enlace": "https://www.infojobs.net/san-bartolome-de-tirajana/dependiente-stradivarius-cc.-tablero-24-horas-semanales-contrato-sustitucion/of-if7460b145e481bb9aaca0f80796ccd"
+  },
+  {
+    "area": "almacen",
+    "categoria": {
+      "es": "Transporte y Conducción",
+      "en": "Transport & Driving",
+      "fr": "Transport et conduite",
+      "ar": "النقل والسياقة",
+      "pt": "Transporte e Condução"
+    },
+    "puesto": {
+      "es": "Conductor/a de guagua (jornada parcial)",
+      "en": "Bus driver (part time)",
+      "fr": "Conducteur·rice de bus (temps partiel)",
+      "ar": "سائق/ة حافلة (دوام جزئي)",
+      "pt": "Motorista de autocarro (tempo parcial)"
+    },
+    "empresa": "Alsa (Global)",
+    "ubicacion": "Gáldar",
+    "jornada": {
+      "es": "Jornada parcial.",
+      "en": "Part time.",
+      "fr": "Temps partiel.",
+      "ar": "دوام جزئي.",
+      "pt": "Tempo parcial."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 30/11/2026)",
+      "en": "Shared this week (checked 11/30/2026)",
+      "fr": "Partagée cette semaine (vérifié le 30/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 30/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 30/11/2026)"
+    },
+    "requisitos": {
+      "es": "Permiso D, CAP de viajeros y tarjeta de tacógrafo. Mínimo 10 puntos en el carné. Vivir en Gáldar o Telde.",
+      "en": "Category D licence, passenger CPC and tachograph card. At least 10 points on the licence. Living in Gáldar or Telde.",
+      "fr": "Permis D, FIMO voyageurs et carte conducteur. Au moins 10 points sur le permis. Habiter à Gáldar ou Telde.",
+      "ar": "رخصة D وشهادة CAP لنقل الركاب وبطاقة التاكوغراف. 10 نقاط على الأقل في الرخصة. السكن في Gáldar أو Telde.",
+      "pt": "Carta D, CAM de passageiros e cartão de tacógrafo. Mínimo 10 pontos na carta. Residir em Gáldar ou Telde."
+    },
+    "enlace": "https://www.infojobs.net/galdar/conductor-guagua-jornada-parcial/of-i6edb9d088f4dd7bd375f54e60d8cf3"
+  },
+  {
+    "area": "almacen",
+    "categoria": {
+      "es": "Transporte y Conducción",
+      "en": "Transport & Driving",
+      "fr": "Transport et conduite",
+      "ar": "النقل والسياقة",
+      "pt": "Transporte e Condução"
+    },
+    "puesto": {
+      "es": "Conductor/a de guagua",
+      "en": "Bus driver",
+      "fr": "Conducteur·rice de bus",
+      "ar": "سائق/ة حافلة",
+      "pt": "Motorista de autocarro"
+    },
+    "empresa": "Alsa (Global)",
+    "ubicacion": "Gáldar",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 30/11/2026)",
+      "en": "Shared this week (checked 11/30/2026)",
+      "fr": "Partagée cette semaine (vérifié le 30/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 30/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 30/11/2026)"
+    },
+    "requisitos": {
+      "es": "Permiso D, CAP de viajeros y tarjeta de tacógrafo. Mínimo 10 puntos en el carné. Vivir en Gáldar o alrededores.",
+      "en": "Category D licence, passenger CPC and tachograph card. At least 10 points on the licence. Living in or near Gáldar.",
+      "fr": "Permis D, FIMO voyageurs et carte conducteur. Au moins 10 points sur le permis. Habiter à Gáldar ou aux alentours.",
+      "ar": "رخصة D وشهادة CAP لنقل الركاب وبطاقة التاكوغراف. 10 نقاط على الأقل في الرخصة. السكن في Gáldar أو بالقرب منها.",
+      "pt": "Carta D, CAM de passageiros e cartão de tacógrafo. Mínimo 10 pontos na carta. Residir em Gáldar ou arredores."
+    },
+    "enlace": "https://www.infojobs.net/galdar/conductor-guagua/of-id7d6b6f21c45f09c643c139cde232d"
+  },
+  {
+    "area": "comercio",
+    "categoria": {
+      "es": "Comercio y Ventas",
+      "en": "Retail & Sales",
+      "fr": "Commerce et vente",
+      "ar": "التجارة والمبيعات",
+      "pt": "Comércio e Vendas"
+    },
+    "puesto": {
+      "es": "Dependiente/a (nueva apertura en Alcampo Telde)",
+      "en": "Shop assistant (new store at Alcampo Telde)",
+      "fr": "Vendeur·se (nouvelle ouverture à Alcampo Telde)",
+      "ar": "بائع/ة (افتتاح جديد في Alcampo Telde)",
+      "pt": "Empregado/a de loja (nova abertura no Alcampo Telde)"
+    },
+    "empresa": "Fund Grube",
+    "ubicacion": "Telde",
+    "jornada": {
+      "es": "Turnos rotativos, fines de semana y festivos.",
+      "en": "Rotating shifts, weekends and public holidays.",
+      "fr": "Horaires tournants, week-ends et jours fériés.",
+      "ar": "مناوبات متناوبة وعطل نهاية الأسبوع والأعياد.",
+      "pt": "Turnos rotativos, fins de semana e feriados."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 30/11/2026)",
+      "en": "Shared this week (checked 11/30/2026)",
+      "fr": "Partagée cette semaine (vérifié le 30/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 30/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 30/11/2026)"
+    },
+    "requisitos": {
+      "es": "Orientación al cliente y ganas de aprender. Se valora experiencia en ventas o retail.",
+      "en": "Customer focus and willingness to learn. Sales or retail experience is a plus.",
+      "fr": "Sens du client et envie d’apprendre. Expérience en vente appréciée.",
+      "ar": "التوجّه نحو الزبائن والرغبة في التعلّم. تُقدَّر الخبرة في البيع.",
+      "pt": "Orientação para o cliente e vontade de aprender. Valoriza-se experiência em vendas."
+    },
+    "enlace": "https://www.infojobs.net/telde/dependiente-gran-canaria-nueva-apertura-alcampo-telde/of-ibb276d3999444c834fde7afe110451"
+  },
+  {
+    "area": "limpieza",
+    "categoria": {
+      "es": "Limpieza y Mantenimiento",
+      "en": "Cleaning & Maintenance",
+      "fr": "Nettoyage et entretien",
+      "ar": "التنظيف والصيانة",
+      "pt": "Limpeza e Manutenção"
+    },
+    "puesto": {
+      "es": "Cristalero/a",
+      "en": "Window cleaner",
+      "fr": "Laveur·se de vitres",
+      "ar": "منظّف/ة زجاج",
+      "pt": "Limpa-vidros"
+    },
+    "empresa": "Servidis Facility Services",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 30/11/2026)",
+      "en": "Shared this week (checked 11/30/2026)",
+      "fr": "Partagée cette semaine (vérifié le 30/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 30/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 30/11/2026)"
+    },
+    "requisitos": {
+      "es": "Al menos un año de experiencia.",
+      "en": "At least one year’s experience.",
+      "fr": "Au moins un an d’expérience.",
+      "ar": "خبرة سنة على الأقل.",
+      "pt": "Pelo menos um ano de experiência."
+    },
+    "enlace": "https://www.infojobs.net/las-palmas-de-gran-canaria/cristalero/of-i110cbb31da461ca199ab7688af5f5e"
+  },
+  {
+    "area": "comercio",
+    "categoria": {
+      "es": "Comercio y Ventas",
+      "en": "Retail & Sales",
+      "fr": "Commerce et vente",
+      "ar": "التجارة والمبيعات",
+      "pt": "Comércio e Vendas"
+    },
+    "puesto": {
+      "es": "Reponedor/a (refuerzo de Navidad)",
+      "en": "Shelf stacker (Christmas)",
+      "fr": "Employé·e de mise en rayon (Noël)",
+      "ar": "عامل/ة ترتيب الرفوف (تعزيز عيد الميلاد)",
+      "pt": "Repositor/a (reforço de Natal)"
+    },
+    "empresa": "Recursos en Punto de Venta",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "Refuerzo de Navidad.",
+      "en": "Christmas reinforcement.",
+      "fr": "Renfort de Noël.",
+      "ar": "تعزيز خلال عيد الميلاد.",
+      "pt": "Reforço de Natal."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 30/11/2026)",
+      "en": "Shared this week (checked 11/30/2026)",
+      "fr": "Partagée cette semaine (vérifié le 30/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 30/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 30/11/2026)"
+    },
+    "requisitos": {
+      "es": "ESO y al menos un año de experiencia.",
+      "en": "Secondary education (ESO) and at least one year’s experience.",
+      "fr": "Niveau ESO et au moins un an d’expérience.",
+      "ar": "التعليم الثانوي الإلزامي وخبرة سنة على الأقل.",
+      "pt": "Escolaridade obrigatória e pelo menos um ano de experiência."
+    },
+    "enlace": "https://www.infojobs.net/las-palmas-de-gran-canaria/reponedor-refuerzos-navidad/of-if9c5b1d80f48e6880201ec6a476081"
+  },
+  {
+    "area": "comercio",
+    "categoria": {
+      "es": "Comercio y Ventas",
+      "en": "Retail & Sales",
+      "fr": "Commerce et vente",
+      "ar": "التجارة والمبيعات",
+      "pt": "Comércio e Vendas"
+    },
+    "puesto": {
+      "es": "Encargado/a de tienda (40 h)",
+      "en": "Store manager (40 h)",
+      "fr": "Responsable de boutique (40 h)",
+      "ar": "مسؤول/ة متجر (40 ساعة)",
+      "pt": "Encarregado/a de loja (40 h)"
+    },
+    "empresa": "Bijou Brigitte (Mogán Mall)",
+    "ubicacion": "Puerto Rico (Mogán)",
+    "jornada": {
+      "es": "40 horas semanales.",
+      "en": "40 hours a week.",
+      "fr": "40 heures par semaine.",
+      "ar": "40 ساعة أسبوعيًا.",
+      "pt": "40 horas semanais."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 30/11/2026)",
+      "en": "Shared this week (checked 11/30/2026)",
+      "fr": "Partagée cette semaine (vérifié le 30/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 30/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 30/11/2026)"
+    },
+    "requisitos": {
+      "es": "2 años como encargado/a de tienda y gestión de equipos. Nivel alto de inglés imprescindible.",
+      "en": "2 years as a store manager leading teams. High level of English essential.",
+      "fr": "2 ans comme responsable de boutique. Anglais courant indispensable.",
+      "ar": "سنتان كمسؤول/ة متجر وتسيير فرق. مستوى عالٍ في الإنجليزية ضروري.",
+      "pt": "2 anos como encarregado/a de loja e gestão de equipas. Inglês avançado imprescindível."
+    },
+    "enlace": "https://www.infojobs.net/mogan/encargado-tienda-40h-cc-mogan-mall-puerto-rico-mogan/of-i2e2cc4a7fa44808bd0a28f874da87d"
+  },
+  {
+    "area": "hosteleria",
+    "categoria": {
+      "es": "Hostelería y Restauración",
+      "en": "Hospitality & Catering",
+      "fr": "Hôtellerie et restauration",
+      "ar": "الضيافة والمطاعم",
+      "pt": "Hotelaria e Restauração"
+    },
+    "puesto": {
+      "es": "Ayudante de camarero/a (sustitución)",
+      "en": "Assistant waiter (cover)",
+      "fr": "Commis de salle (remplacement)",
+      "ar": "مساعد/ة نادل (تعويض)",
+      "pt": "Ajudante de empregado/a de mesa (substituição)"
+    },
+    "empresa": "Hotel Parque Tropical",
+    "ubicacion": "San Bartolomé de Tirajana",
+    "jornada": {
+      "es": "Sustitución. Turno partido.",
+      "en": "Cover contract. Split shift.",
+      "fr": "Remplacement. Horaire coupé.",
+      "ar": "تعويض. دوام مقسَّم.",
+      "pt": "Substituição. Turno repartido."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 30/11/2026)",
+      "en": "Shared this week (checked 11/30/2026)",
+      "fr": "Partagée cette semaine (vérifié le 30/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 30/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 30/11/2026)"
+    },
+    "requisitos": {
+      "es": "Un año de experiencia y buen manejo de bandeja. Se valoran alemán e inglés.",
+      "en": "One year’s experience and good tray handling. German and English are a plus.",
+      "fr": "Un an d’expérience et bonne maîtrise du plateau. Allemand et anglais appréciés.",
+      "ar": "خبرة سنة وإتقان حمل الصينية. تُقدَّر الألمانية والإنجليزية.",
+      "pt": "Um ano de experiência e bom manuseamento de bandeja. Valoriza-se alemão e inglês."
+    },
+    "enlace": "https://www.infojobs.net/san-bartolome-de-tirajana/ayudante-camarero/of-ib00477672b4927a978f60e4b956096"
+  },
+  {
+    "area": "comercio",
+    "categoria": {
+      "es": "Comercio y Ventas",
+      "en": "Retail & Sales",
+      "fr": "Commerce et vente",
+      "ar": "التجارة والمبيعات",
+      "pt": "Comércio e Vendas"
+    },
+    "puesto": {
+      "es": "Comercial de materiales de construcción",
+      "en": "Building materials sales representative",
+      "fr": "Commercial·e en matériaux de construction",
+      "ar": "مندوب/ة مبيعات مواد البناء",
+      "pt": "Comercial de materiais de construção"
+    },
+    "empresa": "La Especialista",
+    "ubicacion": "Telde",
+    "jornada": {
+      "es": "Horario de 7:00 a 15:00.",
+      "en": "Hours 7:00–15:00.",
+      "fr": "Horaires de 7h à 15h.",
+      "ar": "من 7:00 إلى 15:00.",
+      "pt": "Horário das 7:00 às 15:00."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 30/11/2026)",
+      "en": "Shared this week (checked 11/30/2026)",
+      "fr": "Partagée cette semaine (vérifié le 30/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 30/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 30/11/2026)"
+    },
+    "requisitos": {
+      "es": "2 años en un puesto similar y conocimiento de materiales de construcción. Carné B.",
+      "en": "2 years in a similar role and knowledge of building materials. Driving licence B.",
+      "fr": "2 ans à un poste similaire et connaissance des matériaux. Permis B.",
+      "ar": "سنتان في منصب مشابه ومعرفة بمواد البناء. رخصة B.",
+      "pt": "2 anos em função semelhante e conhecimento de materiais. Carta B."
+    },
+    "enlace": "https://www.infojobs.net/telde/comercial-materiales-construccion/of-ibf64fb97994a9d83c2e0093e56e86e"
+  },
+  {
+    "area": "administracion",
+    "categoria": {
+      "es": "Administración/Oficinas",
+      "en": "Administration/Office",
+      "fr": "Administration/Bureau",
+      "ar": "الإدارة/المكاتب",
+      "pt": "Administração/Escritórios"
+    },
+    "puesto": {
+      "es": "Auxiliar administrativo/a (ITV, contrato formativo)",
+      "en": "Administrative assistant (vehicle inspection, training contract)",
+      "fr": "Assistant·e administratif·ve (contrôle technique, contrat de formation)",
+      "ar": "مساعد/ة إداري/ة (الفحص التقني، عقد تكويني)",
+      "pt": "Auxiliar administrativo/a (inspeção automóvel, contrato de formação)"
+    },
+    "empresa": "Applus+ ITV",
+    "ubicacion": "Jinámar (Telde)",
+    "jornada": {
+      "es": "Contrato formativo.",
+      "en": "Training contract.",
+      "fr": "Contrat de formation.",
+      "ar": "عقد تكويني.",
+      "pt": "Contrato de formação."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 30/11/2026)",
+      "en": "Shared this week (checked 11/30/2026)",
+      "fr": "Partagée cette semaine (vérifié le 30/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 30/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 30/11/2026)"
+    },
+    "requisitos": {
+      "es": "Titulación de FP en Administración obtenida hace menos de 3 años y sin contrato formativo previo de más de 6 meses con ese título.",
+      "en": "VET qualification in Administration obtained less than 3 years ago, with no previous training contract longer than 6 months for it.",
+      "fr": "Diplôme professionnel en administration obtenu il y a moins de 3 ans, sans contrat de formation antérieur de plus de 6 mois.",
+      "ar": "شهادة تكوين مهني في الإدارة حصلت عليها منذ أقل من 3 سنوات، دون عقد تكويني سابق تجاوز 6 أشهر بها.",
+      "pt": "Curso profissional de Administração obtido há menos de 3 anos, sem contrato de formação anterior superior a 6 meses."
+    },
+    "enlace": "https://www.infojobs.net/telde/auxiliar-administrativo-itv-telde-jinamar-las-palmas/of-i4a891d1c004be9ac89da769123857b"
+  },
+  {
+    "area": "construccion",
+    "categoria": {
+      "es": "Construcción y Mantenimiento",
+      "en": "Construction & Maintenance",
+      "fr": "Construction et maintenance",
+      "ar": "البناء والصيانة",
+      "pt": "Construção e Manutenção"
+    },
+    "puesto": {
+      "es": "Personal de mantenimiento de edificios",
+      "en": "Building maintenance staff",
+      "fr": "Agent·e de maintenance de bâtiments",
+      "ar": "عامل/ة صيانة المباني",
+      "pt": "Pessoal de manutenção de edifícios"
+    },
+    "empresa": "Serveo",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 30/11/2026)",
+      "en": "Shared this week (checked 11/30/2026)",
+      "fr": "Partagée cette semaine (vérifié le 30/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 30/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 30/11/2026)"
+    },
+    "requisitos": {
+      "es": "FP de grado medio técnico (electricidad, electromecánica, climatización, fontanería). 2 años en mantenimiento integral de edificios.",
+      "en": "Intermediate technical VET (electrical, electromechanics, HVAC, plumbing). 2 years in building maintenance.",
+      "fr": "CAP technique (électricité, électromécanique, climatisation, plomberie). 2 ans en maintenance de bâtiments.",
+      "ar": "تكوين مهني متوسط تقني (كهرباء، كهروميكانيك، تكييف، سباكة). سنتان في صيانة المباني.",
+      "pt": "Curso médio técnico (eletricidade, eletromecânica, climatização, canalização). 2 anos em manutenção de edifícios."
+    },
+    "enlace": "https://www.infojobs.net/las-palmas-de-gran-canaria/personal-mantenimiento/of-ibab609939241198d6bc12fbae566f3"
+  },
+  {
+    "area": "hosteleria",
+    "categoria": {
+      "es": "Hostelería y Restauración",
+      "en": "Hospitality & Catering",
+      "fr": "Hôtellerie et restauration",
+      "ar": "الضيافة والمطاعم",
+      "pt": "Hotelaria e Restauração"
+    },
+    "puesto": {
+      "es": "Camarero/a de pisos",
+      "en": "Room attendant",
+      "fr": "Femme/valet de chambre",
+      "ar": "عامل/ة تنظيف غرف",
+      "pt": "Empregado/a de andares"
+    },
+    "empresa": "Hotel Parque Tropical",
+    "ubicacion": "San Bartolomé de Tirajana",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 30/11/2026)",
+      "en": "Shared this week (checked 11/30/2026)",
+      "fr": "Partagée cette semaine (vérifié le 30/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 30/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 30/11/2026)"
+    },
+    "requisitos": {
+      "es": "No piden estudios. Al menos un año de experiencia.",
+      "en": "No formal education required. At least one year’s experience.",
+      "fr": "Aucun diplôme requis. Au moins un an d’expérience.",
+      "ar": "لا تُشترط شهادة. خبرة سنة على الأقل.",
+      "pt": "Não pedem estudos. Pelo menos um ano de experiência."
+    },
+    "enlace": "https://www.infojobs.net/san-bartolome-de-tirajana/camarero-pisos/of-ia5997bcd84430795a88a8d7dd32419"
+  },
+  {
+    "area": "administracion",
+    "categoria": {
+      "es": "Administración/Oficinas",
+      "en": "Administration/Office",
+      "fr": "Administration/Bureau",
+      "ar": "الإدارة/المكاتب",
+      "pt": "Administração/Escritórios"
+    },
+    "puesto": {
+      "es": "Recepcionista y auxiliar administrativo/a (35 h)",
+      "en": "Receptionist and admin assistant (35 h)",
+      "fr": "Réceptionniste et assistant·e administratif·ve (35 h)",
+      "ar": "موظف/ة استقبال ومساعد/ة إداري/ة (35 ساعة)",
+      "pt": "Rececionista e auxiliar administrativo/a (35 h)"
+    },
+    "empresa": "Randstad",
+    "ubicacion": "Telde",
+    "jornada": {
+      "es": "35 horas semanales.",
+      "en": "35 hours a week.",
+      "fr": "35 heures par semaine.",
+      "ar": "35 ساعة أسبوعيًا.",
+      "pt": "35 horas semanais."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 30/11/2026)",
+      "en": "Shared this week (checked 11/30/2026)",
+      "fr": "Partagée cette semaine (vérifié le 30/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 30/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 30/11/2026)"
+    },
+    "requisitos": {
+      "es": "Un año de experiencia en recepción y tareas administrativas. Microsoft Office.",
+      "en": "One year’s experience in reception and admin. Microsoft Office.",
+      "fr": "Un an d’expérience en accueil et administration. Microsoft Office.",
+      "ar": "خبرة سنة في الاستقبال والمهام الإدارية. Microsoft Office.",
+      "pt": "Um ano de experiência em receção e tarefas administrativas. Microsoft Office."
+    },
+    "enlace": "https://www.infojobs.net/telde/recepcionista-auxiliar-administrativo-35h/of-i2f8231955f4ce1959086e4e7f968d6"
+  },
+  {
+    "area": "comercio",
+    "categoria": {
+      "es": "Comercio y Ventas",
+      "en": "Retail & Sales",
+      "fr": "Commerce et vente",
+      "ar": "التجارة والمبيعات",
+      "pt": "Comércio e Vendas"
+    },
+    "puesto": {
+      "es": "Asesor/a de ventas de vehículos industriales",
+      "en": "Commercial vehicle sales advisor",
+      "fr": "Conseiller·ère commercial·e véhicules industriels",
+      "ar": "مستشار/ة مبيعات المركبات الصناعية",
+      "pt": "Consultor/a de vendas de veículos industriais"
+    },
+    "empresa": "Domingo Alonso",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 30/11/2026)",
+      "en": "Shared this week (checked 11/30/2026)",
+      "fr": "Partagée cette semaine (vérifié le 30/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 30/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 30/11/2026)"
+    },
+    "requisitos": {
+      "es": "Bachillerato y al menos un año de experiencia.",
+      "en": "Upper secondary education and at least one year’s experience.",
+      "fr": "Baccalauréat et au moins un an d’expérience.",
+      "ar": "شهادة البكالوريا وخبرة سنة على الأقل.",
+      "pt": "Ensino secundário e pelo menos um ano de experiência."
+    },
+    "enlace": "https://www.infojobs.net/las-palmas-de-gran-canaria/asesor-ventas-vehiculos-industriales/of-i1f63f67c204586bb75d51a7a7a7b52"
+  },
+  {
+    "area": "comercio",
+    "categoria": {
+      "es": "Comercio y Ventas",
+      "en": "Retail & Sales",
+      "fr": "Commerce et vente",
+      "ar": "التجارة والمبيعات",
+      "pt": "Comércio e Vendas"
+    },
+    "puesto": {
+      "es": "Dependiente/a de recambios de automoción",
+      "en": "Car parts counter assistant",
+      "fr": "Vendeur·se de pièces automobiles",
+      "ar": "بائع/ة قطع غيار السيارات",
+      "pt": "Empregado/a de peças automóveis"
+    },
+    "empresa": "Auteide",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 30/11/2026)",
+      "en": "Shared this week (checked 11/30/2026)",
+      "fr": "Partagée cette semaine (vérifié le 30/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 30/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 30/11/2026)"
+    },
+    "requisitos": {
+      "es": "Conocimientos de mecánica del automóvil imprescindibles. Se valora FP de automoción.",
+      "en": "Knowledge of car mechanics essential. Automotive VET is a plus.",
+      "fr": "Connaissances en mécanique automobile indispensables. Formation automobile appréciée.",
+      "ar": "معرفة ميكانيك السيارات ضرورية. يُقدَّر التكوين المهني في السيارات.",
+      "pt": "Conhecimentos de mecânica automóvel imprescindíveis. Valoriza-se curso de automóvel."
+    },
+    "enlace": "https://www.infojobs.net/las-palmas-de-gran-canaria/dependiente-recambios-automocion-v.i./of-ic28c5b289a44eb9ae3afd4a7f71309"
+  },
+  {
+    "area": "construccion",
+    "categoria": {
+      "es": "Construcción y Mantenimiento",
+      "en": "Construction & Maintenance",
+      "fr": "Construction et maintenance",
+      "ar": "البناء والصيانة",
+      "pt": "Construção e Manutenção"
+    },
+    "puesto": {
+      "es": "Operario/a (pequeñas reparaciones)",
+      "en": "Operative (minor repairs)",
+      "fr": "Opérateur·rice (petites réparations)",
+      "ar": "عامل/ة (إصلاحات بسيطة)",
+      "pt": "Operador/a (pequenas reparações)"
+    },
+    "empresa": "Eurofirms",
+    "ubicacion": "Arucas",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 30/11/2026)",
+      "en": "Shared this week (checked 11/30/2026)",
+      "fr": "Partagée cette semaine (vérifié le 30/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 30/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 30/11/2026)"
+    },
+    "requisitos": {
+      "es": "Un año de experiencia, carné B y habilidad para pequeñas reparaciones. Se valora carné de carretillero y C con tacógrafo.",
+      "en": "One year’s experience, licence B and handy with minor repairs. Forklift and C licence with tachograph are a plus.",
+      "fr": "Un an d’expérience, permis B et habile en petites réparations. Cariste et permis C appréciés.",
+      "ar": "خبرة سنة، رخصة B ومهارة في الإصلاحات البسيطة. تُقدَّر رخصة الرافعة الشوكية ورخصة C مع التاكوغراف.",
+      "pt": "Um ano de experiência, carta B e jeito para pequenas reparações. Valoriza-se carta de empilhador e C com tacógrafo."
+    },
+    "enlace": "https://www.infojobs.net/arucas/operario/of-i27f06207ea4a1abaf13964beffedca"
+  },
+  {
+    "area": "tercer-sector",
+    "categoria": {
+      "es": "Tercer Sector",
+      "en": "Third Sector",
+      "fr": "Secteur associatif",
+      "ar": "القطاع الثالث",
+      "pt": "Terceiro Setor"
+    },
+    "puesto": {
+      "es": "Administrativo/a (servicios generales)",
+      "en": "Administrative assistant (general services)",
+      "fr": "Employé·e administratif·ve (services généraux)",
+      "ar": "موظف/ة إداري/ة (الخدمات العامة)",
+      "pt": "Administrativo/a (serviços gerais)"
+    },
+    "empresa": "Cruz Roja Española",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 30/11/2026)",
+      "en": "Shared this week (checked 11/30/2026)",
+      "fr": "Partagée cette semaine (vérifié le 30/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 30/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 30/11/2026)"
+    },
+    "requisitos": {
+      "es": "FP de grado superior en Administración, Finanzas o similar. 6 meses de experiencia, gestión documental y Excel de nivel medio.",
+      "en": "Higher VET in Administration, Finance or similar. 6 months’ experience, document management and intermediate Excel.",
+      "fr": "BTS en administration, finances ou similaire. 6 mois d’expérience, gestion documentaire et Excel intermédiaire.",
+      "ar": "تكوين مهني عالٍ في الإدارة أو المالية أو ما شابه. خبرة 6 أشهر، تسيير الوثائق وExcel بمستوى متوسط.",
+      "pt": "Curso superior em Administração, Finanças ou semelhante. 6 meses de experiência, gestão documental e Excel intermédio."
+    },
+    "enlace": "https://www.infojobs.net/las-palmas-de-gran-canaria/administrativo-gran-canaria-servicios-generales-secretaria/of-icaa58db6774987b1095bf46c1fe34a"
+  },
+  {
+    "area": "hosteleria",
+    "categoria": {
+      "es": "Hostelería y Restauración",
+      "en": "Hospitality & Catering",
+      "fr": "Hôtellerie et restauration",
+      "ar": "الضيافة والمطاعم",
+      "pt": "Hotelaria e Restauração"
+    },
+    "puesto": {
+      "es": "Camarero/a",
+      "en": "Waiter/waitress",
+      "fr": "Serveur·se",
+      "ar": "نادل/ة",
+      "pt": "Empregado/a de mesa"
+    },
+    "empresa": "Seaside Hotels",
+    "ubicacion": "Maspalomas (San Bartolomé de Tirajana)",
+    "jornada": {
+      "es": "Turnos partidos, de mañana o de tarde.",
+      "en": "Split, morning or afternoon shifts.",
+      "fr": "Horaires coupés, matin ou après-midi.",
+      "ar": "دوام مقسَّم أو صباحي أو مسائي.",
+      "pt": "Turnos repartidos, de manhã ou de tarde."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 30/11/2026)",
+      "en": "Shared this week (checked 11/30/2026)",
+      "fr": "Partagée cette semaine (vérifié le 30/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 30/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 30/11/2026)"
+    },
+    "requisitos": {
+      "es": "Experiencia como camarero/a en hotel o restaurante, inglés y carné de manipulador/a de alimentos.",
+      "en": "Experience as a waiter in a hotel or restaurant, English and food handler certificate.",
+      "fr": "Expérience de service en hôtel ou restaurant, anglais et certificat d’hygiène alimentaire.",
+      "ar": "خبرة كنادل/ة في فندق أو مطعم، الإنجليزية وشهادة التعامل مع الأغذية.",
+      "pt": "Experiência como empregado/a de mesa em hotel ou restaurante, inglês e certificado de manipulador/a de alimentos."
+    },
+    "enlace": "https://www.infojobs.net/maspalomas/camarero/of-i0ac02fcaef40c6a64a992d96b909d0"
+  },
+  {
+    "area": "construccion",
+    "categoria": {
+      "es": "Construcción y Mantenimiento",
+      "en": "Construction & Maintenance",
+      "fr": "Construction et maintenance",
+      "ar": "البناء والصيانة",
+      "pt": "Construção e Manutenção"
+    },
+    "puesto": {
+      "es": "Encargado/a de abastecimiento y alcantarillado",
+      "en": "Water supply and sewerage supervisor",
+      "fr": "Chef·fe d’équipe eau potable et assainissement",
+      "ar": "مسؤول/ة شبكات المياه والصرف الصحي",
+      "pt": "Encarregado/a de abastecimento e saneamento"
+    },
+    "empresa": "Aqualia",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 30/11/2026)",
+      "en": "Shared this week (checked 11/30/2026)",
+      "fr": "Partagée cette semaine (vérifié le 30/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 30/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 30/11/2026)"
+    },
+    "requisitos": {
+      "es": "CFGM en redes y estaciones de tratamiento de aguas. 4 años de experiencia en redes de agua y saneamiento y gestión de equipos.",
+      "en": "Intermediate VET in water networks and treatment plants. 4 years’ experience in water and sewerage networks and team management.",
+      "fr": "CAP réseaux et stations de traitement des eaux. 4 ans d’expérience en réseaux d’eau et assainissement et gestion d’équipe.",
+      "ar": "تكوين مهني متوسط في شبكات ومحطات معالجة المياه. خبرة 4 سنوات في شبكات المياه والصرف وتسيير الفرق.",
+      "pt": "Curso médio de redes e estações de tratamento de águas. 4 anos de experiência em redes de água e saneamento e gestão de equipas."
+    },
+    "enlace": "https://www.infojobs.net/las-palmas-de-gran-canaria/encargado-abastecimiento-alcantarillado-gran-canaria/of-ica01341e0f42e6aef24878494df108"
+  },
+  {
+    "area": "hosteleria",
+    "categoria": {
+      "es": "Hostelería y Restauración",
+      "en": "Hospitality & Catering",
+      "fr": "Hôtellerie et restauration",
+      "ar": "الضيافة والمطاعم",
+      "pt": "Hotelaria e Restauração"
+    },
+    "puesto": {
+      "es": "Monitor/a de actividades infantiles (hotel)",
+      "en": "Kids’ club entertainer (hotel)",
+      "fr": "Animateur·rice pour enfants (hôtel)",
+      "ar": "منشّط/ة أنشطة الأطفال (فندق)",
+      "pt": "Monitor/a de atividades infantis (hotel)"
+    },
+    "empresa": "Meliá (Paradisus Gran Canaria)",
+    "ubicacion": "Sur de Gran Canaria",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 30/11/2026)",
+      "en": "Shared this week (checked 11/30/2026)",
+      "fr": "Partagée cette semaine (vérifié le 30/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 30/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 30/11/2026)"
+    },
+    "requisitos": {
+      "es": "Experiencia como monitor/a infantil y formación en Educación Infantil, Animación Sociocultural u Ocio y Tiempo Libre.",
+      "en": "Experience as a children’s entertainer and training in early childhood education, socio-cultural animation or leisure.",
+      "fr": "Expérience en animation enfants et formation en éducation de la petite enfance, animation ou loisirs (BAFA).",
+      "ar": "خبرة كمنشّط/ة للأطفال وتكوين في التربية المبكرة أو التنشيط السوسيوثقافي أو الترفيه.",
+      "pt": "Experiência como monitor/a infantil e formação em Educação de Infância, Animação Sociocultural ou Tempos Livres."
+    },
+    "enlace": "https://www.turijobs.com/es/oferta-trabajo/las-palmas/monitora-de-actividades-infantiles-paradisus-gran-canaria/363263"
+  },
+  {
+    "area": "comercio",
+    "categoria": {
+      "es": "Comercio y Ventas",
+      "en": "Retail & Sales",
+      "fr": "Commerce et vente",
+      "ar": "التجارة والمبيعات",
+      "pt": "Comércio e Vendas"
+    },
+    "puesto": {
+      "es": "Dependiente/a de panadería",
+      "en": "Bakery shop assistant",
+      "fr": "Vendeur·se en boulangerie",
+      "ar": "بائع/ة مخبزة",
+      "pt": "Empregado/a de padaria"
+    },
+    "empresa": "Adecco",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 30/11/2026)",
+      "en": "Shared this week (checked 11/30/2026)",
+      "fr": "Partagée cette semaine (vérifié le 30/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 30/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 30/11/2026)"
+    },
+    "requisitos": {
+      "es": "Oferta para personas con certificado de discapacidad. Al menos 3 meses de experiencia en un puesto similar.",
+      "en": "Job for people with an official disability certificate. At least 3 months’ experience in a similar job.",
+      "fr": "Offre réservée aux personnes avec certificat de handicap. Au moins 3 mois d’expérience à un poste similaire.",
+      "ar": "عرض للأشخاص الحاصلين على شهادة إعاقة. خبرة 3 أشهر على الأقل في وظيفة مشابهة.",
+      "pt": "Oferta para pessoas com certificado de deficiência. Pelo menos 3 meses de experiência em função semelhante."
+    },
+    "enlace": "https://www.adecco.com/es-es/ofertas-trabajo/dependientea-de-panaderia-las-palmas-de-gran-canaria-las-palmas/d477fa7fd69baf77f8216e79e7bc2cd7"
+  },
+  {
+    "area": "comercio",
+    "categoria": {
+      "es": "Comercio y Ventas",
+      "en": "Retail & Sales",
+      "fr": "Commerce et vente",
+      "ar": "التجارة والمبيعات",
+      "pt": "Comércio e Vendas"
+    },
+    "puesto": {
+      "es": "Vendedor/a de estación de servicio",
+      "en": "Petrol station sales assistant",
+      "fr": "Vendeur·se en station-service",
+      "ar": "بائع/ة في محطة وقود",
+      "pt": "Vendedor/a de posto de abastecimento"
+    },
+    "empresa": "Adecco",
+    "ubicacion": "Juan Grande (San Bartolomé de Tirajana)",
+    "jornada": {
+      "es": "Turnos rotativos.",
+      "en": "Rotating shifts.",
+      "fr": "Horaires tournants.",
+      "ar": "مناوبات متناوبة.",
+      "pt": "Turnos rotativos."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 30/11/2026)",
+      "en": "Shared this week (checked 11/30/2026)",
+      "fr": "Partagée cette semaine (vérifié le 30/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 30/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 30/11/2026)"
+    },
+    "requisitos": {
+      "es": "ESO. Orientación al cliente. Se valora experiencia en retail, hostelería o atención al público.",
+      "en": "Secondary education (ESO). Customer focus. Retail, hospitality or customer service experience is a plus.",
+      "fr": "Niveau ESO. Sens du client. Expérience en commerce, restauration ou accueil appréciée.",
+      "ar": "التعليم الثانوي الإلزامي. التوجّه نحو الزبائن. تُقدَّر الخبرة في البيع أو الضيافة.",
+      "pt": "Escolaridade obrigatória. Orientação para o cliente. Valoriza-se experiência em retalho, hotelaria ou atendimento."
+    },
+    "enlace": "https://www.adecco.com/es-es/ofertas-trabajo/vendedora-estaciones-de-servicio-s-juan-grande-san-bartolome-de-tirajana-las-palmas/3c44094e688578b612bde8ff9aa3f0e4"
+  },
+  {
+    "area": "construccion",
+    "categoria": {
+      "es": "Construcción y Mantenimiento",
+      "en": "Construction & Maintenance",
+      "fr": "Construction et maintenance",
+      "ar": "البناء والصيانة",
+      "pt": "Construção e Manutenção"
+    },
+    "puesto": {
+      "es": "Encargado/a de finca platanera",
+      "en": "Banana farm supervisor",
+      "fr": "Chef·fe d’exploitation bananière",
+      "ar": "مسؤول/ة مزرعة موز",
+      "pt": "Encarregado/a de plantação de bananas"
+    },
+    "empresa": "Adecco",
+    "ubicacion": "Gáldar",
+    "jornada": {
+      "es": "Contrato estable. Jornada completa.",
+      "en": "Stable contract. Full time.",
+      "fr": "Contrat stable. Temps plein.",
+      "ar": "عقد مستقر. دوام كامل.",
+      "pt": "Contrato estável. Tempo inteiro."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 30/11/2026)",
+      "en": "Shared this week (checked 11/30/2026)",
+      "fr": "Partagée cette semaine (vérifié le 30/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 30/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 30/11/2026)"
+    },
+    "requisitos": {
+      "es": "Consulta los requisitos en el enlace.",
+      "en": "Check the requirements at the link.",
+      "fr": "Consulte les conditions sur le lien.",
+      "ar": "راجع الشروط في الرابط.",
+      "pt": "Consulte os requisitos na ligação."
+    },
+    "enlace": "https://www.adecco.com/es-es/ofertas-trabajo/encargadoa-de-finca-platanera-galdar-las-palmas/aa4584eb7a7ff88c66da0bdf1b1fb1a3"
+  },
+  {
+    "area": "hosteleria",
+    "categoria": {
+      "es": "Hostelería y Restauración",
+      "en": "Hospitality & Catering",
+      "fr": "Hôtellerie et restauration",
+      "ar": "الضيافة والمطاعم",
+      "pt": "Hotelaria e Restauração"
+    },
+    "puesto": {
+      "es": "Cocinero/a",
+      "en": "Cook",
+      "fr": "Cuisinier·ère",
+      "ar": "طباخ/ة",
+      "pt": "Cozinheiro/a"
+    },
+    "empresa": "Adecco",
+    "ubicacion": "Cruz de Tejeda (Tejeda)",
+    "jornada": {
+      "es": "Disponibilidad horaria total. Incorporación inmediata.",
+      "en": "Full availability. Immediate start.",
+      "fr": "Disponibilité totale. Prise de poste immédiate.",
+      "ar": "تفرّغ كامل. التحاق فوري.",
+      "pt": "Disponibilidade total. Início imediato."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 30/11/2026)",
+      "en": "Shared this week (checked 11/30/2026)",
+      "fr": "Partagée cette semaine (vérifié le 30/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 30/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 30/11/2026)"
+    },
+    "requisitos": {
+      "es": "Experiencia como cocinero/a (se valora en hoteles). Carné de conducir y vehículo propio.",
+      "en": "Experience as a cook (hotels a plus). Driving licence and own vehicle.",
+      "fr": "Expérience comme cuisinier·ère (hôtellerie appréciée). Permis et véhicule personnel.",
+      "ar": "خبرة كطباخ/ة (تُقدَّر في الفنادق). رخصة قيادة وسيارة خاصة.",
+      "pt": "Experiência como cozinheiro/a (valoriza-se em hotéis). Carta e viatura própria."
+    },
+    "enlace": "https://www.adecco.com/es-es/ofertas-trabajo/cocineroa-cruz-de-tejeda-cruz-de-tejeda-las-palmas/11fc5a8c42fc868510ee3a0046465636"
+  },
+  {
+    "area": "hosteleria",
+    "categoria": {
+      "es": "Hostelería y Restauración",
+      "en": "Hospitality & Catering",
+      "fr": "Hôtellerie et restauration",
+      "ar": "الضيافة والمطاعم",
+      "pt": "Hotelaria e Restauração"
+    },
+    "puesto": {
+      "es": "Recepcionista de hotel",
+      "en": "Hotel receptionist",
+      "fr": "Réceptionniste d’hôtel",
+      "ar": "موظف/ة استقبال فندق",
+      "pt": "Rececionista de hotel"
+    },
+    "empresa": "Adecco",
+    "ubicacion": "Puerto Rico (Mogán)",
+    "jornada": {
+      "es": "Horarios rotativos.",
+      "en": "Rotating hours.",
+      "fr": "Horaires tournants.",
+      "ar": "ساعات متناوبة.",
+      "pt": "Horários rotativos."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 30/11/2026)",
+      "en": "Shared this week (checked 11/30/2026)",
+      "fr": "Partagée cette semaine (vérifié le 30/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 30/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 30/11/2026)"
+    },
+    "requisitos": {
+      "es": "Experiencia en recepción o atención al cliente en hostelería. Buen nivel de inglés y nociones de programas de gestión hotelera.",
+      "en": "Experience in reception or customer service in hospitality. Good English and basic hotel software skills.",
+      "fr": "Expérience en réception ou accueil en hôtellerie. Bon anglais et bases des logiciels hôteliers.",
+      "ar": "خبرة في الاستقبال أو خدمة الزبائن في الضيافة. مستوى جيد في الإنجليزية ومعرفة أساسية ببرامج تسيير الفنادق.",
+      "pt": "Experiência em receção ou atendimento em hotelaria. Bom inglês e noções de software hoteleiro."
+    },
+    "enlace": "https://www.adecco.com/es-es/ofertas-trabajo/recepcionista-zona-sur-gran-canaria-puerto-rico-las-palmas/598bcb00cac514821954e152f4e423c8"
+  },
+  {
+    "area": "almacen",
+    "categoria": {
+      "es": "Transporte y Conducción",
+      "en": "Transport & Driving",
+      "fr": "Transport et conduite",
+      "ar": "النقل والسياقة",
+      "pt": "Transporte e Condução"
+    },
+    "puesto": {
+      "es": "Personal de almacén y transporte (40 h)",
+      "en": "Warehouse and transport staff (40 h)",
+      "fr": "Personnel d’entrepôt et transport (40 h)",
+      "ar": "عمال/عاملات المستودع والنقل (40 ساعة)",
+      "pt": "Pessoal de armazém e transporte (40 h)"
+    },
+    "empresa": "Lidl",
+    "ubicacion": "Arinaga (Agüimes)",
+    "jornada": {
+      "es": "40 horas semanales, turnos rotativos.",
+      "en": "40 hours a week, rotating shifts.",
+      "fr": "40 h par semaine, horaires tournants.",
+      "ar": "40 ساعة أسبوعيًا، مناوبات متناوبة.",
+      "pt": "40 horas semanais, turnos rotativos."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 30/11/2026)",
+      "en": "Shared this week (checked 11/30/2026)",
+      "fr": "Partagée cette semaine (vérifié le 30/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 30/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 30/11/2026)"
+    },
+    "requisitos": {
+      "es": "Disponibilidad para turnos y trabajo en equipo. Se valora ESO y experiencia.",
+      "en": "Availability for shifts and teamwork. Secondary education and experience are a plus.",
+      "fr": "Disponibilité pour les horaires tournants et travail en équipe. ESO et expérience appréciés.",
+      "ar": "الاستعداد للمناوبات والعمل الجماعي. يُقدَّر التعليم الثانوي والخبرة.",
+      "pt": "Disponibilidade para turnos e trabalho em equipa. Valoriza-se escolaridade obrigatória e experiência."
+    },
+    "enlace": "https://es.indeed.com/viewjob?jk=ce349b5e2e8f81bf"
+  },
+  {
+    "area": "comercio",
+    "categoria": {
+      "es": "Comercio y Ventas",
+      "en": "Retail & Sales",
+      "fr": "Commerce et vente",
+      "ar": "التجارة والمبيعات",
+      "pt": "Comércio e Vendas"
+    },
+    "puesto": {
+      "es": "Asistente de ventas (negocio familiar)",
+      "en": "Sales assistant (family business)",
+      "fr": "Assistant·e de vente (entreprise familiale)",
+      "ar": "مساعد/ة مبيعات (مشروع عائلي)",
+      "pt": "Assistente de vendas (negócio familiar)"
+    },
+    "empresa": "Showroom Canarias",
+    "ubicacion": "Gran Canaria",
+    "jornada": {
+      "es": "Inicio del contrato el 7 de enero de 2027. Flexibilidad horaria.",
+      "en": "Contract starts 7 January 2027. Flexible hours.",
+      "fr": "Début du contrat le 7 janvier 2027. Horaires flexibles.",
+      "ar": "يبدأ العقد في 7 يناير 2027. مرونة في الساعات.",
+      "pt": "Início do contrato a 7 de janeiro de 2027. Flexibilidade de horário."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 30/11/2026)",
+      "en": "Shared this week (checked 11/30/2026)",
+      "fr": "Partagée cette semaine (vérifié le 30/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 30/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 30/11/2026)"
+    },
+    "requisitos": {
+      "es": "Carné de conducir imprescindible.",
+      "en": "Driving licence essential.",
+      "fr": "Permis de conduire indispensable.",
+      "ar": "رخصة القيادة ضرورية.",
+      "pt": "Carta de condução imprescindível."
+    },
+    "enlace": "https://es.indeed.com/viewjob?jk=97fecc4162f9a17b"
+  },
+  {
+    "area": "almacen",
+    "categoria": {
+      "es": "Transporte y Conducción",
+      "en": "Transport & Driving",
+      "fr": "Transport et conduite",
+      "ar": "النقل والسياقة",
+      "pt": "Transporte e Condução"
+    },
+    "puesto": {
+      "es": "Instalador/a y repartidor/a",
+      "en": "Installer and delivery driver",
+      "fr": "Installateur·rice et livreur·se",
+      "ar": "مركّب/ة وموزّع/ة",
+      "pt": "Instalador/a e distribuidor/a"
+    },
+    "empresa": "Aquaservice",
+    "ubicacion": "Gando (Telde)",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 30/11/2026)",
+      "en": "Shared this week (checked 11/30/2026)",
+      "fr": "Partagée cette semaine (vérifié le 30/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 30/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 30/11/2026)"
+    },
+    "requisitos": {
+      "es": "Carné de conducir B imprescindible.",
+      "en": "Driving licence B essential.",
+      "fr": "Permis B indispensable.",
+      "ar": "رخصة B ضرورية.",
+      "pt": "Carta B imprescindível."
+    },
+    "enlace": "https://es.indeed.com/viewjob?jk=175057c9c65f518c"
+  },
+  {
+    "area": "comercio",
+    "categoria": {
+      "es": "Comercio y Ventas",
+      "en": "Retail & Sales",
+      "fr": "Commerce et vente",
+      "ar": "التجارة والمبيعات",
+      "pt": "Comércio e Vendas"
+    },
+    "puesto": {
+      "es": "Atención al cliente (vehículos infantiles, fines de semana)",
+      "en": "Customer service (kids’ ride-on cars, weekends)",
+      "fr": "Accueil client (voitures pour enfants, week-ends)",
+      "ar": "خدمة الزبائن (سيارات الأطفال، عطلة نهاية الأسبوع)",
+      "pt": "Atendimento ao cliente (carros infantis, fins de semana)"
+    },
+    "empresa": "Toycar Station",
+    "ubicacion": "Gran Canaria",
+    "jornada": {
+      "es": "Fines de semana, 13 horas semanales.",
+      "en": "Weekends, 13 hours a week.",
+      "fr": "Week-ends, 13 h par semaine.",
+      "ar": "عطل نهاية الأسبوع، 13 ساعة أسبوعيًا.",
+      "pt": "Fins de semana, 13 horas semanais."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 30/11/2026)",
+      "en": "Shared this week (checked 11/30/2026)",
+      "fr": "Partagée cette semaine (vérifié le 30/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 30/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 30/11/2026)"
+    },
+    "requisitos": {
+      "es": "No piden experiencia. Comprueba antes que el horario encaja con tus estudios y tu transporte.",
+      "en": "No experience required. Check first that the hours fit your studies and transport.",
+      "fr": "Sans expérience. Vérifie d’abord que les horaires sont compatibles avec tes études et ton transport.",
+      "ar": "لا تُشترط خبرة. تأكد أولًا من توافق الساعات مع دراستك ووسيلة نقلك.",
+      "pt": "Não pedem experiência. Confirma antes que o horário é compatível com os estudos e o transporte."
+    },
+    "enlace": "https://es.indeed.com/viewjob?jk=9e1deb4e382b6253"
+  },
+  {
+    "area": "almacen",
+    "categoria": {
+      "es": "Transporte y Conducción",
+      "en": "Transport & Driving",
+      "fr": "Transport et conduite",
+      "ar": "النقل والسياقة",
+      "pt": "Transporte e Condução"
+    },
+    "puesto": {
+      "es": "Conductor/a repartidor/a",
+      "en": "Delivery driver",
+      "fr": "Chauffeur·se livreur·se",
+      "ar": "سائق/ة موزّع/ة",
+      "pt": "Motorista distribuidor/a"
+    },
+    "empresa": "Distribuciones David Castellano",
+    "ubicacion": "Gran Canaria",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 30/11/2026)",
+      "en": "Shared this week (checked 11/30/2026)",
+      "fr": "Partagée cette semaine (vérifié le 30/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 30/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 30/11/2026)"
+    },
+    "requisitos": {
+      "es": "Carné C, carné de carretillero y de manipulador/a de alimentos. Conocer el almacén y las rutas de Gran Canaria.",
+      "en": "C licence, forklift licence and food handler certificate. Knowledge of warehouse work and routes across Gran Canaria.",
+      "fr": "Permis C, permis cariste et certificat d’hygiène alimentaire. Connaître l’entrepôt et les itinéraires de Gran Canaria.",
+      "ar": "رخصة C ورخصة رافعة شوكية وشهادة التعامل مع الأغذية. معرفة العمل في المستودع وطرق Gran Canaria.",
+      "pt": "Carta C, carta de empilhador e certificado de manipulador/a de alimentos. Conhecer o armazém e as rotas de Gran Canaria."
+    },
+    "enlace": "https://es.indeed.com/viewjob?jk=2026137c0e157775"
+  },
+  {
+    "area": "construccion",
+    "categoria": {
+      "es": "Construcción y Mantenimiento",
+      "en": "Construction & Maintenance",
+      "fr": "Construction et maintenance",
+      "ar": "البناء والصيانة",
+      "pt": "Construção e Manutenção"
+    },
+    "puesto": {
+      "es": "Mecánico/a mayor naval",
+      "en": "Chief marine engineer",
+      "fr": "Chef mécanicien·ne naval·e",
+      "ar": "ميكانيكي/ة بحري/ة رئيسي/ة",
+      "pt": "Maquinista naval chefe"
+    },
+    "empresa": "Boluda Corporación Marítima",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 30/11/2026)",
+      "en": "Shared this week (checked 11/30/2026)",
+      "fr": "Partagée cette semaine (vérifié le 30/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 30/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 30/11/2026)"
+    },
+    "requisitos": {
+      "es": "Titulación de Mecánico Mayor Naval con atribución de jefe de máquinas hasta 6.000 kW o más, y certificados de seguridad marítima.",
+      "en": "Chief Marine Engineer qualification with chief engineer rating up to 6,000 kW or more, and maritime safety certificates.",
+      "fr": "Brevet de mécanicien naval avec attribution de chef mécanicien jusqu’à 6 000 kW ou plus, et certificats de sécurité maritime.",
+      "ar": "شهادة ميكانيكي بحري رئيسي بصلاحية رئيس محركات حتى 6000 كيلوواط أو أكثر، وشهادات السلامة البحرية.",
+      "pt": "Título de Maquinista Naval Chefe com atribuição até 6.000 kW ou mais, e certificados de segurança marítima."
+    },
+    "enlace": "https://es.indeed.com/viewjob?jk=cb53b22d606aca43"
+  },
+  {
+    "area": "comercio",
+    "categoria": {
+      "es": "Comercio y Ventas",
+      "en": "Retail & Sales",
+      "fr": "Commerce et vente",
+      "ar": "التجارة والمبيعات",
+      "pt": "Comércio e Vendas"
+    },
+    "puesto": {
+      "es": "Dependiente/a de supermercado",
+      "en": "Supermarket assistant",
+      "fr": "Employé·e de supermarché",
+      "ar": "بائع/ة في سوبرماركت",
+      "pt": "Empregado/a de supermercado"
+    },
+    "empresa": "Supermercado",
+    "ubicacion": "San Bartolomé de Tirajana",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 30/11/2026)",
+      "en": "Shared this week (checked 11/30/2026)",
+      "fr": "Partagée cette semaine (vérifié le 30/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 30/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 30/11/2026)"
+    },
+    "requisitos": {
+      "es": "Se valora un año de experiencia en supermercado.",
+      "en": "One year’s supermarket experience is a plus.",
+      "fr": "Un an d’expérience en supermarché apprécié.",
+      "ar": "تُقدَّر خبرة سنة في السوبرماركت.",
+      "pt": "Valoriza-se um ano de experiência em supermercado."
+    },
+    "enlace": "https://es.indeed.com/viewjob?jk=b26f459f6be1fd3e"
+  },
+  {
+    "area": "sociosanitario",
+    "categoria": {
+      "es": "Sociosanitario",
+      "en": "Health & Social Care",
+      "fr": "Socio-sanitaire",
+      "ar": "الرعاية الصحية والاجتماعية",
+      "pt": "Sociossanitário"
+    },
+    "puesto": {
+      "es": "Auxiliar de ayuda a domicilio",
+      "en": "Home care assistant",
+      "fr": "Aide à domicile",
+      "ar": "مساعد/ة رعاية منزلية",
+      "pt": "Auxiliar de apoio domiciliário"
+    },
+    "empresa": "Servicio de ayuda a domicilio",
+    "ubicacion": "Teror",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 30/11/2026)",
+      "en": "Shared this week (checked 11/30/2026)",
+      "fr": "Partagée cette semaine (vérifié le 30/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 30/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 30/11/2026)"
+    },
+    "requisitos": {
+      "es": "Experiencia en ayuda a domicilio o cuidado de personas mayores. Se valora formación sociosanitaria y vivir en Teror o cerca.",
+      "en": "Experience in home care or elderly care. Social-care training and living in or near Teror are a plus.",
+      "fr": "Expérience en aide à domicile ou auprès de personnes âgées. Formation sanitaire et sociale et habiter près de Teror appréciés.",
+      "ar": "خبرة في المساعدة المنزلية أو رعاية المسنين. يُقدَّر التكوين في الرعاية والسكن في Teror أو قربها.",
+      "pt": "Experiência em apoio domiciliário ou cuidado de idosos. Valoriza-se formação sociossanitária e residir perto de Teror."
+    },
+    "enlace": "https://es.indeed.com/viewjob?jk=ac6e53b6204d31d6"
+  },
+  {
+    "area": "construccion",
+    "categoria": {
+      "es": "Construcción y Mantenimiento",
+      "en": "Construction & Maintenance",
+      "fr": "Construction et maintenance",
+      "ar": "البناء والصيانة",
+      "pt": "Construção e Manutenção"
+    },
+    "puesto": {
+      "es": "Albañil (oficial de 1.ª o 2.ª)",
+      "en": "Bricklayer (grade 1 or 2)",
+      "fr": "Maçon·ne (ouvrier·ère qualifié·e)",
+      "ar": "بنّاء/ة (عامل/ة مؤهل/ة من الدرجة 1 أو 2)",
+      "pt": "Pedreiro/a (oficial de 1.ª ou 2.ª)"
+    },
+    "empresa": "Empresa de construcción",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 30/11/2026)",
+      "en": "Shared this week (checked 11/30/2026)",
+      "fr": "Partagée cette semaine (vérifié le 30/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 30/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 30/11/2026)"
+    },
+    "requisitos": {
+      "es": "Experiencia como oficial de albañilería, formación en PRL (20 o 60 h) o Tarjeta Profesional de la Construcción, lectura de planos y carné B.",
+      "en": "Experience as a skilled bricklayer, health and safety training (20 or 60 h) or Construction Card, reading plans and licence B.",
+      "fr": "Expérience comme maçon·ne qualifié·e, formation sécurité (20 ou 60 h) ou carte professionnelle du BTP, lecture de plans et permis B.",
+      "ar": "خبرة كبنّاء مؤهل، تكوين في الوقاية (20 أو 60 ساعة) أو البطاقة المهنية للبناء، قراءة المخططات ورخصة B.",
+      "pt": "Experiência como oficial de alvenaria, formação em segurança (20 ou 60 h) ou cartão profissional da construção, leitura de plantas e carta B."
+    },
+    "enlace": "https://es.indeed.com/viewjob?jk=c2ba76eda156daa5"
+  },
+  {
+    "area": "hosteleria",
+    "categoria": {
+      "es": "Hostelería y Restauración",
+      "en": "Hospitality & Catering",
+      "fr": "Hôtellerie et restauration",
+      "ar": "الضيافة والمطاعم",
+      "pt": "Hotelaria e Restauração"
+    },
+    "puesto": {
+      "es": "Cocinero/a",
+      "en": "Cook",
+      "fr": "Cuisinier·ère",
+      "ar": "طباخ/ة",
+      "pt": "Cozinheiro/a"
+    },
+    "empresa": "Restaurante",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 30/11/2026)",
+      "en": "Shared this week (checked 11/30/2026)",
+      "fr": "Partagée cette semaine (vérifié le 30/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 30/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 30/11/2026)"
+    },
+    "requisitos": {
+      "es": "Formación en cocina o 6 meses de experiencia. Carné de manipulador/a de alimentos.",
+      "en": "Cooking training or 6 months’ experience. Food handler certificate.",
+      "fr": "Formation en cuisine ou 6 mois d’expérience. Certificat d’hygiène alimentaire.",
+      "ar": "تكوين في الطبخ أو خبرة 6 أشهر. شهادة التعامل مع الأغذية.",
+      "pt": "Formação em cozinha ou 6 meses de experiência. Certificado de manipulador/a de alimentos."
+    },
+    "enlace": "https://es.indeed.com/viewjob?jk=c75d36a79b088032"
+  },
+  {
+    "area": "construccion",
+    "categoria": {
+      "es": "Construcción y Mantenimiento",
+      "en": "Construction & Maintenance",
+      "fr": "Construction et maintenance",
+      "ar": "البناء والصيانة",
+      "pt": "Construção e Manutenção"
+    },
+    "puesto": {
+      "es": "Jardinero/a",
+      "en": "Gardener",
+      "fr": "Jardinier·ère",
+      "ar": "بستاني/ة",
+      "pt": "Jardineiro/a"
+    },
+    "empresa": "Servicio Canario de Empleo",
+    "ubicacion": "San Bartolomé de Tirajana",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 30/11/2026)",
+      "en": "Shared this week (checked 11/30/2026)",
+      "fr": "Partagée cette semaine (vérifié le 30/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 30/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 30/11/2026)"
+    },
+    "requisitos": {
+      "es": "12 meses de experiencia. Para inscribirte tienes que estar registrado/a como demandante de empleo en el SCE (tel. 928 117 733).",
+      "en": "12 months’ experience. To apply, you must be registered as a job seeker with the SCE (Canary Islands Employment Service, tel. 928 117 733).",
+      "fr": "12 mois d’expérience. Pour postuler, tu dois être inscrit·e comme demandeur·se d’emploi au SCE (Service canarien de l’emploi, tél. 928 117 733).",
+      "ar": "خبرة 12 شهرًا. للتقديم يجب أن تكون مسجلاً كباحث عن عمل في SCE (خدمة التشغيل الكنارية، الهاتف 928 117 733).",
+      "pt": "12 meses de experiência. Para se inscrever tem de estar registado/a como candidato/a a emprego no SCE (Serviço Canário de Emprego, tel. 928 117 733)."
+    },
+    "enlace": "https://www.gobiernodecanarias.org/empleo/sce/principal/areas_tematicas/empleo/demanda_y_ofertas_de_empleo/buscador_ofertas_empleo.html?cod_buscar=008017&is_open=true"
+  },
+  {
+    "area": "limpieza",
+    "categoria": {
+      "es": "Limpieza y Mantenimiento",
+      "en": "Cleaning & Maintenance",
+      "fr": "Nettoyage et entretien",
+      "ar": "التنظيف والصيانة",
+      "pt": "Limpeza e Manutenção"
+    },
+    "puesto": {
+      "es": "Personal de limpieza",
+      "en": "Cleaning staff",
+      "fr": "Personnel de nettoyage",
+      "ar": "عمال/عاملات النظافة",
+      "pt": "Pessoal de limpeza"
+    },
+    "empresa": "Servicio Canario de Empleo",
+    "ubicacion": "Gáldar",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 30/11/2026)",
+      "en": "Shared this week (checked 11/30/2026)",
+      "fr": "Partagée cette semaine (vérifié le 30/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 30/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 30/11/2026)"
+    },
+    "requisitos": {
+      "es": "Oferta para personas con certificado de discapacidad. Para inscribirte tienes que estar registrado/a como demandante de empleo en el SCE (tel. 928 117 733).",
+      "en": "Job for people with an official disability certificate. To apply, you must be registered as a job seeker with the SCE (Canary Islands Employment Service, tel. 928 117 733).",
+      "fr": "Offre réservée aux personnes avec certificat de handicap. Pour postuler, tu dois être inscrit·e comme demandeur·se d’emploi au SCE (Service canarien de l’emploi, tél. 928 117 733).",
+      "ar": "عرض للأشخاص الحاصلين على شهادة إعاقة. للتقديم يجب أن تكون مسجلاً كباحث عن عمل في SCE (خدمة التشغيل الكنارية، الهاتف 928 117 733).",
+      "pt": "Oferta para pessoas com certificado de deficiência. Para se inscrever tem de estar registado/a como candidato/a a emprego no SCE (Serviço Canário de Emprego, tel. 928 117 733)."
+    },
+    "enlace": "https://www.gobiernodecanarias.org/empleo/sce/principal/areas_tematicas/empleo/demanda_y_ofertas_de_empleo/buscador_ofertas_empleo.html?cod_buscar=008125&is_open=true"
+  },
+  {
+    "area": "otros",
+    "categoria": {
+      "es": "Deporte y Ocio",
+      "en": "Sport & Leisure",
+      "fr": "Sport et loisirs",
+      "ar": "الرياضة والترفيه",
+      "pt": "Desporto e Lazer"
+    },
+    "puesto": {
+      "es": "Peón/a agrícola",
+      "en": "Farm labourer",
+      "fr": "Ouvrier·ère agricole",
+      "ar": "عامل/ة فلاحي/ة",
+      "pt": "Trabalhador/a agrícola"
+    },
+    "empresa": "Grupo Envera (vía Servicio Canario de Empleo)",
+    "ubicacion": "Pozo Izquierdo (Santa Lucía de Tirajana)",
+    "jornada": {
+      "es": "Jornada completa, de lunes a viernes de 7:30 a 15:30. Contrato de sustitución con posibilidad de indefinido.",
+      "en": "Full time, Monday to Friday 7:30–15:30. Cover contract with the possibility of becoming permanent.",
+      "fr": "Temps plein, du lundi au vendredi de 7h30 à 15h30. Contrat de remplacement pouvant devenir CDI.",
+      "ar": "دوام كامل من الاثنين إلى الجمعة من 7:30 إلى 15:30. عقد تعويض مع إمكانية التحول إلى عقد دائم.",
+      "pt": "Tempo inteiro, segunda a sexta das 7:30 às 15:30. Contrato de substituição com possibilidade de passar a sem termo."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 30/11/2026)",
+      "en": "Shared this week (checked 11/30/2026)",
+      "fr": "Partagée cette semaine (vérifié le 30/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 30/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 30/11/2026)"
+    },
+    "requisitos": {
+      "es": "Oferta para personas con certificado de discapacidad. Para inscribirte tienes que estar registrado/a como demandante de empleo en el SCE (tel. 928 117 733).",
+      "en": "Job for people with an official disability certificate. To apply, you must be registered as a job seeker with the SCE (Canary Islands Employment Service, tel. 928 117 733).",
+      "fr": "Offre réservée aux personnes avec certificat de handicap. Pour postuler, tu dois être inscrit·e comme demandeur·se d’emploi au SCE (Service canarien de l’emploi, tél. 928 117 733).",
+      "ar": "عرض للأشخاص الحاصلين على شهادة إعاقة. للتقديم يجب أن تكون مسجلاً كباحث عن عمل في SCE (خدمة التشغيل الكنارية، الهاتف 928 117 733).",
+      "pt": "Oferta para pessoas com certificado de deficiência. Para se inscrever tem de estar registado/a como candidato/a a emprego no SCE (Serviço Canário de Emprego, tel. 928 117 733)."
+    },
+    "enlace": "https://www.gobiernodecanarias.org/empleo/sce/principal/areas_tematicas/empleo/demanda_y_ofertas_de_empleo/buscador_ofertas_empleo.html?cod_buscar=007136&is_open=true"
+  },
+  {
+    "area": "hosteleria",
+    "categoria": {
+      "es": "Hostelería y Restauración",
+      "en": "Hospitality & Catering",
+      "fr": "Hôtellerie et restauration",
+      "ar": "الضيافة والمطاعم",
+      "pt": "Hotelaria e Restauração"
+    },
+    "puesto": {
+      "es": "Cocinero/a",
+      "en": "Cook",
+      "fr": "Cuisinier·ère",
+      "ar": "طباخ/ة",
+      "pt": "Cozinheiro/a"
+    },
+    "empresa": "Servicio Canario de Empleo",
+    "ubicacion": "Mogán",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 30/11/2026)",
+      "en": "Shared this week (checked 11/30/2026)",
+      "fr": "Partagée cette semaine (vérifié le 30/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 30/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 30/11/2026)"
+    },
+    "requisitos": {
+      "es": "Oferta para personas con certificado de discapacidad. 12 meses de experiencia. Para inscribirte tienes que estar registrado/a como demandante de empleo en el SCE (tel. 928 117 733).",
+      "en": "Job for people with an official disability certificate. 12 months’ experience. To apply, you must be registered as a job seeker with the SCE (Canary Islands Employment Service, tel. 928 117 733).",
+      "fr": "Offre réservée aux personnes avec certificat de handicap. 12 mois d’expérience. Pour postuler, tu dois être inscrit·e comme demandeur·se d’emploi au SCE (Service canarien de l’emploi, tél. 928 117 733).",
+      "ar": "عرض للأشخاص الحاصلين على شهادة إعاقة. خبرة 12 شهرًا. للتقديم يجب أن تكون مسجلاً كباحث عن عمل في SCE (خدمة التشغيل الكنارية، الهاتف 928 117 733).",
+      "pt": "Oferta para pessoas com certificado de deficiência. 12 meses de experiência. Para se inscrever tem de estar registado/a como candidato/a a emprego no SCE (Serviço Canário de Emprego, tel. 928 117 733)."
+    },
+    "enlace": "https://www.gobiernodecanarias.org/empleo/sce/principal/areas_tematicas/empleo/demanda_y_ofertas_de_empleo/buscador_ofertas_empleo.html?cod_buscar=008145&is_open=true"
+  },
+  {
+    "area": "otros",
+    "categoria": {
+      "es": "Deporte y Ocio",
+      "en": "Sport & Leisure",
+      "fr": "Sport et loisirs",
+      "ar": "الرياضة والترفيه",
+      "pt": "Desporto e Lazer"
+    },
+    "puesto": {
+      "es": "Peones agrícolas",
+      "en": "Farm labourers",
+      "fr": "Ouvriers·ères agricoles",
+      "ar": "عمال/عاملات فلاحيون",
+      "pt": "Trabalhadores/as agrícolas"
+    },
+    "empresa": "Servicio Canario de Empleo",
+    "ubicacion": "San Bartolomé de Tirajana",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 30/11/2026)",
+      "en": "Shared this week (checked 11/30/2026)",
+      "fr": "Partagée cette semaine (vérifié le 30/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 30/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 30/11/2026)"
+    },
+    "requisitos": {
+      "es": "12 meses de experiencia. Para inscribirte tienes que estar registrado/a como demandante de empleo en el SCE (tel. 928 117 733).",
+      "en": "12 months’ experience. To apply, you must be registered as a job seeker with the SCE (Canary Islands Employment Service, tel. 928 117 733).",
+      "fr": "12 mois d’expérience. Pour postuler, tu dois être inscrit·e comme demandeur·se d’emploi au SCE (Service canarien de l’emploi, tél. 928 117 733).",
+      "ar": "خبرة 12 شهرًا. للتقديم يجب أن تكون مسجلاً كباحث عن عمل في SCE (خدمة التشغيل الكنارية، الهاتف 928 117 733).",
+      "pt": "12 meses de experiência. Para se inscrever tem de estar registado/a como candidato/a a emprego no SCE (Serviço Canário de Emprego, tel. 928 117 733)."
+    },
+    "enlace": "https://www.gobiernodecanarias.org/empleo/sce/principal/areas_tematicas/empleo/demanda_y_ofertas_de_empleo/buscador_ofertas_empleo.html?cod_buscar=007419&is_open=true"
+  },
+  {
+    "area": "hosteleria",
+    "categoria": {
+      "es": "Hostelería y Restauración",
+      "en": "Hospitality & Catering",
+      "fr": "Hôtellerie et restauration",
+      "ar": "الضيافة والمطاعم",
+      "pt": "Hotelaria e Restauração"
+    },
+    "puesto": {
+      "es": "Cocinero/a",
+      "en": "Cook",
+      "fr": "Cuisinier·ère",
+      "ar": "طباخ/ة",
+      "pt": "Cozinheiro/a"
+    },
+    "empresa": "Servicio Canario de Empleo",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 30/11/2026)",
+      "en": "Shared this week (checked 11/30/2026)",
+      "fr": "Partagée cette semaine (vérifié le 30/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 30/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 30/11/2026)"
+    },
+    "requisitos": {
+      "es": "Formación en higiene alimentaria. Para inscribirte tienes que estar registrado/a como demandante de empleo en el SCE (tel. 928 117 733).",
+      "en": "Food hygiene training. To apply, you must be registered as a job seeker with the SCE (Canary Islands Employment Service, tel. 928 117 733).",
+      "fr": "Formation en hygiène alimentaire. Pour postuler, tu dois être inscrit·e comme demandeur·se d’emploi au SCE (Service canarien de l’emploi, tél. 928 117 733).",
+      "ar": "تكوين في النظافة الغذائية. للتقديم يجب أن تكون مسجلاً كباحث عن عمل في SCE (خدمة التشغيل الكنارية، الهاتف 928 117 733).",
+      "pt": "Formação em higiene alimentar. Para se inscrever tem de estar registado/a como candidato/a a emprego no SCE (Serviço Canário de Emprego, tel. 928 117 733)."
+    },
+    "enlace": "https://www.gobiernodecanarias.org/empleo/sce/principal/areas_tematicas/empleo/demanda_y_ofertas_de_empleo/buscador_ofertas_empleo.html?cod_buscar=008160&is_open=true"
+  },
+  {
+    "area": "comercio",
+    "categoria": {
+      "es": "Comercio y Ventas",
+      "en": "Retail & Sales",
+      "fr": "Commerce et vente",
+      "ar": "التجارة والمبيعات",
+      "pt": "Comércio e Vendas"
+    },
+    "puesto": {
+      "es": "Peluquero/a unisex",
+      "en": "Unisex hairdresser",
+      "fr": "Coiffeur·se mixte",
+      "ar": "حلاق/ة للجنسين",
+      "pt": "Cabeleireiro/a unissexo"
+    },
+    "empresa": "Servicio Canario de Empleo",
+    "ubicacion": "Las Palmas de Gran Canaria",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 30/11/2026)",
+      "en": "Shared this week (checked 11/30/2026)",
+      "fr": "Partagée cette semaine (vérifié le 30/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 30/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 30/11/2026)"
+    },
+    "requisitos": {
+      "es": "24 meses de experiencia. Para inscribirte tienes que estar registrado/a como demandante de empleo en el SCE (tel. 928 117 733).",
+      "en": "24 months’ experience. To apply, you must be registered as a job seeker with the SCE (Canary Islands Employment Service, tel. 928 117 733).",
+      "fr": "24 mois d’expérience. Pour postuler, tu dois être inscrit·e comme demandeur·se d’emploi au SCE (Service canarien de l’emploi, tél. 928 117 733).",
+      "ar": "خبرة 24 شهرًا. للتقديم يجب أن تكون مسجلاً كباحث عن عمل في SCE (خدمة التشغيل الكنارية، الهاتف 928 117 733).",
+      "pt": "24 meses de experiência. Para se inscrever tem de estar registado/a como candidato/a a emprego no SCE (Serviço Canário de Emprego, tel. 928 117 733)."
+    },
+    "enlace": "https://www.gobiernodecanarias.org/empleo/sce/principal/areas_tematicas/empleo/demanda_y_ofertas_de_empleo/buscador_ofertas_empleo.html?cod_buscar=008206&is_open=true"
+  },
+  {
+    "area": "comercio",
+    "categoria": {
+      "es": "Comercio y Ventas",
+      "en": "Retail & Sales",
+      "fr": "Commerce et vente",
+      "ar": "التجارة والمبيعات",
+      "pt": "Comércio e Vendas"
+    },
+    "puesto": {
+      "es": "Peluquero/a unisex",
+      "en": "Unisex hairdresser",
+      "fr": "Coiffeur·se mixte",
+      "ar": "حلاق/ة للجنسين",
+      "pt": "Cabeleireiro/a unissexo"
+    },
+    "empresa": "Servicio Canario de Empleo",
+    "ubicacion": "Ingenio",
+    "jornada": {
+      "es": "Consulta las condiciones en la oferta.",
+      "en": "See the conditions in the job offer.",
+      "fr": "Consulte les conditions dans l’offre.",
+      "ar": "راجع الشروط في العرض.",
+      "pt": "Consulte as condições na oferta."
+    },
+    "fecha": {
+      "es": "Compartida esta semana (consultado 30/11/2026)",
+      "en": "Shared this week (checked 11/30/2026)",
+      "fr": "Partagée cette semaine (vérifié le 30/11/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 30/11/2026)",
+      "pt": "Partilhada esta semana (verificado em 30/11/2026)"
+    },
+    "requisitos": {
+      "es": "6 meses de experiencia y título de técnico/a en peluquería o estética. Para inscribirte tienes que estar registrado/a como demandante de empleo en el SCE (tel. 928 117 733).",
+      "en": "6 months’ experience and hairdressing or beauty technician qualification. To apply, you must be registered as a job seeker with the SCE (Canary Islands Employment Service, tel. 928 117 733).",
+      "fr": "6 mois d’expérience et diplôme en coiffure ou esthétique. Pour postuler, tu dois être inscrit·e comme demandeur·se d’emploi au SCE (Service canarien de l’emploi, tél. 928 117 733).",
+      "ar": "خبرة 6 أشهر وشهادة تقني/ة في الحلاقة أو التجميل. للتقديم يجب أن تكون مسجلاً كباحث عن عمل في SCE (خدمة التشغيل الكنارية، الهاتف 928 117 733).",
+      "pt": "6 meses de experiência e curso de técnico/a de cabeleireiro ou estética. Para se inscrever tem de estar registado/a como candidato/a a emprego no SCE (Serviço Canário de Emprego, tel. 928 117 733)."
+    },
+    "enlace": "https://www.gobiernodecanarias.org/empleo/sce/principal/areas_tematicas/empleo/demanda_y_ofertas_de_empleo/buscador_ofertas_empleo.html?cod_buscar=008205&is_open=true"
+  },
+  {
     "area": "comercio",
     "categoria": {
       "es": "Comercio y Ventas",
