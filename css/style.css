@@ -99,3 +99,11 @@ html body .pagina-hero--nueva .pagina-hero__interior{grid-template-columns:1fr}
 @media(max-width:1220px){html body .boton-preferencias-cookies{transform:scale(.8);opacity:.75;transform-origin:left bottom}}
 /* Evita desplazamiento lateral por adornos que sobresalen */
 @media(max-width:1220px){html,html body{overflow-x:clip}}
+
+/* Botón ofertas en dos líneas (13 dic 2026) */
+.nav-principal__cta{flex-direction:column!important;align-items:center;justify-content:center;text-align:center;line-height:1.15!important;padding:8px 22px!important;border-radius:22px}
+.nav-principal__cta .cta-l1{display:block;white-space:nowrap;font-size:1em;font-weight:700}
+.nav-principal__cta .cta-l2{display:block;white-space:nowrap;font-size:.8em;font-weight:600;opacity:.88;letter-spacing:.01em;margin-top:1px}
+@media(min-width:1025px){.nav-principal__cta{display:inline-flex!important}}
+.nav-principal__cta{background:linear-gradient(135deg,#138C8C,#123B69)!important;color:#fff!important}
+.nav-principal__cta:hover{background:linear-gradient(135deg,#0F7676,#0D2C4F)!important}
