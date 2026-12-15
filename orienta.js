@@ -303,7 +303,7 @@
     ".uo-min-on .uo-ancla{display:none!important}",
     ".uo-btn,.uo-masc{-webkit-user-select:none;user-select:none}",
     ".uo-x:hover{opacity:1;background:#FFC20E}",
-    "@media(max-width:560px){.uo-x{display:none!important}}",
+    "@media(max-width:560px){.uo-x{width:28px;height:28px}}",
     ".uo-masc{position:fixed;right:12px;bottom:22px;width:84px;height:auto;z-index:996;cursor:pointer;filter:drop-shadow(0 5px 8px rgba(13,44,79,.3));transition:transform .35s ease,opacity .3s ease,left .3s ease,bottom .3s ease}",
     ".uo-masc--off{transform:translateX(130%);opacity:0;pointer-events:none}",
     ".uo-btn--masc{right:104px}",
@@ -323,7 +323,7 @@
     "@media(max-width:560px){.uo-mascg{display:none}.uo-panel--masc{height:100dvh!important}}",
     ".uo-btn--masc.uo-btn--oculto{right:12px}",
     "",
-    "@media(max-width:560px){.uo-masc{display:none}.uo-btn--masc{right:12px}}",
+    "@media(max-width:560px){.uo-masc{width:60px;right:8px;bottom:14px}.uo-btn--masc{right:76px;bottom:14px}.uo-btn--masc.uo-btn--oculto{right:12px}.uo-mascg{display:none!important}}",
     ".uo-btn--oculto:hover{transform:translateY(-2px)}",
     "[dir=rtl] .uo-btn__t{text-align:right}",
     ".uo-btn__t b{font-size:17px;font-weight:800;line-height:1.1;letter-spacing:.005em}",
@@ -624,7 +624,7 @@
     var posMin = null, finArrastre = 0, dr = null;
     try { posMin = JSON.parse(localStorage.getItem("uo-pos") || "null"); } catch (e) {}
     function ponerMin() {
-      if (!posMin || window.innerWidth <= 560) { btn.style.left = btn.style.top = ""; btn.style.right = btn.style.bottom = ""; return; }
+      if (!posMin) { btn.style.left = btn.style.top = ""; btn.style.right = btn.style.bottom = ""; return; }
       var w = window.innerWidth, h = window.innerHeight;
       var l = Math.min(Math.max(4, posMin.fx * w), w - 66), t = Math.min(Math.max(4, posMin.fy * h), h - 66);
       btn.style.left = l + "px"; btn.style.top = t + "px"; btn.style.right = "auto"; btn.style.bottom = "auto";
@@ -640,7 +640,6 @@
       el.style.touchAction = "none";
       el.addEventListener("pointerdown", function (e) {
         if (e.pointerType === "mouse" && e.button !== 0) return;
-        if (window.innerWidth <= 560) return;
         dr = { x: e.clientX, y: e.clientY, mov: false };
       });
     });
@@ -657,7 +656,10 @@
       if (!dr) return;
       if (dr.mov) {
         finArrastre = Date.now();
+        var wv = window.innerWidth;
+        posMin.fx = (posMin.fx * wv + 31 < wv / 2) ? 8 / wv : (wv - 72) / wv;
         btn.classList.remove("uo-arrastrando"); if (masc) masc.classList.remove("uo-arrastrando");
+        ponerMin();
         try { localStorage.setItem("uo-pos", JSON.stringify(posMin)); } catch (x) {}
         ponerX();
       }
@@ -744,15 +746,15 @@
     }
 
     /* Busca un sitio libre para el cartel completo (con su muñeco). Prefiere la esquina de abajo a la derecha. */
-    var CAND = [["r", 22], ["l", 22], ["c", 22], ["r", 130], ["l", 130], ["r", 240], ["l", 240], ["c", 130], ["r", 350], ["l", 350], ["r", 460], ["l", 460], ["r", 570], ["l", 570]];
+    var CAND = [["r", (window.innerWidth <= 560 ? 14 : 22)], ["l", (window.innerWidth <= 560 ? 14 : 22)], ["c", (window.innerWidth <= 560 ? 14 : 22)], ["r", 130], ["l", 130], ["r", 240], ["l", 240], ["c", 130], ["r", 350], ["l", 350], ["r", 460], ["l", 460], ["r", 570], ["l", 570]];
     var posActual = null, ultimoScroll = 0;
     function geom(c) {
       var w = window.innerWidth, h = window.innerHeight;
-      var bw = btn.offsetWidth || 262, bh = btn.offsetHeight || 68, mh = masc ? (masc.offsetHeight || 96) : 0, extra = masc ? 92 : 0;
+      var bw = btn.offsetWidth || 262, bh = btn.offsetHeight || 68, mh = masc ? (masc.offsetHeight || 96) : 0, mw = masc ? (masc.offsetWidth || 84) : 0, extra = masc ? mw + 8 : 0;
       var tot = bw + extra, L;
-      if (c[0] === "r") L = w - (masc ? 12 : 22) - tot; else if (c[0] === "l") L = 80; else L = (w - tot) / 2;
+      if (c[0] === "r") L = w - (masc ? (w <= 560 ? 8 : 12) : 22) - tot; else if (c[0] === "l") L = (w <= 560 ? 8 : 80); else L = (w - tot) / 2;
       var zs = [{ x0: L - 4, y0: h - c[1] - bh - 4, x1: L + bw + 4, y1: h - c[1] + 4 }];
-      if (masc) zs.push({ x0: L + bw + 8 - 4, y0: h - c[1] - mh - 4, x1: L + bw + 8 + 84 + 4, y1: h - c[1] + 4 });
+      if (masc) zs.push({ x0: L + bw + 8 - 4, y0: h - c[1] - mh - 4, x1: L + bw + 8 + mw + 4, y1: h - c[1] + 4 });
       return { L: L, b: c[1], bw: bw, zs: zs };
     }
     function ponerEn(g) {
@@ -764,7 +766,7 @@
       if (masc) masc.style.left = masc.style.right = masc.style.bottom = masc.style.top = "";
     }
     function recolocar() {
-      if (window.innerWidth <= 560 || minimizado || panel.getAttribute("data-abierto") === "true") { if (posActual) { quitarPos(); posActual = null; } return; }
+      if (minimizado || panel.getAttribute("data-abierto") === "true") { if (posActual) { quitarPos(); posActual = null; } return; }
       if (Date.now() - ultimoScroll < 250) return;
       var elegido = null, g;
       if (posActual) { g = geom(posActual); if (!zonaOcupada(g.zs)) elegido = posActual; }
