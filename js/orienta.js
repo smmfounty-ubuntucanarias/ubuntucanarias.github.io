@@ -56,7 +56,7 @@
       botonSub: "¿En qué te ayudamos?",
       franjaTit: "¿No sabes por dónde empezar?",
       franjaTxt: "Empleo, papeles, formación, español… te llevamos a la página que te sirve.",
-      franjaBtn: "Abrir la guía"
+      minim: "Reducir a un círculo", maxim: "Mostrar el cartel completo", franjaBtn: "Abrir la guía"
     },
     en: {
       boton: "Ubuntu guides you", abrir: "Open the guidance assistant", cerrar: "Close",
@@ -69,7 +69,7 @@
       botonSub: "How can we help?",
       franjaTit: "Not sure where to start?",
       franjaTxt: "Jobs, paperwork, training, Spanish… we will take you to the page that helps.",
-      franjaBtn: "Open the guide"
+      minim: "Shrink to a circle", maxim: "Show the full banner", franjaBtn: "Open the guide"
     },
     fr: {
       boton: "Ubuntu vous oriente", abrir: "Ouvrir le guide d'orientation", cerrar: "Fermer",
@@ -82,7 +82,7 @@
       botonSub: "Comment vous aider ?",
       franjaTit: "Vous ne savez pas par où commencer ?",
       franjaTxt: "Emploi, papiers, formation, espagnol… nous vous orientons vers la bonne page.",
-      franjaBtn: "Ouvrir le guide"
+      minim: "Réduire en cercle", maxim: "Afficher le bandeau complet", franjaBtn: "Ouvrir le guide"
     },
     ar: {
       boton: "أوبونتو يرشدك", abrir: "فتح دليل التوجيه", cerrar: "إغلاق",
@@ -95,7 +95,7 @@
       botonSub: "كيف نساعدك؟",
       franjaTit: "لا تعرف من أين تبدأ؟",
       franjaTxt: "عمل، أوراق، تكوين، إسبانية… نوجّهك إلى الصفحة المناسبة.",
-      franjaBtn: "افتح الدليل"
+      minim: "تصغير إلى دائرة", maxim: "إظهار اللافتة كاملة", franjaBtn: "افتح الدليل"
     },
     pt: {
       boton: "Ubuntu orienta-o", abrir: "Abrir o guia de orientação", cerrar: "Fechar",
@@ -108,7 +108,7 @@
       botonSub: "Como podemos ajudar?",
       franjaTit: "Não sabe por onde começar?",
       franjaTxt: "Emprego, documentos, formação, espanhol… levamos você à página que ajuda.",
-      franjaBtn: "Abrir o guia"
+      minim: "Reduzir a um círculo", maxim: "Mostrar o cartaz completo", franjaBtn: "Abrir o guia"
     }
   };
 
@@ -272,7 +272,7 @@
 
   /* ---------- Estilos ---------- */
   var CSS = [
-    ".uo-btn{position:fixed;right:22px;bottom:22px;z-index:997;display:flex;align-items:center;gap:12px;padding:8px 24px 8px 8px;border-radius:999px;background:var(--uo-bg);color:var(--uo-fg);font-family:var(--font-principal,Inter,sans-serif);text-align:start;border:2.5px solid var(--uo-borde);box-shadow:0 10px 28px rgba(13,44,79,.32),0 2px 6px rgba(13,44,79,.2);cursor:pointer;transition:transform .2s ease,right .25s ease,padding .25s ease,box-shadow .2s ease,background-color .35s ease,color .35s ease,border-color .35s ease}",
+    ".uo-btn{position:fixed;right:22px;bottom:22px;z-index:997;display:flex;align-items:center;gap:12px;padding:8px 24px 8px 8px;border-radius:999px;background:var(--uo-bg);color:var(--uo-fg);font-family:var(--font-principal,Inter,sans-serif);text-align:start;border:2.5px solid var(--uo-borde);box-shadow:0 10px 28px rgba(13,44,79,.32),0 2px 6px rgba(13,44,79,.2);cursor:pointer;transition:transform .2s ease,right .25s ease,left .3s ease,bottom .3s ease,padding .25s ease,box-shadow .2s ease,background-color .35s ease,color .35s ease,border-color .35s ease}",
     ".uo-btn,.uo-btn[data-tema=sobre-claro]{--uo-bg:#123B69;--uo-fg:#fff;--uo-sub:#FFC20E;--uo-borde:#fff;--uo-aro:#FFC20E}",
     ".uo-btn[data-tema=sobre-oscuro]{--uo-bg:#fff;--uo-fg:#123B69;--uo-sub:#0F7676;--uo-borde:#FFC20E;--uo-aro:#138C8C}",
     ".uo-btn[data-tema=sobre-medio]{--uo-bg:#0D2C4F;--uo-fg:#fff;--uo-sub:#FFC20E;--uo-borde:#fff;--uo-aro:#FFC20E}",
@@ -296,8 +296,19 @@
     ".uo-ancla--ico{position:absolute;z-index:61;transform:none}",
     ".uo-ancla--ico .uo-btn{padding:0;gap:0;border-width:2px;box-shadow:0 4px 12px rgba(13,44,79,.3)}",
     ".uo-ancla--ico .uo-btn__ic{box-shadow:none}",
+    ".uo-ancla--ico .uo-btn:after{width:10px;height:10px;top:-2px;right:-2px;border-width:2px}",
     "@media(max-width:899px){.uo-ancla{display:none}}",
-    ".uo-masc{position:fixed;right:12px;bottom:22px;width:84px;height:auto;z-index:996;cursor:pointer;filter:drop-shadow(0 5px 8px rgba(13,44,79,.3));transition:transform .35s ease,opacity .3s ease}",
+    ".uo-x{position:fixed;z-index:999;width:22px;height:22px;border-radius:50%;border:1.5px solid #123B69;background:#fff;color:#123B69;display:flex;align-items:center;justify-content:center;padding:0;cursor:pointer;box-shadow:0 2px 6px rgba(13,44,79,.3);opacity:.92;transition:opacity .2s}",
+    ".uo-fuera{opacity:0!important;pointer-events:none!important}",
+    ".uo-arrastrando{transition:none!important;cursor:grabbing!important}",
+    ".uo-min-on .uo-ancla{display:none!important}",
+    ".uo-btn,.uo-masc{-webkit-user-select:none;user-select:none}",
+    ".uo-ancla__p{position:relative;display:block}",
+    ".uo-ax{position:absolute;left:-8px;top:-9px;width:22px;height:22px;border-radius:50%;border:1.5px solid #123B69;background:#fff;color:#123B69;display:flex;align-items:center;justify-content:center;padding:0;cursor:pointer;box-shadow:0 2px 6px rgba(13,44,79,.3);z-index:2}",
+    ".uo-ax:hover{background:#FFC20E}",
+    ".uo-x:hover{opacity:1;background:#FFC20E}",
+    "@media(max-width:560px){.uo-x{width:28px;height:28px}}",
+    ".uo-masc{position:fixed;right:12px;bottom:22px;width:84px;height:auto;z-index:996;cursor:pointer;filter:drop-shadow(0 5px 8px rgba(13,44,79,.3));transition:transform .35s ease,opacity .3s ease,left .3s ease,bottom .3s ease}",
     ".uo-masc--off{transform:translateX(130%);opacity:0;pointer-events:none}",
     ".uo-btn--masc{right:104px}",
     ".uo-franja{position:relative;box-sizing:border-box;width:calc(100% - 32px);max-width:1100px;margin:34px auto 26px;padding:12px 22px 12px 150px;border-radius:18px;background:#E5F3F2;border:1.5px solid rgba(19,140,140,.25);display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:78px;font-family:var(--font-principal,Inter,sans-serif)}",
@@ -316,7 +327,7 @@
     "@media(max-width:560px){.uo-mascg{display:none}.uo-panel--masc{height:100dvh!important}}",
     ".uo-btn--masc.uo-btn--oculto{right:12px}",
     "",
-    "@media(max-width:560px){.uo-masc{display:none}.uo-btn--masc{right:12px}}",
+    "@media(max-width:560px){.uo-masc{width:60px;right:8px;bottom:14px}.uo-btn--masc{right:76px;bottom:14px}.uo-btn--masc.uo-btn--oculto{right:12px}.uo-mascg{display:none!important}}",
     ".uo-btn--oculto:hover{transform:translateY(-2px)}",
     "[dir=rtl] .uo-btn__t{text-align:right}",
     ".uo-btn__t b{font-size:17px;font-weight:800;line-height:1.1;letter-spacing:.005em}",
@@ -438,7 +449,7 @@
     textosFijos();
     inicio(false);
     comportamientoBoton();
-    montarFranja();
+    /* el cartel es siempre flotante y fijo con su muñeco; solo la portada lo tiene en un hueco concreto */
     montarAncla();
   }
 
@@ -472,7 +483,7 @@
     var modo = null; /* "ico" (cabecera) | "pie-de" | "encima-de" | "dcha-de" */
     var ref = null, tope = null;
     if (/^(que-hacemos|participa)$/.test(f)) modo = "ico";
-    else if (f === "index") { ref = $("section.hero img"); modo = "bajo"; }
+    else if (f === "index") { ref = $("section.hero img"); modo = "hero-dcha"; }
     else if (f === "quienes-somos") { ref = $(".pagina-hero__video"); modo = "sobre"; }
     else if (f === "recursos") { ref = $(".blog-hero__texto .hero__subtitulo"); modo = "bajo-col"; }
     else if (f === "publicaciones") { ref = $("section.boletin-banner"); modo = "bajo-ban"; }
@@ -487,7 +498,15 @@
     b.innerHTML = '<span class="uo-btn__ic"><img src="' + ICONO + '" alt="" width="46" height="46"></span>' +
       (modo === "ico" ? "" : '<span class="uo-btn__t"><b>' + esc(t.boton) + '</b><small>' + esc(t.botonSub) + "</small></span>");
     b.addEventListener("click", function () { abrir(true); });
-    ancla.appendChild(b);
+    var wp = document.createElement("span");
+    wp.className = "uo-ancla__p";
+    wp.appendChild(b);
+    var ax = document.createElement("button");
+    ax.type = "button"; ax.className = "uo-ax"; ax.setAttribute("aria-label", t.minim); ax.title = t.minim;
+    ax.innerHTML = '<svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>';
+    ax.addEventListener("click", function () { var x = document.querySelector(".uo-x"); if (x) x.click(); });
+    if (modo !== "ico") wp.appendChild(ax);
+    ancla.appendChild(wp);
     var mi = null;
     if (MASC && modo !== "ico") {
       mi = document.createElement("img");
@@ -500,6 +519,16 @@
     if (modo === "ico" && window.getComputedStyle(padre).position === "static") padre.style.position = "relative";
     padre.appendChild(ancla);
 
+    function primerTexto(el) {
+      var tw = document.createTreeWalker(el, NodeFilter.SHOW_TEXT, null), n;
+      while ((n = tw.nextNode())) {
+        if (!/\S/.test(n.nodeValue)) continue;
+        var rg = document.createRange(); rg.selectNodeContents(n);
+        var rc = rg.getBoundingClientRect();
+        if (rc.width > 2 && rc.height > 2) return rc.top + window.pageYOffset;
+      }
+      return null;
+    }
     function colocar() {
       if (!ancla) return;
       if (window.innerWidth < 900) { ancla.style.display = "none"; return; }
@@ -509,7 +538,7 @@
         var cta = $("header a.nav-principal__cta"), sel = $("header .selector-idioma");
         if (!cta || !sel) { ancla.style.display = "none"; return; }
         var a = cta.getBoundingClientRect(), c = sel.getBoundingClientRect(), pr = padre.getBoundingClientRect();
-        var hueco = c.left - a.right, d = Math.min(36, hueco - 6);
+        var hueco = c.left - a.right, d = Math.min(46, hueco - 6);
         if (d < 26) { ancla.style.display = "none"; return; }
         var ic = $(".uo-btn__ic", ancla); ic.style.width = ic.style.height = (d - 4) + "px";
         ancla.style.left = (a.right - pr.left + (hueco - d) / 2) + "px";
@@ -522,9 +551,34 @@
       var H = ancla.offsetHeight || 80, AW = ancla.offsetWidth || 360;
       var Wd = document.documentElement.clientWidth;
       if (mi) mi.style.display = "";
+      if (modo === "hero-dcha") { /* arriba a la derecha de la portada, en el hueco blanco sobre la foto */
+        var hb2 = $("header") ? doc($("header").getBoundingClientRect()).b : 100;
+        var ex = (r.l + r.r) / 2, ey = (r.t + r.b) / 2, rx = (r.r - r.l) / 2, ry = (r.b - r.t) / 2;
+        function fuera(x0, y0, x1, y1) { /* ¿el rectángulo queda fuera de la elipse de la foto? */
+          var px = Math.max(x0, Math.min(ex, x1)), py = Math.max(y0, Math.min(ey, y1));
+          /* punto del rectángulo más cercano al centro: si está fuera de la elipse, el resto también */
+          return Math.pow((px - ex) / (rx + 6), 2) + Math.pow((py - ey) / (ry + 6), 2) >= 1;
+        }
+        var VAR2 = [[74, 1], [62, 1], [54, .86], [48, .8]], hecho = false;
+        for (var v2 = 0; v2 < VAR2.length && !hecho; v2++) {
+          if (mi) { mi.style.display = ""; mi.style.width = VAR2[v2][0] + "px"; }
+          b.style.zoom = VAR2[v2][1] === 1 ? "" : String(VAR2[v2][1]);
+          var Hh = ancla.getBoundingClientRect().height, Ww = ancla.getBoundingClientRect().width;
+          var cxx = Math.min(Wd - 24 - Ww / 2, Math.max(r.r - Ww / 2 + 30, ex + Ww / 2));
+          for (var tt = hb2 + 14; tt <= hb2 + 60 && !hecho; tt += 6) {
+            if (fuera(cxx - Ww / 2, tt, cxx + Ww / 2, tt + Hh)) { cx = cxx; top = tt; hecho = true; }
+          }
+        }
+        if (!hecho) { ancla.style.display = "none"; return; }
+        var AWh = ancla.getBoundingClientRect().width;
+        ancla.style.left = cx + "px"; ancla.style.top = top + "px";
+        return;
+      }
       if (modo === "bajo") { /* debajo de la imagen principal, centrado en ella; hasta donde acaba la sección */
         var sec = ref.closest("section"), fin = sec ? doc(sec.getBoundingClientRect()).b : r.b + 120;
-        cx = (r.l + r.r) / 2; top = r.b + 10; libre = fin - top - 6;
+        var sg = sec && sec.nextElementSibling, ft = sg ? primerTexto(sg) : null;
+        if (ft !== null) fin = Math.max(fin, ft - 6);
+        cx = (r.l + r.r) / 2; top = r.b + 8; libre = fin - top - 4;
       } else if (modo === "sobre") { /* encima del vídeo */
         cx = (r.l + r.r) / 2; libre = 0;
         var hb = $("header") ? doc($("header").getBoundingClientRect()).b : 100;
@@ -533,24 +587,29 @@
         var col = ref.parentElement ? doc(ref.parentElement.getBoundingClientRect()) : r;
         var sec2 = ref.closest("section"), fin2 = sec2 ? doc(sec2.getBoundingClientRect()).b : r.b + 120;
         cx = (col.l + col.r) / 2; top = r.b + 22; libre = fin2 - top - 10;
-      } else if (modo === "bajo-ban") { /* entre el banner y el bloque de entradas */
+      } else if (modo === "bajo-ban") { /* entre el banner y el bloque de entradas, a la derecha del título */
         var sig = ref.nextElementSibling, ini = sig ? doc(sig.getBoundingClientRect()) : null;
         var h2 = sig && sig.querySelector("h1,h2,h3,.pub-card,article");
-        var tope2 = h2 ? doc(h2.getBoundingClientRect()).t : (ini ? ini.t + 90 : r.b + 90);
-        cx = Wd / 2 + window.pageXOffset; top = r.b + 3; libre = tope2 - top - 3;
+        var hr = h2 ? doc(h2.getBoundingClientRect()) : null;
+        var tope2 = hr ? hr.b + 6 : (ini ? ini.t + 90 : r.b + 90);
+        var textoDcha = 0;
+        if (h2) { var rg0 = document.createRange(); rg0.selectNodeContents(h2); var rr = rg0.getBoundingClientRect(); textoDcha = rr.right + window.pageXOffset; }
+        var cont = r.r;
+        cx = Math.max((Math.max(textoDcha + 40, r.l + (r.r - r.l) * 0.5) + cont) / 2, 0) ; top = r.b + 8; libre = tope2 - top;
+        cx = Math.min(cx, cont - 190);
       } else { /* arriba a la derecha, junto al título */
         var h1 = r, area0 = h1.l + 680;
         cx = (Math.max(area0, 760) + Wd - 40) / 2; top = h1.t + 6;
         libre = 999;
       }
       function alto() { return ancla.getBoundingClientRect().height; }
-      b.style.zoom = "";
-      var cabeza = libre >= alto();
-      if (!cabeza && mi) { mi.style.display = "none"; cabeza = libre >= alto(); }
-      if (!cabeza) { b.style.zoom = ".82"; cabeza = libre >= alto(); }
-      if (!cabeza) { b.style.zoom = ".72"; cabeza = libre >= alto(); }
+      var VAR = [[74, 1], [62, 1], [54, .86], [0, 1], [0, .82], [0, .72]], cabeza = false;
+      for (var vi = 0; vi < VAR.length && !cabeza; vi++) {
+        if (mi) { if (VAR[vi][0]) { mi.style.display = ""; mi.style.width = VAR[vi][0] + "px"; } else mi.style.display = "none"; }
+        b.style.zoom = VAR[vi][1] === 1 ? "" : String(VAR[vi][1]);
+        cabeza = libre >= alto();
+      }
       if (!cabeza) { ancla.style.display = "none"; return; }
-      if (modo === "bajo-ban") top = top + Math.max(0, (libre - alto()) / 2);
       var AWf = ancla.getBoundingClientRect().width;
       cx = Math.min(Math.max(cx, AWf / 2 + 8), Wd - AWf / 2 - 8);
       ancla.style.left = cx + "px";
@@ -574,18 +633,101 @@
      por la página y al llegar al pie, y vuelve al subir. */
   function comportamientoBoton() {
     var ocultoPorScroll = false, ocultoPorPie = false, ocupado = false, compacto = false, ultimo = window.pageYOffset || 0, ticking = false;
+    var minimizado = false, tScroll = null;
+    /* cada página empieza con el cartel completo; la X (o arrastrar) lo reduce a círculo solo en esa página */
+    var xb = document.createElement("button");
+    xb.type = "button"; xb.className = "uo-x";
+    document.body.appendChild(xb);
+    function ponerX() {
+      var t = T[lang], r = btn.getBoundingClientRect();
+      xb.setAttribute("aria-label", minimizado ? t.maxim : t.minim);
+      xb.title = minimizado ? t.maxim : t.minim;
+      xb.innerHTML = minimizado
+        ? '<svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5v14"/></svg>'
+        : '<svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>';
+      xb.style.left = Math.max(2, r.left - 6) + "px";
+      xb.style.top = Math.max(2, r.top - 8) + "px";
+    }
+    xb.addEventListener("click", function () {
+      if (minimizado) {
+        minimizado = false;
+                ocupado = false; aplicar(); recolocar();
+      } else {
+        /* la X: el cartel se convierte en círculo y se va al extremo más cercano, a su misma altura */
+        var wv = window.innerWidth, hv = window.innerHeight;
+        posMin = { fx: (wv - 72) / wv, fy: (hv - 90) / hv };
+        minimizado = true; manual = false; aplicar();
+      }
+    });
     function aplicar() {
       var abierto = panel.getAttribute("data-abierto") === "true";
-      btn.classList.toggle("uo-btn--oculto", ocupado && !abierto);
-      if (masc) masc.classList.toggle("uo-masc--off", ocupado || abierto);
+      ocupado = minimizado;
+      if (minimizado && posActual) { quitarPos(); posActual = null; }
+      document.documentElement.classList.toggle("uo-min-on", minimizado);
+      if (minimizado) ponerMin(); else { btn.style.top = ""; if (masc) masc.style.top = ""; }
+      btn.classList.toggle("uo-btn--oculto", minimizado && !abierto);
+      if (masc) masc.classList.toggle("uo-masc--off", minimizado || abierto);
+      var fuera = porAncla && !minimizado;
+      btn.classList.toggle("uo-fuera", fuera); if (masc) masc.classList.toggle("uo-fuera", fuera);
+      xb.style.display = (abierto || fuera) ? "none" : "";
+      ponerX();
+      setTimeout(ponerX, 320);
     }
-    setTimeout(function () { btn.classList.add("uo-btn--compacto"); compacto = true; aplicar(); }, 7000);
+
+    /* Si la persona arrastra el cartel, se convierte en el círculo y se queda donde lo suelte. */
+    var posMin = null, finArrastre = 0, dr = null;
+        function ponerMin() {
+      if (!posMin) { btn.style.left = btn.style.top = ""; btn.style.right = btn.style.bottom = ""; return; }
+      var w = window.innerWidth, h = window.innerHeight;
+      var l = Math.min(Math.max(4, posMin.fx * w), w - 66), t = Math.min(Math.max(4, posMin.fy * h), h - 66);
+      btn.style.left = l + "px"; btn.style.top = t + "px"; btn.style.right = "auto"; btn.style.bottom = "auto";
+    }
+    function moverA(cx, cy) {
+      var w = window.innerWidth, h = window.innerHeight;
+      var l = Math.min(Math.max(4, cx - 31), w - 66), t = Math.min(Math.max(4, cy - 31), h - 66);
+      btn.style.left = l + "px"; btn.style.top = t + "px"; btn.style.right = "auto"; btn.style.bottom = "auto";
+      posMin = { fx: l / w, fy: t / h };
+    }
+    [btn, masc].forEach(function (el) {
+      if (!el) return;
+      el.style.touchAction = "none";
+      el.addEventListener("pointerdown", function (e) {
+        if (e.pointerType === "mouse" && e.button !== 0) return;
+        dr = { x: e.clientX, y: e.clientY, mov: false };
+      });
+    });
+    window.addEventListener("pointermove", function (e) {
+      if (!dr) return;
+      if (!dr.mov && Math.hypot(e.clientX - dr.x, e.clientY - dr.y) > 8) {
+        dr.mov = true;
+        btn.classList.add("uo-arrastrando"); if (masc) masc.classList.add("uo-arrastrando");
+        if (!minimizado) { minimizado = true; aplicar(); }
+      }
+      if (dr.mov) moverA(e.clientX, e.clientY);
+    });
+    function soltar() {
+      if (!dr) return;
+      if (dr.mov) {
+        finArrastre = Date.now(); manual = true;
+        var wv = window.innerWidth;
+        posMin.fx = (posMin.fx * wv + 31 < wv / 2) ? 8 / wv : (wv - 72) / wv;
+        btn.classList.remove("uo-arrastrando"); if (masc) masc.classList.remove("uo-arrastrando");
+        ponerMin();
+                ponerX();
+      }
+      dr = null;
+    }
+    window.addEventListener("pointerup", soltar);
+    window.addEventListener("pointercancel", soltar);
+    btn.addEventListener("click", function (e) { if (Date.now() - finArrastre < 400) { e.stopImmediatePropagation(); e.preventDefault(); } }, true);
+    window.addEventListener("resize", function () { if (minimizado) ponerMin(); });
+    window.addEventListener("resize", function () { ponerX(); });
     window.addEventListener("scroll", function () {
       if (ticking) return;
       ticking = true;
       window.requestAnimationFrame(function () {
         var y = window.pageYOffset || 0;
-        ultimo = y; ticking = false; revisar();
+        ultimo = y; ticking = false; ultimoScroll = Date.now(); clearTimeout(tScroll); tScroll = setTimeout(revisar, 300);
       });
     }, { passive: true });
     var pie = document.querySelector("footer, .pie");
@@ -610,8 +752,8 @@
       if (masc) z.push({ x0: w - 12 - 84 - 4, y0: h - 22 - mh - 4, x1: w - 12 + 4, y1: h - 22 + 4 });
       return z;
     }
-    function zonaOcupada() {
-      var w = window.innerWidth, h = window.innerHeight, zs = huellas();
+    function zonaOcupada(zsx) {
+      var w = window.innerWidth, h = window.innerHeight, zs = zsx || huellas();
       var ux0 = 1e5, uy0 = 1e5, ux1 = 0, uy1 = 0;
       zs.forEach(function (z) { ux0 = Math.min(ux0, z.x0); uy0 = Math.min(uy0, z.y0); ux1 = Math.max(ux1, z.x1); uy1 = Math.max(uy1, z.y1); });
       var U = { x0: ux0, y0: uy0, x1: ux1, y1: uy1 };
@@ -654,7 +796,56 @@
       }
       return false;
     }
-    function revisar() { ocupado = porAncla || zonaOcupada(); aplicar(); }
+
+    /* Busca un sitio libre para el cartel completo (con su muñeco). Prefiere la esquina de abajo a la derecha. */
+    var CAND = [["r", (window.innerWidth <= 560 ? 14 : 22)], ["l", (window.innerWidth <= 560 ? 14 : 22)], ["c", (window.innerWidth <= 560 ? 14 : 22)], ["r", 130], ["l", 130], ["r", 240], ["l", 240], ["c", 130], ["r", 350], ["l", 350], ["r", 460], ["l", 460], ["r", 570], ["l", 570]];
+    var posActual = null, ultimoScroll = 0;
+    function geom(c) {
+      var w = window.innerWidth, h = window.innerHeight;
+      var bw = btn.offsetWidth || 262, bh = btn.offsetHeight || 68, mh = masc ? (masc.offsetHeight || 96) : 0, mw = masc ? (masc.offsetWidth || 84) : 0, extra = masc ? mw + 8 : 0;
+      var tot = bw + extra, L;
+      if (c[0] === "r") L = w - (masc ? (w <= 560 ? 8 : 12) : 22) - tot; else if (c[0] === "l") L = (w <= 560 ? 8 : 80); else L = (w - tot) / 2;
+      var zs = [{ x0: L - 4, y0: h - c[1] - bh - 4, x1: L + bw + 4, y1: h - c[1] + 4 }];
+      if (masc) zs.push({ x0: L + bw + 8 - 4, y0: h - c[1] - mh - 4, x1: L + bw + 8 + mw + 4, y1: h - c[1] + 4 });
+      return { L: L, b: c[1], bw: bw, zs: zs };
+    }
+    function ponerEn(g) {
+      btn.style.left = g.L + "px"; btn.style.right = "auto"; btn.style.bottom = g.b + "px";
+      if (masc) { masc.style.left = (g.L + g.bw + 8) + "px"; masc.style.right = "auto"; masc.style.bottom = g.b + "px"; }
+    }
+    function quitarPos() {
+      btn.style.left = btn.style.right = btn.style.bottom = btn.style.top = "";
+      if (masc) masc.style.left = masc.style.right = masc.style.bottom = masc.style.top = "";
+    }
+
+    /* El círculo se pega a un lado, pero en un sitio donde no tape nada. */
+    var manual = false;
+    function libreCirculo(l, t) { return !zonaOcupada([{ x0: l - 6, y0: t - 6, x1: l + 70, y1: t + 70 }]); }
+    function buscarCirculo(fy0) {
+      var w = window.innerWidth, h = window.innerHeight, base = Math.min(Math.max(70, fy0 * h), h - 90);
+      var lados = [w - 72, 8], ds = [0, 70, -70, 140, -140, 210, -210, 280, -280, 350, -350, 420, -420, 490, -490];
+      for (var i = 0; i < ds.length; i++) {
+        var t = base + ds[i];
+        if (t < 70 || t > h - 90) continue;
+        for (var j = 0; j < lados.length; j++) if (libreCirculo(lados[j], t)) return { fx: lados[j] / w, fy: t / h };
+      }
+      return null;
+    }
+    function recolocar() {
+      return; /* el cartel no se mueve solo */
+      if (minimizado && !manual && posMin && panel.getAttribute("data-abierto") !== "true" && !dr && Date.now() - ultimoScroll >= 250) {
+        var w0 = window.innerWidth, h0 = window.innerHeight;
+        if (!libreCirculo(posMin.fx * w0, posMin.fy * h0)) { var rr = buscarCirculo(posMin.fy); if (rr) { posMin = rr; ponerMin(); setTimeout(ponerX, 340); } }
+      }
+      if (minimizado || panel.getAttribute("data-abierto") === "true") { if (posActual) { quitarPos(); posActual = null; } return; }
+      if (Date.now() - ultimoScroll < 250) return;
+      var elegido = null, g;
+      if (posActual) { g = geom(posActual); if (!zonaOcupada(g.zs)) elegido = posActual; }
+      for (var i = 0; !elegido && i < CAND.length; i++) { g = geom(CAND[i]); if (!zonaOcupada(g.zs)) elegido = CAND[i]; }
+      if (!elegido) elegido = CAND[0];
+      if (elegido !== posActual) { posActual = elegido; ponerEn(geom(elegido)); setTimeout(ponerX, 340); }
+    }
+    function revisar() { aplicar(); recolocar(); }
     revisarExt = revisar;
     var tick = false;
     function pedir() { if (tick) return; tick = true; window.requestAnimationFrame(function () { tick = false; adaptarColor(); revisar(); }); }
@@ -695,6 +886,7 @@
   }
   function adaptarColor() {
     if (!btn) return;
+    return; /* el cartel es siempre azul con letra blanca */
     var c = colorDetras(), tema;
     if (c === "foto") tema = "sobre-oscuro";
     else {
