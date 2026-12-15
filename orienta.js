@@ -302,6 +302,9 @@
     ".uo-arrastrando{transition:none!important;cursor:grabbing!important}",
     ".uo-min-on .uo-ancla{display:none!important}",
     ".uo-btn,.uo-masc{-webkit-user-select:none;user-select:none}",
+    ".uo-ancla__p{position:relative;display:block}",
+    ".uo-ax{position:absolute;left:-8px;top:-9px;width:22px;height:22px;border-radius:50%;border:1.5px solid #123B69;background:#fff;color:#123B69;display:flex;align-items:center;justify-content:center;padding:0;cursor:pointer;box-shadow:0 2px 6px rgba(13,44,79,.3);z-index:2}",
+    ".uo-ax:hover{background:#FFC20E}",
     ".uo-x:hover{opacity:1;background:#FFC20E}",
     "@media(max-width:560px){.uo-x{width:28px;height:28px}}",
     ".uo-masc{position:fixed;right:12px;bottom:22px;width:84px;height:auto;z-index:996;cursor:pointer;filter:drop-shadow(0 5px 8px rgba(13,44,79,.3));transition:transform .35s ease,opacity .3s ease,left .3s ease,bottom .3s ease}",
@@ -478,8 +481,7 @@
     function doc(r) { return { l: r.left + window.pageXOffset, t: r.top + window.pageYOffset, r: r.right + window.pageXOffset, b: r.bottom + window.pageYOffset, w: r.width, h: r.height }; }
     var modo = null; /* "ico" (cabecera) | "pie-de" | "encima-de" | "dcha-de" */
     var ref = null, tope = null;
-    if (/^(que-hacemos|participa)$/.test(f)) modo = "ico";
-    else if (f === "index") { ref = $("section.hero img"); modo = "bajo"; }
+    if (f === "index") { ref = $("section.hero img"); modo = "bajo"; }
     else if (f === "quienes-somos") { ref = $(".pagina-hero__video"); modo = "sobre"; }
     else if (f === "recursos") { ref = $(".blog-hero__texto .hero__subtitulo"); modo = "bajo-col"; }
     else if (f === "publicaciones") { ref = $("section.boletin-banner"); modo = "bajo-ban"; }
@@ -494,7 +496,15 @@
     b.innerHTML = '<span class="uo-btn__ic"><img src="' + ICONO + '" alt="" width="46" height="46"></span>' +
       (modo === "ico" ? "" : '<span class="uo-btn__t"><b>' + esc(t.boton) + '</b><small>' + esc(t.botonSub) + "</small></span>");
     b.addEventListener("click", function () { abrir(true); });
-    ancla.appendChild(b);
+    var wp = document.createElement("span");
+    wp.className = "uo-ancla__p";
+    wp.appendChild(b);
+    var ax = document.createElement("button");
+    ax.type = "button"; ax.className = "uo-ax"; ax.setAttribute("aria-label", t.minim); ax.title = t.minim;
+    ax.innerHTML = '<svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>';
+    ax.addEventListener("click", function () { var x = document.querySelector(".uo-x"); if (x) x.click(); });
+    wp.appendChild(ax);
+    ancla.appendChild(wp);
     var mi = null;
     if (MASC && modo !== "ico") {
       mi = document.createElement("img");
@@ -507,6 +517,16 @@
     if (modo === "ico" && window.getComputedStyle(padre).position === "static") padre.style.position = "relative";
     padre.appendChild(ancla);
 
+    function primerTexto(el) {
+      var tw = document.createTreeWalker(el, NodeFilter.SHOW_TEXT, null), n;
+      while ((n = tw.nextNode())) {
+        if (!/\S/.test(n.nodeValue)) continue;
+        var rg = document.createRange(); rg.selectNodeContents(n);
+        var rc = rg.getBoundingClientRect();
+        if (rc.width > 2 && rc.height > 2) return rc.top + window.pageYOffset;
+      }
+      return null;
+    }
     function colocar() {
       if (!ancla) return;
       if (window.innerWidth < 900) { ancla.style.display = "none"; return; }
@@ -531,7 +551,9 @@
       if (mi) mi.style.display = "";
       if (modo === "bajo") { /* debajo de la imagen principal, centrado en ella; hasta donde acaba la sección */
         var sec = ref.closest("section"), fin = sec ? doc(sec.getBoundingClientRect()).b : r.b + 120;
-        cx = (r.l + r.r) / 2; top = r.b + 10; libre = fin - top - 6;
+        var sg = sec && sec.nextElementSibling, ft = sg ? primerTexto(sg) : null;
+        if (ft !== null) fin = Math.max(fin, ft - 6);
+        cx = (r.l + r.r) / 2; top = r.b + 8; libre = fin - top - 4;
       } else if (modo === "sobre") { /* encima del vídeo */
         cx = (r.l + r.r) / 2; libre = 0;
         var hb = $("header") ? doc($("header").getBoundingClientRect()).b : 100;
@@ -556,11 +578,12 @@
         libre = 999;
       }
       function alto() { return ancla.getBoundingClientRect().height; }
-      b.style.zoom = "";
-      var cabeza = libre >= alto();
-      if (!cabeza && mi) { mi.style.display = "none"; cabeza = libre >= alto(); }
-      if (!cabeza) { b.style.zoom = ".82"; cabeza = libre >= alto(); }
-      if (!cabeza) { b.style.zoom = ".72"; cabeza = libre >= alto(); }
+      var VAR = [[74, 1], [62, 1], [54, .86], [0, 1], [0, .82], [0, .72]], cabeza = false;
+      for (var vi = 0; vi < VAR.length && !cabeza; vi++) {
+        if (mi) { if (VAR[vi][0]) { mi.style.display = ""; mi.style.width = VAR[vi][0] + "px"; } else mi.style.display = "none"; }
+        b.style.zoom = VAR[vi][1] === 1 ? "" : String(VAR[vi][1]);
+        cabeza = libre >= alto();
+      }
       if (!cabeza) { ancla.style.display = "none"; return; }
       var AWf = ancla.getBoundingClientRect().width;
       cx = Math.min(Math.max(cx, AWf / 2 + 8), Wd - AWf / 2 - 8);
@@ -586,7 +609,7 @@
   function comportamientoBoton() {
     var ocultoPorScroll = false, ocultoPorPie = false, ocupado = false, compacto = false, ultimo = window.pageYOffset || 0, ticking = false;
     var minimizado = false, tScroll = null;
-    try { minimizado = localStorage.getItem("uo-min") === "1"; } catch (e) {}
+    /* cada página empieza con el cartel completo; la X (o arrastrar) lo reduce a círculo solo en esa página */
     var xb = document.createElement("button");
     xb.type = "button"; xb.className = "uo-x";
     document.body.appendChild(xb);
@@ -601,9 +624,16 @@
       xb.style.top = Math.max(2, r.top - 8) + "px";
     }
     xb.addEventListener("click", function () {
-      minimizado = false;
-      try { localStorage.setItem("uo-min", "0"); } catch (e) {}
-      ocupado = false; aplicar(); recolocar();
+      if (minimizado) {
+        minimizado = false;
+                ocupado = false; aplicar(); recolocar();
+      } else {
+        /* la X: el cartel se convierte en círculo y se va al extremo más cercano, a su misma altura */
+        var rb = btn.getBoundingClientRect(), wv = window.innerWidth, hv = window.innerHeight;
+        var lado = (rb.left + rb.width / 2 > wv / 2) ? (wv - 72) / wv : 8 / wv;
+        posMin = { fx: lado, fy: Math.min(Math.max(4, rb.top + rb.height / 2 - 31), hv - 66) / hv };
+                minimizado = true; aplicar();
+      }
     });
     function aplicar() {
       var abierto = panel.getAttribute("data-abierto") === "true";
@@ -615,15 +645,14 @@
       if (masc) masc.classList.toggle("uo-masc--off", minimizado || abierto);
       var fuera = porAncla && !minimizado;
       btn.classList.toggle("uo-fuera", fuera); if (masc) masc.classList.toggle("uo-fuera", fuera);
-      xb.style.display = (abierto || fuera || !minimizado) ? "none" : "";
+      xb.style.display = (abierto || fuera) ? "none" : "";
       ponerX();
       setTimeout(ponerX, 320);
     }
 
     /* Si la persona arrastra el cartel, se convierte en el círculo y se queda donde lo suelte. */
     var posMin = null, finArrastre = 0, dr = null;
-    try { posMin = JSON.parse(localStorage.getItem("uo-pos") || "null"); } catch (e) {}
-    function ponerMin() {
+        function ponerMin() {
       if (!posMin) { btn.style.left = btn.style.top = ""; btn.style.right = btn.style.bottom = ""; return; }
       var w = window.innerWidth, h = window.innerHeight;
       var l = Math.min(Math.max(4, posMin.fx * w), w - 66), t = Math.min(Math.max(4, posMin.fy * h), h - 66);
@@ -648,7 +677,7 @@
       if (!dr.mov && Math.hypot(e.clientX - dr.x, e.clientY - dr.y) > 8) {
         dr.mov = true;
         btn.classList.add("uo-arrastrando"); if (masc) masc.classList.add("uo-arrastrando");
-        if (!minimizado) { minimizado = true; try { localStorage.setItem("uo-min", "1"); } catch (x) {} aplicar(); }
+        if (!minimizado) { minimizado = true; aplicar(); }
       }
       if (dr.mov) moverA(e.clientX, e.clientY);
     });
@@ -660,8 +689,7 @@
         posMin.fx = (posMin.fx * wv + 31 < wv / 2) ? 8 / wv : (wv - 72) / wv;
         btn.classList.remove("uo-arrastrando"); if (masc) masc.classList.remove("uo-arrastrando");
         ponerMin();
-        try { localStorage.setItem("uo-pos", JSON.stringify(posMin)); } catch (x) {}
-        ponerX();
+                ponerX();
       }
       dr = null;
     }
