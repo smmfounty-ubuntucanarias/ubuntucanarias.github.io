@@ -296,6 +296,7 @@
     ".uo-ancla--ico{position:absolute;z-index:61;transform:none}",
     ".uo-ancla--ico .uo-btn{padding:0;gap:0;border-width:2px;box-shadow:0 4px 12px rgba(13,44,79,.3)}",
     ".uo-ancla--ico .uo-btn__ic{box-shadow:none}",
+    ".uo-ancla--ico .uo-btn:after{width:10px;height:10px;top:-2px;right:-2px;border-width:2px}",
     "@media(max-width:899px){.uo-ancla{display:none}}",
     ".uo-x{position:fixed;z-index:999;width:22px;height:22px;border-radius:50%;border:1.5px solid #123B69;background:#fff;color:#123B69;display:flex;align-items:center;justify-content:center;padding:0;cursor:pointer;box-shadow:0 2px 6px rgba(13,44,79,.3);opacity:.92;transition:opacity .2s}",
     ".uo-fuera{opacity:0!important;pointer-events:none!important}",
@@ -448,7 +449,7 @@
     textosFijos();
     inicio(false);
     comportamientoBoton();
-    montarFranja();
+    /* el cartel es siempre flotante y fijo con su muñeco; solo la portada lo tiene en un hueco concreto */
     montarAncla();
   }
 
@@ -481,7 +482,8 @@
     function doc(r) { return { l: r.left + window.pageXOffset, t: r.top + window.pageYOffset, r: r.right + window.pageXOffset, b: r.bottom + window.pageYOffset, w: r.width, h: r.height }; }
     var modo = null; /* "ico" (cabecera) | "pie-de" | "encima-de" | "dcha-de" */
     var ref = null, tope = null;
-    if (f === "index") { ref = $("section.hero img"); modo = "bajo"; }
+    if (/^(que-hacemos|participa)$/.test(f)) modo = "ico";
+    else if (f === "index") { ref = $("section.hero img"); modo = "hero-dcha"; }
     else if (f === "quienes-somos") { ref = $(".pagina-hero__video"); modo = "sobre"; }
     else if (f === "recursos") { ref = $(".blog-hero__texto .hero__subtitulo"); modo = "bajo-col"; }
     else if (f === "publicaciones") { ref = $("section.boletin-banner"); modo = "bajo-ban"; }
@@ -503,7 +505,7 @@
     ax.type = "button"; ax.className = "uo-ax"; ax.setAttribute("aria-label", t.minim); ax.title = t.minim;
     ax.innerHTML = '<svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>';
     ax.addEventListener("click", function () { var x = document.querySelector(".uo-x"); if (x) x.click(); });
-    wp.appendChild(ax);
+    if (modo !== "ico") wp.appendChild(ax);
     ancla.appendChild(wp);
     var mi = null;
     if (MASC && modo !== "ico") {
@@ -536,7 +538,7 @@
         var cta = $("header a.nav-principal__cta"), sel = $("header .selector-idioma");
         if (!cta || !sel) { ancla.style.display = "none"; return; }
         var a = cta.getBoundingClientRect(), c = sel.getBoundingClientRect(), pr = padre.getBoundingClientRect();
-        var hueco = c.left - a.right, d = Math.min(36, hueco - 6);
+        var hueco = c.left - a.right, d = Math.min(46, hueco - 6);
         if (d < 26) { ancla.style.display = "none"; return; }
         var ic = $(".uo-btn__ic", ancla); ic.style.width = ic.style.height = (d - 4) + "px";
         ancla.style.left = (a.right - pr.left + (hueco - d) / 2) + "px";
@@ -549,6 +551,29 @@
       var H = ancla.offsetHeight || 80, AW = ancla.offsetWidth || 360;
       var Wd = document.documentElement.clientWidth;
       if (mi) mi.style.display = "";
+      if (modo === "hero-dcha") { /* arriba a la derecha de la portada, en el hueco blanco sobre la foto */
+        var hb2 = $("header") ? doc($("header").getBoundingClientRect()).b : 100;
+        var ex = (r.l + r.r) / 2, ey = (r.t + r.b) / 2, rx = (r.r - r.l) / 2, ry = (r.b - r.t) / 2;
+        function fuera(x0, y0, x1, y1) { /* ¿el rectángulo queda fuera de la elipse de la foto? */
+          var px = Math.max(x0, Math.min(ex, x1)), py = Math.max(y0, Math.min(ey, y1));
+          /* punto del rectángulo más cercano al centro: si está fuera de la elipse, el resto también */
+          return Math.pow((px - ex) / (rx + 6), 2) + Math.pow((py - ey) / (ry + 6), 2) >= 1;
+        }
+        var VAR2 = [[74, 1], [62, 1], [54, .86], [48, .8]], hecho = false;
+        for (var v2 = 0; v2 < VAR2.length && !hecho; v2++) {
+          if (mi) { mi.style.display = ""; mi.style.width = VAR2[v2][0] + "px"; }
+          b.style.zoom = VAR2[v2][1] === 1 ? "" : String(VAR2[v2][1]);
+          var Hh = ancla.getBoundingClientRect().height, Ww = ancla.getBoundingClientRect().width;
+          var cxx = Math.min(Wd - 24 - Ww / 2, Math.max(r.r - Ww / 2 + 30, ex + Ww / 2));
+          for (var tt = hb2 + 14; tt <= hb2 + 60 && !hecho; tt += 6) {
+            if (fuera(cxx - Ww / 2, tt, cxx + Ww / 2, tt + Hh)) { cx = cxx; top = tt; hecho = true; }
+          }
+        }
+        if (!hecho) { ancla.style.display = "none"; return; }
+        var AWh = ancla.getBoundingClientRect().width;
+        ancla.style.left = cx + "px"; ancla.style.top = top + "px";
+        return;
+      }
       if (modo === "bajo") { /* debajo de la imagen principal, centrado en ella; hasta donde acaba la sección */
         var sec = ref.closest("section"), fin = sec ? doc(sec.getBoundingClientRect()).b : r.b + 120;
         var sg = sec && sec.nextElementSibling, ft = sg ? primerTexto(sg) : null;
@@ -629,10 +654,9 @@
                 ocupado = false; aplicar(); recolocar();
       } else {
         /* la X: el cartel se convierte en círculo y se va al extremo más cercano, a su misma altura */
-        var rb = btn.getBoundingClientRect(), wv = window.innerWidth, hv = window.innerHeight;
-        var lado = (rb.left + rb.width / 2 > wv / 2) ? (wv - 72) / wv : 8 / wv;
-        posMin = { fx: lado, fy: Math.min(Math.max(4, rb.top + rb.height / 2 - 31), hv - 66) / hv };
-                minimizado = true; aplicar();
+        var wv = window.innerWidth, hv = window.innerHeight;
+        posMin = { fx: (wv - 72) / wv, fy: (hv - 90) / hv };
+        minimizado = true; manual = false; aplicar();
       }
     });
     function aplicar() {
@@ -684,7 +708,7 @@
     function soltar() {
       if (!dr) return;
       if (dr.mov) {
-        finArrastre = Date.now();
+        finArrastre = Date.now(); manual = true;
         var wv = window.innerWidth;
         posMin.fx = (posMin.fx * wv + 31 < wv / 2) ? 8 / wv : (wv - 72) / wv;
         btn.classList.remove("uo-arrastrando"); if (masc) masc.classList.remove("uo-arrastrando");
@@ -793,7 +817,26 @@
       btn.style.left = btn.style.right = btn.style.bottom = btn.style.top = "";
       if (masc) masc.style.left = masc.style.right = masc.style.bottom = masc.style.top = "";
     }
+
+    /* El círculo se pega a un lado, pero en un sitio donde no tape nada. */
+    var manual = false;
+    function libreCirculo(l, t) { return !zonaOcupada([{ x0: l - 6, y0: t - 6, x1: l + 70, y1: t + 70 }]); }
+    function buscarCirculo(fy0) {
+      var w = window.innerWidth, h = window.innerHeight, base = Math.min(Math.max(70, fy0 * h), h - 90);
+      var lados = [w - 72, 8], ds = [0, 70, -70, 140, -140, 210, -210, 280, -280, 350, -350, 420, -420, 490, -490];
+      for (var i = 0; i < ds.length; i++) {
+        var t = base + ds[i];
+        if (t < 70 || t > h - 90) continue;
+        for (var j = 0; j < lados.length; j++) if (libreCirculo(lados[j], t)) return { fx: lados[j] / w, fy: t / h };
+      }
+      return null;
+    }
     function recolocar() {
+      return; /* el cartel no se mueve solo */
+      if (minimizado && !manual && posMin && panel.getAttribute("data-abierto") !== "true" && !dr && Date.now() - ultimoScroll >= 250) {
+        var w0 = window.innerWidth, h0 = window.innerHeight;
+        if (!libreCirculo(posMin.fx * w0, posMin.fy * h0)) { var rr = buscarCirculo(posMin.fy); if (rr) { posMin = rr; ponerMin(); setTimeout(ponerX, 340); } }
+      }
       if (minimizado || panel.getAttribute("data-abierto") === "true") { if (posActual) { quitarPos(); posActual = null; } return; }
       if (Date.now() - ultimoScroll < 250) return;
       var elegido = null, g;
@@ -843,6 +886,7 @@
   }
   function adaptarColor() {
     if (!btn) return;
+    return; /* el cartel es siempre azul con letra blanca */
     var c = colorDetras(), tema;
     if (c === "foto") tema = "sobre-oscuro";
     else {
