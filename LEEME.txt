@@ -7,7 +7,7 @@ NUEVOS
   img/orienta-busto-latina.webp
 
 REEMPLAZAN A LOS ACTUALES
-  que-hacemos.html  (y en en/, fr/, ar/, pt/): llevan la banda "Conoce a los Ubuntu"
+  que-hacemos.html y quienes-somos.html (y en en/, fr/, ar/, pt/): llevan la banda "Conoce a los Ubuntu"
   js/orienta.js: munecos por pagina, arreglo del movil y boton "Conoce a los Ubuntu" en la guia
   _headers: la guia no se queda en la cache del navegador
 
