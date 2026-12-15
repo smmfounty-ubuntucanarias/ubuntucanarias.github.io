@@ -1,26 +1,14 @@
-UBUNTU TE ORIENTA - guía flotante con las mascotas (versión de prueba para subir)
+CONOCE A LOS UBUNTU + arreglo del movil + reparto de munecos
+Sube todo respetando las carpetas (GitHub Desktop: copia el contenido de este zip en la carpeta del repositorio, aceptando reemplazar).
 
-QUÉ INCLUYE
-- js/orienta.js: el botón "Ubuntu te orienta", el panel de ayuda y la franja del final de página.
-- img/: icono, foto del banner del panel y las 4 mascotas (chico, chica, lagarto, manita).
-- 565 páginas (castellano, inglés, francés, árabe y portugués) con UNA línea añadida antes de </body>:
-  <script defer src="js/orienta.js"></script>   (en las carpetas en/ fr/ ar/ pt/: ../js/orienta.js)
-  No se ha cambiado nada más de esas páginas.
+NUEVOS
+  conoce-a-los-ubuntu.html  (y en en/, fr/, ar/, pt/)
+  css/conoce-ubuntu.css
+  img/orienta-busto-latina.webp
 
-CÓMO SE SUBE (GitHub Desktop)
-1. Descomprime este zip.
-2. Copia su contenido DENTRO de la carpeta del repositorio ubuntucanarias.github.io y acepta reemplazar.
-3. En GitHub Desktop aparecerán los archivos cambiados. Escribe un mensaje (por ejemplo "Ubuntu te orienta") y pulsa Commit y después Push.
-4. En un par de minutos estará en la web.
+REEMPLAZAN A LOS ACTUALES
+  que-hacemos.html  (y en en/, fr/, ar/, pt/): llevan la banda "Conoce a los Ubuntu"
+  js/orienta.js: munecos por pagina, arreglo del movil y boton "Conoce a los Ubuntu" en la guia
+  _headers: la guia no se queda en la cache del navegador
 
-IMPORTANTE
-- Las páginas de este zip son las del repositorio de hoy 15 de diciembre (último cambio: "DEWE", 13 de diciembre).
-  Si antes de subirlo editas alguna página (por ejemplo la de formación), vuelve a pedirme el zip para no pisar tus cambios.
-- Para quitar la guía: borra la línea del script en las páginas o revierte el commit en GitHub Desktop.
-
-CÓMO FUNCIONA
-- Botón flotante abajo a la derecha, con la mascota de cada área. Solo se ve cuando el rincón está libre: si debajo hay texto, imágenes, botones o formularios, se esconde y deja una pestaña de 14 px.
-- Al final de cada página, una franja fina "¿No sabes por dónde empezar?" con la misma guía. No tapa nada.
-- Al abrir la guía, la mascota sale grande sobre el cuadro y el banner es la foto de la comunidad.
-- Páginas sin mascota: aviso legal, privacidad y cookies (solo la franja).
-- En el móvil no se muestra la mascota flotante; queda la franja del final y el botón pequeño que se esconde si tapa algo.
+Despues: Ctrl+F5 o ventana de incognito.

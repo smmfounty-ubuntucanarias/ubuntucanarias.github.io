@@ -32,10 +32,13 @@
   var MASC = (function () {
     var f = (location.pathname.split("/").pop() || "index").replace(/\.html$/, "") || "index";
     if (/^(aviso-legal|privacidad|cookies|404|gracias|acceso-ofertas)$/.test(f)) return null;
-    if (f === "index" || f === "participa") return "chico";
-        if (f === "recursos") return "manita";
-        if (/^(voces-del-mundo|testimonio|quienes-somos|equipo|mujeres|que-hacemos-mujeres)/.test(f)) return "chica";
-    if (/^(historias|publicaciones|blog-(duelo|racismo|doble-conciencia|biculturalidad|culpa|cuando-|ya-no-vivo|migrar-no|nadie|lo-que-no|por-que-nos|cuanto-cuesta|futuro))/.test(f)) return "lagarto";
+    if (f === "index" || f === "que-hacemos") return "chico";
+    if (f === "quienes-somos" || f === "participa") return "latina";
+    if (f === "recursos") return "lagarto";
+    if (f === "publicaciones") return "manita";
+    if (f === "voces-del-mundo") return "chica";
+    if (/^(testimonio|equipo|mujeres|que-hacemos-mujeres)/.test(f)) return "chica";
+    if (/^(historias|blog-(duelo|racismo|doble-conciencia|biculturalidad|culpa|cuando-|ya-no-vivo|migrar-no|nadie|lo-que-no|por-que-nos|cuanto-cuesta|futuro))/.test(f)) return "lagarto";
     if (/^(recurso|recursos|acompanamiento|enlaces|ayuda|transparencia|blog-(empadronamiento|renovar|antes-de|trabajar-sin|nacionalidad|regulariza|reagrupacion|abogado|aceptados|perder-trabajo|certificado|homologacion|acreditacion|conductores|gecco))/.test(f)) return "chico";
     return "manita";
   })();
@@ -176,6 +179,9 @@
     "tablon-anuncios": {
       es: "Tablón de anuncios", en: "Notice board", fr: "Tableau d'annonces",
       ar: "لوحة الإعلانات", pt: "Quadro de anúncios" },
+    "conoce-a-los-ubuntu": {
+      es: "Conoce a los Ubuntu", en: "Meet the Ubuntu family", fr: "Faites connaissance avec les Ubuntu",
+      ar: "تعرّف على أسرة أوبونتو", pt: "Conheça os Ubuntu" },
     "contacto": {
       es: "Página de contacto", en: "Contact page", fr: "Page de contact",
       ar: "صفحة التواصل", pt: "Página de contacto" },
@@ -251,7 +257,7 @@
         fr: "Si vous avez besoin de parler à quelqu'un de l'équipe, écrivez-nous ou rejoignez le groupe WhatsApp.",
         ar: "إذا احتجت إلى التحدث مع أحد أعضاء الفريق، راسلنا أو انضم إلى مجموعة واتساب.",
         pt: "Se precisar de falar com alguém da equipa, escreva-nos ou entre no grupo de WhatsApp." },
-      enlaces: ["contacto", { ext: CORREO, clave: "_correo", mail: true }, { ext: WHATSAPP_GENERAL, clave: "_wa_general" }] }
+      enlaces: ["conoce-a-los-ubuntu", "contacto", { ext: CORREO, clave: "_correo", mail: true }, { ext: WHATSAPP_GENERAL, clave: "_wa_general" }] }
   ];
 
   var ICONOS = {

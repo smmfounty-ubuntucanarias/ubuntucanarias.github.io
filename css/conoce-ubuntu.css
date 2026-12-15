@@ -1,0 +1,29 @@
+/* Conoce a los Ubuntu: banda en Qué hacemos y página propia */
+.uf-banda{background:#F4F8FB;padding:56px 0}
+.uf-banda__in{display:grid;grid-template-columns:1fr 1.5fr;gap:40px;align-items:center}
+.uf-banda h2{color:#123B69;font-size:34px;margin:6px 0 12px}
+.uf-banda p{color:#374151;font-size:17px;line-height:1.6;margin:0 0 20px}
+.uf-banda__fila{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+.uf-banda figure{margin:0;text-align:center;background:#fff;border-radius:18px;padding:12px 6px 14px;box-shadow:0 6px 18px rgba(18,59,105,.1)}
+.uf-banda img{width:100%;height:150px;object-fit:contain}
+.uf-banda figcaption{font-weight:800;color:#123B69;margin-top:8px}
+.uf-banda small{display:block;font-weight:500;color:#138C8C;font-size:13px}
+@media(max-width:800px){.uf-banda__in{grid-template-columns:1fr;gap:24px}.uf-banda__fila{grid-template-columns:repeat(3,1fr)}.uf-banda h2{font-size:28px}.uf-banda img{height:120px}}
+.uc-hero{background:#F4F8FB;padding:64px 0 40px;text-align:center}
+.uc-hero h1{color:#123B69;font-size:42px;margin:8px 0 14px}
+.uc-hero__lead{max-width:720px;margin:0 auto;color:#374151;font-size:18px;line-height:1.65}
+.uc-hero__fila{list-style:none;display:flex;justify-content:center;gap:10px;margin:28px 0 0;padding:0}
+.uc-hero__fila li{width:110px}
+.uc-hero__fila img{width:100%;height:auto;display:block}
+.uc-lista{padding:40px 0 20px}
+.uc-tarjeta{display:grid;grid-template-columns:220px 1fr;gap:36px;align-items:center;background:#fff;border-radius:24px;padding:24px 32px;margin:0 auto 24px;max-width:960px;box-shadow:0 8px 24px rgba(18,59,105,.1)}
+.uc-tarjeta:nth-child(even){grid-template-columns:1fr 220px}
+.uc-tarjeta:nth-child(even) .uc-tarjeta__fig{order:2}
+.uc-tarjeta__fig{margin:0}
+.uc-tarjeta__fig img{width:100%;height:auto;max-height:280px;object-fit:contain;display:block}
+.uc-tarjeta h2{color:#123B69;font-size:28px;margin:0 0 10px}
+.uc-tarjeta h2 small{font-size:17px;font-weight:600;color:#138C8C}
+.uc-tarjeta p{color:#374151;font-size:17px;line-height:1.7;margin:0}
+.uc-cierre{padding:30px 0 70px;text-align:center}
+.uc-cierre p{color:#123B69;font-size:20px;font-weight:700;margin:0 0 18px}
+@media(max-width:700px){.uc-hero h1{font-size:30px}.uc-hero__fila li{width:60px}.uc-tarjeta,.uc-tarjeta:nth-child(even){grid-template-columns:1fr;gap:12px;padding:20px;text-align:center}.uc-tarjeta:nth-child(even) .uc-tarjeta__fig{order:0}.uc-tarjeta__fig img{max-height:200px}}

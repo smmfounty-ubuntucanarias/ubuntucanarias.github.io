@@ -17,6 +17,12 @@
 /js/*
   Cache-Control: public, max-age=604800, must-revalidate
 
+# La guía "Ubuntu te orienta": sin caché larga, para que los cambios se vean
+# al recargar (el navegador pregunta cada vez si hay versión nueva).
+/js/orienta.js
+  ! Cache-Control
+  Cache-Control: public, max-age=0, must-revalidate
+
 # Imágenes y PDF: cambian con menos frecuencia, caché de 30 días.
 /img/*
   Cache-Control: public, max-age=2592000, must-revalidate
