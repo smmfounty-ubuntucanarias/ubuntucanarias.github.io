@@ -559,7 +559,7 @@
           /* punto del rectángulo más cercano al centro: si está fuera de la elipse, el resto también */
           return Math.pow((px - ex) / (rx + 6), 2) + Math.pow((py - ey) / (ry + 6), 2) >= 1;
         }
-        var VAR2 = [[62, 1], [54, 1], [48, .9], [42, .82]], hecho = false;
+        var VAR2 = [[62, 1], [54, 1], [48, 1], [42, 1]], hecho = false;
         for (var v2 = 0; v2 < VAR2.length && !hecho; v2++) {
           if (mi) { mi.style.display = ""; mi.style.width = VAR2[v2][0] + "px"; }
           b.style.zoom = VAR2[v2][1] === 1 ? "" : String(VAR2[v2][1]);
@@ -603,7 +603,7 @@
         libre = 999;
       }
       function alto() { return ancla.getBoundingClientRect().height; }
-      var VAR = [[62, 1], [54, 1], [48, .88], [0, 1], [0, .82], [0, .72]], cabeza = false;
+      var VAR = [[62, 1], [54, 1], [48, 1], [42, 1]], cabeza = false;
       for (var vi = 0; vi < VAR.length && !cabeza; vi++) {
         if (mi) { if (VAR[vi][0]) { mi.style.display = ""; mi.style.width = VAR[vi][0] + "px"; } else mi.style.display = "none"; }
         b.style.zoom = VAR[vi][1] === 1 ? "" : String(VAR[vi][1]);
