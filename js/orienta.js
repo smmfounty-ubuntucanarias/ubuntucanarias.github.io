@@ -272,12 +272,12 @@
 
   /* ---------- Estilos ---------- */
   var CSS = [
-    ".uo-btn{position:fixed;right:22px;bottom:22px;z-index:997;display:flex;align-items:center;gap:12px;padding:8px 24px 8px 8px;border-radius:999px;background:var(--uo-bg);color:var(--uo-fg);font-family:var(--font-principal,Inter,sans-serif);text-align:start;border:2.5px solid var(--uo-borde);box-shadow:0 10px 28px rgba(13,44,79,.32),0 2px 6px rgba(13,44,79,.2);cursor:pointer;transition:transform .2s ease,right .25s ease,left .3s ease,bottom .3s ease,padding .25s ease,box-shadow .2s ease,background-color .35s ease,color .35s ease,border-color .35s ease}",
+    ".uo-btn{position:fixed;right:22px;bottom:22px;z-index:997;display:flex;align-items:center;gap:10px;padding:6px 20px 6px 6px;border-radius:999px;background:var(--uo-bg);color:var(--uo-fg);font-family:var(--font-principal,Inter,sans-serif);text-align:start;border:2.5px solid var(--uo-borde);box-shadow:0 10px 28px rgba(13,44,79,.32),0 2px 6px rgba(13,44,79,.2);cursor:pointer;transition:transform .2s ease,right .25s ease,left .3s ease,bottom .3s ease,padding .25s ease,box-shadow .2s ease,background-color .35s ease,color .35s ease,border-color .35s ease}",
     ".uo-btn,.uo-btn[data-tema=sobre-claro]{--uo-bg:#123B69;--uo-fg:#fff;--uo-sub:#FFC20E;--uo-borde:#fff;--uo-aro:#FFC20E}",
     ".uo-btn[data-tema=sobre-oscuro]{--uo-bg:#fff;--uo-fg:#123B69;--uo-sub:#0F7676;--uo-borde:#FFC20E;--uo-aro:#138C8C}",
     ".uo-btn[data-tema=sobre-medio]{--uo-bg:#0D2C4F;--uo-fg:#fff;--uo-sub:#FFC20E;--uo-borde:#fff;--uo-aro:#FFC20E}",
     ".uo-btn:hover{transform:translateY(-3px);box-shadow:0 14px 32px rgba(18,59,105,.36),0 2px 6px rgba(18,59,105,.18)}",
-    ".uo-btn__ic{width:48px;height:48px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center;flex-shrink:0;overflow:hidden;box-shadow:0 0 0 2.5px var(--uo-aro);transition:box-shadow .35s ease}",
+    ".uo-btn__ic{width:42px;height:42px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center;flex-shrink:0;overflow:hidden;box-shadow:0 0 0 2.5px var(--uo-aro);transition:box-shadow .35s ease}",
     ".uo-btn__ic img{width:100%;height:100%;display:block;object-fit:cover}",
     ".uo-cab__av{width:44px;height:44px;border-radius:50%;background:#fff;flex-shrink:0;overflow:hidden;box-shadow:0 0 0 2px #FFC20E}",
     ".uo-cab__av img{width:100%;height:100%;display:block}",
@@ -292,7 +292,7 @@
     ".uo-ancla>*{pointer-events:auto}",
     ".uo-ancla .uo-btn{position:static;right:auto;bottom:auto;z-index:auto;transform:none;opacity:1}",
     ".uo-ancla .uo-btn:hover{transform:translateY(-2px)}",
-    ".uo-ancla__m{width:74px;height:auto;cursor:pointer;display:block;filter:drop-shadow(0 4px 6px rgba(13,44,79,.28))}",
+    ".uo-ancla__m{width:62px;height:auto;cursor:pointer;display:block;filter:drop-shadow(0 4px 6px rgba(13,44,79,.28))}",
     ".uo-ancla--ico{position:absolute;z-index:61;transform:none}",
     ".uo-ancla--ico .uo-btn{padding:0;gap:0;border-width:2px;box-shadow:0 4px 12px rgba(13,44,79,.3)}",
     ".uo-ancla--ico .uo-btn__ic{box-shadow:none}",
@@ -308,9 +308,9 @@
     ".uo-ax:hover{background:#FFC20E}",
     ".uo-x:hover{opacity:1;background:#FFC20E}",
     "@media(max-width:560px){.uo-x{width:28px;height:28px}}",
-    ".uo-masc{position:fixed;right:12px;bottom:22px;width:84px;height:auto;z-index:996;cursor:pointer;filter:drop-shadow(0 5px 8px rgba(13,44,79,.3));transition:transform .35s ease,opacity .3s ease,left .3s ease,bottom .3s ease}",
+    ".uo-masc{position:fixed;right:12px;bottom:22px;width:70px;height:auto;z-index:996;cursor:pointer;filter:drop-shadow(0 5px 8px rgba(13,44,79,.3));transition:transform .35s ease,opacity .3s ease,left .3s ease,bottom .3s ease}",
     ".uo-masc--off{transform:translateX(130%);opacity:0;pointer-events:none}",
-    ".uo-btn--masc{right:104px}",
+    ".uo-btn--masc{right:90px}",
     ".uo-franja{position:relative;box-sizing:border-box;width:calc(100% - 32px);max-width:1100px;margin:34px auto 26px;padding:12px 22px 12px 150px;border-radius:18px;background:#E5F3F2;border:1.5px solid rgba(19,140,140,.25);display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:78px;font-family:var(--font-principal,Inter,sans-serif)}",
     ".uo-franja[dir=rtl]{padding:12px 150px 12px 22px}",
     ".uo-franja img{position:absolute;inset-inline-start:26px;bottom:0;height:98px;width:auto}",
@@ -330,8 +330,8 @@
     "@media(max-width:560px){.uo-masc{width:60px;right:8px;bottom:14px}.uo-btn--masc{right:76px;bottom:14px}.uo-btn--masc.uo-btn--oculto{right:12px}.uo-mascg{display:none!important}}",
     ".uo-btn--oculto:hover{transform:translateY(-2px)}",
     "[dir=rtl] .uo-btn__t{text-align:right}",
-    ".uo-btn__t b{font-size:17px;font-weight:800;line-height:1.1;letter-spacing:.005em}",
-    ".uo-btn__t small{font-size:14px;font-weight:800;line-height:1.1;color:var(--uo-sub)}",
+    ".uo-btn__t b{font-size:16px;font-weight:800;line-height:1.1;letter-spacing:.005em}",
+    ".uo-btn__t small{font-size:13px;font-weight:800;line-height:1.1;color:var(--uo-sub)}",
     ".uo-btn:after{content:\"\";position:absolute;top:3px;right:6px;width:11px;height:11px;border-radius:50%;background:#FFC20E;border:2px solid var(--uo-borde);animation:uo-pulso 2.4s ease-out infinite}",
     "[dir=rtl] .uo-btn:after,html[dir=rtl] .uo-btn:after{right:auto;left:6px}",
     "@keyframes uo-pulso{0%{box-shadow:0 0 0 0 rgba(229,178,65,.6)}70%,100%{box-shadow:0 0 0 10px rgba(229,178,65,0)}}",
@@ -416,7 +416,7 @@
     if (MASC) {
       masc = document.createElement("img");
       masc.className = "uo-masc";
-      masc.src = IMG_BUSTO; masc.alt = ""; masc.width = 84;
+      masc.src = IMG_BUSTO; masc.alt = ""; masc.width = 70;
       masc.addEventListener("click", function () { btn.click(); });
       document.body.appendChild(masc);
       btn.classList.add("uo-btn--masc");
@@ -510,7 +510,7 @@
     var mi = null;
     if (MASC && modo !== "ico") {
       mi = document.createElement("img");
-      mi.className = "uo-ancla__m"; mi.src = IMG_BUSTO; mi.alt = ""; mi.width = 74;
+      mi.className = "uo-ancla__m"; mi.src = IMG_BUSTO; mi.alt = ""; mi.width = 62;
       mi.addEventListener("click", function () { abrir(true); });
       ancla.appendChild(mi);
     }
@@ -559,7 +559,7 @@
           /* punto del rectángulo más cercano al centro: si está fuera de la elipse, el resto también */
           return Math.pow((px - ex) / (rx + 6), 2) + Math.pow((py - ey) / (ry + 6), 2) >= 1;
         }
-        var VAR2 = [[74, 1], [62, 1], [54, .86], [48, .8]], hecho = false;
+        var VAR2 = [[62, 1], [54, 1], [48, .9], [42, .82]], hecho = false;
         for (var v2 = 0; v2 < VAR2.length && !hecho; v2++) {
           if (mi) { mi.style.display = ""; mi.style.width = VAR2[v2][0] + "px"; }
           b.style.zoom = VAR2[v2][1] === 1 ? "" : String(VAR2[v2][1]);
@@ -603,7 +603,7 @@
         libre = 999;
       }
       function alto() { return ancla.getBoundingClientRect().height; }
-      var VAR = [[74, 1], [62, 1], [54, .86], [0, 1], [0, .82], [0, .72]], cabeza = false;
+      var VAR = [[62, 1], [54, 1], [48, .88], [0, 1], [0, .82], [0, .72]], cabeza = false;
       for (var vi = 0; vi < VAR.length && !cabeza; vi++) {
         if (mi) { if (VAR[vi][0]) { mi.style.display = ""; mi.style.width = VAR[vi][0] + "px"; } else mi.style.display = "none"; }
         b.style.zoom = VAR[vi][1] === 1 ? "" : String(VAR[vi][1]);
@@ -802,7 +802,7 @@
     var posActual = null, ultimoScroll = 0;
     function geom(c) {
       var w = window.innerWidth, h = window.innerHeight;
-      var bw = btn.offsetWidth || 262, bh = btn.offsetHeight || 68, mh = masc ? (masc.offsetHeight || 96) : 0, mw = masc ? (masc.offsetWidth || 84) : 0, extra = masc ? mw + 8 : 0;
+      var bw = btn.offsetWidth || 262, bh = btn.offsetHeight || 68, mh = masc ? (masc.offsetHeight || 96) : 0, mw = masc ? (masc.offsetWidth || 70) : 0, extra = masc ? mw + 8 : 0;
       var tot = bw + extra, L;
       if (c[0] === "r") L = w - (masc ? (w <= 560 ? 8 : 12) : 22) - tot; else if (c[0] === "l") L = (w <= 560 ? 8 : 80); else L = (w - tot) / 2;
       var zs = [{ x0: L - 4, y0: h - c[1] - bh - 4, x1: L + bw + 4, y1: h - c[1] + 4 }];
