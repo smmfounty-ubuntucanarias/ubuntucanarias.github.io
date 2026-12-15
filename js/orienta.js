@@ -32,7 +32,9 @@
   var MASC = (function () {
     var f = (location.pathname.split("/").pop() || "index").replace(/\.html$/, "") || "index";
     if (/^(aviso-legal|privacidad|cookies|404|gracias|acceso-ofertas)$/.test(f)) return null;
-    if (/^(voces-del-mundo|testimonio|quienes-somos|equipo|mujeres|que-hacemos-mujeres)/.test(f)) return "chica";
+    if (f === "index" || f === "participa") return "chico";
+        if (f === "recursos") return "manita";
+        if (/^(voces-del-mundo|testimonio|quienes-somos|equipo|mujeres|que-hacemos-mujeres)/.test(f)) return "chica";
     if (/^(historias|publicaciones|blog-(duelo|racismo|doble-conciencia|biculturalidad|culpa|cuando-|ya-no-vivo|migrar-no|nadie|lo-que-no|por-que-nos|cuanto-cuesta|futuro))/.test(f)) return "lagarto";
     if (/^(recurso|recursos|acompanamiento|enlaces|ayuda|transparencia|blog-(empadronamiento|renovar|antes-de|trabajar-sin|nacionalidad|regulariza|reagrupacion|abogado|aceptados|perder-trabajo|certificado|homologacion|acreditacion|conductores|gecco))/.test(f)) return "chico";
     return "manita";
