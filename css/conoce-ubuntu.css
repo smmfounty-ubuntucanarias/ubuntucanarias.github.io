@@ -27,3 +27,19 @@
 .uc-cierre{padding:30px 0 70px;text-align:center}
 .uc-cierre p{color:#123B69;font-size:20px;font-weight:700;margin:0 0 18px}
 @media(max-width:700px){.uc-hero h1{font-size:30px}.uc-hero__fila li{width:60px}.uc-tarjeta,.uc-tarjeta:nth-child(even){grid-template-columns:1fr;gap:12px;padding:20px;text-align:center}.uc-tarjeta:nth-child(even) .uc-tarjeta__fig{order:0}.uc-tarjeta__fig img{max-height:200px}}
+.uc-video{background:#fff;border-top:6px solid #E5B241;padding:56px 0 48px;margin-top:20px}
+.uc-video__in{display:grid;grid-template-columns:340px 1fr;gap:56px;align-items:center;max-width:1040px}
+.uc-video__marco{width:340px;border-radius:26px;border:8px solid #fff;box-shadow:0 18px 44px rgba(18,59,105,.22);transform:rotate(-2.5deg);overflow:hidden;background:#000}
+.uc-video__marco video{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover}
+.uc-video__etq{display:inline-block;background:#E5B241;color:#123B69;font-weight:800;border-radius:999px;padding:4px 12px;font-size:13px;margin-bottom:14px}
+.uc-video h2{color:#123B69;font-size:38px;line-height:1.15;margin:0 0 14px}
+.uc-video__txt p{color:#374151;font-size:18px;line-height:1.6;margin:0 0 18px}
+.uc-video__fila{display:flex;gap:8px;margin:0 0 20px;padding:0;list-style:none}
+.uc-video__fila li{width:64px;height:64px;border-radius:50%;background:#fff;overflow:hidden;border:3px solid #E5B241;box-shadow:0 4px 10px rgba(18,59,105,.12)}
+.uc-video__fila img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
+.uc-video__bts{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+.uc-video__b1,.uc-video__b2{border-radius:999px;padding:12px 22px;font-weight:800;font-size:16px;text-decoration:none;cursor:pointer;font-family:inherit}
+.uc-video__b1{background:#E5B241;color:#123B69;border:2px solid #E5B241}
+.uc-video__b2{border:2px solid #123B69;color:#123B69;background:#fff}
+.uc-video .uc-video__nota{font-size:14px;color:#4B5563;margin:0}
+@media(max-width:800px){.uc-video__in{grid-template-columns:1fr;gap:32px;text-align:center}.uc-video__marco{margin:0 auto;width:min(300px,80vw)}.uc-video__fila,.uc-video__bts{justify-content:center}.uc-video h2{font-size:30px}}

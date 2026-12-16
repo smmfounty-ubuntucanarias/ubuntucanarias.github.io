@@ -1,14 +1,15 @@
-CONOCE A LOS UBUNTU + arreglo del movil + reparto de munecos
-Sube todo respetando las carpetas (GitHub Desktop: copia el contenido de este zip en la carpeta del repositorio, aceptando reemplazar).
+VIDEO "LOS UBUNTU SE PRESENTAN" PARA LA WEB
 
-NUEVOS
-  conoce-a-los-ubuntu.html  (y en en/, fr/, ar/, pt/)
-  css/conoce-ubuntu.css
-  img/orienta-busto-latina.webp
+Sube respetando las carpetas. video/ y audio/ son carpetas nuevas en la raiz de la web:
+  video/ubuntu-presentacion.mp4            (5 MB, sin subtitulos quemados)
+  video/ubuntu-presentacion-portada.jpg    (imagen antes de dar al play)
+  video/ubuntu-presentacion-es.vtt, -en, -fr, -pt, -ar   (subtitulos: boton CC del reproductor)
+  audio/ubuntu-presentacion.mp3            (solo audio)
+  css/conoce-ubuntu.css                    (sustituye al anterior)
+  img/orienta-busto-latina.webp            (solo si no la subiste ya)
+  conoce-a-los-ubuntu.html + en/ fr/ ar/ pt/   (sustituyen a los anteriores; llevan el bloque del video)
 
-REEMPLAZAN A LOS ACTUALES
-  que-hacemos.html y quienes-somos.html (y en en/, fr/, ar/, pt/): llevan la banda "Conoce a los Ubuntu"
-  js/orienta.js: munecos por pagina, arreglo del movil y boton "Conoce a los Ubuntu" en la guia
-  _headers: la guia no se queda en la cache del navegador
-
-Despues: Ctrl+F5 o ventana de incognito.
+subtitulos-srt/ NO se sube a la web: son los .srt por si los quieres para Instagram, Canva o CapCut.
+El video solo se descarga cuando alguien pulsa play.
+Las traducciones de los subtitulos (en, fr, pt, ar) las hizo una IA: conviene que alguien las revise, sobre todo el arabe.
+Despues de subirlo, recarga con Ctrl+F5.
