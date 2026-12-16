@@ -954,7 +954,9 @@
     cuerpo.innerHTML = "";
     var ban = document.createElement("div");
     ban.className = "uo-banner";
-    ban.innerHTML = '<img src="' + IMG_CAB + '" alt="" width="1000" height="333" loading="lazy">';
+    var movil = window.matchMedia && window.matchMedia("(max-width:560px)").matches;
+    var conMasc = movil && MASC;
+    ban.innerHTML = '<img src="' + (conMasc ? RAIZ + "img/orienta-cab-" + MASC + ".webp" : IMG_CAB) + '" alt="" width="' + (conMasc ? 900 : 1000) + '" height="' + (conMasc ? 301 : 333) + '" loading="lazy">';
     cuerpo.appendChild(ban);
     burbuja("bot", t.hola);
     burbuja("bot", t.pregunta);
