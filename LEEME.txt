@@ -3,13 +3,11 @@ VIDEO "LOS UBUNTU SE PRESENTAN" PARA LA WEB
 Sube respetando las carpetas. video/ y audio/ son carpetas nuevas en la raiz de la web:
   video/ubuntu-presentacion.mp4            (5 MB, sin subtitulos quemados)
   video/ubuntu-presentacion-portada.jpg    (imagen antes de dar al play)
-  video/ubuntu-presentacion-es.vtt, -en, -fr, -pt, -ar   (subtitulos: boton CC del reproductor)
+  (sin subtitulos de momento: se anadiran cuando esten sincronizados)
   audio/ubuntu-presentacion.mp3            (solo audio)
   css/conoce-ubuntu.css                    (sustituye al anterior)
   img/orienta-busto-latina.webp            (solo si no la subiste ya)
   conoce-a-los-ubuntu.html + en/ fr/ ar/ pt/   (sustituyen a los anteriores; llevan el bloque del video)
 
-subtitulos-srt/ NO se sube a la web: son los .srt por si los quieres para Instagram, Canva o CapCut.
 El video solo se descarga cuando alguien pulsa play.
-Las traducciones de los subtitulos (en, fr, pt, ar) las hizo una IA: conviene que alguien las revise, sobre todo el arabe.
 Despues de subirlo, recarga con Ctrl+F5.

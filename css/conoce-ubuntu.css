@@ -43,3 +43,8 @@
 .uc-video__b2{border:2px solid #123B69;color:#123B69;background:#fff}
 .uc-video .uc-video__nota{font-size:14px;color:#4B5563;margin:0}
 @media(max-width:800px){.uc-video__in{grid-template-columns:1fr;gap:32px;text-align:center}.uc-video__marco{margin:0 auto;width:min(300px,80vw)}.uc-video__fila,.uc-video__bts{justify-content:center}.uc-video h2{font-size:30px}}
+.uc-video{margin-top:0}
+.uc-invita{text-align:center;padding:40px 0 4px}
+.uc-invita h2{color:#123B69;font-size:30px;margin:0 0 8px}
+.uc-invita p{color:#374151;font-size:18px;margin:0 auto 6px;max-width:560px}
+.uc-invita__flecha{display:block;color:#E5B241;font-size:34px;font-weight:800;line-height:1}
