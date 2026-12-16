@@ -490,7 +490,8 @@
     function doc(r) { return { l: r.left + window.pageXOffset, t: r.top + window.pageYOffset, r: r.right + window.pageXOffset, b: r.bottom + window.pageYOffset, w: r.width, h: r.height }; }
     var modo = null; /* "ico" (cabecera) | "pie-de" | "encima-de" | "dcha-de" */
     var ref = null, tope = null;
-    if (/^(que-hacemos|participa)$/.test(f)) modo = "ico";
+    if (f === "que-hacemos") modo = "ico";
+    else if (f === "participa") { ref = $("main h1") || $("h1"); modo = "arriba-dcha"; }
     else if (f === "index") { ref = $("section.hero img"); modo = "hero-dcha"; }
     else if (f === "quienes-somos") { ref = $(".pagina-hero__video"); modo = "sobre"; }
     else if (f === "recursos") { ref = $(".blog-hero__texto .hero__subtitulo"); modo = "bajo-col"; }
@@ -619,6 +620,12 @@
       }
       if (!cabeza) { ancla.style.display = "none"; return; }
       var AWf = ancla.getBoundingClientRect().width;
+      if (f === "participa") { /* a la derecha del texto real del título; si no cabe, no se pone y queda el flotante de la esquina */
+        var rgT = document.createRange(); rgT.selectNodeContents(ref);
+        var txR = rgT.getBoundingClientRect().right;
+        if (txR + 40 + AWf > Wd - 8) { ancla.style.display = "none"; return; }
+        cx = txR + 40 + AWf / 2;
+      }
       cx = Math.min(Math.max(cx, AWf / 2 + 8), Wd - AWf / 2 - 8);
       ancla.style.left = cx + "px";
       ancla.style.top = top + "px";
