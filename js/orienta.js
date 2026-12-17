@@ -296,6 +296,7 @@
     ".uo-btn--compacto:hover,.uo-btn--compacto:focus-visible{padding:8px 24px 8px 8px;gap:12px}",
     ".uo-btn--compacto:hover .uo-btn__t,.uo-btn--compacto:focus-visible .uo-btn__t{max-width:240px;opacity:1}",
     ".uo-btn--oculto,.uo-btn--oculto.uo-btn--compacto:hover,.uo-btn--oculto.uo-btn--compacto:focus-visible{padding:6px;gap:0;right:12px;bottom:14px;transform:none;opacity:1}.uo-btn--oculto .uo-btn__t,.uo-btn--oculto.uo-btn--compacto:hover .uo-btn__t{max-width:0;opacity:0}",
+    ".uo-ancla--min{display:none!important}",
     ".uo-ancla{position:absolute;z-index:6;display:flex;align-items:flex-end;gap:4px;transform:translateX(-50%);pointer-events:none}",
     ".uo-ancla>*{pointer-events:auto}",
     ".uo-ancla .uo-btn{position:static;right:auto;bottom:auto;z-index:auto;transform:none;opacity:1}",
@@ -490,7 +491,7 @@
     function doc(r) { return { l: r.left + window.pageXOffset, t: r.top + window.pageYOffset, r: r.right + window.pageXOffset, b: r.bottom + window.pageYOffset, w: r.width, h: r.height }; }
     var modo = null; /* "ico" (cabecera) | "pie-de" | "encima-de" | "dcha-de" */
     var ref = null, tope = null;
-    if (f === "que-hacemos") modo = "ico";
+    if (f === "que-hacemos") modo = null; /* sin círculo en el menú: se quita */
     else if (f === "participa") { ref = $("main h1") || $("h1"); modo = "arriba-dcha"; }
     else if (f === "index") { ref = $("section.hero img"); modo = "hero-dcha"; }
     else if (f === "quienes-somos") { ref = $(".pagina-hero__video"); modo = "sobre"; }
@@ -649,6 +650,17 @@
   function comportamientoBoton() {
     var ocultoPorScroll = false, ocultoPorPie = false, ocupado = false, compacto = false, ultimo = window.pageYOffset || 0, ticking = false;
     var minimizado = false, tScroll = null;
+    /* El círculo se recuerda en todas las páginas: se guarda al pulsar la X o al arrastrarlo, y se quita al pulsar el +. */
+    var CLAVE = "uo-circulo";
+    function guardarCirculo() {
+      try {
+        if (minimizado && posMin) localStorage.setItem(CLAVE, JSON.stringify({ fx: posMin.fx, fy: posMin.fy }));
+        else localStorage.removeItem(CLAVE);
+      } catch (e) {}
+    }
+    function leerCirculo() {
+      try { var v = JSON.parse(localStorage.getItem(CLAVE) || "null"); return v && typeof v.fx === "number" && typeof v.fy === "number" ? v : null; } catch (e) { return null; }
+    }
     /* cada página empieza con el cartel completo; la X (o arrastrar) lo reduce a círculo solo en esa página */
     var xb = document.createElement("button");
     xb.type = "button"; xb.className = "uo-x";
@@ -665,13 +677,13 @@
     }
     xb.addEventListener("click", function () {
       if (minimizado) {
-        minimizado = false;
+        minimizado = false; guardarCirculo();
                 ocupado = false; aplicar(); recolocar();
       } else {
         /* la X: el cartel se convierte en círculo y se va al extremo más cercano, a su misma altura */
         var wv = window.innerWidth, hv = window.innerHeight;
         posMin = { fx: (wv - 72) / wv, fy: (hv - 90) / hv };
-        minimizado = true; manual = false; aplicar();
+        minimizado = true; manual = false; aplicar(); guardarCirculo();
       }
     });
     function aplicar() {
@@ -679,6 +691,7 @@
       ocupado = minimizado;
       if (minimizado && posActual) { quitarPos(); posActual = null; }
       document.documentElement.classList.toggle("uo-min-on", minimizado);
+      if (ancla) ancla.classList.toggle("uo-ancla--min", minimizado);
       if (minimizado) ponerMin(); else { btn.style.top = ""; if (masc) masc.style.top = ""; }
       btn.classList.toggle("uo-btn--oculto", minimizado && !abierto);
       if (masc) masc.classList.toggle("uo-masc--off", minimizado || abierto);
@@ -728,7 +741,7 @@
         posMin.fx = (posMin.fx * wv + 31 < wv / 2) ? 8 / wv : (wv - 72) / wv;
         btn.classList.remove("uo-arrastrando"); if (masc) masc.classList.remove("uo-arrastrando");
         ponerMin();
-                ponerX();
+                ponerX(); guardarCirculo();
       }
       dr = null;
     }
@@ -868,6 +881,8 @@
     window.addEventListener("resize", pedir);
     window.addEventListener("load", pedir);
     window.setInterval(function () { if (panel.getAttribute("data-abierto") !== "true") revisar(); }, 1200);
+    var guardado = leerCirculo();
+    if (guardado) { posMin = guardado; minimizado = true; manual = true; aplicar(); }
     adaptarColor();
     revisar();
   }
@@ -932,7 +947,10 @@
   function abrir(si) {
     panel.setAttribute("data-abierto", String(si));
     btn.setAttribute("aria-expanded", String(si));
-    btn.style.display = si && window.innerWidth <= 560 ? "none" : "";
+    /* con la guía abierta desaparece el cartel pequeño (y su X); al cerrar vuelve */
+    btn.style.display = si ? "none" : "";
+    var xcerrar = document.querySelector(".uo-x"); if (xcerrar) xcerrar.style.display = si ? "none" : "";
+    if (ancla) ancla.style.visibility = si ? "hidden" : "";
     if (masc) masc.classList.toggle("uo-masc--off", si);
     if (mascg) { colocarGrande(); mascg.classList.toggle("uo-mascg--on", si); }
     if (si) { var p = panel.querySelector(".uo-op"); if (p) p.focus(); }
