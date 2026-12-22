@@ -1,0 +1,52 @@
+/* Explorador de ofertas por sector (empleo-semanal.html) */
+.ex{margin:0 auto 88px}
+.ex-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:26px}
+.ex-eyebrow{display:inline-flex;align-items:center;gap:8px;color:#138C8C;font-weight:700;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase}
+.ex-eyebrow:before{content:"";width:8px;height:8px;border-radius:50%;background:#E5B241}
+.ex h2{color:#123B69;font-size:clamp(1.6rem,3vw,2.3rem);margin:.4rem 0 .3rem;line-height:1.15}
+.ex h2 em{font-style:normal;color:#138C8C}
+.ex-sub{margin:0;color:#4b5563;max-width:560px;line-height:1.55}
+.ex-mun{display:flex;flex-wrap:wrap;gap:6px 14px;color:#4b5563;font-size:.92rem;max-width:520px}
+.ex-mun-t{width:100%;font-weight:600;color:#123B69;font-size:.85rem}
+.ex-m b{color:#123B69}
+.ex-tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:12px;margin-bottom:26px}
+.ex-tile{all:unset;box-sizing:border-box;cursor:pointer;background:#fff;border:1.5px solid #e3e8ee;border-radius:20px;padding:16px 12px 14px;display:flex;flex-direction:column;align-items:center;text-align:center;gap:6px;transition:transform .15s,box-shadow .15s,border-color .15s}
+.ex-tile:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(18,59,105,.10)}
+.ex-tile:focus-visible{outline:3px solid #E5B241;outline-offset:2px}
+.ex-ic{width:76px;height:76px;border-radius:50%;display:grid;place-items:center;background:#fff;box-shadow:inset 0 0 0 1px #eef1f4;flex-shrink:0}
+.ex-ic img{display:block;filter:drop-shadow(0 3px 4px rgba(18,59,105,.15))}
+.ex-ic--s{width:44px;height:44px}
+.ex-a .ex-ic{background:#eef3f9}.ex-t .ex-ic{background:#e9f6f6}.ex-y .ex-ic{background:#fdf5e4}
+.ex-n{font-size:1.6rem;font-weight:800;color:#123B69;line-height:1;margin-top:4px}
+.ex-l{font-size:.88rem;color:#4b5563;line-height:1.25}
+.ex-tile.is-on{background:#123B69;border-color:#123B69;box-shadow:0 10px 24px rgba(18,59,105,.25)}
+.ex-tile.is-on .ex-n{color:#fff}.ex-tile.is-on .ex-l{color:#dbe6f1}.ex-tile.is-on .ex-ic{background:#fff;box-shadow:0 0 0 4px rgba(229,178,65,.55)}
+.ex-panel{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;animation:exin .25s ease}
+.ex-panel[hidden]{display:none}
+@keyframes exin{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.ex-card{background:#fff;border-radius:20px;padding:18px 18px 16px;display:flex;flex-direction:column;gap:6px;box-shadow:0 2px 10px rgba(18,59,105,.07);border-top:5px solid #123B69}
+.ex-card.ex-t{border-top-color:#138C8C}.ex-card.ex-y{border-top-color:#E5B241}
+.ex-card__top{display:flex;align-items:center;gap:10px;margin-bottom:6px}
+.ex-cat{font-size:.74rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:#6b7280}
+.ex-card h3{margin:0;color:#123B69;font-size:1.05rem;line-height:1.3}
+.ex-emp{margin:0;font-weight:600;color:#374151}
+.ex-ubi{margin:0;color:#6b7280;font-size:.9rem;display:flex;gap:5px;align-items:center}
+.ex-ver{align-self:flex-start;padding:8px 14px;border-radius:999px;border:1.5px solid #123B69;color:#123B69;font-weight:600;font-size:.9rem;text-decoration:none;margin-top:auto}
+.ex-card .ex-ubi{margin-bottom:12px}
+.ex-ver:hover{background:#123B69;color:#fff}
+.ex-lock{position:relative;overflow:hidden;border-radius:20px;padding:22px 20px;background:linear-gradient(140deg,#138C8C,#123B69);color:#fff;display:flex;flex-direction:column;gap:4px}
+.ex-lock:before{content:"";position:absolute;width:180px;height:180px;border-radius:50%;background:#E5B241;opacity:.18;right:-70px;top:-70px}
+[dir=rtl] .ex-lock:before{right:auto;left:-70px}
+.ex-lock__ic{width:48px;height:48px;border-radius:14px;background:rgba(255,255,255,.15);display:grid;place-items:center;color:#E5B241;margin-bottom:6px}
+.ex-lock__n{margin:0;font-size:2.2rem;font-weight:800;line-height:1}
+.ex-lock__t{margin:0;font-weight:600}
+.ex-lock__s{margin:4px 0 0;font-size:.9rem;color:#d8eaf0;line-height:1.45}
+.ex-lock__b{all:unset;cursor:pointer;align-self:flex-start;background:#E5B241;color:#123B69;font-weight:700;padding:10px 18px;border-radius:999px;margin-top:auto;position:relative}
+.ex-lock__s{margin-bottom:14px}
+.ex-lock__b:focus-visible{outline:3px solid #fff}
+@media (max-width:1000px){.ex-panel{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:600px){
+ .ex-tiles{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -20px 20px;padding:4px 20px 10px}
+ .ex-tile{flex:0 0 128px;scroll-snap-align:start}
+ .ex-panel{grid-template-columns:1fr}
+}

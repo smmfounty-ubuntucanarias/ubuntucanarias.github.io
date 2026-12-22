@@ -292,6 +292,29 @@
       botonDescargarTodo.setAttribute("download", `ofertas-empleo-ubuntu-canarias-${idiomaPdf}.pdf`);
     }
 
+    function rutaIconos() {
+      const s = document.querySelector('script[src*="js/empleo-semanal.js"]');
+      const src = s ? s.getAttribute("src") : "js/empleo-semanal.js";
+      return src.split("js/empleo-semanal.js")[0] + "img/sectores/";
+    }
+
+    const ICONO_CATEGORIA = {
+      "Comercio y Ventas": "comercio", "Hostelería y Restauración": "hosteleria",
+      "Construcción y Mantenimiento": "construccion", "Construcción y Oficios": "construccion",
+      "Administración/Oficinas": "admin", "Sociosanitario": "cuidados", "Cuidado de Personas": "cuidados",
+      "Logística y Almacén": "logistica", "Limpieza y Mantenimiento": "limpieza",
+      "Transporte y Conducción": "transporte", "Tercer Sector": "tercer", "Educación/Formación": "educacion",
+      "Industria y Producción": "industria", "Alimentación y Producción": "industria"
+    };
+    const ICONO_AREA = { comercio: "comercio", hosteleria: "hosteleria", construccion: "construccion",
+      administracion: "admin", sociosanitario: "cuidados", almacen: "logistica", limpieza: "limpieza",
+      "tercer-sector": "tercer", formacion: "educacion" };
+
+    function iconoSector(oferta) {
+      const cat = oferta.categoria && (oferta.categoria.es || oferta.categoria);
+      return ICONO_CATEGORIA[cat] || ICONO_AREA[oferta.area] || "otros";
+    }
+
     function inicialesDe(nombreEmpresa) {
       const limpio = nombreEmpresa.replace(/\(.*?\)/g, "").trim();
       const palabras = limpio.split(/\s+/).filter(Boolean);
@@ -340,7 +363,7 @@
         <article class="semanal-oferta" data-area="${oferta.area}">
           <div class="semanal-oferta__cabecera">
             <div class="semanal-oferta__empresa">
-              <span class="semanal-oferta__logo" aria-hidden="true">${inicialesDe(oferta.empresa)}</span>
+              <span class="semanal-oferta__logo semanal-oferta__logo--icono" aria-hidden="true"><img src="${rutaIconos()}sector-${iconoSector(oferta)}.webp?v=20261222a" alt="" width="40" height="40" loading="lazy"></span>
               <span class="semanal-oferta__empresa-nombre">${oferta.empresa}</span>
             </div>
             <span class="semanal-etiqueta-contrato">${categoria}</span>

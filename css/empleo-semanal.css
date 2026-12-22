@@ -254,3 +254,10 @@ html[dir=rtl] .semanal-hero__eyebrow:before{margin-left:8px;margin-right:0}
 .semanal-canal-pill__flecha svg{width:16px;height:16px}
 [dir="rtl"] .semanal-canal-pill{padding:8px 8px 8px 18px}
 [dir="rtl"] .semanal-canal-pill__flecha svg{transform:scaleX(-1)}
+
+/* 22/12/2026: iconos de sector */
+.semanal-oferta__logo--icono{background:#f2f5f9;width:48px;height:48px;border-radius:50%;padding:4px}
+.semanal-oferta__logo--icono img{width:40px;height:40px;display:block}
+.semanal-filtro{display:inline-flex;align-items:center;gap:10px}
+.semanal-filtro.semanal-filtro--icono{padding-top:6px;padding-bottom:6px;padding-inline-start:6px}
+.semanal-filtro img{width:38px;height:38px;border-radius:50%;background:#fff;padding:3px;box-shadow:0 1px 3px rgba(18,59,105,.12);flex-shrink:0}
