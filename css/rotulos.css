@@ -1,8 +1,2 @@
-/* Rótulo «pestaña» sobre las fotos de las tarjetas (Recursos) — 22/12/2026 */
-.tarjeta-articulo__media{position:relative}
-.tarjeta-articulo__rotulo{position:absolute;left:0;bottom:16px;z-index:3;max-width:86%;background:#fff;color:#123B69;font-weight:800;font-size:1.1rem;line-height:1.2;padding:10px 20px 10px 16px;border-radius:0 40px 40px 0;box-shadow:0 8px 20px rgba(18,59,105,.2);border-left:6px solid #138C8C}
-.tarjeta-articulo__rotulo:after{content:"";position:absolute;right:-10px;top:50%;width:20px;height:20px;margin-top:-10px;border-radius:50%;background:#E5B241;box-shadow:0 0 0 4px #fff}
-#canal-alquiler-whatsapp .tarjeta-articulo__rotulo{max-width:58%}
-[dir=rtl] .tarjeta-articulo__rotulo{left:auto;right:0;border-radius:40px 0 0 40px;border-left:0;border-right:6px solid #138C8C;padding:10px 16px 10px 20px}
-[dir=rtl] .tarjeta-articulo__rotulo:after{right:auto;left:-10px}
-[dir=rtl] #canal-alquiler-whatsapp .tarjeta-articulo__rotulo{max-width:58%}
+/* 22/12/2026: la pestaña con texto sobre las fotos queda desactivada (las fotos van limpias; el título ya está debajo) */
+.tarjeta-articulo__rotulo{display:none!important}
