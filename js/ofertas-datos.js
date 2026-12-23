@@ -2993,47 +2993,6 @@ const OFERTAS_SEMANA = [
     "enlace": "https://www.infojobs.net/aguimes/mecanico-maquinaria-construccion/of-i170bde7fc14b72b040fda7596546d8"
   },
   {
-    "area": "otros",
-    "categoria": {
-      "es": "Industria y Producción",
-      "en": "Industry & Production",
-      "fr": "Industrie et production",
-      "ar": "الصناعة والإنتاج",
-      "pt": "Indústria e Produção"
-    },
-    "puesto": {
-      "es": "Ayudante de pintura aeronáutica (turno fijo de mañana)",
-      "en": "Aircraft painting assistant (fixed morning shift)",
-      "fr": "Aide-peintre aéronautique (matin fixe)",
-      "ar": "مساعد/ة طلاء الطائرات (مناوبة صباحية ثابتة)",
-      "pt": "Ajudante de pintura aeronáutica (turno fixo da manhã)"
-    },
-    "empresa": "Boost Air",
-    "ubicacion": "Telde",
-    "jornada": {
-      "es": "Turno de mañana.",
-      "en": "Morning shift.",
-      "fr": "Horaire du matin.",
-      "ar": "دوام صباحي.",
-      "pt": "Turno da manhã."
-    },
-    "fecha": {
-      "es": "Compartida esta semana (consultado 21/12/2026)",
-      "en": "Shared this week (checked 21/12/2026)",
-      "fr": "Partagée cette semaine (vérifié le 21/12/2026)",
-      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 21/12/2026)",
-      "pt": "Partilhada esta semana (verificado em 21/12/2026)"
-    },
-    "requisitos": {
-      "es": "FP de grado medio relacionada. Inglés técnico básico. Carné de conducir B.",
-      "en": "Related intermediate vocational qualification. Basic technical English. Driving licence (B).",
-      "fr": "Formation professionnelle de niveau intermédiaire dans le domaine. Anglais technique de base. Permis de conduire B.",
-      "ar": "تكوين مهني متوسط في المجال. إنجليزية تقنية أساسية. رخصة سياقة صنف B.",
-      "pt": "Formação profissional de nível médio na área. Inglês técnico básico. Carta de condução B."
-    },
-    "enlace": "https://www.infojobs.net/telde/ayte.-pintura-aeronautica-turno-fijo-mananas/of-ie26f2801f74537b707c4cf303458d3"
-  },
-  {
     "area": "hosteleria",
     "categoria": {
       "es": "Hostelería y Restauración",
@@ -8116,47 +8075,6 @@ const OFERTAS_SEMANA = [
       "pt": "Valoriza-se experiência. Orientação para o cliente."
     },
     "enlace": "https://www.infojobs.net/las-palmas-de-gran-canaria/dependiente-corner-rip-curl-eci-las-palmas/of-i8cb49546c84631970eac961fe158d8"
-  },
-  {
-    "area": "comercio",
-    "categoria": {
-      "es": "Comercio y Ventas",
-      "en": "Retail & Sales",
-      "fr": "Commerce et vente",
-      "ar": "التجارة والمبيعات",
-      "pt": "Comércio e Vendas"
-    },
-    "puesto": {
-      "es": "Responsable de tienda (40 h)",
-      "en": "Store manager (40 h)",
-      "fr": "Responsable de magasin (40 h)",
-      "ar": "مسؤول/ة متجر (40 ساعة)",
-      "pt": "Responsável de loja (40 h)"
-    },
-    "empresa": "ALDI",
-    "ubicacion": "San Bartolomé de Tirajana",
-    "jornada": {
-      "es": "40 horas semanales.",
-      "en": "40 hours a week.",
-      "fr": "40 heures par semaine.",
-      "ar": "40 ساعة أسبوعيًا.",
-      "pt": "40 horas semanais."
-    },
-    "fecha": {
-      "es": "Compartida esta semana (consultado 12/12/2026)",
-      "en": "Shared this week (checked 12/12/2026)",
-      "fr": "Partagée cette semaine (vérifié le 12/12/2026)",
-      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 12/12/2026)",
-      "pt": "Partilhada esta semana (verificado em 12/12/2026)"
-    },
-    "requisitos": {
-      "es": "Experiencia previa en el puesto. Trabajo en equipo.",
-      "en": "Previous experience in the role. Teamwork.",
-      "fr": "Expérience préalable dans le poste. Travail en équipe.",
-      "ar": "خبرة سابقة في المنصب. العمل ضمن فريق.",
-      "pt": "Experiência prévia na função. Trabalho em equipa."
-    },
-    "enlace": "https://www.infojobs.net/san-bartolome-de-tirajana/copia-responsable-tienda-40h-sem-zona-sur-contrato-indefinido/of-ifb627b18e846918dc7d122d99ac538"
   },
   {
     "area": "limpieza",
