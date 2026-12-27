@@ -193,8 +193,8 @@
       "texto": "We support the settling-in process: facilitating access to housing, education, and social and health services, and connecting each person with local associations and neighbourhoods across the Canary Islands."
     },
     "insercion": {
-      "titulo": "Employment guidance and job placement",
-      "texto": "We design personalised employment pathways, carry out job prospecting and support active job-seeking, working with companies to facilitate the hiring of migrant people.",
+      "titulo": "Employment guidance: Talento Sin Fronteras",
+      "texto": "Through our Talento Sin Fronteras programme we bring migrant talent closer to companies. Every week we share job offers in Gran Canaria, publish guides to prepare your CV and interviews, provide guidance on active job-seeking and work with companies looking for staff.",
       "boton": "Receive job offers"
     },
     "formacion": {
@@ -203,7 +203,7 @@
     },
     "acompanamiento": {
       "titulo": "Psychosocial support",
-      "texto": "We provide individual and group psychological support, with particular attention to migratory grief, emotional accompaniment and referral to specialised mental health resources when needed."
+      "texto": "We provide individual and group psychosocial support, with particular attention to migratory grief, emotional accompaniment and referral to specialised mental health resources when needed."
     },
     "interculturalidad": {
       "titulo": "Intercultural mediation and awareness-raising",
@@ -653,7 +653,7 @@
     },
     "queHacemos": {
       "title": "What we do — Ubuntu Canarias",
-      "description": "Guidance, training, job placement, personalised support and intercultural work: the services Ubuntu Canarias offers migrants in the Canary Islands."
+      "description": "Guidance, training, employment support, personalised support and intercultural work: the services Ubuntu Canarias offers migrants in the Canary Islands."
     },
     "participa": {
       "title": "Get involved — Ubuntu Canarias",
