@@ -189,11 +189,11 @@ const OFERTAS_SEMANA = [
       "pt": "CV para cv@asigerca.com o linaatuesta@asigerca.com. Telefone: 928 57 58 38."
     },
     "fecha": {
-      "es": "Compartida esta semana (consultado 21/12/2026)",
-      "en": "Shared this week (checked 21/12/2026)",
-      "fr": "Partagée cette semaine (vérifié le 21/12/2026)",
-      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 21/12/2026)",
-      "pt": "Partilhada esta semana (verificado em 21/12/2026)"
+      "es": "Compartida esta semana (consultado 28/12/2026)",
+      "en": "Shared this week (checked 28/12/2026)",
+      "fr": "Partagée cette semaine (vérifié le 28/12/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/12/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/12/2026)"
     },
     "requisitos": {
       "es": "Titulación relacionada con el puesto.",
@@ -408,47 +408,6 @@ const OFERTAS_SEMANA = [
       "pt": "Certificado de deficiência (33 % ou mais)."
     },
     "enlace": "https://www.infojobs.net/las-palmas/personal-limpieza-h-m-d-oficinas-urbaser-salinetas/of-i78b544cda74e53b9106d83092125aa"
-  },
-  {
-    "area": "comercio",
-    "categoria": {
-      "es": "Comercio y Ventas",
-      "en": "Retail & Sales",
-      "fr": "Commerce et vente",
-      "ar": "التجارة والمبيعات",
-      "pt": "Comércio e Vendas"
-    },
-    "puesto": {
-      "es": "Vendedor/a campaña de Navidad (20 h, CC Atlántico)",
-      "en": "Christmas sales assistant (20 h, Atlántico shopping centre)",
-      "fr": "Vendeur/se pour Noël (20 h, CC Atlántico)",
-      "ar": "بائع/ة لموسم عيد الميلاد (20 ساعة، المركز التجاري Atlántico)",
-      "pt": "Vendedor/a campanha de Natal (20 h, CC Atlántico)"
-    },
-    "empresa": "Springfield",
-    "ubicacion": "Vecindario (Santa Lucía de Tirajana)",
-    "jornada": {
-      "es": "Contrato temporal. 20 horas semanales. Del 14 de diciembre al 15 de enero, tardes y fines de semana.",
-      "en": "Temporary contract. 20 hours a week. From 14 December to 15 January, afternoons and weekends.",
-      "fr": "Contrat temporaire. 20 heures par semaine. Du 14 décembre au 15 janvier, après-midi et week-ends.",
-      "ar": "عقد مؤقت. 20 ساعة أسبوعيًا. من 14 ديسمبر إلى 15 يناير، مساءً وفي عطل نهاية الأسبوع.",
-      "pt": "Contrato temporário. 20 horas semanais. De 14 de dezembro a 15 de janeiro, tardes e fins de semana."
-    },
-    "fecha": {
-      "es": "Compartida esta semana (consultado 21/12/2026)",
-      "en": "Shared this week (checked 21/12/2026)",
-      "fr": "Partagée cette semaine (vérifié le 21/12/2026)",
-      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 21/12/2026)",
-      "pt": "Partilhada esta semana (verificado em 21/12/2026)"
-    },
-    "requisitos": {
-      "es": "Experiencia previa en el puesto. Incorporación inmediata.",
-      "en": "Previous experience in the role. Immediate start.",
-      "fr": "Expérience préalable dans le poste. Prise de poste immédiate.",
-      "ar": "خبرة سابقة في المنصب. التحاق فوري.",
-      "pt": "Experiência prévia na função. Início imediato."
-    },
-    "enlace": "https://www.infojobs.net/santa-lucia-de-tirajana/vendedor-campana-navidad-14-12-15-01-20h-disp.-tardes-fines-semana-springfield-c.c.-atlantico-vecindario-las-palmas/of-i722bcc7611442582ec9d60b89df438"
   },
   {
     "area": "comercio",
@@ -1064,47 +1023,6 @@ const OFERTAS_SEMANA = [
       "pt": "Experiência prévia na função. ⚠️ Oferta não verificada pela Ubuntu Canarias: anúncio de um particular ou sem nome de empresa. A Ubuntu Canarias não se responsabiliza. Antes de aceitar, confirme por escrito quem contrata, o contrato, o salário e o horário. Não entregue documentos originais nem pague nada."
     },
     "enlace": "https://wa.me/34624614784"
-  },
-  {
-    "area": "tercer-sector",
-    "categoria": {
-      "es": "Tercer Sector",
-      "en": "Third Sector",
-      "fr": "Secteur associatif",
-      "ar": "القطاع الثالث",
-      "pt": "Terceiro Setor"
-    },
-    "puesto": {
-      "es": "Técnico/a de empleo (cooperación empresarial y autoempleo)",
-      "en": "Employment officer (business cooperation and self-employment)",
-      "fr": "Chargé·e d’emploi (coopération avec les entreprises et auto-emploi)",
-      "ar": "تقني/ة تشغيل (التعاون مع المقاولات والتشغيل الذاتي)",
-      "pt": "Técnico/a de emprego (cooperação empresarial e autoemprego)"
-    },
-    "empresa": "Cruz Roja",
-    "ubicacion": "Las Palmas de Gran Canaria",
-    "jornada": {
-      "es": "Contrato indefinido. Jornada completa. Salario: 26.284,42 € brutos/año. Incorporación el 11 de enero de 2027. Plazo hasta el 23/12/2026.",
-      "en": "Permanent contract. Full-time. Salary: 26.284,42 € gross/year. Start date: 11 January 2027. Deadline: 23/12/2026.",
-      "fr": "CDI. Temps plein. Salaire : 26.284,42 € bruts/an. Prise de poste le 11 janvier 2027. Date limite : 23/12/2026.",
-      "ar": "عقد غير محدد المدة. دوام كامل. الأجر: 26.284,42 € إجمالي سنويًا. الالتحاق يوم 11 يناير 2027. آخر أجل: 23/12/2026.",
-      "pt": "Contrato sem termo. Tempo inteiro. Salário: 26.284,42 € brutos/ano. Início a 11 de janeiro de 2027. Prazo até 23/12/2026."
-    },
-    "fecha": {
-      "es": "Compartida esta semana (consultado 21/12/2026)",
-      "en": "Shared this week (checked 21/12/2026)",
-      "fr": "Partagée cette semaine (vérifié le 21/12/2026)",
-      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 21/12/2026)",
-      "pt": "Partilhada esta semana (verificado em 21/12/2026)"
-    },
-    "requisitos": {
-      "es": "Titulación relacionada con el puesto.",
-      "en": "Qualification related to the role.",
-      "fr": "Diplôme lié au poste.",
-      "ar": "مؤهل مرتبط بالمنصب.",
-      "pt": "Formação relacionada com a função."
-    },
-    "enlace": "https://www2.cruzroja.es"
   },
   {
     "area": "tercer-sector",
@@ -8528,47 +8446,6 @@ const OFERTAS_SEMANA = [
     "enlace": "https://www.infojobs.net/telde/dependiente-comercio-el-sur-gran-canaria/of-i00d0d8b9e94d23b83560f56e90ad63"
   },
   {
-    "area": "formacion",
-    "categoria": {
-      "es": "Educación/Formación",
-      "en": "Education/Training",
-      "fr": "Éducation/Formation",
-      "ar": "التعليم/التدريب",
-      "pt": "Educação/Formação"
-    },
-    "puesto": {
-      "es": "Coordinador/a y monitores/as de campamento de Navidad",
-      "en": "Christmas camp coordinator and activity leaders",
-      "fr": "Coordinateur/trice et animateurs/trices de camp de Noël",
-      "ar": "منسق/ة ومنشطون/ات لمخيم عيد الميلاد",
-      "pt": "Coordenador/a e monitores/as de campo de férias de Natal"
-    },
-    "empresa": "Sararte",
-    "ubicacion": "Teror",
-    "jornada": {
-      "es": "Campaña de Navidad. Contrato temporal.",
-      "en": "Christmas season. Temporary contract.",
-      "fr": "Campagne de Noël. Contrat temporaire.",
-      "ar": "موسم عيد الميلاد. عقد مؤقت.",
-      "pt": "Campanha de Natal. Contrato temporário."
-    },
-    "fecha": {
-      "es": "Compartida esta semana (consultado 12/12/2026)",
-      "en": "Shared this week (checked 12/12/2026)",
-      "fr": "Partagée cette semaine (vérifié le 12/12/2026)",
-      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 12/12/2026)",
-      "pt": "Partilhada esta semana (verificado em 12/12/2026)"
-    },
-    "requisitos": {
-      "es": "Titulación relacionada con el puesto. Certificado negativo de delitos sexuales.",
-      "en": "Qualification related to the role. Certificate of no sexual offences.",
-      "fr": "Diplôme lié au poste. Certificat d’absence de délits sexuels.",
-      "ar": "مؤهل مرتبط بالمنصب. شهادة سلبية بعدم ارتكاب جرائم جنسية.",
-      "pt": "Formação relacionada com a função. Certificado negativo de crimes sexuais."
-    },
-    "enlace": "https://www.infojobs.net/teror/coordinador-monitores-campamento-navidad/of-ib0583702424d90a032a3a4342b92c0"
-  },
-  {
     "area": "construccion",
     "categoria": {
       "es": "Construcción y Oficios",
@@ -9100,47 +8977,6 @@ const OFERTAS_SEMANA = [
       "pt": "Carta de condução B."
     },
     "enlace": "https://www.infojobs.net/telde/mozo-lavacoches-gran-canaria/of-i80d14260ce4cf4b5f1010fe0f2d515"
-  },
-  {
-    "area": "almacen",
-    "categoria": {
-      "es": "Logística y Almacén",
-      "en": "Logistics & Warehouse",
-      "fr": "Logistique et entrepôt",
-      "ar": "اللوجستيات والمستودعات",
-      "pt": "Logística e Armazém"
-    },
-    "puesto": {
-      "es": "Mozo/a de almacén (24 h, campaña)",
-      "en": "Warehouse operative (24 h, seasonal)",
-      "fr": "Manutentionnaire (24 h, campagne)",
-      "ar": "عامل/ة مستودع (24 ساعة، موسمي)",
-      "pt": "Operador/a de armazém (24 h, campanha)"
-    },
-    "empresa": "MediaMarkt",
-    "ubicacion": "Las Palmas de Gran Canaria",
-    "jornada": {
-      "es": "24 horas semanales. Campaña de Navidad.",
-      "en": "24 hours a week. Christmas season.",
-      "fr": "24 heures par semaine. Campagne de Noël.",
-      "ar": "24 ساعة أسبوعيًا. موسم عيد الميلاد.",
-      "pt": "24 horas semanais. Campanha de Natal."
-    },
-    "fecha": {
-      "es": "Compartida esta semana (consultado 12/12/2026)",
-      "en": "Shared this week (checked 12/12/2026)",
-      "fr": "Partagée cette semaine (vérifié le 12/12/2026)",
-      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 12/12/2026)",
-      "pt": "Partilhada esta semana (verificado em 12/12/2026)"
-    },
-    "requisitos": {
-      "es": "Trabajo en equipo.",
-      "en": "Teamwork.",
-      "fr": "Travail en équipe.",
-      "ar": "العمل ضمن فريق.",
-      "pt": "Trabalho em equipa."
-    },
-    "enlace": "https://www.infojobs.net/las-palmas-de-gran-canaria/mozo-almacen-24h-campana-navidad-mm-los-alisios/of-i7744c579fa4311bea5f07d3ee3cce6"
   },
   {
     "area": "otros",
@@ -10781,47 +10617,6 @@ const OFERTAS_SEMANA = [
       "pt": "Experiência mínima de 1 ano. ⚠️ Oferta não verificada pela Ubuntu Canarias: anúncio de um particular ou sem nome de empresa. A Ubuntu Canarias não se responsabiliza. Antes de aceitar, confirme por escrito quem contrata, o contrato, o salário e o horário. Não entregue documentos originais nem pague nada."
     },
     "enlace": "https://tinyurl.com/3ubmkhwa"
-  },
-  {
-    "area": "hosteleria",
-    "categoria": {
-      "es": "Hostelería y Restauración",
-      "en": "Hospitality & Catering",
-      "fr": "Hôtellerie et restauration",
-      "ar": "الضيافة والمطاعم",
-      "pt": "Hotelaria e Restauração"
-    },
-    "puesto": {
-      "es": "Friegaplatos (sustitución hasta el 23 de diciembre)",
-      "en": "Dishwasher (cover until 23 December)",
-      "fr": "Plongeur/se (remplacement jusqu’au 23 décembre)",
-      "ar": "غاسل/ة أطباق (تعويض حتى 23 ديسمبر)",
-      "pt": "Copeiro/a (substituição até 23 de dezembro)"
-    },
-    "empresa": "Asociación Alzheimer Canarias",
-    "ubicacion": "Gran Canaria",
-    "jornada": {
-      "es": "20 horas semanales. Contrato de sustitución. CV a cvalzheimer@alzheimer-canarias.org.",
-      "en": "20 hours a week. Replacement contract. CV to cvalzheimer@alzheimer-canarias.org.",
-      "fr": "20 heures par semaine. Contrat de remplacement. CV à cvalzheimer@alzheimer-canarias.org.",
-      "ar": "20 ساعة أسبوعيًا. عقد تعويض. أرسل السيرة الذاتية إلى cvalzheimer@alzheimer-canarias.org.",
-      "pt": "20 horas semanais. Contrato de substituição. CV para cvalzheimer@alzheimer-canarias.org."
-    },
-    "fecha": {
-      "es": "Compartida esta semana (consultado 12/12/2026)",
-      "en": "Shared this week (checked 12/12/2026)",
-      "fr": "Partagée cette semaine (vérifié le 12/12/2026)",
-      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 12/12/2026)",
-      "pt": "Partilhada esta semana (verificado em 12/12/2026)"
-    },
-    "requisitos": {
-      "es": "Consulta los requisitos en el enlace.",
-      "en": "See the requirements at the link.",
-      "fr": "Consulte les exigences sur le lien.",
-      "ar": "راجع الشروط في الرابط.",
-      "pt": "Consulte os requisitos na ligação."
-    },
-    "enlace": "mailto:cvalzheimer@alzheimer-canarias.org"
   },
   {
     "area": "almacen",
@@ -12503,47 +12298,6 @@ const OFERTAS_SEMANA = [
       "pt": "Experiência prévia na função."
     },
     "enlace": "mailto:rrhh@acseformacion.com"
-  },
-  {
-    "area": "formacion",
-    "categoria": {
-      "es": "Educación/Formación",
-      "en": "Education/Training",
-      "fr": "Éducation/Formation",
-      "ar": "التعليم/التدريب",
-      "pt": "Educação/Formação"
-    },
-    "puesto": {
-      "es": "Monitores/as de Navidad",
-      "en": "Christmas activity leaders",
-      "fr": "Animateurs/trices de Noël",
-      "ar": "منشطون/ات لعيد الميلاد",
-      "pt": "Monitores/as de Natal"
-    },
-    "empresa": "Empresa no indicada (oferta de InfoJobs)",
-    "ubicacion": "Teror",
-    "jornada": {
-      "es": "Campaña de Navidad.",
-      "en": "Christmas season.",
-      "fr": "Campagne de Noël.",
-      "ar": "موسم عيد الميلاد.",
-      "pt": "Campanha de Natal."
-    },
-    "fecha": {
-      "es": "Compartida esta semana (consultado 12/12/2026)",
-      "en": "Shared this week (checked 12/12/2026)",
-      "fr": "Partagée cette semaine (vérifié le 12/12/2026)",
-      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 12/12/2026)",
-      "pt": "Partilhada esta semana (verificado em 12/12/2026)"
-    },
-    "requisitos": {
-      "es": "Experiencia mínima de 3 años. Titulación relacionada con el puesto. ⚠️ Oferta no verificada por Ubuntu Canarias: anuncio de un particular o sin nombre de empresa. Ubuntu Canarias no se hace responsable. Antes de aceptar, confirma por escrito quién contrata, el contrato, el salario y el horario. No entregues documentos originales ni pagues nada.",
-      "en": "At least 3 years of experience. Qualification related to the role. ⚠️ Offer not verified by Ubuntu Canarias: private advert or no company name given. Ubuntu Canarias is not responsible. Before accepting, confirm in writing who is hiring, the contract, pay and hours. Do not hand over original documents or pay anything.",
-      "fr": "Au moins 3 ans d’expérience. Diplôme lié au poste. ⚠️ Offre non vérifiée par Ubuntu Canarias : annonce d’un particulier ou sans nom d’entreprise. Ubuntu Canarias décline toute responsabilité. Avant d’accepter, confirme par écrit qui embauche, le contrat, le salaire et les horaires. Ne remets pas de documents originaux et ne paie rien.",
-      "ar": "خبرة لا تقل عن 3 سنوات. مؤهل مرتبط بالمنصب. ⚠️ عرض لم تتحقق منه Ubuntu Canarias: إعلان من فرد أو بدون اسم شركة. Ubuntu Canarias غير مسؤولة. قبل القبول، تأكد كتابيًا من الجهة المشغّلة والعقد والأجر والتوقيت. لا تسلّم وثائق أصلية ولا تدفع أي مبلغ.",
-      "pt": "Experiência mínima de 3 anos. Formação relacionada com a função. ⚠️ Oferta não verificada pela Ubuntu Canarias: anúncio de um particular ou sem nome de empresa. A Ubuntu Canarias não se responsabiliza. Antes de aceitar, confirme por escrito quem contrata, o contrato, o salário e o horário. Não entregue documentos originais nem pague nada."
-    },
-    "enlace": "https://tinyurl.com/3e6cj28n"
   },
   {
     "area": "administracion",
@@ -15455,47 +15209,6 @@ const OFERTAS_SEMANA = [
       "pt": "Experiência prévia na função."
     },
     "enlace": "https://www.infojobs.net/ingenio/operario-picking-preparacion-pedidos/of-i794e9cfd54497993ec5a11164cd134"
-  },
-  {
-    "area": "comercio",
-    "categoria": {
-      "es": "Comercio y Ventas",
-      "en": "Retail & Sales",
-      "fr": "Commerce et vente",
-      "ar": "التجارة والمبيعات",
-      "pt": "Comércio e Vendas"
-    },
-    "puesto": {
-      "es": "Campaña de Navidad: todas las secciones",
-      "en": "Christmas season: all departments",
-      "fr": "Campagne de Noël : tous les rayons",
-      "ar": "موسم عيد الميلاد: جميع الأقسام",
-      "pt": "Campanha de Natal: todas as secções"
-    },
-    "empresa": "HiperDino",
-    "ubicacion": "Mogán",
-    "jornada": {
-      "es": "Campaña de Navidad. Contrato temporal.",
-      "en": "Christmas season. Temporary contract.",
-      "fr": "Campagne de Noël. Contrat temporaire.",
-      "ar": "موسم عيد الميلاد. عقد مؤقت.",
-      "pt": "Campanha de Natal. Contrato temporário."
-    },
-    "fecha": {
-      "es": "Compartida esta semana (consultado 12/12/2026)",
-      "en": "Shared this week (checked 12/12/2026)",
-      "fr": "Partagée cette semaine (vérifié le 12/12/2026)",
-      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 12/12/2026)",
-      "pt": "Partilhada esta semana (verificado em 12/12/2026)"
-    },
-    "requisitos": {
-      "es": "Se valora experiencia.",
-      "en": "Experience is a plus.",
-      "fr": "L’expérience est un plus.",
-      "ar": "تُقدَّر الخبرة.",
-      "pt": "Valoriza-se experiência."
-    },
-    "enlace": "https://www.infojobs.net/mogan/campana-navidad-todas-las-secciones/of-i2b556f295c4ce1b31e0c5ce4efda23"
   },
   {
     "area": "almacen",
@@ -18500,47 +18213,6 @@ const OFERTAS_SEMANA = [
       "pt": "Comércio e Vendas"
     },
     "puesto": {
-      "es": "Dependiente/a de joyería (Navidad, 30 h)",
-      "en": "Jewellery sales assistant (Christmas, 30 h)",
-      "fr": "Vendeur/se en bijouterie (Noël, 30 h)",
-      "ar": "بائع/ة مجوهرات (عيد الميلاد، 30 ساعة)",
-      "pt": "Empregado/a de joalharia (Natal, 30 h)"
-    },
-    "empresa": "José Luis Joyerías",
-    "ubicacion": "C.C. El Mirador (Telde)",
-    "jornada": {
-      "es": "Campaña de Navidad. 30 horas semanales.",
-      "en": "Christmas season. 30 hours a week.",
-      "fr": "Campagne de Noël. 30 heures par semaine.",
-      "ar": "موسم عيد الميلاد. 30 ساعة أسبوعيًا.",
-      "pt": "Campanha de Natal. 30 horas semanais."
-    },
-    "fecha": {
-      "es": "Compartida esta semana (consultado 12/12/2026)",
-      "en": "Shared this week (checked 12/12/2026)",
-      "fr": "Partagée cette semaine (vérifié le 12/12/2026)",
-      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 12/12/2026)",
-      "pt": "Partilhada esta semana (verificado em 12/12/2026)"
-    },
-    "requisitos": {
-      "es": "Orientación al cliente. Trabajo en equipo.",
-      "en": "Customer focus. Teamwork.",
-      "fr": "Sens du service client. Travail en équipe.",
-      "ar": "التوجه نحو الزبائن. العمل ضمن فريق.",
-      "pt": "Orientação para o cliente. Trabalho em equipa."
-    },
-    "enlace": "https://www.infojobs.net/las-palmas-de-gran-canaria/unete-jose-luis-joyerias-esta-navidad-cc-mirador-las-palmas-30h-sem/of-ib60e8004eb4f139d73866609e41e1c"
-  },
-  {
-    "area": "comercio",
-    "categoria": {
-      "es": "Comercio y Ventas",
-      "en": "Retail & Sales",
-      "fr": "Commerce et vente",
-      "ar": "التجارة والمبيعات",
-      "pt": "Comércio e Vendas"
-    },
-    "puesto": {
       "es": "Comercial de ventas",
       "en": "Sales representative",
       "fr": "Commercial·e",
@@ -21534,47 +21206,6 @@ const OFERTAS_SEMANA = [
       "pt": "Comércio e Vendas"
     },
     "puesto": {
-      "es": "Personal de tienda (campaña de Navidad)",
-      "en": "Shop staff (Christmas season)",
-      "fr": "Personnel de magasin (campagne de Noël)",
-      "ar": "عاملون/ات في متجر (موسم عيد الميلاد)",
-      "pt": "Pessoal de loja (campanha de Natal)"
-    },
-    "empresa": "MGI",
-    "ubicacion": "Telde y Las Palmas de Gran Canaria",
-    "jornada": {
-      "es": "Campaña de Navidad.",
-      "en": "Christmas season.",
-      "fr": "Campagne de Noël.",
-      "ar": "موسم عيد الميلاد.",
-      "pt": "Campanha de Natal."
-    },
-    "fecha": {
-      "es": "Compartida esta semana (consultado 07/12/2026)",
-      "en": "Shared this week (checked 12/07/2026)",
-      "fr": "Partagée cette semaine (vérifié le 07/12/2026)",
-      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 07/12/2026)",
-      "pt": "Partilhada esta semana (verificado em 07/12/2026)"
-    },
-    "requisitos": {
-      "es": "Experiencia mínima de 1 año. Ventas, atención al cliente y reposición.",
-      "en": "At least 1 year of experience. Sales, customer service and restocking.",
-      "fr": "Au moins 1 an d’expérience. Vente, service client et réassort.",
-      "ar": "خبرة لا تقل عن 1 سنة. المبيعات وخدمة الزبائن وإعادة ملء الرفوف.",
-      "pt": "Experiência mínima de 1 ano. Vendas, atendimento ao cliente e reposição."
-    },
-    "enlace": "https://www.infojobs.net/telde/personal-tienda-mgi-campana-navidad-telde-las-palmas/of-i01a2a48d3744bbb2cba674edb11d95"
-  },
-  {
-    "area": "comercio",
-    "categoria": {
-      "es": "Comercio y Ventas",
-      "en": "Retail & Sales",
-      "fr": "Commerce et vente",
-      "ar": "التجارة والمبيعات",
-      "pt": "Comércio e Vendas"
-    },
-    "puesto": {
       "es": "Dependiente/a (nueva apertura)",
       "en": "Shop assistant (new opening)",
       "fr": "Vendeur/se (nouvelle ouverture)",
@@ -21605,47 +21236,6 @@ const OFERTAS_SEMANA = [
       "pt": "Valoriza-se experiência. Orientação para o cliente."
     },
     "enlace": "https://www.infojobs.net/mogan/dependiente-gran-canaria-nueva-apertura-mogan/of-idbc19134e6456283bf7f16df4f2fdf"
-  },
-  {
-    "area": "almacen",
-    "categoria": {
-      "es": "Logística y Almacén",
-      "en": "Logistics & Warehouse",
-      "fr": "Logistique et entrepôt",
-      "ar": "اللوجستيات والمستودعات",
-      "pt": "Logística e Armazém"
-    },
-    "puesto": {
-      "es": "Preparador/a de pedidos, turno de tarde (campaña de Navidad)",
-      "en": "Order picker, afternoon shift (Christmas season)",
-      "fr": "Préparateur/trice de commandes, après-midi (campagne de Noël)",
-      "ar": "مُحضّر/ة طلبيات، دوام مسائي (موسم عيد الميلاد)",
-      "pt": "Preparador/a de encomendas, turno da tarde (campanha de Natal)"
-    },
-    "empresa": "Fund Grube",
-    "ubicacion": "Agüimes",
-    "jornada": {
-      "es": "Campaña de Navidad. Turno de tarde.",
-      "en": "Christmas season. Afternoon shift.",
-      "fr": "Campagne de Noël. Horaire de l’après-midi.",
-      "ar": "موسم عيد الميلاد. دوام مسائي.",
-      "pt": "Campanha de Natal. Turno da tarde."
-    },
-    "fecha": {
-      "es": "Compartida esta semana (consultado 07/12/2026)",
-      "en": "Shared this week (checked 12/07/2026)",
-      "fr": "Partagée cette semaine (vérifié le 07/12/2026)",
-      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 07/12/2026)",
-      "pt": "Partilhada esta semana (verificado em 07/12/2026)"
-    },
-    "requisitos": {
-      "es": "ESO. Experiencia mínima de 2 años.",
-      "en": "Secondary education (ESO). At least 2 years of experience.",
-      "fr": "Études secondaires (ESO). Au moins 2 ans d’expérience.",
-      "ar": "التعليم الثانوي الإلزامي (ESO). خبرة لا تقل عن 2 سنوات.",
-      "pt": "Ensino secundário (ESO). Experiência mínima de 2 anos."
-    },
-    "enlace": "https://www.infojobs.net/aguimes/preparador-pedidos-turno-tarde-campana-navidad/of-ida768a0f4e43adbc19be5ff61c7b98"
   },
   {
     "area": "comercio",
@@ -23573,88 +23163,6 @@ const OFERTAS_SEMANA = [
       "pt": "Experiência mínima de 1 ano."
     },
     "enlace": "https://espana.trabajos.io/empleo/jardineroa-las-palmas-las-palmas-de-gran-canaria-fxtgfi"
-  },
-  {
-    "area": "limpieza",
-    "categoria": {
-      "es": "Limpieza y Mantenimiento",
-      "en": "Cleaning & Maintenance",
-      "fr": "Nettoyage et entretien",
-      "ar": "التنظيف والصيانة",
-      "pt": "Limpeza e Manutenção"
-    },
-    "puesto": {
-      "es": "Limpieza para el evento de Nochebuena (24/12, de 23:00 a 05:00)",
-      "en": "Cleaning for Christmas Eve event (24/12, 23:00–05:00)",
-      "fr": "Nettoyage pour l’événement du réveillon (24/12, 23 h–5 h)",
-      "ar": "تنظيف لحفل ليلة الميلاد (24/12، من 23:00 إلى 05:00)",
-      "pt": "Limpeza para o evento da Consoada (24/12, das 23:00 às 05:00)"
-    },
-    "empresa": "Lirecan Servicios Integrados (Clece)",
-    "ubicacion": "Ingenio",
-    "jornada": {
-      "es": "Contrato temporal. Jornada parcial.",
-      "en": "Temporary contract. Part-time.",
-      "fr": "Contrat temporaire. Temps partiel.",
-      "ar": "عقد مؤقت. دوام جزئي.",
-      "pt": "Contrato temporário. Tempo parcial."
-    },
-    "fecha": {
-      "es": "Compartida esta semana (consultado 07/12/2026)",
-      "en": "Shared this week (checked 12/07/2026)",
-      "fr": "Partagée cette semaine (vérifié le 07/12/2026)",
-      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 07/12/2026)",
-      "pt": "Partilhada esta semana (verificado em 07/12/2026)"
-    },
-    "requisitos": {
-      "es": "Se valora experiencia.",
-      "en": "Experience is a plus.",
-      "fr": "L’expérience est un plus.",
-      "ar": "تُقدَّر الخبرة.",
-      "pt": "Valoriza-se experiência."
-    },
-    "enlace": "https://canaldeempleo.es/CLECE/job/Ingenio-Limpiadora-para-evento-de-nochebuena-en-Ingenio-Las-35250/1378842357/"
-  },
-  {
-    "area": "limpieza",
-    "categoria": {
-      "es": "Limpieza y Mantenimiento",
-      "en": "Cleaning & Maintenance",
-      "fr": "Nettoyage et entretien",
-      "ar": "التنظيف والصيانة",
-      "pt": "Limpeza e Manutenção"
-    },
-    "puesto": {
-      "es": "Limpieza para el evento de Fin de Año (31/12, desde las 22:00 o 00:00 hasta las 07:00)",
-      "en": "Cleaning for New Year’s Eve event (31/12, from 22:00 or 00:00 to 07:00)",
-      "fr": "Nettoyage pour l’événement du Nouvel An (31/12, de 22 h ou minuit à 7 h)",
-      "ar": "تنظيف لحفل رأس السنة (31/12، من 22:00 أو 00:00 حتى 07:00)",
-      "pt": "Limpeza para o evento de Passagem de Ano (31/12, das 22:00 ou 00:00 às 07:00)"
-    },
-    "empresa": "Lirecan Servicios Integrados (Clece)",
-    "ubicacion": "Ingenio",
-    "jornada": {
-      "es": "Contrato temporal. Jornada parcial.",
-      "en": "Temporary contract. Part-time.",
-      "fr": "Contrat temporaire. Temps partiel.",
-      "ar": "عقد مؤقت. دوام جزئي.",
-      "pt": "Contrato temporário. Tempo parcial."
-    },
-    "fecha": {
-      "es": "Compartida esta semana (consultado 07/12/2026)",
-      "en": "Shared this week (checked 12/07/2026)",
-      "fr": "Partagée cette semaine (vérifié le 07/12/2026)",
-      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 07/12/2026)",
-      "pt": "Partilhada esta semana (verificado em 07/12/2026)"
-    },
-    "requisitos": {
-      "es": "EGB o ESO.",
-      "en": "Basic secondary education (EGB or ESO).",
-      "fr": "Études secondaires (EGB ou ESO).",
-      "ar": "تعليم أساسي (EGB أو ESO).",
-      "pt": "Ensino básico ou secundário (EGB ou ESO)."
-    },
-    "enlace": "https://canaldeempleo.es/CLECE/job/Ingenio-Limpiadora-para-evento-de-fin-de-a%C3%B1o-en-Ingenio-Las-35250/1378841957/"
   },
   {
     "area": "formacion",
@@ -27468,47 +26976,6 @@ const OFERTAS_SEMANA = [
       "pt": "Experiência em atendimento ao cliente em moda ou retalho."
     },
     "enlace": "https://es.indeed.com/viewjob?jk=02f5477326bd5843"
-  },
-  {
-    "area": "comercio",
-    "categoria": {
-      "es": "Comercio y Ventas",
-      "en": "Retail & Sales",
-      "fr": "Commerce et vente",
-      "ar": "التجارة والمبيعات",
-      "pt": "Comércio e Vendas"
-    },
-    "puesto": {
-      "es": "Sales assistant (refuerzo de Navidad, 24 h, calle Triana)",
-      "en": "Sales assistant (Christmas cover, 24 h, Calle Triana)",
-      "fr": "Vendeur/se (renfort de Noël, 24 h, rue Triana)",
-      "ar": "مساعد/ة مبيعات (تعزيز عيد الميلاد، 24 ساعة، شارع Triana)",
-      "pt": "Assistente de vendas (reforço de Natal, 24 h, rua Triana)"
-    },
-    "empresa": "Scalpers",
-    "ubicacion": "Las Palmas de Gran Canaria",
-    "jornada": {
-      "es": "Campaña de Navidad. 24 horas semanales.",
-      "en": "Christmas season. 24 hours a week.",
-      "fr": "Campagne de Noël. 24 heures par semaine.",
-      "ar": "موسم عيد الميلاد. 24 ساعة أسبوعيًا.",
-      "pt": "Campanha de Natal. 24 horas semanais."
-    },
-    "fecha": {
-      "es": "Compartida esta semana (consultado 07/12/2026)",
-      "en": "Shared this week (checked 12/07/2026)",
-      "fr": "Partagée cette semaine (vérifié le 07/12/2026)",
-      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 07/12/2026)",
-      "pt": "Partilhada esta semana (verificado em 07/12/2026)"
-    },
-    "requisitos": {
-      "es": "Orientación al cliente.",
-      "en": "Customer focus.",
-      "fr": "Sens du service client.",
-      "ar": "التوجه نحو الزبائن.",
-      "pt": "Orientação para o cliente."
-    },
-    "enlace": "https://es.indeed.com/viewjob?jk=7b33cf83cdb9b59d"
   },
   {
     "area": "sociosanitario",
@@ -31939,47 +31406,6 @@ const OFERTAS_SEMANA = [
     "enlace": "mailto:mordidalaspalmas@gmail.com"
   },
   {
-    "area": "sociosanitario",
-    "categoria": {
-      "es": "Sociosanitario",
-      "en": "Health & Social Care",
-      "fr": "Socio-sanitaire",
-      "ar": "الرعاية الصحية والاجتماعية",
-      "pt": "Sociossanitário"
-    },
-    "puesto": {
-      "es": "Auxiliares de geriatría / TCAE (jornada completa y media jornada)",
-      "en": "Geriatric assistants / nursing technicians (full and part-time)",
-      "fr": "Aides en gériatrie / aides-soignant·es (temps plein et partiel)",
-      "ar": "مساعدو/ات رعاية المسنين / تقنيو/ات تمريض (دوام كامل وجزئي)",
-      "pt": "Auxiliares de geriatria / TCAE (tempo inteiro e parcial)"
-    },
-    "empresa": "Residencia San Lorenzo",
-    "ubicacion": "Ojos de Garza (Telde)",
-    "jornada": {
-      "es": "Pregunta las condiciones al contactar.",
-      "en": "Ask about the conditions when you get in touch.",
-      "fr": "Demande les conditions lors du contact.",
-      "ar": "اسأل عن الشروط عند التواصل.",
-      "pt": "Pergunte as condições ao entrar em contacto."
-    },
-    "fecha": {
-      "es": "Compartida esta semana (consultado 07/12/2026)",
-      "en": "Shared this week (checked 12/07/2026)",
-      "fr": "Partagée cette semaine (vérifié le 07/12/2026)",
-      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 07/12/2026)",
-      "pt": "Partilhada esta semana (verificado em 07/12/2026)"
-    },
-    "requisitos": {
-      "es": "Titulación relacionada con el puesto. CV a cv@asigerca.com. Teléfono: 928 57 58 38.",
-      "en": "Qualification related to the role. CV to cv@asigerca.com. Phone: 928 57 58 38.",
-      "fr": "Diplôme lié au poste. CV à cv@asigerca.com. Téléphone : 928 57 58 38.",
-      "ar": "مؤهل مرتبط بالمنصب. أرسل السيرة إلى cv@asigerca.com. الهاتف: 928 57 58 38.",
-      "pt": "Formação relacionada com a função. CV para cv@asigerca.com. Telefone: 928 57 58 38."
-    },
-    "enlace": "mailto:cv@asigerca.com"
-  },
-  {
     "area": "construccion",
     "categoria": {
       "es": "Construcción y Oficios",
@@ -35228,47 +34654,6 @@ const OFERTAS_SEMANA = [
       "pt": "Comércio e Vendas"
     },
     "puesto": {
-      "es": "Dependiente/a de joyería (campaña de Navidad, 20 h)",
-      "en": "Jewellery shop assistant (Christmas, 20 h)",
-      "fr": "Vendeur·se en bijouterie (Noël, 20 h)",
-      "ar": "بائع/ة مجوهرات (حملة عيد الميلاد، 20 ساعة)",
-      "pt": "Empregado/a de joalharia (Natal, 20 h)"
-    },
-    "empresa": "Luxenter (El Corte Inglés Siete Palmas)",
-    "ubicacion": "Las Palmas de Gran Canaria",
-    "jornada": {
-      "es": "Campaña de Navidad, 20 horas semanales, turnos rotativos.",
-      "en": "Christmas campaign, 20 hours a week, rotating shifts.",
-      "fr": "Campagne de Noël, 20 h par semaine, horaires tournants.",
-      "ar": "حملة عيد الميلاد، 20 ساعة أسبوعيًا، مناوبات متناوبة.",
-      "pt": "Campanha de Natal, 20 horas semanais, turnos rotativos."
-    },
-    "fecha": {
-      "es": "Compartida esta semana (consultado 30/11/2026)",
-      "en": "Shared this week (checked 11/30/2026)",
-      "fr": "Partagée cette semaine (vérifié le 30/11/2026)",
-      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 30/11/2026)",
-      "pt": "Partilhada esta semana (verificado em 30/11/2026)"
-    },
-    "requisitos": {
-      "es": "Incorporación inmediata.",
-      "en": "Immediate start.",
-      "fr": "Prise de poste immédiate.",
-      "ar": "التحاق فوري.",
-      "pt": "Início imediato."
-    },
-    "enlace": "https://www.infojobs.net/las-palmas-de-gran-canaria/dependiente-joyeria-campana-navidad-eci-siete-palmas-20h/of-ie4d59487a34647a3845147462ddf10"
-  },
-  {
-    "area": "comercio",
-    "categoria": {
-      "es": "Comercio y Ventas",
-      "en": "Retail & Sales",
-      "fr": "Commerce et vente",
-      "ar": "التجارة والمبيعات",
-      "pt": "Comércio e Vendas"
-    },
-    "puesto": {
       "es": "Dependiente/a (Stradivarius, 24 h)",
       "en": "Shop assistant (Stradivarius, 24 h)",
       "fr": "Vendeur·se (Stradivarius, 24 h)",
@@ -35463,47 +34848,6 @@ const OFERTAS_SEMANA = [
       "pt": "Pelo menos um ano de experiência."
     },
     "enlace": "https://www.infojobs.net/las-palmas-de-gran-canaria/cristalero/of-i110cbb31da461ca199ab7688af5f5e"
-  },
-  {
-    "area": "comercio",
-    "categoria": {
-      "es": "Comercio y Ventas",
-      "en": "Retail & Sales",
-      "fr": "Commerce et vente",
-      "ar": "التجارة والمبيعات",
-      "pt": "Comércio e Vendas"
-    },
-    "puesto": {
-      "es": "Reponedor/a (refuerzo de Navidad)",
-      "en": "Shelf stacker (Christmas)",
-      "fr": "Employé·e de mise en rayon (Noël)",
-      "ar": "عامل/ة ترتيب الرفوف (تعزيز عيد الميلاد)",
-      "pt": "Repositor/a (reforço de Natal)"
-    },
-    "empresa": "Recursos en Punto de Venta",
-    "ubicacion": "Las Palmas de Gran Canaria",
-    "jornada": {
-      "es": "Refuerzo de Navidad.",
-      "en": "Christmas reinforcement.",
-      "fr": "Renfort de Noël.",
-      "ar": "تعزيز خلال عيد الميلاد.",
-      "pt": "Reforço de Natal."
-    },
-    "fecha": {
-      "es": "Compartida esta semana (consultado 30/11/2026)",
-      "en": "Shared this week (checked 11/30/2026)",
-      "fr": "Partagée cette semaine (vérifié le 30/11/2026)",
-      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 30/11/2026)",
-      "pt": "Partilhada esta semana (verificado em 30/11/2026)"
-    },
-    "requisitos": {
-      "es": "ESO y al menos un año de experiencia.",
-      "en": "Secondary education (ESO) and at least one year’s experience.",
-      "fr": "Niveau ESO et au moins un an d’expérience.",
-      "ar": "التعليم الثانوي الإلزامي وخبرة سنة على الأقل.",
-      "pt": "Escolaridade obrigatória e pelo menos um ano de experiência."
-    },
-    "enlace": "https://www.infojobs.net/las-palmas-de-gran-canaria/reponedor-refuerzos-navidad/of-if9c5b1d80f48e6880201ec6a476081"
   },
   {
     "area": "comercio",
@@ -37032,47 +36376,6 @@ const OFERTAS_SEMANA = [
       "pt": "Comércio e Vendas"
     },
     "puesto": {
-      "es": "Vendedor/a de electrodomésticos y tecnología (Black Friday y Navidad)",
-      "en": "Appliance and technology sales assistant (Black Friday and Christmas)",
-      "fr": "Vendeur·se électroménager et technologie (Black Friday et Noël)",
-      "ar": "بائع/ة أجهزة منزلية وتكنولوجيا (الجمعة السوداء وعيد الميلاد)",
-      "pt": "Vendedor/a de eletrodomésticos e tecnologia (Black Friday e Natal)"
-    },
-    "empresa": "Worten",
-    "ubicacion": "Gáldar",
-    "jornada": {
-      "es": "Jornada parcial. Campaña de Navidad. Contrato temporal.",
-      "en": "Part time. Christmas season. Temporary contract.",
-      "fr": "Temps partiel. Campagne de Noël. Contrat temporaire.",
-      "ar": "دوام جزئي. موسم عيد الميلاد. عقد مؤقت.",
-      "pt": "Tempo parcial. Campanha de Natal. Contrato a termo."
-    },
-    "fecha": {
-      "es": "Compartida esta semana (consultado 28/11/2026)",
-      "en": "Shared this week (checked 11/28/2026)",
-      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
-      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
-      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
-    },
-    "requisitos": {
-      "es": "Se valora experiencia.",
-      "en": "Experience is a plus.",
-      "fr": "L’expérience est un plus.",
-      "ar": "تُقدَّر الخبرة.",
-      "pt": "Valoriza-se experiência."
-    },
-    "enlace": "https://www.infojobs.net/galdar/vendedores-electrodomesticos-tecnologia-black-friday-navidad-2026-gran-canaria-tiempo-parcial-gc/of-i80901c9a364032b763353c64750ffb"
-  },
-  {
-    "area": "comercio",
-    "categoria": {
-      "es": "Comercio y Ventas",
-      "en": "Retail & Sales",
-      "fr": "Commerce et vente",
-      "ar": "التجارة والمبيعات",
-      "pt": "Comércio e Vendas"
-    },
-    "puesto": {
       "es": "Vendedor/a de refuerzo",
       "en": "Relief salesperson",
       "fr": "Vendeur·se en renfort",
@@ -37103,88 +36406,6 @@ const OFERTAS_SEMANA = [
       "pt": "Valoriza-se experiência."
     },
     "enlace": "https://www.infojobs.net/san-bartolome-de-tirajana/vendedor-refuerzo-rks-cc-puerto-mogan/of-idd1afc4ba545429a52ece45c26ebe2"
-  },
-  {
-    "area": "comercio",
-    "categoria": {
-      "es": "Comercio y Ventas",
-      "en": "Retail & Sales",
-      "fr": "Commerce et vente",
-      "ar": "التجارة والمبيعات",
-      "pt": "Comércio e Vendas"
-    },
-    "puesto": {
-      "es": "Vendedor/a campaña de Navidad (24 h, tardes y fines de semana)",
-      "en": "Christmas sales assistant (24 h, afternoons and weekends)",
-      "fr": "Vendeur·se pour Noël (24 h, après-midi et week-ends)",
-      "ar": "بائع/ة لموسم عيد الميلاد (24 ساعة، مساءً وعطلات نهاية الأسبوع)",
-      "pt": "Vendedor/a de Natal (24 h, tardes e fins de semana)"
-    },
-    "empresa": "Springfield",
-    "ubicacion": "C.C. Mirador de Jinámar (Telde)",
-    "jornada": {
-      "es": "24 horas semanales. Campaña de Navidad. Turno de tarde. Fines de semana. Contrato temporal.",
-      "en": "24 hours a week. Christmas season. Afternoon/evening shift. Weekends. Temporary contract.",
-      "fr": "24 heures par semaine. Campagne de Noël. Horaire de l’après-midi. Week-ends. Contrat temporaire.",
-      "ar": "24 ساعة أسبوعيًا. موسم عيد الميلاد. نوبة مسائية. عطلات نهاية الأسبوع. عقد مؤقت.",
-      "pt": "24 horas semanais. Campanha de Natal. Turno da tarde. Fins de semana. Contrato a termo."
-    },
-    "fecha": {
-      "es": "Compartida esta semana (consultado 28/11/2026)",
-      "en": "Shared this week (checked 11/28/2026)",
-      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
-      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
-      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
-    },
-    "requisitos": {
-      "es": "Se valora experiencia.",
-      "en": "Experience is a plus.",
-      "fr": "L’expérience est un plus.",
-      "ar": "تُقدَّر الخبرة.",
-      "pt": "Valoriza-se experiência."
-    },
-    "enlace": "https://www.infojobs.net/telde/vendedor-campana-navidad-25-11-17-01-24h-disp.-tardes-fines-semana-springfield-c.c.-mirador-jinamar-jinamar-gran-canaria-las-palmas/of-i24a48b15dc43c9894df21fe1f3d246"
-  },
-  {
-    "area": "comercio",
-    "categoria": {
-      "es": "Comercio y Ventas",
-      "en": "Retail & Sales",
-      "fr": "Commerce et vente",
-      "ar": "التجارة والمبيعات",
-      "pt": "Comércio e Vendas"
-    },
-    "puesto": {
-      "es": "Dependiente/a campaña Black Friday y Navidad (10 plazas)",
-      "en": "Shop assistant, Black Friday and Christmas season (10 vacancies)",
-      "fr": "Vendeur·se, campagne Black Friday et Noël (10 postes)",
-      "ar": "بائع/ة لموسم الجمعة السوداء وعيد الميلاد (10 شواغر)",
-      "pt": "Empregado/a de loja, campanha Black Friday e Natal (10 vagas)"
-    },
-    "empresa": "Fund Grube",
-    "ubicacion": "Sur de Gran Canaria (San Bartolomé de Tirajana)",
-    "jornada": {
-      "es": "Campaña de Navidad. Contrato temporal. 10 plazas.",
-      "en": "Christmas season. Temporary contract. 10 vacancies.",
-      "fr": "Campagne de Noël. Contrat temporaire. 10 postes.",
-      "ar": "موسم عيد الميلاد. عقد مؤقت. 10 شواغر.",
-      "pt": "Campanha de Natal. Contrato a termo. 10 vagas."
-    },
-    "fecha": {
-      "es": "Compartida esta semana (consultado 28/11/2026)",
-      "en": "Shared this week (checked 11/28/2026)",
-      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
-      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
-      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
-    },
-    "requisitos": {
-      "es": "No se requiere experiencia.",
-      "en": "No experience needed.",
-      "fr": "Sans expérience requise.",
-      "ar": "لا تُشترط خبرة.",
-      "pt": "Não é necessária experiência."
-    },
-    "enlace": "https://www.infojobs.net/san-bartolome-de-tirajana/dependiente-gran-canaria-sur-campana-black-friday-navidad/of-ib6a0f2788a470b9b99cbd1ef9801f7"
   },
   {
     "area": "comercio",
@@ -38016,47 +37237,6 @@ const OFERTAS_SEMANA = [
       "pt": "Transporte e Condução"
     },
     "puesto": {
-      "es": "Repartidor/a campaña de Navidad",
-      "en": "Delivery driver (Christmas season)",
-      "fr": "Livreur·se (campagne de Noël)",
-      "ar": "موزع/ة (موسم عيد الميلاد)",
-      "pt": "Distribuidor/a (campanha de Natal)"
-    },
-    "empresa": "SEUR",
-    "ubicacion": "Las Palmas de Gran Canaria",
-    "jornada": {
-      "es": "Campaña de Navidad. Contrato temporal.",
-      "en": "Christmas season. Temporary contract.",
-      "fr": "Campagne de Noël. Contrat temporaire.",
-      "ar": "موسم عيد الميلاد. عقد مؤقت.",
-      "pt": "Campanha de Natal. Contrato a termo."
-    },
-    "fecha": {
-      "es": "Compartida esta semana (consultado 28/11/2026)",
-      "en": "Shared this week (checked 11/28/2026)",
-      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
-      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
-      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
-    },
-    "requisitos": {
-      "es": "Carné de conducir B.",
-      "en": "Driving licence (B).",
-      "fr": "Permis de conduire B.",
-      "ar": "رخصة قيادة B.",
-      "pt": "Carta de condução B."
-    },
-    "enlace": "https://www.infojobs.net/las-palmas-de-gran-canaria/repartidor-campana-navidad-gran-canaria/of-i21906fab9c4e3ab5c9b497ffc6a3d9"
-  },
-  {
-    "area": "almacen",
-    "categoria": {
-      "es": "Transporte y Conducción",
-      "en": "Transport & Driving",
-      "fr": "Transport et conduite",
-      "ar": "النقل والسياقة",
-      "pt": "Transporte e Condução"
-    },
-    "puesto": {
       "es": "Repartidor/a",
       "en": "Delivery driver",
       "fr": "Livreur/euse",
@@ -38743,47 +37923,6 @@ const OFERTAS_SEMANA = [
       "pt": "Inglês. Carta de condução B. Veículo próprio."
     },
     "enlace": "https://www.infojobs.net/san-bartolome-de-tirajana/caddie-master-campo-golf-salobre/of-ic4057e56cc4b1db767c7724e8357a6"
-  },
-  {
-    "area": "comercio",
-    "categoria": {
-      "es": "Comercio y Ventas",
-      "en": "Retail & Sales",
-      "fr": "Commerce et vente",
-      "ar": "التجارة والمبيعات",
-      "pt": "Comércio e Vendas"
-    },
-    "puesto": {
-      "es": "Ayudante de peluquería campaña de Navidad",
-      "en": "Hairdressing assistant (Christmas season)",
-      "fr": "Aide-coiffeur·se (campagne de Noël)",
-      "ar": "مساعد/ة حلاق/ة (موسم عيد الميلاد)",
-      "pt": "Ajudante de cabeleireiro/a (campanha de Natal)"
-    },
-    "empresa": "Centro de Belleza Rina",
-    "ubicacion": "Vecindario (Santa Lucía de Tirajana)",
-    "jornada": {
-      "es": "Campaña de Navidad. Contrato temporal.",
-      "en": "Christmas season. Temporary contract.",
-      "fr": "Campagne de Noël. Contrat temporaire.",
-      "ar": "موسم عيد الميلاد. عقد مؤقت.",
-      "pt": "Campanha de Natal. Contrato a termo."
-    },
-    "fecha": {
-      "es": "Compartida esta semana (consultado 28/11/2026)",
-      "en": "Shared this week (checked 11/28/2026)",
-      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
-      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
-      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
-    },
-    "requisitos": {
-      "es": "Contacto: 928 790 389. CV a peluRRHH@hotmail.com.",
-      "en": "Contact: 928 790 389. Send your CV to peluRRHH@hotmail.com.",
-      "fr": "Contact : 928 790 389. CV à peluRRHH@hotmail.com.",
-      "ar": "للتواصل: 928 790 389. أرسل سيرتك الذاتية إلى peluRRHH@hotmail.com.",
-      "pt": "Contacto: 928 790 389. CV para peluRRHH@hotmail.com."
-    },
-    "enlace": "mailto:peluRRHH@hotmail.com"
   },
   {
     "area": "comercio",
@@ -39932,47 +39071,6 @@ const OFERTAS_SEMANA = [
       "pt": "Licenciatura. Se o diploma for estrangeiro, tem de estar homologado em Espanha."
     },
     "enlace": "https://www.infojobs.net/las-palmas-de-gran-canaria/farmaceutico-especialista-farmacia-hospitalaria/of-ia4c39ad5904f1f976f655d9a5057d5"
-  },
-  {
-    "area": "otros",
-    "categoria": {
-      "es": "Seguridad",
-      "en": "Security",
-      "fr": "Sécurité",
-      "ar": "الأمن والحراسة",
-      "pt": "Segurança"
-    },
-    "puesto": {
-      "es": "Vigilante de seguridad de refuerzo (campaña de Navidad)",
-      "en": "Back-up security guard (Christmas season)",
-      "fr": "Agent·e de sécurité de renfort (campagne de Noël)",
-      "ar": "حارس/ة أمن إضافي/ة (موسم عيد الميلاد)",
-      "pt": "Vigilante de reforço (campanha de Natal)"
-    },
-    "empresa": "Segur",
-    "ubicacion": "Vecindario (Santa Lucía de Tirajana)",
-    "jornada": {
-      "es": "Campaña de Navidad. Contrato temporal.",
-      "en": "Christmas season. Temporary contract.",
-      "fr": "Campagne de Noël. Contrat temporaire.",
-      "ar": "موسم عيد الميلاد. عقد مؤقت.",
-      "pt": "Campanha de Natal. Contrato a termo."
-    },
-    "fecha": {
-      "es": "Compartida esta semana (consultado 28/11/2026)",
-      "en": "Shared this week (checked 11/28/2026)",
-      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
-      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
-      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
-    },
-    "requisitos": {
-      "es": "TIP de vigilante de seguridad en vigor.",
-      "en": "Valid security guard licence (TIP).",
-      "fr": "Carte professionnelle d’agent·e de sécurité (TIP) en cours de validité.",
-      "ar": "بطاقة حارس/ة أمن (TIP) سارية.",
-      "pt": "Cartão profissional de vigilante (TIP) válido."
-    },
-    "enlace": "https://www.infojobs.net/santa-lucia-de-tirajana/vigilante-refuerzo-vecindario/of-i596c0785d448f18ef0a751de792eb5"
   },
   {
     "area": "administracion",
@@ -42927,47 +42025,6 @@ const OFERTAS_SEMANA = [
     "enlace": "https://www.linkedin.com/jobs/view/4493996745/"
   },
   {
-    "area": "comercio",
-    "categoria": {
-      "es": "Comercio y Ventas",
-      "en": "Retail & Sales",
-      "fr": "Commerce et vente",
-      "ar": "التجارة والمبيعات",
-      "pt": "Comércio e Vendas"
-    },
-    "puesto": {
-      "es": "Venta de tarjetas regalo en stand (21 de diciembre al 5 de enero)",
-      "en": "Gift card sales at a stand (21 December to 5 January)",
-      "fr": "Vente de cartes cadeaux sur stand (du 21 décembre au 5 janvier)",
-      "ar": "بيع بطاقات الهدايا في جناح (من 21 ديسمبر إلى 5 يناير)",
-      "pt": "Venda de cartões-presente em stand (de 21 de dezembro a 5 de janeiro)"
-    },
-    "empresa": "Spacio Telde",
-    "ubicacion": "C.C. Alcampo (Telde)",
-    "jornada": {
-      "es": "Campaña de Navidad. Contrato temporal. Turno partido. Fijo más comisiones.",
-      "en": "Christmas season. Temporary contract. Split shift. Base pay plus commission.",
-      "fr": "Campagne de Noël. Contrat temporaire. Horaire coupé. Fixe plus commissions.",
-      "ar": "موسم عيد الميلاد. عقد مؤقت. دوام مقسّم. راتب ثابت مع عمولات.",
-      "pt": "Campanha de Natal. Contrato a termo. Turno repartido. Fixo mais comissões."
-    },
-    "fecha": {
-      "es": "Compartida esta semana (consultado 28/11/2026)",
-      "en": "Shared this week (checked 11/28/2026)",
-      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
-      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
-      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
-    },
-    "requisitos": {
-      "es": "CV a info@spatelde.com.",
-      "en": "Send your CV to info@spatelde.com.",
-      "fr": "CV à info@spatelde.com.",
-      "ar": "أرسل سيرتك الذاتية إلى info@spatelde.com.",
-      "pt": "CV para info@spatelde.com."
-    },
-    "enlace": "mailto:info@spatelde.com"
-  },
-  {
     "area": "sociosanitario",
     "categoria": {
       "es": "Sociosanitario",
@@ -43089,47 +42146,6 @@ const OFERTAS_SEMANA = [
       "pt": "Valoriza-se experiência. CV para cv@basebazarsport.com."
     },
     "enlace": "mailto:cv@basebazarsport.com?subject=Vendedor%20Gran%20Canaria"
-  },
-  {
-    "area": "comercio",
-    "categoria": {
-      "es": "Comercio y Ventas",
-      "en": "Retail & Sales",
-      "fr": "Commerce et vente",
-      "ar": "التجارة والمبيعات",
-      "pt": "Comércio e Vendas"
-    },
-    "puesto": {
-      "es": "Personal de caja (campaña de Navidad)",
-      "en": "Checkout staff (Christmas season)",
-      "fr": "Personnel de caisse (campagne de Noël)",
-      "ar": "موظفو/ات الصندوق (موسم عيد الميلاد)",
-      "pt": "Pessoal de caixa (campanha de Natal)"
-    },
-    "empresa": "Base (Somos Deporte)",
-    "ubicacion": "Gran Canaria",
-    "jornada": {
-      "es": "Campaña de Navidad. Contrato temporal. Fines de semana.",
-      "en": "Christmas season. Temporary contract. Weekends.",
-      "fr": "Campagne de Noël. Contrat temporaire. Week-ends.",
-      "ar": "موسم عيد الميلاد. عقد مؤقت. عطلات نهاية الأسبوع.",
-      "pt": "Campanha de Natal. Contrato a termo. Fins de semana."
-    },
-    "fecha": {
-      "es": "Compartida esta semana (consultado 28/11/2026)",
-      "en": "Shared this week (checked 11/28/2026)",
-      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
-      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
-      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
-    },
-    "requisitos": {
-      "es": "Se valora experiencia. CV a cv@basebazarsport.com.",
-      "en": "Experience is a plus. Send your CV to cv@basebazarsport.com.",
-      "fr": "L’expérience est un plus. CV à cv@basebazarsport.com.",
-      "ar": "تُقدَّر الخبرة. أرسل سيرتك الذاتية إلى cv@basebazarsport.com.",
-      "pt": "Valoriza-se experiência. CV para cv@basebazarsport.com."
-    },
-    "enlace": "mailto:cv@basebazarsport.com?subject=Personal%20de%20caja-%20Campa%C3%B1a%20Navidad"
   },
   {
     "area": "comercio",
@@ -43362,11 +42378,11 @@ const OFERTAS_SEMANA = [
       "pt": "15 horas semanais. Fins de semana. Início imediato. Salário: 400-700 €/mes."
     },
     "fecha": {
-      "es": "Compartida esta semana (consultado 28/11/2026)",
+      "es": "Compartida esta semana (consultado 28/12/2026)",
       "en": "Shared this week (checked 11/28/2026)",
-      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
-      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
-      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
+      "fr": "Partagée cette semaine (vérifié le 28/12/2026)",
+      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/12/2026)",
+      "pt": "Partilhada esta semana (verificado em 28/12/2026)"
     },
     "requisitos": {
       "es": "Experiencia previa en el puesto. Inglés.",
@@ -43375,7 +42391,7 @@ const OFERTAS_SEMANA = [
       "ar": "خبرة سابقة في الوظيفة. الإنجليزية.",
       "pt": "Experiência prévia na função. Inglês."
     },
-    "enlace": "https://jobtoday.com/es/trabajo/ayudante-de-camarero-a-yGb68Q"
+    "enlace": "https://jobtoday.com/es/trabajo/ayudante-de-camarero-a-nKG97j"
   },
   {
     "area": "construccion",
@@ -44319,47 +43335,6 @@ const OFERTAS_SEMANA = [
       "pt": "Valoriza-se experiência."
     },
     "enlace": "https://www.infojobs.net/las-palmas-de-gran-canaria/administrativo-taller/of-i8a604e8d2548988512d27d985f81f3"
-  },
-  {
-    "area": "comercio",
-    "categoria": {
-      "es": "Comercio y Ventas",
-      "en": "Retail & Sales",
-      "fr": "Commerce et vente",
-      "ar": "التجارة والمبيعات",
-      "pt": "Comércio e Vendas"
-    },
-    "puesto": {
-      "es": "Promotores/as de venta (campaña Magic Snow)",
-      "en": "Sales promoters (Magic Snow campaign)",
-      "fr": "Animateurs·rices des ventes (campagne Magic Snow)",
-      "ar": "مروجو/ات مبيعات (حملة Magic Snow)",
-      "pt": "Promotores/as de vendas (campanha Magic Snow)"
-    },
-    "empresa": "La Casa de las Carcasas",
-    "ubicacion": "C.C. Vecindario (Santa Lucía de Tirajana)",
-    "jornada": {
-      "es": "Jornada parcial. Contrato temporal. Campaña de Navidad. Salario: 900-1.050 € brutos/mes.",
-      "en": "Part time. Temporary contract. Christmas season. Pay: 900-1.050 € brutos/mes.",
-      "fr": "Temps partiel. Contrat temporaire. Campagne de Noël. Salaire : 900-1.050 € brutos/mes.",
-      "ar": "دوام جزئي. عقد مؤقت. موسم عيد الميلاد. الأجر: 900-1.050 € brutos/mes.",
-      "pt": "Tempo parcial. Contrato a termo. Campanha de Natal. Salário: 900-1.050 € brutos/mes."
-    },
-    "fecha": {
-      "es": "Compartida esta semana (consultado 28/11/2026)",
-      "en": "Shared this week (checked 11/28/2026)",
-      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
-      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
-      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
-    },
-    "requisitos": {
-      "es": "No se requiere experiencia.",
-      "en": "No experience needed.",
-      "fr": "Sans expérience requise.",
-      "ar": "لا تُشترط خبرة.",
-      "pt": "Não é necessária experiência."
-    },
-    "enlace": "https://www.infojobs.net/las-palmas-de-gran-canaria/promotores-venta-cc.-vecindario-gran-canaria/of-if3ef38dd6e40679eedce3c5bc4f4a1"
   },
   {
     "area": "almacen",
@@ -46626,47 +45601,6 @@ const OFERTAS_SEMANA = [
       "pt": "Comércio e Vendas"
     },
     "puesto": {
-      "es": "Dependiente/a",
-      "en": "Shop assistant",
-      "fr": "Vendeur·se",
-      "ar": "بائع/ة",
-      "pt": "Empregado/a de loja"
-    },
-    "empresa": "Pacomartínez",
-    "ubicacion": "Vecindario (Santa Lucía de Tirajana)",
-    "jornada": {
-      "es": "24 horas semanales. Campaña de Navidad.",
-      "en": "24 hours a week. Christmas season.",
-      "fr": "24 heures par semaine. Campagne de Noël.",
-      "ar": "24 ساعة أسبوعيًا. موسم عيد الميلاد.",
-      "pt": "24 horas semanais. Campanha de Natal."
-    },
-    "fecha": {
-      "es": "Compartida esta semana (consultado 28/11/2026)",
-      "en": "Shared this week (checked 11/28/2026)",
-      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
-      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
-      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
-    },
-    "requisitos": {
-      "es": "Se valora experiencia.",
-      "en": "Experience is a plus.",
-      "fr": "L’expérience est un plus.",
-      "ar": "تُقدَّر الخبرة.",
-      "pt": "Valoriza-se experiência."
-    },
-    "enlace": "https://www.infojobs.net/las-palmas-de-gran-canaria/dependiente-c.c.-atlantico-24h-campana-navidad/of-i0aac4b8c874342bc03a6acf4f49d96"
-  },
-  {
-    "area": "comercio",
-    "categoria": {
-      "es": "Comercio y Ventas",
-      "en": "Retail & Sales",
-      "fr": "Commerce et vente",
-      "ar": "التجارة والمبيعات",
-      "pt": "Comércio e Vendas"
-    },
-    "puesto": {
       "es": "Dependiente/a (zona sur)",
       "en": "Shop assistant (south area)",
       "fr": "Vendeur·se (zone sud)",
@@ -46738,47 +45672,6 @@ const OFERTAS_SEMANA = [
       "pt": "Consulte os requisitos na oferta."
     },
     "enlace": "https://www.infojobs.net/las-palmas-de-gran-canaria/mozo-almacen/of-ieb168d636a411ea58437b827251b69"
-  },
-  {
-    "area": "comercio",
-    "categoria": {
-      "es": "Comercio y Ventas",
-      "en": "Retail & Sales",
-      "fr": "Commerce et vente",
-      "ar": "التجارة والمبيعات",
-      "pt": "Comércio e Vendas"
-    },
-    "puesto": {
-      "es": "Dependiente/a campaña de Navidad (C/ Triana)",
-      "en": "Shop assistant – Christmas season (Calle Triana)",
-      "fr": "Vendeur·se – campagne de Noël (rue Triana)",
-      "ar": "بائع/ة – موسم عيد الميلاد (شارع تريانا)",
-      "pt": "Empregado/a de loja – campanha de Natal (Rua Triana)"
-    },
-    "empresa": "Pacomartínez",
-    "ubicacion": "Las Palmas de Gran Canaria",
-    "jornada": {
-      "es": "12 horas semanales. Fijo discontinuo. Campaña de Navidad.",
-      "en": "12 hours a week. Seasonal permanent contract (fijo discontinuo). Christmas season.",
-      "fr": "12 heures par semaine. Contrat permanent discontinu. Campagne de Noël.",
-      "ar": "12 ساعة أسبوعيًا. عقد دائم متقطع. موسم عيد الميلاد.",
-      "pt": "12 horas semanais. Contrato permanente intermitente. Campanha de Natal."
-    },
-    "fecha": {
-      "es": "Compartida esta semana (consultado 28/11/2026)",
-      "en": "Shared this week (checked 11/28/2026)",
-      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
-      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
-      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
-    },
-    "requisitos": {
-      "es": "Consulta los requisitos en la oferta.",
-      "en": "See the requirements in the job offer.",
-      "fr": "Consulte les exigences dans l’offre.",
-      "ar": "راجع المتطلبات في العرض.",
-      "pt": "Consulte os requisitos na oferta."
-    },
-    "enlace": "https://www.infojobs.net/las-palmas-de-gran-canaria/dependiente-c-triana-12h-campana-navidad/of-iac3c77271b4f3a923836394669fb3e"
   },
   {
     "area": "almacen",
