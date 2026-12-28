@@ -41,6 +41,47 @@ const OFERTAS_SEMANA = [
     "enlace": "https://www.altenpflegegrancanaria.com"
   },
   {
+    "area": "sociosanitario",
+    "categoria": {
+      "es": "Sociosanitario",
+      "en": "Health & Social Care",
+      "fr": "Socio-sanitaire",
+      "ar": "الرعاية الصحية والاجتماعية",
+      "pt": "Sociossanitário"
+    },
+    "puesto": {
+      "es": "Auxiliares de ayuda a domicilio (horario de tarde)",
+      "en": "Home care assistants (afternoon shift)",
+      "fr": "Aides à domicile (horaire de l’après-midi)",
+      "ar": "مساعدو/ات المساعدة المنزلية (دوام مسائي)",
+      "pt": "Auxiliares de apoio domiciliário (horário da tarde)"
+    },
+    "empresa": "Ángeles a Domicilio",
+    "ubicacion": "Arinaga, Cruce de Arinaga, Agüimes, Ingenio, Carrizal y Vecindario",
+    "jornada": {
+      "es": "Jornada parcial de 15, 20 o 30 horas semanales (según las personas usuarias), en horario de tarde. La bolsa empieza a funcionar en enero.",
+      "en": "Part-time, 15, 20 or 30 hours a week (depending on the service users), afternoon shift. The job pool starts in January.",
+      "fr": "Temps partiel de 15, 20 ou 30 heures par semaine (selon les usagers), l’après-midi. Le vivier démarre en janvier.",
+      "ar": "دوام جزئي من 15 أو 20 أو 30 ساعة أسبوعياً (حسب المستفيدين)، في الفترة المسائية. تبدأ قائمة التوظيف في يناير.",
+      "pt": "Tempo parcial de 15, 20 ou 30 horas semanais (consoante os utentes), no horário da tarde. A bolsa começa em janeiro."
+    },
+    "fecha": {
+      "es": "Enviada por la entidad (consultado 28/12/2026)",
+      "en": "Sent by the organisation (checked 12/28/2026)",
+      "fr": "Envoyée par l’entité (vérifié le 28/12/2026)",
+      "ar": "أرسلتها الجهة (تم التحقق في 28/12/2026)",
+      "pt": "Enviada pela entidade (verificado em 28/12/2026)"
+    },
+    "requisitos": {
+      "es": "Experiencia profesional y titulación obligatoria (auxiliar de ayuda a domicilio, atención sociosanitaria o similar; si el título es extranjero, tiene que estar homologado). CV a coordinacionangelesgc@gmail.com.",
+      "en": "Professional experience and a required qualification (home care, social and health care or similar; foreign qualifications must be officially recognised). CV to coordinacionangelesgc@gmail.com.",
+      "fr": "Expérience professionnelle et diplôme obligatoire (aide à domicile, soins socio-sanitaires ou équivalent ; un diplôme étranger doit être homologué). CV à coordinacionangelesgc@gmail.com.",
+      "ar": "خبرة مهنية وشهادة إلزامية (المساعدة المنزلية أو الرعاية الاجتماعية والصحية أو ما يعادلها؛ يجب معادلة الشهادة الأجنبية). أرسل السيرة الذاتية إلى coordinacionangelesgc@gmail.com.",
+      "pt": "Experiência profissional e formação obrigatória (apoio domiciliário, cuidados sociossanitários ou semelhante; um diploma estrangeiro tem de estar homologado). CV para coordinacionangelesgc@gmail.com."
+    },
+    "enlace": "mailto:coordinacionangelesgc@gmail.com"
+  },
+  {
     "area": "comercio",
     "categoria": {
       "es": "Comercio y Ventas",
@@ -10084,47 +10125,6 @@ const OFERTAS_SEMANA = [
       "pt": "Consulte os requisitos na ligação."
     },
     "enlace": "https://www.infojobs.net/telde/reponedor-alimentacion-ruta-telde-vecindario-.-30h-sem.-interinidad-larga./of-i31794632ed4868abefa99e815f9b7a"
-  },
-  {
-    "area": "sociosanitario",
-    "categoria": {
-      "es": "Sociosanitario",
-      "en": "Health & Social Care",
-      "fr": "Socio-sanitaire",
-      "ar": "الرعاية الصحية والاجتماعية",
-      "pt": "Sociossanitário"
-    },
-    "puesto": {
-      "es": "Auxiliares de atención domiciliaria (bolsa)",
-      "en": "Home care assistants (pool)",
-      "fr": "Aides à domicile (vivier)",
-      "ar": "مساعدو/ات الرعاية المنزلية (قائمة احتياط)",
-      "pt": "Auxiliares de apoio domiciliário (bolsa)"
-    },
-    "empresa": "Ángeles a Domicilio (Centro Médico Trébol)",
-    "ubicacion": "Vecindario, Arinaga, Agüimes, Ingenio y Carrizal",
-    "jornada": {
-      "es": "Jornada parcial. CV a angelesdomiciliogc@gmail.com.",
-      "en": "Part-time. CV to angelesdomiciliogc@gmail.com.",
-      "fr": "Temps partiel. CV à angelesdomiciliogc@gmail.com.",
-      "ar": "دوام جزئي. أرسل السيرة الذاتية إلى angelesdomiciliogc@gmail.com.",
-      "pt": "Tempo parcial. CV para angelesdomiciliogc@gmail.com."
-    },
-    "fecha": {
-      "es": "Compartida esta semana (consultado 12/12/2026)",
-      "en": "Shared this week (checked 12/12/2026)",
-      "fr": "Partagée cette semaine (vérifié le 12/12/2026)",
-      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 12/12/2026)",
-      "pt": "Partilhada esta semana (verificado em 12/12/2026)"
-    },
-    "requisitos": {
-      "es": "Titulación relacionada con el puesto.",
-      "en": "Qualification related to the role.",
-      "fr": "Diplôme lié au poste.",
-      "ar": "مؤهل مرتبط بالمنصب.",
-      "pt": "Formação relacionada com a função."
-    },
-    "enlace": "mailto:angelesdomiciliogc@gmail.com"
   },
   {
     "area": "administracion",
@@ -42023,47 +42023,6 @@ const OFERTAS_SEMANA = [
       "pt": "Licenciatura. Experiência prévia na função."
     },
     "enlace": "https://www.linkedin.com/jobs/view/4493996745/"
-  },
-  {
-    "area": "sociosanitario",
-    "categoria": {
-      "es": "Sociosanitario",
-      "en": "Health & Social Care",
-      "fr": "Socio-sanitaire",
-      "ar": "الرعاية الصحية والاجتماعية",
-      "pt": "Sociossanitário"
-    },
-    "puesto": {
-      "es": "Auxiliares de atención domiciliaria (bolsa, de 10 a 30 h)",
-      "en": "Home care assistants (pool, 10 to 30 h)",
-      "fr": "Auxiliaires d’aide à domicile (vivier, de 10 à 30 h)",
-      "ar": "مساعدون/ات في الرعاية المنزلية (لائحة احتياط، من 10 إلى 30 ساعة)",
-      "pt": "Auxiliares de apoio domiciliário (bolsa, de 10 a 30 h)"
-    },
-    "empresa": "Ángeles a Domicilio (Centro Médico Trébol)",
-    "ubicacion": "Vecindario, Arinaga, Cruce de Arinaga, Agüimes, Ingenio y Carrizal",
-    "jornada": {
-      "es": "Jornada parcial. De lunes a viernes.",
-      "en": "Part time. Monday to Friday.",
-      "fr": "Temps partiel. Du lundi au vendredi.",
-      "ar": "دوام جزئي. من الاثنين إلى الجمعة.",
-      "pt": "Tempo parcial. De segunda a sexta."
-    },
-    "fecha": {
-      "es": "Compartida esta semana (consultado 28/11/2026)",
-      "en": "Shared this week (checked 11/28/2026)",
-      "fr": "Partagée cette semaine (vérifié le 28/11/2026)",
-      "ar": "تمت مشاركتها هذا الأسبوع (تم التحقق في 28/11/2026)",
-      "pt": "Partilhada esta semana (verificado em 28/11/2026)"
-    },
-    "requisitos": {
-      "es": "Formación sociosanitaria (auxiliar de enfermería, atención a la dependencia o certificado de profesionalidad). Experiencia previa en el puesto. CV a coordinacionangelesgc@gmail.com.",
-      "en": "Health and social care training (nursing assistant, dependency care or professional certificate). Previous experience in the job. Send your CV to coordinacionangelesgc@gmail.com.",
-      "fr": "Formation socio-sanitaire (aide-soignant·e, aide aux personnes dépendantes ou certificat professionnel). Expérience préalable dans le poste. CV à coordinacionangelesgc@gmail.com.",
-      "ar": "تكوين صحي اجتماعي (مساعد/ة تمريض أو رعاية المعالين أو شهادة مهنية). خبرة سابقة في الوظيفة. أرسل سيرتك الذاتية إلى coordinacionangelesgc@gmail.com.",
-      "pt": "Formação sociossanitária (auxiliar de enfermagem, apoio à dependência ou certificado profissional). Experiência prévia na função. CV para coordinacionangelesgc@gmail.com."
-    },
-    "enlace": "mailto:coordinacionangelesgc@gmail.com"
   },
   {
     "area": "sociosanitario",
