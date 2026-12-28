@@ -1,5 +1,46 @@
 const OFERTAS_SEMANA = [
   {
+    "area": "sociosanitario",
+    "categoria": {
+      "es": "Cuidado de Personas",
+      "en": "Personal Care",
+      "fr": "Aide à la personne",
+      "ar": "رعاية الأشخاص",
+      "pt": "Cuidado de Pessoas"
+    },
+    "puesto": {
+      "es": "Personal de enfermería, auxiliares y cuidadores/as de personas mayores (con alemán)",
+      "en": "Nurses, care assistants and carers for older people (German required)",
+      "fr": "Infirmiers·ères, aides-soignant·e·s et auxiliaires de vie pour personnes âgées (allemand requis)",
+      "ar": "ممرضون/ات ومساعدو/ات رعاية ومقدمو/ات رعاية لكبار السن (مع اللغة الألمانية)",
+      "pt": "Enfermeiros/as, auxiliares e cuidadores/as de pessoas idosas (com alemão)"
+    },
+    "empresa": "Manos Amigas de AlexSu, S.L.",
+    "ubicacion": "Mogán (sur de Gran Canaria)",
+    "jornada": {
+      "es": "Empleo estable o trabajo por horas. Contacto: +49 177 8830011 o 613 648 364.",
+      "en": "Permanent job or hourly work. Contact: +49 177 8830011 or 613 648 364.",
+      "fr": "Emploi stable ou travail à l'heure. Contact : +49 177 8830011 ou 613 648 364.",
+      "ar": "عمل ثابت أو عمل بالساعة. التواصل: ‎+49 177 8830011 أو 613 648 364.",
+      "pt": "Emprego estável ou trabalho à hora. Contacto: +49 177 8830011 ou 613 648 364."
+    },
+    "fecha": {
+      "es": "Recibida de la empresa el 28/12/2026",
+      "en": "Received from the company on 28/12/2026",
+      "fr": "Reçue de l'entreprise le 28/12/2026",
+      "ar": "وردت من الشركة في 28/12/2026",
+      "pt": "Recebida da empresa em 28/12/2026"
+    },
+    "requisitos": {
+      "es": "Buen nivel de alemán. Experiencia en el cuidado de personas mayores. Responsabilidad, empatía y flexibilidad. Para enfermería: si el título es extranjero, tiene que estar homologado.",
+      "en": "Good level of German. Experience caring for older people. Reliability, empathy and flexibility. For nursing: if your degree is foreign, it must be officially recognised in Spain.",
+      "fr": "Bon niveau d'allemand. Expérience auprès des personnes âgées. Fiabilité, empathie et flexibilité. Pour les infirmiers·ères : si le diplôme est étranger, il doit être homologué en Espagne.",
+      "ar": "مستوى جيد في اللغة الألمانية. خبرة في رعاية كبار السن. المسؤولية والتعاطف والمرونة. للتمريض: إذا كانت الشهادة أجنبية، يجب أن تكون معادلة في إسبانيا.",
+      "pt": "Bom nível de alemão. Experiência no cuidado de pessoas idosas. Responsabilidade, empatia e flexibilidade. Para enfermagem: se o diploma for estrangeiro, tem de estar homologado em Espanha."
+    },
+    "enlace": "https://www.altenpflegegrancanaria.com"
+  },
+  {
     "area": "comercio",
     "categoria": {
       "es": "Comercio y Ventas",
