@@ -1,5 +1,46 @@
 const OFERTAS_SEMANA = [
   {
+    "area": "hosteleria",
+    "categoria": {
+      "es": "Hostelería y Restauración",
+      "en": "Hospitality & Catering",
+      "fr": "Hôtellerie et restauration",
+      "ar": "الضيافة والمطاعم",
+      "pt": "Hotelaria e Restauração"
+    },
+    "puesto": {
+      "es": "Cocinero/a (wok, plancha, cuecepastas y freidora)",
+      "en": "Cook (wok, griddle, pasta cooker and fryer)",
+      "fr": "Cuisinier/ère (wok, plancha, cuiseur à pâtes et friteuse)",
+      "ar": "طباخ/ة (ووك، صاج، جهاز سلق المعكرونة، مقلاة)",
+      "pt": "Cozinheiro/a (wok, chapa, coze-massas e fritadeira)"
+    },
+    "empresa": "UDON Canarias",
+    "ubicacion": "Las Palmas (consultar el local en la oferta)",
+    "jornada": {
+      "es": "Contrato inicial de 20 horas semanales, ampliable poco a poco hasta 40 horas. Turnos rotativos, fines de semana y festivos. Salario orientativo: 815–825 € brutos al mes en 12 pagas, según el convenio de hostelería de Las Palmas. Incorporación urgente.",
+      "en": "Initial contract of 20 hours a week, gradually extendable to 40 hours. Rotating shifts, weekends and public holidays. Approximate salary: €815–825 gross a month in 12 payments, under the Las Palmas hospitality collective agreement. Urgent start.",
+      "fr": "Contrat initial de 20 heures par semaine, pouvant passer progressivement à 40 heures. Horaires tournants, week-ends et jours fériés. Salaire indicatif : 815–825 € bruts par mois sur 12 versements, selon la convention de l'hôtellerie de Las Palmas. Prise de poste urgente.",
+      "ar": "عقد أولي بـ20 ساعة أسبوعياً، قابل للزيادة تدريجياً حتى 40 ساعة. مناوبات متغيرة وعطل نهاية الأسبوع والأعياد. الراتب التقريبي: 815–825 يورو إجمالي شهرياً على 12 دفعة، حسب اتفاقية الضيافة في لاس بالماس. الالتحاق عاجل.",
+      "pt": "Contrato inicial de 20 horas semanais, alargável progressivamente até 40 horas. Turnos rotativos, fins de semana e feriados. Salário indicativo: 815–825 € brutos por mês em 12 prestações, segundo a convenção da hotelaria de Las Palmas. Entrada urgente."
+    },
+    "fecha": {
+      "es": "Recibida de la empresa el 30/12/2026",
+      "en": "Received from the company on 30/12/2026",
+      "fr": "Reçue de l'entreprise le 30/12/2026",
+      "ar": "وردت من الشركة في 30/12/2026",
+      "pt": "Recebida da empresa em 30/12/2026"
+    },
+    "requisitos": {
+      "es": "Experiencia profesional en restauración y dominio de wok, plancha, cuecepastas y freidora. Disponibilidad para incorporarse pronto. Para optar, inscríbete en el enlace de la oferta.",
+      "en": "Professional experience in restaurants and good command of wok, griddle, pasta cooker and fryer. Available to start soon. To apply, sign up through the offer link.",
+      "fr": "Expérience professionnelle en restauration et maîtrise du wok, de la plancha, du cuiseur à pâtes et de la friteuse. Disponibilité pour commencer rapidement. Pour postuler, inscris-toi via le lien de l'offre.",
+      "ar": "خبرة مهنية في المطاعم وإتقان الووك والصاج وجهاز سلق المعكرونة والمقلاة. الاستعداد للالتحاق قريباً. للتقديم، سجّل عبر رابط العرض.",
+      "pt": "Experiência profissional em restauração e domínio de wok, chapa, coze-massas e fritadeira. Disponibilidade para começar em breve. Para se candidatar, inscreva-se na ligação da oferta."
+    },
+    "enlace": "https://web.jobtoday.com/jobs/K17l58"
+  },
+  {
     "area": "sociosanitario",
     "categoria": {
       "es": "Cuidado de Personas",
