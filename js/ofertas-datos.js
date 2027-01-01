@@ -16,7 +16,7 @@ const OFERTAS_SEMANA = [
       "pt": "Cozinheiro/a (wok, chapa, coze-massas e fritadeira)"
     },
     "empresa": "UDON Canarias",
-    "ubicacion": "Las Palmas (consultar el local en la oferta)",
+    "ubicacion": "UDON Ruiz de Alda, C/ Ruiz de Alda, 17, Las Palmas de Gran Canaria (zona Mesa y López)",
     "jornada": {
       "es": "Contrato inicial de 20 horas semanales, ampliable poco a poco hasta 40 horas. Turnos rotativos, fines de semana y festivos. Salario orientativo: 815–825 € brutos al mes en 12 pagas, según el convenio de hostelería de Las Palmas. Incorporación urgente.",
       "en": "Initial contract of 20 hours a week, gradually extendable to 40 hours. Rotating shifts, weekends and public holidays. Approximate salary: €815–825 gross a month in 12 payments, under the Las Palmas hospitality collective agreement. Urgent start.",
